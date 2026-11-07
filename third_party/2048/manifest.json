@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/gabrielecirulli/2048",
+  "commit": "478b6ec346e3787f589e4af751378d06ded4cbbc",
+  "commit_date": "2024-10-24T13:06:19Z",
+  "license": "MIT",
+  "git_blob_sha1": {
+    "LICENSE.txt": "b0dbfa4d7526587bcc21a4883222b20805d5c065",
+    "js/game_manager.js": "1c13d15bd667afe06f95316942324885c45d8e6d",
+    "js/grid.js": "29f0821e505b0440db8ba23c6ae88f4b5f44180a",
+    "js/tile.js": "92a670a5a60507bae99f333f0d3a9e23706f629f"
+  }
+}
