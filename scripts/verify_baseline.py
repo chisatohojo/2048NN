@@ -42,6 +42,12 @@ def main():
         agent_seed_offset=config["agent_seed_offset"],
         max_steps=config["max_steps"],
     )
+    # Phase 0 hashed every Python file then present. Verify those exact paths;
+    # additional phase implementations must not invalidate its immutable baseline.
+    actual["runtime"]["source_sha256"] = {
+        path: actual["runtime"]["source_sha256"].get(path)
+        for path in expected["runtime"]["source_sha256"]
+    }
     if deterministic(actual) != deterministic(expected):
         raise SystemExit("Baseline mismatch (timings and platform are excluded)")
     print(f"Baseline reproduced: {len(actual['episodes'])} games; all deterministic fields match")

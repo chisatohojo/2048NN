@@ -1,0 +1,5 @@
+{
+  "total_timesteps": 5000,
+  "seed": 10000000,
+  "eval_freq": 2500
+}

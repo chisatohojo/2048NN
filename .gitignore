@@ -24,5 +24,6 @@ data/
 *.log
 *.ckpt
 *.safetensors
+*.zip
 .env
 .env.*

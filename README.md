@@ -1,8 +1,8 @@
-# 2048攻略学習AI — Phase 0
+# 2048攻略学習AI — Phase 0 / Phase 1
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
-一様ランダムエージェント、固定シード評価を実装しています。攻略パターンのハードコードや
-強化学習アルゴリズムの実装はありません。
+一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
+実装しました。攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
 
@@ -148,7 +148,7 @@ src/learning_2048/
   env.py            Gymnasium API、盤面状態、乱数・生成
   agents.py         Agentプロトコルと一様ランダムエージェント
   evaluation.py     固定シード評価、操作上限、JSON記録
-  training/         Phase 1用の空の名前空間
+  training/         DQN学習・観測変換・報酬・検証・チェックポイント・CLI
 tests/              ルール・API・乱数・評価・原作比較
 scripts/            専用環境の準備、ベースライン再現
 third_party/2048/   固定した原作コード・ライセンス・由来
@@ -156,10 +156,149 @@ artifacts/baselines/ 小さな固定評価結果
 docs/phase0-report.md 実施報告と変更ファイル一覧
 ```
 
-次の課題は、学習用シードと今回の固定評価シードを分離し、学習ループ・モデル保存・
-追加評価シードによる検証を実装することです。ルールを変更せずエージェントを差し替えます。
+Phase 1の短期実験ではランダム方策を上回りませんでした。次は検証シードだけで
+無効操作への対処や学習設定を調べ、複数学習シードで評価する必要があります。
+今回使用した最終評価セットを見ながら調整せず、以後の比較には新たな保留評価セットを用意します。
 ブラウザ操作・他ゲームへの対応は後続フェーズとします。
 
 `.venv/`、`.tools/`、キャッシュ、`models/`、`checkpoints/`、`logs/`、`runs/`、`data/`、
 代表的なモデルファイルは`.gitignore`で除外します。
 Phase 0はローカルGitコミットまでが対象です。リモートは設定せず、pushは別途承認後に行います。
+
+## Phase 1: CPU DQN
+
+基準コミットは`071ca15`です。ゲーム本体・原作比較用ソース・Phase 0の基準JSONは未変更です。
+Stable-Baselines3 **2.7.0**とPyTorch **2.9.0+cpu**を固定し、Python **3.12.12**、
+Gymnasium **1.2.2**、NumPy **2.3.4**を維持しています。
+[SB3の前提条件](https://stable-baselines3.readthedocs.io/en/v2.7.0/guide/install.html)と
+[DQN仕様](https://stable-baselines3.readthedocs.io/en/v2.7.0/modules/dqn.html)を確認し、
+[PyTorch公式CPU index](https://pytorch.org/get-started/previous-versions/)からCPU版だけを取得します。
+通常のセットアップスクリプトを再実行すると`uv.lock`のPhase 1依存が同期されます。
+
+学習用の設定ファイルは省略フィールドに`TrainConfig`の既定値を適用し、
+実行時に全フィールドを`runs/<実験>/config.json`へ展開して保存します。
+CPUのみ、単一環境、PyTorch計算2スレッド・interop 1スレッド、MLP 128×128、
+リプレイ20,000件、バッチ64、4操作ごとに1更新、学習開始1,000操作が既定です。
+大量の環境並列化やGPUは使いません。設定は最大4計算スレッド・リプレイ100,000件に制限しています。
+
+```powershell
+# 5,000ステップの独立したスモークテスト
+.\.venv\Scripts\python.exe -m learning_2048.training.cli train --config configs/dqn-smoke.json --output runs/phase1-smoke
+
+# 20,000ステップの予定のうち10,000で保存・停止
+.\.venv\Scripts\python.exe -m learning_2048.training.cli train --config configs/dqn-initial.json --output runs/phase1-initial --stop-at 10000
+
+# 別プロセスから残り10,000を再開
+.\.venv\Scripts\python.exe -m learning_2048.training.cli resume --checkpoint runs/phase1-initial/latest.json --output runs/phase1-initial-resumed
+```
+
+実験ディレクトリーが既に存在すると拒否します。今回の実験は上記の名前でローカルに保存済みです。
+再現実験には`--output`で新しい名前を指定し、再開時の`--checkpoint`も対応する名前に変えてください。
+`--stop-at`は総予定操作数を変えず、学習開始後かつ4操作単位の更新完了点で停止します。
+指定しなければ予定操作数まで学習します。
+
+観測は16マスを`空白→0、タイル2**k→k/16`へ変換したfloat32です。
+1/16刻みなので、2〜2**62の有効なint64タイルを丸め誤差なく復元できます。
+負数・1・2の冪以外・NaN・無限大・形状違いなどは変換時に拒否します。
+モデルはこの変換だけを入力にし、盤面の攻略指標や行動マスクは追加していません。
+
+学習報酬の既定値は`合体得点 × 0.01 + 無効操作時だけ(-0.1)`です。
+`reward_scale`と`invalid_penalty`は設定可能で、無効操作ペナルティは0にもできます。
+元のゲームの得点・報酬は変更せず、`score` / `raw_reward` / `raw_return`と
+`learning_reward` / `learning_return`を別々に記録します。
+最大2,000操作または無効操作32連続でラッパーが`truncated=True`にします。
+勝利・手詰まりは元の環境の`terminated`で、両者を分離してログに残します。
+無効操作を有効な方向に置き換える処理はありません。
+
+| 用途 | 環境シード |
+| --- | --- |
+| スモーク学習 | 10,000,000からエピソードごとに増加 |
+| 初期実験の学習 | 20,000,000からエピソードごとに増加、再開でも継続 |
+| 検証・best選択 | 10,000〜10,019、固定20ゲーム |
+| 最終比較 | Phase 0の0〜99、固定100ゲーム |
+
+学習環境は1,000万未満のシード指定と任意のresetシード上書きを拒否します。
+独立環境で定期検証し、元のゲームの平均得点だけでbestを選びます。同点なら先のモデルを維持します。
+検証は学習のPython / NumPy / PyTorch乱数状態を消費しません。
+最終100ゲームは学習・best選択には使用せず、CLIで`--split final`を指定した場合だけ評価します。
+
+## 保存・再開・推論
+
+`runs/<実験>/checkpoints/step-XXXXXXXXX/`は更新を完了した時点の変更しないスナップショットです。
+`latest.json`は直近、`best.json`は検証最良のスナップショットを指す独立した参照です。
+両者が同じ時点を指す場合もあり、bestが後のlatestで上書きされることはありません。
+各スナップショットには以下を保存します。
+
+- `model.zip`: オンライン/ターゲットネット、optimizer、DQNの進捗・探索設定
+- `replay.pkl`: リプレイ内容、書込み位置、終了・打ち切りフラグ
+- `state.pkl`: 盤面、得点、環境と行動空間の乱数、エピソード進捗、VecEnv、Python/NumPy/PyTorch乱数、best選択状態
+- `config.json`, `manifest.json`: 設定、各ファイルSHA-256、実行版・ソースハッシュ
+
+再開時はファイルの破損、Python・依存版・ソースの不一致を検出します。
+通常のSB3読込では行動空間の乱数が再初期化されるため、復元した環境と再接続しています。
+保存タイミングも、SB3のステップcallback内ではなく、遷移のバッファ追加と勾配更新の完了後です。
+短い同一設定の連続実行と中断・再開を比較し、重み・リプレイ・環境状態の一致を検証しています。
+別プロセスでの再開もテストし、初期実験でも10,000→20,000の再開を実施しました。
+
+総予定操作数を明示的に増やす場合は次の形式です。これは手順例で、今回の実験では実行していません。
+
+```powershell
+.\.venv\Scripts\python.exe -m learning_2048.training.cli resume --checkpoint runs/phase1-initial-resumed/latest.json --total-timesteps 40000 --output runs/phase1-extension
+```
+
+総予定操作数を増やすと探索率スケジュールの時間軸が変わるため、最初から40,000を予定した学習と
+完全一致するとは限りません。それ以外の設定変更は再開時に拒否します。
+同じ予定内の再開でも、異なるCPU・OS・ライブラリやソース変更をまたぐビット単位の一致は保証しません。
+wall time、メモリ測定、ログ時刻の一致も対象外です。急な停止では最後に完全保存したcheckpointから再開し、
+その後の未保存操作を再実行します。未完の保存ディレクトリーや失敗ログは削除しません。
+再開先から親実験のbestを参照する場合があるので、親実験も元の場所に保持してください。
+pickle/cloudpickleを含むため、自分で作った信頼できるチェックポイントだけを読み込んでください。
+
+推論のみの最終評価と、同じ打ち切り条件のランダム比較:
+
+```powershell
+.\.venv\Scripts\python.exe -m learning_2048.training.cli evaluate --checkpoint runs/phase1-initial-resumed/best.json --split final --output runs/phase1-final-dqn.json
+.\.venv\Scripts\python.exe -m learning_2048.training.cli evaluate --random --config configs/dqn-initial.json --split final --output runs/phase1-final-random.json
+```
+
+上記の結果も保存済みです。再評価時は新しい出力名を指定します。
+`evaluate`は学習環境やoptimizer更新を実行しません。
+最終比較は両方策に同じ2,000操作/無効32連続上限を適用します。
+Phase 0の元の評価上限は100,000操作ですが、今回のランダム100ゲームは打ち切り0で、
+元の基準と全ゲームの得点・最大タイル・操作数が一致しています。
+
+`episodes.jsonl`は学習中の各完了ゲームの得点・最大タイル・勝利・長さ・生報酬・学習報酬・
+打ち切りを記録します。`validation.jsonl`は検証全ゲームと集計、loss・探索率・更新数を記録します。
+`events.jsonl`は開始・checkpoint・完了・失敗のtraceback、`summary.json`は実行区間の集計です。
+学習の終点で未完のゲームは完了ゲーム統計には加えず、状態として保存します。
+再開区間のログは別ディレクトリーに追加し、前のログを上書きしません。
+
+## Phase 1の初回実験結果
+
+| 実験 | 操作数 | 学習処理時間 | 検証best平均得点 | 検証best最大タイル |
+| --- | ---: | ---: | ---: | ---: |
+| スモーク | 5,000 | 3.332秒 | 226.0 | 64 |
+| 初期実験（2プロセスの合計） | 20,000 | 11.996秒 | 214.8（15,000時点） | 64 |
+
+処理時間にはモデル準備・検証・保存を含み、Python起動・importは含みません。
+初期実験のプロセスメモリピークは約321MiBでした。
+
+| 最終100ゲーム | 平均得点 | 最大タイル | 2048達成率 | 打ち切り |
+| --- | ---: | ---: | ---: | ---: |
+| DQN（検証で選択した15,000時点） | 134.60 | 64 | 0% | 98 |
+| 同条件ランダム | 1180.92 | 256 | 0% | 0 |
+
+今回のDQNではランダム方策を上回る改善を確認できませんでした。
+20,000時点の検証平均得点は62.0へ低下しており、その結果も保持しています。
+スモークの数値が初期実験より高いことは、学習シードと探索の時間軸が異なるため単純比較できません。
+学習中は探索を含むため、その得点をgreedy推論の性能と混同しないでください。
+
+小さな検証履歴・測定値・ログハッシュは
+[`artifacts/phase1/experiment-summary.json`](artifacts/phase1/experiment-summary.json)、
+詳細な設計と制約は[`docs/phase1-report.md`](docs/phase1-report.md)に保存しています。
+モデルと全ログはGit対象外の`runs/`に保持しています。失敗した実験の結果を消す処理はありません。
+Phase 0の基準再現スクリプトは、当時記録した全ソースのハッシュを引き続き照合し、
+Phase 1で増えたファイルだけを比較対象外にしています。
+
+最終検証は**88 passed**（Phase 0の47件＋追加41件）、ruff check / format成功、
+Phase 0の100ゲーム再現成功です。実行コマンドは上記「検証とベースラインの再現」と同じです。
