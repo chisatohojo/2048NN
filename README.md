@@ -1,4 +1,4 @@
-# 2048攻略学習AI — Phase 0〜3C
+# 2048攻略学習AI — Phase 0〜3D
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
@@ -8,6 +8,7 @@ Phase 2では保存モデルで実際のChromiumを操作するローカル観�
 Phase 3Aでは同じAfterstate TDモデルを50kから100kへ延長し、学習量だけを変える比較を追加しました。
 Phase 3Bでは独立した新5シードを追加し、旧5シードと統合した10シードで同じ比較を再検証します。
 Phase 3Cでは学習量50kを固定し、有限履歴Afterstate TD(λ)と既存TD(0)を10シードで比較します。
+Phase 3DではTD(0)を固定し、初回2048ボーナス4096の効果を新しい検証500ゲームで比較します。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -974,3 +975,83 @@ print(result["score"], result["max_tile"])
 [再現照合](artifacts/phase3c/verification.json)、[事後診断](artifacts/phase3c/objective-diagnostics.json)にあります。
 
 ![TD(λ)の学習曲線](artifacts/phase3c/learning-curves.png)
+
+## Phase 3D: 初回2048達成ボーナス4096
+
+基準は`5c8f162`です。旧ゲーム・TD(0)・TD(λ)・DQN・観戦の既定モデルを保持し、
+独立パッケージ`learning_2048_phase3d`でA=合体得点のみ、B=合体得点＋初回2048ボーナス4096を比較します。
+17パターン・α0.1・γ1・greedyと完全同点の一様乱数・2000操作上限を固定します。
+ボーナスは実際の合法合体で最初に2048以上を作ったときだけ付与し、元のゲーム得点へ加算しません。
+詳しいQ式と更新位置は[報酬仕様](docs/phase3d-algorithm.md)にあります。
+
+AはPhase 3A/Bの10シードの保存済み50kモデル、Bは同じ10シードでゼロから各50kです。
+10k/25k/50kを記録し、主比較は50kの2048達成率1件、実用上の改善幅+5ポイントです。
+**新規検証92000〜92499の500ゲーム**を学習前に固定し、A/B両方へ適用します。
+最終評価セットは使用せず、旧最終データの内容は保護目的でも開かずファイル属性で確認します。
+初期案の検証seedと単体テストの重複を修正した履歴は`runs/phase3d/`に保持しています。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
+.\.venv\Scripts\python.exe scripts/experiment_phase3d.py register
+.\.venv\Scripts\python.exe scripts/experiment_phase3d.py diagnose
+.\.venv\Scripts\python.exe scripts/experiment_phase3d.py smoke
+.\.venv\Scripts\python.exe scripts/experiment_phase3d.py first
+.\.venv\Scripts\python.exe scripts/experiment_phase3d.py remaining
+.\.venv\Scripts\python.exe scripts/experiment_phase3d.py baseline
+.\.venv\Scripts\python.exe scripts/analyze_phase3d.py
+.\.venv\Scripts\python.exe scripts/verify_phase3d.py
+```
+
+既定の本実験rootは**`runs/phase3d-main/`**です。既存の登録・診断・gate・分析結果は上書きしません。
+再現実行は全段階へ`--root runs/新しい名前`、分析へ`--output artifacts/新しい名前`、
+検証へ`--artifacts artifacts/新しい名前`を渡してください。A入力の旧50kモデルと対応JSONは先に必要です。
+完了学習区間はスキップし、途中ログが残る区間の自動再学習は拒否します。
+CPU単一スレッド、区間1200秒・RSS768MiB、非有限値・極端値で安全停止します。
+初回シードの技術・資源検査後に残り9シードを実行し、得点によるゲートは設けません。
+
+```python
+from pathlib import Path
+from learning_2048_phase3d.model import BonusTuple, load_policy
+
+model = BonusTuple.load(Path("runs/phase3d-main/seed-1300000000/game-025000.npz"))
+result = model.episode(91900, diagnostics=True)  # 推論のみ、外部報酬入力なし
+print(result["score"], result["learning_reward"], result["bonus_reward"])
+# 旧形式は load_policy(path) で元のクラスのまま読めます。
+# 再開: model.episode(model.config.seed + model.games, learning=True)
+```
+
+再開はゲーム境界のみです。重み・報酬設定・ゲーム/更新数・得点と報酬の累積台帳を復元します。
+推論は保存された報酬仕様でQを計算するため、追加の学習報酬・教師値入力は不要です。
+ボーナスは有限で、勝利手を強制する規則ではありません。
+今回の効果は、報酬を含むQの選択と重み学習を含む総合効果で、その寄与は個別には分離していません。
+新モデルをブラウザの既定モデルへ自動反映せず、旧観戦ローダーとの新形式接続も本フェーズでは変更しません。
+
+検証と事前診断は`diagnostics=True`で見送り・Vスケールを測定します。
+学習ログの診断用欄は軽量化のため既定値0であり、学習中の見送りが実測0だったことを意味しません。
+学習得点・報酬・ボーナス・初回1024時刻・TD誤差は学習中にも記録しています。
+モデル・全ログはGit除外の`runs/phase3d-main/`、統計とグラフは`artifacts/phase3d/`へ保存します。
+
+全10学習seed・各50kの比較が完了しました。新検証500ゲームを各モデルへ適用した結果です。
+
+| 条件 | 平均ゲーム得点 | 中央値 | 2048達成率 |
+| --- | ---: | ---: | ---: |
+| A: 合体得点のみ | 20012.41 | 20952 | 32.86% |
+| B: 初回4096ボーナス | 19491.52 | 20608 | 57.66% |
+
+**達成率は+24.80ポイント、全10seedで改善しました。** 学習seed単位t95は[+22.71, +26.89]、
+ゲームのみbootstrap95は[+22.90, +26.76]、両方を含むcrossed bootstrap95は[+21.68, +28.00]ポイントです。
+両主要区間の下限が、事前の実用幅+5ポイントを上回りました。
+一方、平均ゲーム得点は−520.90点（約−2.60%）でした。ゲーム得点へボーナスは含めていません。
+1024到達後の成功率は35.90→62.67%、即時勝利機会の見送り率は89.36→73.60%でした。
+
+学習合計1325.14秒（約22.1分）、評価・保存込み1367.92秒、最大観測RSS264.23MiB。
+**309テスト・ruff成功**、全報酬台帳、34保存状態、B15,000/A5,000検証ケースの再現を確認しました。
+旧成果物・観戦既定モデルを保持し、最終評価セットは未使用です。
+
+効果は報酬込みQと学習重みを含む方策全体の差です。次はその2要因を追加学習なしの推論対照で分離する案を提案します。
+新しい検証セットでも探索的な結果であり、最終評価の代替ではありません。
+全seed・得点とのトレードオフ・履歴修正・再現手順は[Phase 3D報告](docs/phase3d-report.md)、
+[統計要約](artifacts/phase3d/study-summary.json)、[対応差](artifacts/phase3d/paired-differences.json)、
+[再現照合](artifacts/phase3d/verification.json)にあります。
+
+![初回2048ボーナスの学習曲線](artifacts/phase3d/learning-curves.png)

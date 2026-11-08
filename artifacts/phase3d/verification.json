@@ -1,0 +1,13 @@
+{
+  "legacy_files_attributes_verified": 1135,
+  "permitted_content_sha_verified": 486,
+  "protected_old_tracked_paths": 213,
+  "fresh_process_states_identical": 34,
+  "B_checkpoint_inference_games_identical": 15000,
+  "A_inference_games_identical": 5000,
+  "verification_learning_games": 0,
+  "main_learning_games": 500000,
+  "statistics_identical": true,
+  "final_dataset_content_reads": 0,
+  "final_sets_used": false
+}

@@ -1,0 +1,30 @@
+{
+  "base_commit": "5c8f162",
+  "python": "3.12.12",
+  "initial_pytest": {"passed": 283, "seconds": 50.07},
+  "final_pytest": {"passed": 309, "seconds": 43.27},
+  "ruff_check": "passed",
+  "ruff_format_check": {"passed": true, "files": 108},
+  "wheel_build": "passed",
+  "wheel_phase3d_python_files": 7,
+  "wheel_original_mit_license_present": true,
+  "legacy_files_attribute_protected": 1135,
+  "permitted_content_sha_verified": 486,
+  "protected_old_tracked_paths": 213,
+  "main_learning_games": 500000,
+  "smoke_learning_executions_with_resume_controls": 240,
+  "fixed_validation_range": [92000, 92499],
+  "initial_registration_and_seed_audit_preserved": true,
+  "final_dataset_content_reads_by_experiment_workflow": 0,
+  "final_sets_used": false,
+  "browser_default_changed": false,
+  "push_performed": false,
+  "commands": [
+    ".venv/Scripts/python.exe -m pytest -q",
+    ".venv/Scripts/python.exe -m ruff check .",
+    ".venv/Scripts/python.exe -m ruff format --check .",
+    ".tools/bootstrap/bin/uv.exe build --wheel --out-dir dist/phase3d --cache-dir .cache/uv",
+    ".venv/Scripts/python.exe scripts/analyze_phase3d.py",
+    ".venv/Scripts/python.exe scripts/verify_phase3d.py"
+  ]
+}

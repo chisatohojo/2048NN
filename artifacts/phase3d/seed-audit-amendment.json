@@ -1,0 +1,134 @@
+{
+  "original_plan": {
+    "base_commit": "5c8f162",
+    "training_seeds": [
+      1300000000,
+      1400000000,
+      1500000000,
+      1600000000,
+      1700000000,
+      1310000000,
+      1410000000,
+      1510000000,
+      1610000000,
+      1710000000
+    ],
+    "bonus": 4096,
+    "checkpoints": [
+      10000,
+      25000,
+      50000
+    ],
+    "validation_seeds": [
+      91000,
+      91499
+    ],
+    "diagnosis_seeds": [
+      81000,
+      81199
+    ],
+    "forbidden_final_ranges": [
+      [
+        0,
+        99
+      ],
+      [
+        30000,
+        30099
+      ],
+      [
+        50000,
+        50099
+      ],
+      [
+        62000,
+        62099
+      ],
+      [
+        72000,
+        72099
+      ],
+      [
+        82000,
+        82099
+      ]
+    ],
+    "other_used_ranges": [
+      [
+        10000,
+        10019
+      ],
+      [
+        20000,
+        20019
+      ],
+      [
+        40000,
+        40049
+      ],
+      [
+        60000,
+        60019
+      ],
+      [
+        61000,
+        61049
+      ],
+      [
+        71000,
+        71049
+      ],
+      [
+        71300,
+        71303
+      ],
+      [
+        81000,
+        81199
+      ],
+      [
+        81300,
+        81300
+      ]
+    ],
+    "smoke_seed": 1800000000,
+    "smoke_games": 100,
+    "alpha": 0.1,
+    "gamma": 1.0,
+    "max_steps": 2000,
+    "symmetry": false,
+    "numba_threads": 1,
+    "memory_mib": 768,
+    "segment_seconds": 1200,
+    "max_projected_seconds": 7200,
+    "main_learning_games": 500000,
+    "bootstrap_resamples": 10000,
+    "analysis_seed": 20261114,
+    "practical_improvement": 0.05,
+    "primary": "B4096 minus A0 50k 2048 rate, one paired comparison; t95 df9 and crossed bootstrap95",
+    "decision": "positive support if both lower>0; practical support if both lower>=0.05; report uncertainty otherwise",
+    "value_abs_limit": 100000000.0,
+    "weight_abs_limit": 10000000.0,
+    "continuation_gate": "technical correctness, resource and numeric limits only; no score gate",
+    "final_data_access": "no reads; metadata-only legacy protection outside N-Tuple training/validation roots",
+    "final_sets_used": false
+  },
+  "original_source": {
+    "src/learning_2048_phase3d/__init__.py": "c2ce043035090fb99bfa649281901438e724ff4173ba057ba530d3e5f919e215",
+    "src/learning_2048_phase3d/experiment.py": "452e0e1162d9d9714f2aea65e57a9fdd9bbb97bb0716bb92d5dba4fd4ad541b2",
+    "src/learning_2048_phase3d/kernel.py": "c35300a3007fc688f14e75f3f5b52fa3fc295700b56bfa2587a8e5d9fdc5a1c0",
+    "src/learning_2048_phase3d/model.py": "bf993cb2559e4ef9e578aadfabb8deafca5a35aa23adea1ce162fef4f97b2cd6",
+    "src/learning_2048_phase3d/protocol.py": "048452e822682fc6125cd79be74f29611d8fb4eca4179fe2613fe1913b4080a1",
+    "src/learning_2048_phase3d/reward.py": "7831af09197fd0dfcdb2ba5d2520d2c49e8bf33775b4e0f482a85dc44b66c720",
+    "src/learning_2048_phase3d/statistics.py": "7eb96e8f73ce194fd236bef7db172b2fdb01b77c4dc684ca28a527cd5cef26d2",
+    "scripts/experiment_phase3d.py": "b34c526e498f6fcc01a8055f1b19b0e7f3ddc326988127b36857d33510874459",
+    "configs/phase3d-plan.json": "428b3a53d31624fb4efbea3596ac14c2fdf6e8c1834d5aac6b1d716d1c22f986"
+  },
+  "reason": "Unit tests consumed 91000 before registration; no main learning or fresh-set evaluation was started. Use 92000..92499 in a separate main root.",
+  "new_validation_seeds": [
+    92000,
+    92499
+  ],
+  "new_main_root": "runs/phase3d-main",
+  "source_raw_sha256": "af8fcb1b4c9afafc48a3c5c0445d77d4bf4eab9b35733b6887a09f05ef58d381"
+}

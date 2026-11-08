@@ -1,0 +1,3200 @@
+{
+  "base_commit": "5c8f162",
+  "plan": {
+    "base_commit": "5c8f162",
+    "training_seeds": [
+      1300000000,
+      1400000000,
+      1500000000,
+      1600000000,
+      1700000000,
+      1310000000,
+      1410000000,
+      1510000000,
+      1610000000,
+      1710000000
+    ],
+    "bonus": 4096,
+    "checkpoints": [
+      10000,
+      25000,
+      50000
+    ],
+    "validation_seeds": [
+      92000,
+      92499
+    ],
+    "diagnosis_seeds": [
+      81000,
+      81199
+    ],
+    "forbidden_final_ranges": [
+      [
+        0,
+        99
+      ],
+      [
+        30000,
+        30099
+      ],
+      [
+        50000,
+        50099
+      ],
+      [
+        62000,
+        62099
+      ],
+      [
+        72000,
+        72099
+      ],
+      [
+        82000,
+        82099
+      ]
+    ],
+    "other_used_ranges": [
+      [
+        10000,
+        10019
+      ],
+      [
+        20000,
+        20019
+      ],
+      [
+        40000,
+        40049
+      ],
+      [
+        60000,
+        60019
+      ],
+      [
+        61000,
+        61049
+      ],
+      [
+        71000,
+        71049
+      ],
+      [
+        71300,
+        71303
+      ],
+      [
+        81000,
+        81199
+      ],
+      [
+        81300,
+        81300
+      ],
+      [
+        91000,
+        91000
+      ],
+      [
+        91900,
+        91900
+      ]
+    ],
+    "smoke_seed": 1800000000,
+    "smoke_games": 100,
+    "alpha": 0.1,
+    "gamma": 1.0,
+    "max_steps": 2000,
+    "symmetry": false,
+    "numba_threads": 1,
+    "memory_mib": 768,
+    "segment_seconds": 1200,
+    "max_projected_seconds": 7200,
+    "main_learning_games": 500000,
+    "bootstrap_resamples": 10000,
+    "analysis_seed": 20261114,
+    "practical_improvement": 0.05,
+    "primary": "B4096 minus A0 50k 2048 rate, one paired comparison; t95 df9 and crossed bootstrap95",
+    "decision": "positive support if both lower>0; practical support if both lower>=0.05; report uncertainty otherwise",
+    "value_abs_limit": 100000000.0,
+    "weight_abs_limit": 10000000.0,
+    "continuation_gate": "technical correctness, resource and numeric limits only; no score gate",
+    "final_data_access": "no reads; metadata-only legacy protection outside N-Tuple training/validation roots",
+    "final_sets_used": false
+  },
+  "summaries": {
+    "A": {
+      "50000": {
+        "games": 5000,
+        "mean_score": 20012.4128,
+        "median_score": 20952.0,
+        "score_std": 5268.11142816855,
+        "score_quantiles": {
+          "p05": 8032.0,
+          "p25": 17847.0,
+          "p50": 20952.0,
+          "p75": 23109.0,
+          "p95": 26684.2
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9878,
+          "1024": 0.9152,
+          "2048": 0.3286
+        },
+        "mean_length": 1088.3942,
+        "median_length": 1110.0,
+        "truncation_rate": 0.0,
+        "win_games": 1643,
+        "reached_1024_games": 4576,
+        "win_rate_given_1024": 0.3590472027972028,
+        "mean_win_steps": 1159.7346317711504,
+        "median_win_steps": 1120.0,
+        "mean_win_score": 23388.518563603164,
+        "median_win_score": 22416.0,
+        "mean_steps_after_1024": 552.7674825174826,
+        "win_opportunity_steps": 15440,
+        "declined_win_steps": 13797,
+        "decline_rate_given_opportunity": 0.8935880829015544,
+        "games_with_decline": 2736,
+        "failed_after_decline": 1303,
+        "strict_declines": 13797,
+        "max_decline_q_gap": 10462.135437011719,
+        "mean_merge_reward_per_step": 18.387099821002355,
+        "max_merge_reward": 3076.0,
+        "mean_abs_afterstate_value": 13540.51239978709,
+        "max_abs_afterstate_value": 20813.90789794922,
+        "max_abs_selected_q": 20817.90789794922,
+        "mean_learning_reward": 20012.4128,
+        "bonus_reward_sum": 0,
+        "bonus_events": 0
+      }
+    },
+    "B": {
+      "10000": {
+        "games": 5000,
+        "mean_score": 17617.7072,
+        "median_score": 19556.0,
+        "score_std": 4996.763594843437,
+        "score_quantiles": {
+          "p05": 7423.8,
+          "p25": 15177.0,
+          "p50": 19556.0,
+          "p75": 20956.0,
+          "p95": 24172.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9836,
+          "1024": 0.8638,
+          "2048": 0.3694
+        },
+        "mean_length": 965.5202,
+        "median_length": 1007.0,
+        "truncation_rate": 0.0,
+        "win_games": 1847,
+        "reached_1024_games": 4319,
+        "win_rate_given_1024": 0.42764528826117154,
+        "mean_win_steps": 1055.9079588521927,
+        "median_win_steps": 1024.0,
+        "mean_win_score": 21703.878722252302,
+        "median_win_score": 21052.0,
+        "mean_steps_after_1024": 444.4262560777958,
+        "win_opportunity_steps": 9418,
+        "declined_win_steps": 7571,
+        "decline_rate_given_opportunity": 0.8038861754087917,
+        "games_with_decline": 1575,
+        "failed_after_decline": 92,
+        "strict_declines": 7571,
+        "max_decline_q_gap": 8441.59953057766,
+        "mean_merge_reward_per_step": 18.24685511499397,
+        "max_merge_reward": 3092.0,
+        "mean_abs_afterstate_value": 12563.243415049199,
+        "max_abs_afterstate_value": 18209.517501831055,
+        "max_abs_selected_q": 18213.517501831055,
+        "mean_learning_reward": 19130.7696,
+        "bonus_reward_sum": 7565312,
+        "bonus_events": 1847
+      },
+      "25000": {
+        "games": 5000,
+        "mean_score": 18775.6536,
+        "median_score": 20432.0,
+        "score_std": 5031.397050130536,
+        "score_quantiles": {
+          "p05": 7550.400000000001,
+          "p25": 16496.0,
+          "p50": 20432.0,
+          "p75": 21540.0,
+          "p95": 24612.600000000002
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9866,
+          "1024": 0.8928,
+          "2048": 0.5064
+        },
+        "mean_length": 996.1496,
+        "median_length": 1014.0,
+        "truncation_rate": 0.0,
+        "win_games": 2532,
+        "reached_1024_games": 4464,
+        "win_rate_given_1024": 0.5672043010752689,
+        "mean_win_steps": 1069.088467614534,
+        "median_win_steps": 1025.0,
+        "mean_win_score": 21917.415481832544,
+        "median_win_score": 21060.0,
+        "mean_steps_after_1024": 473.70990143369175,
+        "win_opportunity_steps": 12605,
+        "declined_win_steps": 10073,
+        "decline_rate_given_opportunity": 0.7991273304244347,
+        "games_with_decline": 2314,
+        "failed_after_decline": 324,
+        "strict_declines": 10073,
+        "max_decline_q_gap": 6682.04358291626,
+        "mean_merge_reward_per_step": 18.848226812518924,
+        "max_merge_reward": 3072.0,
+        "mean_abs_afterstate_value": 14639.084999664148,
+        "max_abs_afterstate_value": 21016.655715942383,
+        "max_abs_selected_q": 21036.655715942383,
+        "mean_learning_reward": 20849.868,
+        "bonus_reward_sum": 10371072,
+        "bonus_events": 2532
+      },
+      "50000": {
+        "games": 5000,
+        "mean_score": 19491.5152,
+        "median_score": 20608.0,
+        "score_std": 4937.01075494148,
+        "score_quantiles": {
+          "p05": 8048.0,
+          "p25": 17193.0,
+          "p50": 20608.0,
+          "p75": 22273.0,
+          "p95": 25004.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9864,
+          "1024": 0.92,
+          "2048": 0.5766
+        },
+        "mean_length": 1020.5772,
+        "median_length": 1028.0,
+        "truncation_rate": 0.0,
+        "win_games": 2883,
+        "reached_1024_games": 4600,
+        "win_rate_given_1024": 0.6267391304347826,
+        "mean_win_steps": 1090.0083246618105,
+        "median_win_steps": 1061.0,
+        "mean_win_score": 22293.25841137704,
+        "median_win_score": 21560.0,
+        "mean_steps_after_1024": 491.79065217391303,
+        "win_opportunity_steps": 10921,
+        "declined_win_steps": 8038,
+        "decline_rate_given_opportunity": 0.7360131856057137,
+        "games_with_decline": 2252,
+        "failed_after_decline": 258,
+        "strict_declines": 8038,
+        "max_decline_q_gap": 8239.678628921509,
+        "mean_merge_reward_per_step": 19.098521111386773,
+        "max_merge_reward": 3076.0,
+        "mean_abs_afterstate_value": 14885.891832513284,
+        "max_abs_afterstate_value": 22338.692840576172,
+        "max_abs_selected_q": 22338.692840576172,
+        "mean_learning_reward": 21853.2688,
+        "bonus_reward_sum": 11808768,
+        "bonus_events": 2883
+      }
+    }
+  },
+  "seed_metrics": {
+    "1300000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 20093.12,
+          "median_score": 20994.0,
+          "score_std": 5279.893430636433,
+          "score_quantiles": {
+            "p05": 7775.4,
+            "p25": 17868.0,
+            "p50": 20994.0,
+            "p75": 23173.0,
+            "p95": 26625.399999999994
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.986,
+            "1024": 0.92,
+            "2048": 0.32
+          },
+          "mean_length": 1093.994,
+          "median_length": 1120.5,
+          "truncation_rate": 0.0,
+          "win_games": 160,
+          "reached_1024_games": 460,
+          "win_rate_given_1024": 0.34782608695652173,
+          "mean_win_steps": 1160.06875,
+          "median_win_steps": 1121.0,
+          "mean_win_score": 23336.725,
+          "median_win_score": 22416.0,
+          "mean_steps_after_1024": 548.8565217391305,
+          "win_opportunity_steps": 1689,
+          "declined_win_steps": 1529,
+          "decline_rate_given_opportunity": 0.9052693901716993,
+          "games_with_decline": 284,
+          "failed_after_decline": 140,
+          "strict_declines": 1529,
+          "max_decline_q_gap": 9469.450378417969,
+          "mean_merge_reward_per_step": 18.366755210723277,
+          "max_merge_reward": 2688.0,
+          "mean_abs_afterstate_value": 13724.110489086062,
+          "max_abs_afterstate_value": 20721.202545166016,
+          "max_abs_selected_q": 20721.202545166016,
+          "mean_learning_reward": 20093.12,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 17496.664,
+          "median_score": 19428.0,
+          "score_std": 5357.8105815304,
+          "score_quantiles": {
+            "p05": 7272.0,
+            "p25": 14463.0,
+            "p50": 19428.0,
+            "p75": 21068.0,
+            "p95": 24348.4
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.972,
+            "1024": 0.85,
+            "2048": 0.368
+          },
+          "mean_length": 961.286,
+          "median_length": 1014.5,
+          "truncation_rate": 0.0,
+          "win_games": 184,
+          "reached_1024_games": 425,
+          "win_rate_given_1024": 0.4329411764705882,
+          "mean_win_steps": 1075.5815217391305,
+          "median_win_steps": 1047.0,
+          "mean_win_score": 22004.456521739132,
+          "median_win_score": 21300.0,
+          "mean_steps_after_1024": 441.7458823529412,
+          "win_opportunity_steps": 879,
+          "declined_win_steps": 695,
+          "decline_rate_given_opportunity": 0.7906712172923777,
+          "games_with_decline": 137,
+          "failed_after_decline": 5,
+          "strict_declines": 695,
+          "max_decline_q_gap": 8441.59953057766,
+          "mean_merge_reward_per_step": 18.201309495821224,
+          "max_merge_reward": 2604.0,
+          "mean_abs_afterstate_value": 12377.399353829718,
+          "max_abs_afterstate_value": 16445.770745277405,
+          "max_abs_selected_q": 16513.770745277405,
+          "mean_learning_reward": 19003.992,
+          "bonus_reward_sum": 753664,
+          "bonus_events": 184
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18686.08,
+          "median_score": 20584.0,
+          "score_std": 5440.168860988797,
+          "score_quantiles": {
+            "p05": 7387.8,
+            "p25": 16452.0,
+            "p50": 20584.0,
+            "p75": 21935.0,
+            "p95": 24725.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.856,
+            "2048": 0.488
+          },
+          "mean_length": 997.796,
+          "median_length": 1024.0,
+          "truncation_rate": 0.0,
+          "win_games": 244,
+          "reached_1024_games": 428,
+          "win_rate_given_1024": 0.5700934579439252,
+          "mean_win_steps": 1083.827868852459,
+          "median_win_steps": 1039.0,
+          "mean_win_score": 22138.77049180328,
+          "median_win_score": 21262.0,
+          "mean_steps_after_1024": 474.7943925233645,
+          "win_opportunity_steps": 1124,
+          "declined_win_steps": 880,
+          "decline_rate_given_opportunity": 0.7829181494661922,
+          "games_with_decline": 223,
+          "failed_after_decline": 39,
+          "strict_declines": 880,
+          "max_decline_q_gap": 6384.819087982178,
+          "mean_merge_reward_per_step": 18.727355090619724,
+          "max_merge_reward": 2596.0,
+          "mean_abs_afterstate_value": 14430.175845970207,
+          "max_abs_afterstate_value": 20207.02829360962,
+          "max_abs_selected_q": 20211.02829360962,
+          "mean_learning_reward": 20684.928,
+          "bonus_reward_sum": 999424,
+          "bonus_events": 244
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19331.568,
+          "median_score": 20620.0,
+          "score_std": 5252.706789323502,
+          "score_quantiles": {
+            "p05": 7805.8,
+            "p25": 17973.0,
+            "p50": 20620.0,
+            "p75": 22253.0,
+            "p95": 25107.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.888,
+            "2048": 0.574
+          },
+          "mean_length": 1015.576,
+          "median_length": 1028.5,
+          "truncation_rate": 0.0,
+          "win_games": 287,
+          "reached_1024_games": 444,
+          "win_rate_given_1024": 0.6463963963963963,
+          "mean_win_steps": 1090.198606271777,
+          "median_win_steps": 1050.0,
+          "mean_win_score": 22262.341463414636,
+          "median_win_score": 21336.0,
+          "mean_steps_after_1024": 485.8243243243243,
+          "win_opportunity_steps": 1058,
+          "declined_win_steps": 771,
+          "decline_rate_given_opportunity": 0.7287334593572778,
+          "games_with_decline": 220,
+          "failed_after_decline": 23,
+          "strict_declines": 771,
+          "max_decline_q_gap": 6243.818661689758,
+          "mean_merge_reward_per_step": 19.03507763082231,
+          "max_merge_reward": 2688.0,
+          "mean_abs_afterstate_value": 14813.313614912931,
+          "max_abs_afterstate_value": 21294.03631591797,
+          "max_abs_selected_q": 21310.03631591797,
+          "mean_learning_reward": 21682.672,
+          "bonus_reward_sum": 1175552,
+          "bonus_events": 287
+        }
+      }
+    },
+    "1400000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 19701.376,
+          "median_score": 20712.0,
+          "score_std": 5336.4814294362,
+          "score_quantiles": {
+            "p05": 7491.6,
+            "p25": 17658.0,
+            "p50": 20712.0,
+            "p75": 22716.0,
+            "p95": 26578.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.912,
+            "2048": 0.304
+          },
+          "mean_length": 1074.806,
+          "median_length": 1104.5,
+          "truncation_rate": 0.0,
+          "win_games": 152,
+          "reached_1024_games": 456,
+          "win_rate_given_1024": 0.3333333333333333,
+          "mean_win_steps": 1145.5592105263158,
+          "median_win_steps": 1117.0,
+          "mean_win_score": 23104.236842105263,
+          "median_win_score": 22382.0,
+          "mean_steps_after_1024": 565.5394736842105,
+          "win_opportunity_steps": 1383,
+          "declined_win_steps": 1231,
+          "decline_rate_given_opportunity": 0.8900939985538684,
+          "games_with_decline": 260,
+          "failed_after_decline": 131,
+          "strict_declines": 1231,
+          "max_decline_q_gap": 8683.571048736572,
+          "mean_merge_reward_per_step": 18.33016935149227,
+          "max_merge_reward": 3076.0,
+          "mean_abs_afterstate_value": 13406.926648242868,
+          "max_abs_afterstate_value": 20531.446563720703,
+          "max_abs_selected_q": 20599.446563720703,
+          "mean_learning_reward": 19701.376,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 16785.64,
+          "median_score": 18808.0,
+          "score_std": 5436.5417127056035,
+          "score_quantiles": {
+            "p05": 6434.400000000001,
+            "p25": 13103.0,
+            "p50": 18808.0,
+            "p75": 20803.0,
+            "p95": 23568.999999999985
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.804,
+            "2048": 0.344
+          },
+          "mean_length": 925.476,
+          "median_length": 989.0,
+          "truncation_rate": 0.0,
+          "win_games": 172,
+          "reached_1024_games": 402,
+          "win_rate_given_1024": 0.42786069651741293,
+          "mean_win_steps": 1042.3023255813953,
+          "median_win_steps": 1013.0,
+          "mean_win_score": 21486.74418604651,
+          "median_win_score": 20964.0,
+          "mean_steps_after_1024": 415.5074626865672,
+          "win_opportunity_steps": 904,
+          "declined_win_steps": 732,
+          "decline_rate_given_opportunity": 0.8097345132743363,
+          "games_with_decline": 159,
+          "failed_after_decline": 14,
+          "strict_declines": 732,
+          "max_decline_q_gap": 6582.275568962097,
+          "mean_merge_reward_per_step": 18.137304478992434,
+          "max_merge_reward": 2560.0,
+          "mean_abs_afterstate_value": 12570.517993061849,
+          "max_abs_afterstate_value": 16315.43938446045,
+          "max_abs_selected_q": 16351.43938446045,
+          "mean_learning_reward": 18194.664,
+          "bonus_reward_sum": 704512,
+          "bonus_events": 172
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18736.384,
+          "median_score": 20362.0,
+          "score_std": 4531.374934181927,
+          "score_quantiles": {
+            "p05": 7947.8,
+            "p25": 16770.0,
+            "p50": 20362.0,
+            "p75": 21073.0,
+            "p95": 23149.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.994,
+            "1024": 0.908,
+            "2048": 0.562
+          },
+          "mean_length": 979.79,
+          "median_length": 999.0,
+          "truncation_rate": 0.0,
+          "win_games": 281,
+          "reached_1024_games": 454,
+          "win_rate_given_1024": 0.6189427312775331,
+          "mean_win_steps": 1031.423487544484,
+          "median_win_steps": 1009.0,
+          "mean_win_score": 21277.79359430605,
+          "median_win_score": 20900.0,
+          "mean_steps_after_1024": 443.7026431718062,
+          "win_opportunity_steps": 1398,
+          "declined_win_steps": 1117,
+          "decline_rate_given_opportunity": 0.7989985693848355,
+          "games_with_decline": 268,
+          "failed_after_decline": 35,
+          "strict_declines": 1117,
+          "max_decline_q_gap": 5699.880828857422,
+          "mean_merge_reward_per_step": 19.12285693873177,
+          "max_merge_reward": 2696.0,
+          "mean_abs_afterstate_value": 14996.521846055604,
+          "max_abs_afterstate_value": 20889.87776184082,
+          "max_abs_selected_q": 20893.87776184082,
+          "mean_learning_reward": 21038.336,
+          "bonus_reward_sum": 1150976,
+          "bonus_events": 281
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19376.84,
+          "median_score": 20642.0,
+          "score_std": 5023.485572088962,
+          "score_quantiles": {
+            "p05": 8022.4,
+            "p25": 16748.0,
+            "p50": 20642.0,
+            "p75": 22641.0,
+            "p95": 24634.999999999993
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.92,
+            "2048": 0.572
+          },
+          "mean_length": 1016.252,
+          "median_length": 1036.0,
+          "truncation_rate": 0.0,
+          "win_games": 286,
+          "reached_1024_games": 460,
+          "win_rate_given_1024": 0.6217391304347826,
+          "mean_win_steps": 1098.6223776223776,
+          "median_win_steps": 1094.5,
+          "mean_win_score": 22404.517482517484,
+          "median_win_score": 22244.0,
+          "mean_steps_after_1024": 504.43260869565216,
+          "win_opportunity_steps": 867,
+          "declined_win_steps": 581,
+          "decline_rate_given_opportunity": 0.6701268742791234,
+          "games_with_decline": 189,
+          "failed_after_decline": 27,
+          "strict_declines": 581,
+          "max_decline_q_gap": 6235.666885375977,
+          "mean_merge_reward_per_step": 19.066963705852487,
+          "max_merge_reward": 2588.0,
+          "mean_abs_afterstate_value": 14659.475735461336,
+          "max_abs_afterstate_value": 21250.193634033203,
+          "max_abs_selected_q": 21314.193634033203,
+          "mean_learning_reward": 21719.752,
+          "bonus_reward_sum": 1171456,
+          "bonus_events": 286
+        }
+      }
+    },
+    "1500000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 19907.008,
+          "median_score": 20808.0,
+          "score_std": 5036.876861804143,
+          "score_quantiles": {
+            "p05": 8296.4,
+            "p25": 17799.0,
+            "p50": 20808.0,
+            "p75": 22940.0,
+            "p95": 26186.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.914,
+            "2048": 0.334
+          },
+          "mean_length": 1082.392,
+          "median_length": 1106.5,
+          "truncation_rate": 0.0,
+          "win_games": 167,
+          "reached_1024_games": 457,
+          "win_rate_given_1024": 0.36542669584245074,
+          "mean_win_steps": 1141.9161676646706,
+          "median_win_steps": 1119.0,
+          "mean_win_score": 23064.02395209581,
+          "median_win_score": 22428.0,
+          "mean_steps_after_1024": 534.2363238512035,
+          "win_opportunity_steps": 1685,
+          "declined_win_steps": 1518,
+          "decline_rate_given_opportunity": 0.9008902077151335,
+          "games_with_decline": 287,
+          "failed_after_decline": 138,
+          "strict_declines": 1518,
+          "max_decline_q_gap": 8027.103240966797,
+          "mean_merge_reward_per_step": 18.39168064804618,
+          "max_merge_reward": 2844.0,
+          "mean_abs_afterstate_value": 13503.686198454192,
+          "max_abs_afterstate_value": 20269.671020507812,
+          "max_abs_selected_q": 20273.747192382812,
+          "mean_learning_reward": 19907.008,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 17055.768,
+          "median_score": 18438.0,
+          "score_std": 5149.322899841265,
+          "score_quantiles": {
+            "p05": 7172.8,
+            "p25": 14279.0,
+            "p50": 18438.0,
+            "p75": 20865.0,
+            "p95": 23422.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.832,
+            "2048": 0.334
+          },
+          "mean_length": 943.29,
+          "median_length": 995.5,
+          "truncation_rate": 0.0,
+          "win_games": 167,
+          "reached_1024_games": 416,
+          "win_rate_given_1024": 0.4014423076923077,
+          "mean_win_steps": 1051.5269461077844,
+          "median_win_steps": 1020.0,
+          "mean_win_score": 21624.2874251497,
+          "median_win_score": 21028.0,
+          "mean_steps_after_1024": 418.02163461538464,
+          "win_opportunity_steps": 785,
+          "declined_win_steps": 618,
+          "decline_rate_given_opportunity": 0.7872611464968153,
+          "games_with_decline": 134,
+          "failed_after_decline": 4,
+          "strict_declines": 618,
+          "max_decline_q_gap": 7091.363701760769,
+          "mean_merge_reward_per_step": 18.081150017491968,
+          "max_merge_reward": 2564.0,
+          "mean_abs_afterstate_value": 12437.107470866558,
+          "max_abs_afterstate_value": 16623.086166381836,
+          "max_abs_selected_q": 16623.086166381836,
+          "mean_learning_reward": 18423.832,
+          "bonus_reward_sum": 684032,
+          "bonus_events": 167
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18513.536,
+          "median_score": 20320.0,
+          "score_std": 4850.848003949292,
+          "score_quantiles": {
+            "p05": 7563.4,
+            "p25": 16474.0,
+            "p50": 20320.0,
+            "p75": 21008.0,
+            "p95": 24280.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.892,
+            "2048": 0.496
+          },
+          "mean_length": 982.976,
+          "median_length": 998.0,
+          "truncation_rate": 0.0,
+          "win_games": 248,
+          "reached_1024_games": 446,
+          "win_rate_given_1024": 0.5560538116591929,
+          "mean_win_steps": 1049.266129032258,
+          "median_win_steps": 1004.0,
+          "mean_win_score": 21574.548387096773,
+          "median_win_score": 20900.0,
+          "mean_steps_after_1024": 440.43497757847535,
+          "win_opportunity_steps": 1238,
+          "declined_win_steps": 990,
+          "decline_rate_given_opportunity": 0.7996768982229402,
+          "games_with_decline": 236,
+          "failed_after_decline": 38,
+          "strict_declines": 990,
+          "max_decline_q_gap": 5416.808782577515,
+          "mean_merge_reward_per_step": 18.834168891203856,
+          "max_merge_reward": 2820.0,
+          "mean_abs_afterstate_value": 14403.021357220237,
+          "max_abs_afterstate_value": 19955.464630126953,
+          "max_abs_selected_q": 19971.464630126953,
+          "mean_learning_reward": 20545.152,
+          "bonus_reward_sum": 1015808,
+          "bonus_events": 248
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 18895.92,
+          "median_score": 20436.0,
+          "score_std": 5021.209562300411,
+          "score_quantiles": {
+            "p05": 7822.8,
+            "p25": 16710.0,
+            "p50": 20436.0,
+            "p75": 21210.0,
+            "p95": 24547.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.978,
+            "1024": 0.906,
+            "2048": 0.576
+          },
+          "mean_length": 987.04,
+          "median_length": 1002.0,
+          "truncation_rate": 0.0,
+          "win_games": 288,
+          "reached_1024_games": 453,
+          "win_rate_given_1024": 0.6357615894039735,
+          "mean_win_steps": 1054.8229166666667,
+          "median_win_steps": 1010.5,
+          "mean_win_score": 21704.61111111111,
+          "median_win_score": 20938.0,
+          "mean_steps_after_1024": 453.51434878587196,
+          "win_opportunity_steps": 1193,
+          "declined_win_steps": 905,
+          "decline_rate_given_opportunity": 0.7585917854149203,
+          "games_with_decline": 242,
+          "failed_after_decline": 28,
+          "strict_declines": 905,
+          "max_decline_q_gap": 8239.678628921509,
+          "mean_merge_reward_per_step": 19.14402658453558,
+          "max_merge_reward": 2688.0,
+          "mean_abs_afterstate_value": 14743.310449637707,
+          "max_abs_afterstate_value": 21471.133270263672,
+          "max_abs_selected_q": 21471.133270263672,
+          "mean_learning_reward": 21255.216,
+          "bonus_reward_sum": 1179648,
+          "bonus_events": 288
+        }
+      }
+    },
+    "1600000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 19609.624,
+          "median_score": 20696.0,
+          "score_std": 5207.226428029565,
+          "score_quantiles": {
+            "p05": 8031.4,
+            "p25": 17548.0,
+            "p50": 20696.0,
+            "p75": 22347.0,
+            "p95": 26072.399999999987
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.912,
+            "2048": 0.326
+          },
+          "mean_length": 1067.562,
+          "median_length": 1086.0,
+          "truncation_rate": 0.0,
+          "win_games": 163,
+          "reached_1024_games": 456,
+          "win_rate_given_1024": 0.3574561403508772,
+          "mean_win_steps": 1141.877300613497,
+          "median_win_steps": 1093.0,
+          "mean_win_score": 23079.19018404908,
+          "median_win_score": 22116.0,
+          "mean_steps_after_1024": 538.9342105263158,
+          "win_opportunity_steps": 1470,
+          "declined_win_steps": 1307,
+          "decline_rate_given_opportunity": 0.8891156462585034,
+          "games_with_decline": 272,
+          "failed_after_decline": 134,
+          "strict_declines": 1307,
+          "max_decline_q_gap": 8293.182266235352,
+          "mean_merge_reward_per_step": 18.368604352721434,
+          "max_merge_reward": 2572.0,
+          "mean_abs_afterstate_value": 13671.519277847516,
+          "max_abs_afterstate_value": 20751.36395263672,
+          "max_abs_selected_q": 20751.36395263672,
+          "mean_learning_reward": 19609.624,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 17706.272,
+          "median_score": 19600.0,
+          "score_std": 4864.371916115439,
+          "score_quantiles": {
+            "p05": 7730.6,
+            "p25": 15275.0,
+            "p50": 19600.0,
+            "p75": 20929.0,
+            "p95": 24104.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.882,
+            "2048": 0.358
+          },
+          "mean_length": 971.328,
+          "median_length": 1007.0,
+          "truncation_rate": 0.0,
+          "win_games": 179,
+          "reached_1024_games": 441,
+          "win_rate_given_1024": 0.40589569160997735,
+          "mean_win_steps": 1054.1620111731843,
+          "median_win_steps": 1024.0,
+          "mean_win_score": 21660.804469273742,
+          "median_win_score": 21084.0,
+          "mean_steps_after_1024": 432.7324263038549,
+          "win_opportunity_steps": 837,
+          "declined_win_steps": 658,
+          "decline_rate_given_opportunity": 0.7861409796893668,
+          "games_with_decline": 142,
+          "failed_after_decline": 12,
+          "strict_declines": 658,
+          "max_decline_q_gap": 5384.028060495853,
+          "mean_merge_reward_per_step": 18.228931936482837,
+          "max_merge_reward": 2324.0,
+          "mean_abs_afterstate_value": 12137.319364484103,
+          "max_abs_afterstate_value": 16437.556442260742,
+          "max_abs_selected_q": 16441.556442260742,
+          "mean_learning_reward": 19172.64,
+          "bonus_reward_sum": 733184,
+          "bonus_events": 179
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18635.736,
+          "median_score": 20434.0,
+          "score_std": 5113.80801312429,
+          "score_quantiles": {
+            "p05": 7720.6,
+            "p25": 16396.0,
+            "p50": 20434.0,
+            "p75": 21333.0,
+            "p95": 24444.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.88,
+            "2048": 0.514
+          },
+          "mean_length": 987.488,
+          "median_length": 1010.0,
+          "truncation_rate": 0.0,
+          "win_games": 257,
+          "reached_1024_games": 440,
+          "win_rate_given_1024": 0.5840909090909091,
+          "mean_win_steps": 1064.579766536965,
+          "median_win_steps": 1024.0,
+          "mean_win_score": 21809.94552529183,
+          "median_win_score": 21024.0,
+          "mean_steps_after_1024": 457.38863636363635,
+          "win_opportunity_steps": 1234,
+          "declined_win_steps": 977,
+          "decline_rate_given_opportunity": 0.7917341977309562,
+          "games_with_decline": 233,
+          "failed_after_decline": 30,
+          "strict_declines": 977,
+          "max_decline_q_gap": 6081.391691207886,
+          "mean_merge_reward_per_step": 18.871860721345474,
+          "max_merge_reward": 2816.0,
+          "mean_abs_afterstate_value": 14715.959761145157,
+          "max_abs_afterstate_value": 20325.741607666016,
+          "max_abs_selected_q": 20341.741607666016,
+          "mean_learning_reward": 20741.08,
+          "bonus_reward_sum": 1052672,
+          "bonus_events": 257
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19530.968,
+          "median_score": 20622.0,
+          "score_std": 4290.348591554082,
+          "score_quantiles": {
+            "p05": 9068.6,
+            "p25": 18042.0,
+            "p50": 20622.0,
+            "p75": 21815.0,
+            "p95": 24464.4
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.996,
+            "1024": 0.936,
+            "2048": 0.632
+          },
+          "mean_length": 1010.082,
+          "median_length": 1012.0,
+          "truncation_rate": 0.0,
+          "win_games": 316,
+          "reached_1024_games": 468,
+          "win_rate_given_1024": 0.6752136752136753,
+          "mean_win_steps": 1061.1930379746836,
+          "median_win_steps": 1028.0,
+          "mean_win_score": 21801.379746835442,
+          "median_win_score": 21122.0,
+          "mean_steps_after_1024": 456.8440170940171,
+          "win_opportunity_steps": 1222,
+          "declined_win_steps": 906,
+          "decline_rate_given_opportunity": 0.7414075286415712,
+          "games_with_decline": 261,
+          "failed_after_decline": 26,
+          "strict_declines": 906,
+          "max_decline_q_gap": 5973.741237640381,
+          "mean_merge_reward_per_step": 19.336022223938254,
+          "max_merge_reward": 2700.0,
+          "mean_abs_afterstate_value": 14884.138259101863,
+          "max_abs_afterstate_value": 21307.701263427734,
+          "max_abs_selected_q": 21323.701263427734,
+          "mean_learning_reward": 22119.64,
+          "bonus_reward_sum": 1294336,
+          "bonus_events": 316
+        }
+      }
+    },
+    "1700000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 20723.56,
+          "median_score": 21500.0,
+          "score_std": 5071.580130140198,
+          "score_quantiles": {
+            "p05": 8823.2,
+            "p25": 19261.0,
+            "p50": 21500.0,
+            "p75": 24131.0,
+            "p95": 26954.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.998,
+            "1024": 0.93,
+            "2048": 0.37
+          },
+          "mean_length": 1119.798,
+          "median_length": 1153.0,
+          "truncation_rate": 0.0,
+          "win_games": 185,
+          "reached_1024_games": 465,
+          "win_rate_given_1024": 0.3978494623655914,
+          "mean_win_steps": 1176.8162162162162,
+          "median_win_steps": 1167.0,
+          "mean_win_score": 23717.70810810811,
+          "median_win_score": 23028.0,
+          "mean_steps_after_1024": 582.0064516129032,
+          "win_opportunity_steps": 1696,
+          "declined_win_steps": 1511,
+          "decline_rate_given_opportunity": 0.8909198113207547,
+          "games_with_decline": 288,
+          "failed_after_decline": 132,
+          "strict_declines": 1511,
+          "max_decline_q_gap": 9766.006521224976,
+          "mean_merge_reward_per_step": 18.50651635384239,
+          "max_merge_reward": 2692.0,
+          "mean_abs_afterstate_value": 13646.637782000966,
+          "max_abs_afterstate_value": 20798.649627685547,
+          "max_abs_selected_q": 20806.607360839844,
+          "mean_learning_reward": 20723.56,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 18420.152,
+          "median_score": 19542.0,
+          "score_std": 4638.768360751096,
+          "score_quantiles": {
+            "p05": 7776.0,
+            "p25": 16472.0,
+            "p50": 19542.0,
+            "p75": 21210.0,
+            "p95": 24384.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.986,
+            "1024": 0.906,
+            "2048": 0.312
+          },
+          "mean_length": 1021.376,
+          "median_length": 1062.5,
+          "truncation_rate": 0.0,
+          "win_games": 156,
+          "reached_1024_games": 453,
+          "win_rate_given_1024": 0.3443708609271523,
+          "mean_win_steps": 1103.724358974359,
+          "median_win_steps": 1076.0,
+          "mean_win_score": 22561.02564102564,
+          "median_win_score": 22012.0,
+          "mean_steps_after_1024": 524.7350993377484,
+          "win_opportunity_steps": 681,
+          "declined_win_steps": 525,
+          "decline_rate_given_opportunity": 0.7709251101321586,
+          "games_with_decline": 117,
+          "failed_after_decline": 5,
+          "strict_declines": 525,
+          "max_decline_q_gap": 6673.514343261719,
+          "mean_merge_reward_per_step": 18.03464346136976,
+          "max_merge_reward": 2564.0,
+          "mean_abs_afterstate_value": 13126.807085873503,
+          "max_abs_afterstate_value": 18209.517501831055,
+          "max_abs_selected_q": 18213.517501831055,
+          "mean_learning_reward": 19698.104,
+          "bonus_reward_sum": 638976,
+          "bonus_events": 156
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 19791.664,
+          "median_score": 20998.0,
+          "score_std": 5398.883525855647,
+          "score_quantiles": {
+            "p05": 7343.6,
+            "p25": 16969.0,
+            "p50": 20998.0,
+            "p75": 24193.0,
+            "p95": 25368.4
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.92,
+            "2048": 0.518
+          },
+          "mean_length": 1050.856,
+          "median_length": 1096.0,
+          "truncation_rate": 0.0,
+          "win_games": 259,
+          "reached_1024_games": 460,
+          "win_rate_given_1024": 0.5630434782608695,
+          "mean_win_steps": 1150.969111969112,
+          "median_win_steps": 1181.0,
+          "mean_win_score": 23397.992277992278,
+          "median_win_score": 24176.0,
+          "mean_steps_after_1024": 564.5804347826087,
+          "win_opportunity_steps": 1118,
+          "declined_win_steps": 859,
+          "decline_rate_given_opportunity": 0.7683363148479427,
+          "games_with_decline": 210,
+          "failed_after_decline": 21,
+          "strict_declines": 859,
+          "max_decline_q_gap": 6481.235187530518,
+          "mean_merge_reward_per_step": 18.833849737737616,
+          "max_merge_reward": 2720.0,
+          "mean_abs_afterstate_value": 14334.040993457382,
+          "max_abs_afterstate_value": 20569.120540618896,
+          "max_abs_selected_q": 20569.418029785156,
+          "mean_learning_reward": 21913.392,
+          "bonus_reward_sum": 1060864,
+          "bonus_events": 259
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 20312.584,
+          "median_score": 21254.0,
+          "score_std": 4907.41348585855,
+          "score_quantiles": {
+            "p05": 10366.200000000004,
+            "p25": 17987.0,
+            "p50": 21254.0,
+            "p75": 24181.0,
+            "p95": 25857.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.948,
+            "2048": 0.57
+          },
+          "mean_length": 1066.118,
+          "median_length": 1091.0,
+          "truncation_rate": 0.0,
+          "win_games": 285,
+          "reached_1024_games": 474,
+          "win_rate_given_1024": 0.6012658227848101,
+          "mean_win_steps": 1140.9649122807018,
+          "median_win_steps": 1169.0,
+          "mean_win_score": 23204.81403508772,
+          "median_win_score": 24084.0,
+          "mean_steps_after_1024": 564.8333333333334,
+          "win_opportunity_steps": 1121,
+          "declined_win_steps": 836,
+          "decline_rate_given_opportunity": 0.7457627118644068,
+          "games_with_decline": 222,
+          "failed_after_decline": 27,
+          "strict_declines": 836,
+          "max_decline_q_gap": 6281.384490966797,
+          "mean_merge_reward_per_step": 19.052847808591544,
+          "max_merge_reward": 2708.0,
+          "mean_abs_afterstate_value": 15066.252039739675,
+          "max_abs_afterstate_value": 22338.692840576172,
+          "max_abs_selected_q": 22338.692840576172,
+          "mean_learning_reward": 22647.304,
+          "bonus_reward_sum": 1167360,
+          "bonus_events": 285
+        }
+      }
+    },
+    "1310000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 20454.128,
+          "median_score": 21142.0,
+          "score_std": 5167.5574814669,
+          "score_quantiles": {
+            "p05": 8715.2,
+            "p25": 18610.0,
+            "p50": 21142.0,
+            "p75": 23563.0,
+            "p95": 26844.79999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.996,
+            "1024": 0.918,
+            "2048": 0.322
+          },
+          "mean_length": 1114.056,
+          "median_length": 1139.0,
+          "truncation_rate": 0.0,
+          "win_games": 161,
+          "reached_1024_games": 459,
+          "win_rate_given_1024": 0.35076252723311546,
+          "mean_win_steps": 1187.0372670807453,
+          "median_win_steps": 1180.0,
+          "mean_win_score": 23853.66459627329,
+          "median_win_score": 23528.0,
+          "mean_steps_after_1024": 566.6557734204792,
+          "win_opportunity_steps": 1399,
+          "declined_win_steps": 1238,
+          "decline_rate_given_opportunity": 0.8849177984274482,
+          "games_with_decline": 261,
+          "failed_after_decline": 126,
+          "strict_declines": 1238,
+          "max_decline_q_gap": 9665.603286743164,
+          "mean_merge_reward_per_step": 18.360053713637374,
+          "max_merge_reward": 2832.0,
+          "mean_abs_afterstate_value": 13545.792694817044,
+          "max_abs_afterstate_value": 20813.90789794922,
+          "max_abs_selected_q": 20817.90789794922,
+          "mean_learning_reward": 20454.128,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 17203.536,
+          "median_score": 18708.0,
+          "score_std": 5040.505338638348,
+          "score_quantiles": {
+            "p05": 7287.8,
+            "p25": 14546.0,
+            "p50": 18708.0,
+            "p75": 20868.0,
+            "p95": 23283.799999999967
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.988,
+            "1024": 0.848,
+            "2048": 0.306
+          },
+          "mean_length": 957.628,
+          "median_length": 1014.5,
+          "truncation_rate": 0.0,
+          "win_games": 153,
+          "reached_1024_games": 424,
+          "win_rate_given_1024": 0.3608490566037736,
+          "mean_win_steps": 1065.8562091503268,
+          "median_win_steps": 1041.0,
+          "mean_win_score": 21844.2091503268,
+          "median_win_score": 21236.0,
+          "mean_steps_after_1024": 426.2877358490566,
+          "win_opportunity_steps": 681,
+          "declined_win_steps": 528,
+          "decline_rate_given_opportunity": 0.775330396475771,
+          "games_with_decline": 121,
+          "failed_after_decline": 6,
+          "strict_declines": 528,
+          "max_decline_q_gap": 6319.525084495544,
+          "mean_merge_reward_per_step": 17.964737873161603,
+          "max_merge_reward": 2564.0,
+          "mean_abs_afterstate_value": 12534.53289607102,
+          "max_abs_afterstate_value": 16749.478618621826,
+          "max_abs_selected_q": 16781.478618621826,
+          "mean_learning_reward": 18456.912,
+          "bonus_reward_sum": 626688,
+          "bonus_events": 153
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18609.872,
+          "median_score": 20354.0,
+          "score_std": 5178.932103346998,
+          "score_quantiles": {
+            "p05": 7636.8,
+            "p25": 16203.0,
+            "p50": 20354.0,
+            "p75": 21930.0,
+            "p95": 24769.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.882,
+            "2048": 0.456
+          },
+          "mean_length": 999.28,
+          "median_length": 1024.5,
+          "truncation_rate": 0.0,
+          "win_games": 228,
+          "reached_1024_games": 441,
+          "win_rate_given_1024": 0.5170068027210885,
+          "mean_win_steps": 1092.5438596491229,
+          "median_win_steps": 1065.0,
+          "mean_win_score": 22304.508771929824,
+          "median_win_score": 21610.0,
+          "mean_steps_after_1024": 457.1179138321995,
+          "win_opportunity_steps": 1041,
+          "declined_win_steps": 813,
+          "decline_rate_given_opportunity": 0.7809798270893372,
+          "games_with_decline": 194,
+          "failed_after_decline": 25,
+          "strict_declines": 813,
+          "max_decline_q_gap": 6151.554693222046,
+          "mean_merge_reward_per_step": 18.62328076214875,
+          "max_merge_reward": 2820.0,
+          "mean_abs_afterstate_value": 14428.89401208441,
+          "max_abs_afterstate_value": 20167.040588378906,
+          "max_abs_selected_q": 20187.040588378906,
+          "mean_learning_reward": 20477.648,
+          "bonus_reward_sum": 933888,
+          "bonus_events": 228
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19826.008,
+          "median_score": 20818.0,
+          "score_std": 4599.616876954594,
+          "score_quantiles": {
+            "p05": 9325.2,
+            "p25": 18412.0,
+            "p50": 20818.0,
+            "p75": 22455.0,
+            "p95": 25020.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.986,
+            "1024": 0.936,
+            "2048": 0.588
+          },
+          "mean_length": 1036.724,
+          "median_length": 1047.5,
+          "truncation_rate": 0.0,
+          "win_games": 294,
+          "reached_1024_games": 468,
+          "win_rate_given_1024": 0.6282051282051282,
+          "mean_win_steps": 1094.7687074829932,
+          "median_win_steps": 1068.5,
+          "mean_win_score": 22370.544217687075,
+          "median_win_score": 21826.0,
+          "mean_steps_after_1024": 475.39957264957263,
+          "win_opportunity_steps": 1129,
+          "declined_win_steps": 835,
+          "decline_rate_given_opportunity": 0.7395925597874224,
+          "games_with_decline": 223,
+          "failed_after_decline": 23,
+          "strict_declines": 835,
+          "max_decline_q_gap": 6451.46760225296,
+          "mean_merge_reward_per_step": 19.123708913847853,
+          "max_merge_reward": 2576.0,
+          "mean_abs_afterstate_value": 14769.685095796864,
+          "max_abs_afterstate_value": 21250.33233642578,
+          "max_abs_selected_q": 21254.33233642578,
+          "mean_learning_reward": 22234.456,
+          "bonus_reward_sum": 1204224,
+          "bonus_events": 294
+        }
+      }
+    },
+    "1410000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 19670.816,
+          "median_score": 20810.0,
+          "score_std": 5277.466490586418,
+          "score_quantiles": {
+            "p05": 8695.6,
+            "p25": 17056.0,
+            "p50": 20810.0,
+            "p75": 22360.0,
+            "p95": 26864.59999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.922,
+            "2048": 0.32
+          },
+          "mean_length": 1071.09,
+          "median_length": 1084.0,
+          "truncation_rate": 0.0,
+          "win_games": 160,
+          "reached_1024_games": 461,
+          "win_rate_given_1024": 0.3470715835140998,
+          "mean_win_steps": 1146.55,
+          "median_win_steps": 1088.5,
+          "mean_win_score": 23151.0,
+          "median_win_score": 22032.0,
+          "mean_steps_after_1024": 523.7462039045553,
+          "win_opportunity_steps": 1616,
+          "declined_win_steps": 1456,
+          "decline_rate_given_opportunity": 0.900990099009901,
+          "games_with_decline": 266,
+          "failed_after_decline": 123,
+          "strict_declines": 1456,
+          "max_decline_q_gap": 8345.202117919922,
+          "mean_merge_reward_per_step": 18.365231679877507,
+          "max_merge_reward": 2820.0,
+          "mean_abs_afterstate_value": 13516.393764171742,
+          "max_abs_afterstate_value": 20490.860565185547,
+          "max_abs_selected_q": 20514.939727783203,
+          "mean_learning_reward": 19670.816,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 18147.08,
+          "median_score": 20314.0,
+          "score_std": 4691.136962144165,
+          "score_quantiles": {
+            "p05": 8052.6,
+            "p25": 16319.0,
+            "p50": 20314.0,
+            "p75": 20952.0,
+            "p95": 23207.799999999992
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.886,
+            "2048": 0.478
+          },
+          "mean_length": 970.042,
+          "median_length": 994.0,
+          "truncation_rate": 0.0,
+          "win_games": 239,
+          "reached_1024_games": 443,
+          "win_rate_given_1024": 0.5395033860045146,
+          "mean_win_steps": 1029.3179916317993,
+          "median_win_steps": 1002.0,
+          "mean_win_score": 21241.271966527198,
+          "median_win_score": 20876.0,
+          "mean_steps_after_1024": 431.5711060948081,
+          "win_opportunity_steps": 1256,
+          "declined_win_steps": 1017,
+          "decline_rate_given_opportunity": 0.8097133757961783,
+          "games_with_decline": 233,
+          "failed_after_decline": 22,
+          "strict_declines": 1017,
+          "max_decline_q_gap": 6522.092330932617,
+          "mean_merge_reward_per_step": 18.707519880582492,
+          "max_merge_reward": 2700.0,
+          "mean_abs_afterstate_value": 13095.773118270412,
+          "max_abs_afterstate_value": 16817.295791625977,
+          "max_abs_selected_q": 16833.295791625977,
+          "mean_learning_reward": 20104.968,
+          "bonus_reward_sum": 978944,
+          "bonus_events": 239
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18098.976,
+          "median_score": 20304.0,
+          "score_std": 5033.447052854712,
+          "score_quantiles": {
+            "p05": 7423.0,
+            "p25": 16202.0,
+            "p50": 20304.0,
+            "p75": 20960.0,
+            "p95": 23109.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.868,
+            "2048": 0.53
+          },
+          "mean_length": 955.086,
+          "median_length": 989.0,
+          "truncation_rate": 0.0,
+          "win_games": 265,
+          "reached_1024_games": 434,
+          "win_rate_given_1024": 0.6105990783410138,
+          "mean_win_steps": 1025.5962264150944,
+          "median_win_steps": 1001.0,
+          "mean_win_score": 21165.977358490567,
+          "median_win_score": 20756.0,
+          "mean_steps_after_1024": 448.9078341013825,
+          "win_opportunity_steps": 1319,
+          "declined_win_steps": 1054,
+          "decline_rate_given_opportunity": 0.799090219863533,
+          "games_with_decline": 226,
+          "failed_after_decline": 24,
+          "strict_declines": 1054,
+          "max_decline_q_gap": 6682.04358291626,
+          "mean_merge_reward_per_step": 18.95010082861648,
+          "max_merge_reward": 3072.0,
+          "mean_abs_afterstate_value": 14645.698994065327,
+          "max_abs_afterstate_value": 20779.892349243164,
+          "max_abs_selected_q": 20783.892349243164,
+          "mean_learning_reward": 20269.856,
+          "bonus_reward_sum": 1085440,
+          "bonus_events": 265
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19001.304,
+          "median_score": 20516.0,
+          "score_std": 4615.3470635064095,
+          "score_quantiles": {
+            "p05": 7931.6,
+            "p25": 16580.0,
+            "p50": 20516.0,
+            "p75": 21252.0,
+            "p95": 24369.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.992,
+            "1024": 0.916,
+            "2048": 0.572
+          },
+          "mean_length": 994.74,
+          "median_length": 1006.0,
+          "truncation_rate": 0.0,
+          "win_games": 286,
+          "reached_1024_games": 458,
+          "win_rate_given_1024": 0.6244541484716157,
+          "mean_win_steps": 1055.3531468531469,
+          "median_win_steps": 1021.0,
+          "mean_win_score": 21688.671328671328,
+          "median_win_score": 21020.0,
+          "mean_steps_after_1024": 466.77947598253274,
+          "win_opportunity_steps": 965,
+          "declined_win_steps": 679,
+          "decline_rate_given_opportunity": 0.7036269430051814,
+          "games_with_decline": 201,
+          "failed_after_decline": 14,
+          "strict_declines": 679,
+          "max_decline_q_gap": 5297.484040021896,
+          "mean_merge_reward_per_step": 19.101779359430605,
+          "max_merge_reward": 2588.0,
+          "mean_abs_afterstate_value": 14823.540570743018,
+          "max_abs_afterstate_value": 21392.91079711914,
+          "max_abs_selected_q": 21396.91079711914,
+          "mean_learning_reward": 21344.216,
+          "bonus_reward_sum": 1171456,
+          "bonus_events": 286
+        }
+      }
+    },
+    "1510000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 19992.616,
+          "median_score": 20960.0,
+          "score_std": 5435.762009303532,
+          "score_quantiles": {
+            "p05": 7901.400000000001,
+            "p25": 17916.0,
+            "p50": 20960.0,
+            "p75": 23059.0,
+            "p95": 27721.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.988,
+            "1024": 0.904,
+            "2048": 0.348
+          },
+          "mean_length": 1083.228,
+          "median_length": 1098.5,
+          "truncation_rate": 0.0,
+          "win_games": 174,
+          "reached_1024_games": 452,
+          "win_rate_given_1024": 0.38495575221238937,
+          "mean_win_steps": 1168.0977011494253,
+          "median_win_steps": 1115.5,
+          "mean_win_score": 23526.298850574713,
+          "median_win_score": 22412.0,
+          "mean_steps_after_1024": 564.6238938053098,
+          "win_opportunity_steps": 1532,
+          "declined_win_steps": 1358,
+          "decline_rate_given_opportunity": 0.8864229765013055,
+          "games_with_decline": 295,
+          "failed_after_decline": 139,
+          "strict_declines": 1358,
+          "max_decline_q_gap": 9376.066856384277,
+          "mean_merge_reward_per_step": 18.456517002883974,
+          "max_merge_reward": 2692.0,
+          "mean_abs_afterstate_value": 13224.072572419997,
+          "max_abs_afterstate_value": 20210.362091064453,
+          "max_abs_selected_q": 20218.362091064453,
+          "mean_learning_reward": 19992.616,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 18211.696,
+          "median_score": 20228.0,
+          "score_std": 4892.176179485593,
+          "score_quantiles": {
+            "p05": 7843.6,
+            "p25": 16019.0,
+            "p50": 20228.0,
+            "p75": 21017.0,
+            "p95": 24244.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.992,
+            "1024": 0.868,
+            "2048": 0.426
+          },
+          "mean_length": 985.784,
+          "median_length": 1008.0,
+          "truncation_rate": 0.0,
+          "win_games": 213,
+          "reached_1024_games": 434,
+          "win_rate_given_1024": 0.49078341013824883,
+          "mean_win_steps": 1049.6666666666667,
+          "median_win_steps": 1015.0,
+          "mean_win_score": 21623.906103286386,
+          "median_win_score": 20948.0,
+          "mean_steps_after_1024": 456.55299539170505,
+          "win_opportunity_steps": 1170,
+          "declined_win_steps": 957,
+          "decline_rate_given_opportunity": 0.8179487179487179,
+          "games_with_decline": 191,
+          "failed_after_decline": 11,
+          "strict_declines": 957,
+          "max_decline_q_gap": 5825.818551540375,
+          "mean_merge_reward_per_step": 18.474327033102586,
+          "max_merge_reward": 2320.0,
+          "mean_abs_afterstate_value": 12373.900342671042,
+          "max_abs_afterstate_value": 16266.664947509766,
+          "max_abs_selected_q": 16266.664947509766,
+          "mean_learning_reward": 19956.592,
+          "bonus_reward_sum": 872448,
+          "bonus_events": 213
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 19383.752,
+          "median_score": 20532.0,
+          "score_std": 4510.9824783894555,
+          "score_quantiles": {
+            "p05": 8979.200000000003,
+            "p25": 18134.0,
+            "p50": 20532.0,
+            "p75": 21451.0,
+            "p95": 24847.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.998,
+            "1024": 0.924,
+            "2048": 0.572
+          },
+          "mean_length": 1013.716,
+          "median_length": 1009.5,
+          "truncation_rate": 0.0,
+          "win_games": 286,
+          "reached_1024_games": 462,
+          "win_rate_given_1024": 0.6190476190476191,
+          "mean_win_steps": 1055.3216783216783,
+          "median_win_steps": 1014.0,
+          "mean_win_score": 21664.097902097903,
+          "median_win_score": 20958.0,
+          "mean_steps_after_1024": 465.9069264069264,
+          "win_opportunity_steps": 1674,
+          "declined_win_steps": 1388,
+          "decline_rate_given_opportunity": 0.8291517323775388,
+          "games_with_decline": 282,
+          "failed_after_decline": 47,
+          "strict_declines": 1388,
+          "max_decline_q_gap": 6500.448629260063,
+          "mean_merge_reward_per_step": 19.12148175623153,
+          "max_merge_reward": 2700.0,
+          "mean_abs_afterstate_value": 15126.035314995323,
+          "max_abs_afterstate_value": 21016.655715942383,
+          "max_abs_selected_q": 21036.655715942383,
+          "mean_learning_reward": 21726.664,
+          "bonus_reward_sum": 1171456,
+          "bonus_events": 286
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19110.128,
+          "median_score": 20500.0,
+          "score_std": 4811.713911398546,
+          "score_quantiles": {
+            "p05": 7915.0,
+            "p25": 17024.0,
+            "p50": 20500.0,
+            "p75": 21369.0,
+            "p95": 24528.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.916,
+            "2048": 0.584
+          },
+          "mean_length": 995.084,
+          "median_length": 1010.0,
+          "truncation_rate": 0.0,
+          "win_games": 292,
+          "reached_1024_games": 458,
+          "win_rate_given_1024": 0.6375545851528385,
+          "mean_win_steps": 1055.2705479452054,
+          "median_win_steps": 1019.0,
+          "mean_win_score": 21697.986301369863,
+          "median_win_score": 20986.0,
+          "mean_steps_after_1024": 465.90829694323145,
+          "win_opportunity_steps": 1371,
+          "declined_win_steps": 1079,
+          "decline_rate_given_opportunity": 0.7870167760758571,
+          "games_with_decline": 266,
+          "failed_after_decline": 36,
+          "strict_declines": 1079,
+          "max_decline_q_gap": 6055.086463928223,
+          "mean_merge_reward_per_step": 19.20453750638137,
+          "max_merge_reward": 2824.0,
+          "mean_abs_afterstate_value": 14960.12470466683,
+          "max_abs_afterstate_value": 21537.688415527344,
+          "max_abs_selected_q": 21537.688415527344,
+          "mean_learning_reward": 21502.192,
+          "bonus_reward_sum": 1196032,
+          "bonus_events": 292
+        }
+      }
+    },
+    "1610000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 19817.592,
+          "median_score": 20938.0,
+          "score_std": 5397.959575310784,
+          "score_quantiles": {
+            "p05": 7759.000000000001,
+            "p25": 17371.0,
+            "p50": 20938.0,
+            "p75": 23097.0,
+            "p95": 26314.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.982,
+            "1024": 0.908,
+            "2048": 0.31
+          },
+          "mean_length": 1081.946,
+          "median_length": 1110.5,
+          "truncation_rate": 0.0,
+          "win_games": 155,
+          "reached_1024_games": 454,
+          "win_rate_given_1024": 0.34140969162995594,
+          "mean_win_steps": 1161.3870967741937,
+          "median_win_steps": 1118.0,
+          "mean_win_score": 23428.593548387096,
+          "median_win_score": 22424.0,
+          "mean_steps_after_1024": 554.7488986784141,
+          "win_opportunity_steps": 1453,
+          "declined_win_steps": 1298,
+          "decline_rate_given_opportunity": 0.8933241569167241,
+          "games_with_decline": 252,
+          "failed_after_decline": 112,
+          "strict_declines": 1298,
+          "max_decline_q_gap": 10462.135437011719,
+          "mean_merge_reward_per_step": 18.316618389457513,
+          "max_merge_reward": 2568.0,
+          "mean_abs_afterstate_value": 13804.998598092781,
+          "max_abs_afterstate_value": 20693.043212890625,
+          "max_abs_selected_q": 20701.043212890625,
+          "mean_learning_reward": 19817.592,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 17678.12,
+          "median_score": 18694.0,
+          "score_std": 4661.416033833599,
+          "score_quantiles": {
+            "p05": 8013.8,
+            "p25": 15418.0,
+            "p50": 18694.0,
+            "p75": 20996.0,
+            "p95": 22691.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.9,
+            "2048": 0.382
+          },
+          "mean_length": 964.502,
+          "median_length": 1008.5,
+          "truncation_rate": 0.0,
+          "win_games": 191,
+          "reached_1024_games": 450,
+          "win_rate_given_1024": 0.42444444444444446,
+          "mean_win_steps": 1051.6596858638743,
+          "median_win_steps": 1030.0,
+          "mean_win_score": 21627.015706806284,
+          "median_win_score": 21104.0,
+          "mean_steps_after_1024": 473.56666666666666,
+          "win_opportunity_steps": 1146,
+          "declined_win_steps": 955,
+          "decline_rate_given_opportunity": 0.8333333333333334,
+          "games_with_decline": 183,
+          "failed_after_decline": 8,
+          "strict_declines": 955,
+          "max_decline_q_gap": 6899.080599784851,
+          "mean_merge_reward_per_step": 18.328754113521796,
+          "max_merge_reward": 2196.0,
+          "mean_abs_afterstate_value": 12556.370233058557,
+          "max_abs_afterstate_value": 16409.472021579742,
+          "max_abs_selected_q": 16425.472021579742,
+          "mean_learning_reward": 19242.792,
+          "bonus_reward_sum": 782336,
+          "bonus_events": 191
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18633.744,
+          "median_score": 20258.0,
+          "score_std": 4983.577174819184,
+          "score_quantiles": {
+            "p05": 7451.8,
+            "p25": 16367.0,
+            "p50": 20258.0,
+            "p75": 21952.0,
+            "p95": 24305.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.916,
+            "2048": 0.446
+          },
+          "mean_length": 998.87,
+          "median_length": 1027.0,
+          "truncation_rate": 0.0,
+          "win_games": 223,
+          "reached_1024_games": 458,
+          "win_rate_given_1024": 0.4868995633187773,
+          "mean_win_steps": 1086.3901345291479,
+          "median_win_steps": 1068.0,
+          "mean_win_score": 22232.484304932736,
+          "median_win_score": 21948.0,
+          "mean_steps_after_1024": 515.5436681222708,
+          "win_opportunity_steps": 1095,
+          "declined_win_steps": 872,
+          "decline_rate_given_opportunity": 0.7963470319634703,
+          "games_with_decline": 209,
+          "failed_after_decline": 30,
+          "strict_declines": 872,
+          "max_decline_q_gap": 6286.184967041016,
+          "mean_merge_reward_per_step": 18.654823951064703,
+          "max_merge_reward": 2580.0,
+          "mean_abs_afterstate_value": 14505.246667052248,
+          "max_abs_afterstate_value": 20576.292938232422,
+          "max_abs_selected_q": 20576.292938232422,
+          "mean_learning_reward": 20460.56,
+          "bonus_reward_sum": 913408,
+          "bonus_events": 223
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 20129.176,
+          "median_score": 21880.0,
+          "score_std": 5658.853803179184,
+          "score_quantiles": {
+            "p05": 7667.200000000001,
+            "p25": 16947.0,
+            "p50": 21880.0,
+            "p75": 24456.0,
+            "p95": 25924.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.922,
+            "2048": 0.526
+          },
+          "mean_length": 1067.966,
+          "median_length": 1169.0,
+          "truncation_rate": 0.0,
+          "win_games": 263,
+          "reached_1024_games": 461,
+          "win_rate_given_1024": 0.5704989154013015,
+          "mean_win_steps": 1183.273764258555,
+          "median_win_steps": 1198.0,
+          "mean_win_score": 23934.35741444867,
+          "median_win_score": 24284.0,
+          "mean_steps_after_1024": 567.3796095444685,
+          "win_opportunity_steps": 859,
+          "declined_win_steps": 596,
+          "decline_rate_given_opportunity": 0.6938300349243306,
+          "games_with_decline": 180,
+          "failed_after_decline": 21,
+          "strict_declines": 596,
+          "max_decline_q_gap": 6196.541877746582,
+          "mean_merge_reward_per_step": 18.848143105679394,
+          "max_merge_reward": 3076.0,
+          "mean_abs_afterstate_value": 15317.040854321163,
+          "max_abs_afterstate_value": 22086.05192565918,
+          "max_abs_selected_q": 22090.05192565918,
+          "mean_learning_reward": 22283.672,
+          "bonus_reward_sum": 1077248,
+          "bonus_events": 263
+        }
+      }
+    },
+    "1710000000": {
+      "A": {
+        "50000": {
+          "games": 500,
+          "mean_score": 20154.288,
+          "median_score": 20918.0,
+          "score_std": 5391.962894230775,
+          "score_quantiles": {
+            "p05": 8102.2,
+            "p25": 18030.0,
+            "p50": 20918.0,
+            "p75": 23314.0,
+            "p95": 27014.59999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.992,
+            "1024": 0.912,
+            "2048": 0.332
+          },
+          "mean_length": 1095.07,
+          "median_length": 1108.5,
+          "truncation_rate": 0.0,
+          "win_games": 166,
+          "reached_1024_games": 456,
+          "win_rate_given_1024": 0.36403508771929827,
+          "mean_win_steps": 1164.7349397590363,
+          "median_win_steps": 1116.0,
+          "mean_win_score": 23558.024096385543,
+          "median_win_score": 22398.0,
+          "mean_steps_after_1024": 548.1644736842105,
+          "win_opportunity_steps": 1517,
+          "declined_win_steps": 1351,
+          "decline_rate_given_opportunity": 0.8905735003295979,
+          "games_with_decline": 271,
+          "failed_after_decline": 128,
+          "strict_declines": 1351,
+          "max_decline_q_gap": 9568.716125488281,
+          "mean_merge_reward_per_step": 18.404565918160483,
+          "max_merge_reward": 2580.0,
+          "mean_abs_afterstate_value": 13358.290597932448,
+          "max_abs_afterstate_value": 20375.273468017578,
+          "max_abs_selected_q": 20379.273468017578,
+          "mean_learning_reward": 20154.288,
+          "bonus_reward_sum": 0,
+          "bonus_events": 0
+        }
+      },
+      "B": {
+        "10000": {
+          "games": 500,
+          "mean_score": 17472.144,
+          "median_score": 19118.0,
+          "score_std": 4958.248295475244,
+          "score_quantiles": {
+            "p05": 7358.6,
+            "p25": 14704.0,
+            "p50": 19118.0,
+            "p75": 20940.0,
+            "p95": 24128.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.862,
+            "2048": 0.386
+          },
+          "mean_length": 954.49,
+          "median_length": 993.5,
+          "truncation_rate": 0.0,
+          "win_games": 193,
+          "reached_1024_games": 431,
+          "win_rate_given_1024": 0.44779582366589327,
+          "mean_win_steps": 1052.1709844559587,
+          "median_win_steps": 1022.0,
+          "mean_win_score": 21652.766839378237,
+          "median_win_score": 21044.0,
+          "mean_steps_after_1024": 415.5058004640371,
+          "win_opportunity_steps": 1079,
+          "declined_win_steps": 886,
+          "decline_rate_given_opportunity": 0.8211306765523633,
+          "games_with_decline": 158,
+          "failed_after_decline": 5,
+          "strict_declines": 886,
+          "max_decline_q_gap": 5597.332870483398,
+          "mean_merge_reward_per_step": 18.30521430292617,
+          "max_merge_reward": 3092.0,
+          "mean_abs_afterstate_value": 12388.489942021279,
+          "max_abs_afterstate_value": 16348.064781188965,
+          "max_abs_selected_q": 16348.064781188965,
+          "mean_learning_reward": 19053.2,
+          "bonus_reward_sum": 790528,
+          "bonus_events": 193
+        },
+        "25000": {
+          "games": 500,
+          "mean_score": 18666.792,
+          "median_score": 20340.0,
+          "score_std": 5028.359459948434,
+          "score_quantiles": {
+            "p05": 7744.200000000001,
+            "p25": 16398.0,
+            "p50": 20340.0,
+            "p75": 21307.0,
+            "p95": 24683.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.986,
+            "1024": 0.882,
+            "2048": 0.482
+          },
+          "mean_length": 995.638,
+          "median_length": 1007.0,
+          "truncation_rate": 0.0,
+          "win_games": 241,
+          "reached_1024_games": 441,
+          "win_rate_given_1024": 0.546485260770975,
+          "mean_win_steps": 1061.253112033195,
+          "median_win_steps": 1019.0,
+          "mean_win_score": 21784.497925311203,
+          "median_win_score": 20980.0,
+          "mean_steps_after_1024": 464.42857142857144,
+          "win_opportunity_steps": 1364,
+          "declined_win_steps": 1123,
+          "decline_rate_given_opportunity": 0.8233137829912024,
+          "games_with_decline": 233,
+          "failed_after_decline": 35,
+          "strict_declines": 1123,
+          "max_decline_q_gap": 6294.126140594482,
+          "mean_merge_reward_per_step": 18.748573276632673,
+          "max_merge_reward": 2708.0,
+          "mean_abs_afterstate_value": 14818.573399023315,
+          "max_abs_afterstate_value": 20451.32553100586,
+          "max_abs_selected_q": 20469.549407958984,
+          "mean_learning_reward": 20641.064,
+          "bonus_reward_sum": 987136,
+          "bonus_events": 241
+        },
+        "50000": {
+          "games": 500,
+          "mean_score": 19400.656,
+          "median_score": 20534.0,
+          "score_std": 4902.336137891991,
+          "score_quantiles": {
+            "p05": 8230.0,
+            "p25": 17197.0,
+            "p50": 20534.0,
+            "p75": 21990.0,
+            "p95": 25381.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.912,
+            "2048": 0.572
+          },
+          "mean_length": 1016.19,
+          "median_length": 1014.0,
+          "truncation_rate": 0.0,
+          "win_games": 286,
+          "reached_1024_games": 456,
+          "win_rate_given_1024": 0.6271929824561403,
+          "mean_win_steps": 1077.1573426573427,
+          "median_win_steps": 1033.5,
+          "mean_win_score": 22064.671328671328,
+          "median_win_score": 21216.0,
+          "mean_steps_after_1024": 474.3333333333333,
+          "win_opportunity_steps": 1136,
+          "declined_win_steps": 850,
+          "decline_rate_given_opportunity": 0.7482394366197183,
+          "games_with_decline": 248,
+          "failed_after_decline": 33,
+          "strict_declines": 850,
+          "max_decline_q_gap": 7867.945951461792,
+          "mean_merge_reward_per_step": 19.091563585549945,
+          "max_merge_reward": 2588.0,
+          "mean_abs_afterstate_value": 14789.651161510841,
+          "max_abs_afterstate_value": 21232.070831298828,
+          "max_abs_selected_q": 21248.070831298828,
+          "mean_learning_reward": 21743.568,
+          "bonus_reward_sum": 1171456,
+          "bonus_events": 286
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "won": {
+      "mean_difference": 0.24800000000000005,
+      "learning_seed_means": [
+        0.254,
+        0.268,
+        0.242,
+        0.306,
+        0.2,
+        0.266,
+        0.252,
+        0.236,
+        0.216,
+        0.24
+      ],
+      "learning_seed_sample_std": 0.029272664533466868,
+      "independent_learning_seeds": 10,
+      "degrees_of_freedom": 9,
+      "positive_seeds": 10,
+      "negative_seeds": 0,
+      "seed_t_ci95": [
+        0.227059597269822,
+        0.2689404027301781
+      ],
+      "crossed_bootstrap_ci95": [
+        0.216795,
+        0.28
+      ],
+      "game_only_bootstrap_ci95": [
+        0.229,
+        0.26759999999999995
+      ],
+      "analysis_seed": 20261114,
+      "resamples": 10000
+    },
+    "score": {
+      "mean_difference": -520.8976,
+      "learning_seed_means": [
+        -761.552,
+        -324.536,
+        -1011.088,
+        -78.656,
+        -410.976,
+        -628.12,
+        -669.512,
+        -882.488,
+        311.584,
+        -753.632
+      ],
+      "learning_seed_sample_std": 402.2079137525212,
+      "independent_learning_seeds": 10,
+      "degrees_of_freedom": 9,
+      "positive_seeds": 1,
+      "negative_seeds": 9,
+      "seed_t_ci95": [
+        -808.6198087389195,
+        -233.17539126108056
+      ],
+      "crossed_bootstrap_ci95": [
+        -884.81426,
+        -143.26176000000007
+      ],
+      "game_only_bootstrap_ci95": [
+        -725.02096,
+        -314.35740000000015
+      ],
+      "analysis_seed": 20261114,
+      "resamples": 10000
+    }
+  },
+  "secondary_seed_summary_contrasts": {
+    "reach512": {
+      "mean_seed_difference": -0.0014000000000000013,
+      "seed_differences": [
+        -0.0040000000000000036,
+        0.0,
+        -0.01200000000000001,
+        0.01200000000000001,
+        -0.008000000000000007,
+        -0.010000000000000009,
+        0.01200000000000001,
+        -0.0040000000000000036,
+        0.0020000000000000018,
+        -0.0020000000000000018
+      ],
+      "seed_t_ci95": [
+        -0.007320151687244364,
+        0.004520151687244362
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "reach1024": {
+      "mean_seed_difference": 0.0047999999999999935,
+      "seed_differences": [
+        -0.03200000000000003,
+        0.008000000000000007,
+        -0.008000000000000007,
+        0.02400000000000002,
+        0.017999999999999905,
+        0.018000000000000016,
+        -0.006000000000000005,
+        0.01200000000000001,
+        0.014000000000000012,
+        0.0
+      ],
+      "seed_t_ci95": [
+        -0.00717401002246522,
+        0.01677401002246521
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "median_score": {
+      "mean_seed_difference": -165.6,
+      "seed_differences": [
+        -374.0,
+        -70.0,
+        -372.0,
+        -74.0,
+        -246.0,
+        -324.0,
+        -294.0,
+        -460.0,
+        942.0,
+        -384.0
+      ],
+      "seed_t_ci95": [
+        -458.88183008769965,
+        127.6818300876997
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "mean_length": {
+      "mean_seed_difference": -67.81700000000001,
+      "seed_differences": [
+        -78.41799999999989,
+        -58.55400000000009,
+        -95.35200000000009,
+        -57.479999999999905,
+        -53.680000000000064,
+        -77.33200000000011,
+        -76.34999999999991,
+        -88.14400000000012,
+        -13.980000000000018,
+        -78.87999999999988
+      ],
+      "seed_t_ci95": [
+        -84.4411032500125,
+        -51.19289674998751
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "mean_win_steps": {
+      "mean_seed_difference": -68.241928977065,
+      "seed_differences": [
+        -69.87014372822296,
+        -46.93683290393824,
+        -87.0932509980039,
+        -80.68426263881338,
+        -35.85130393551435,
+        -92.26855959775207,
+        -91.19685314685307,
+        -112.82715320421994,
+        21.886667484361396,
+        -87.57759710169353
+      ],
+      "seed_t_ci95": [
+        -96.05509431330769,
+        -40.42876364082231
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "mean_win_score": {
+      "mean_seed_difference": -1068.557074816425,
+      "seed_differences": [
+        -1074.383536585363,
+        -699.7193595877798,
+        -1359.4128409846999,
+        -1277.8104372136368,
+        -512.8940730203904,
+        -1483.1203785862162,
+        -1462.3286713286725,
+        -1828.3125492048493,
+        505.76386606157394,
+        -1493.3527677142156
+      ],
+      "seed_t_ci95": [
+        -1553.519207848112,
+        -583.594941784738
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "win_rate_given_1024": {
+      "mean_seed_difference": 0.2678156012763029,
+      "seed_differences": [
+        0.2985703094398746,
+        0.28840579710144926,
+        0.2703348935615228,
+        0.31775753486279806,
+        0.20341636041921873,
+        0.27744260097201273,
+        0.27738256495751595,
+        0.2525988329404491,
+        0.22908922377134555,
+        0.26315789473684204
+      ],
+      "seed_t_ci95": [
+        0.2440243264828522,
+        0.2916068760697536
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    },
+    "decline_rate_given_opportunity": {
+      "mean_seed_difference": -0.16155894752351269,
+      "seed_differences": [
+        -0.17653593081442143,
+        -0.21996712427474496,
+        -0.14229842230021317,
+        -0.14770811761693214,
+        -0.14515709945634792,
+        -0.14532523864002578,
+        -0.19736315600471965,
+        -0.09940620042544845,
+        -0.19949412199239347,
+        -0.14233406370987967
+      ],
+      "seed_t_ci95": [
+        -0.18733471635283347,
+        -0.1357831786941919
+      ],
+      "interpretation": "descriptive; conditional subsets differ; no multiplicity guarantee"
+    }
+  },
+  "verdict": {
+    "positive_supported": true,
+    "practical_5pp_supported": true,
+    "practical_5pp_excluded": false
+  },
+  "resources": {
+    "games": 500000,
+    "steps": 481188831,
+    "training_seconds": 1325.1370360909496,
+    "wall_seconds": 1367.9150431000162,
+    "peak_rss_bytes": 277065728
+  },
+  "segments": [
+    {
+      "seed": 1300000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8252990,
+      "training_seconds": 22.00233398610726,
+      "wall_seconds": 23.17752360017039,
+      "peak_rss_bytes": 276094976,
+      "log": "runs/phase3d-main/seed-1300000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14823585,
+      "training_seconds": 39.4041984139476,
+      "wall_seconds": 40.7438550000079,
+      "peak_rss_bytes": 276553728,
+      "log": "runs/phase3d-main/seed-1300000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24999653,
+      "training_seconds": 66.36759517691098,
+      "wall_seconds": 68.00567699992098,
+      "peak_rss_bytes": 276525056,
+      "log": "runs/phase3d-main/seed-1300000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8180606,
+      "training_seconds": 22.0638934916351,
+      "wall_seconds": 23.17906849994324,
+      "peak_rss_bytes": 276008960,
+      "log": "runs/phase3d-main/seed-1400000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14516305,
+      "training_seconds": 38.526245506014675,
+      "wall_seconds": 39.81439970014617,
+      "peak_rss_bytes": 276660224,
+      "log": "runs/phase3d-main/seed-1400000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24596345,
+      "training_seconds": 65.6279895096086,
+      "wall_seconds": 67.1783006999176,
+      "peak_rss_bytes": 276652032,
+      "log": "runs/phase3d-main/seed-1400000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8229843,
+      "training_seconds": 22.009440399939194,
+      "wall_seconds": 23.149944999953732,
+      "peak_rss_bytes": 276672512,
+      "log": "runs/phase3d-main/seed-1500000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14516839,
+      "training_seconds": 38.67500940291211,
+      "wall_seconds": 40.12170730018988,
+      "peak_rss_bytes": 276631552,
+      "log": "runs/phase3d-main/seed-1500000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24740465,
+      "training_seconds": 71.87634448637255,
+      "wall_seconds": 73.67808660003357,
+      "peak_rss_bytes": 276631552,
+      "log": "runs/phase3d-main/seed-1500000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8108745,
+      "training_seconds": 22.007385305361822,
+      "wall_seconds": 23.181618799921125,
+      "peak_rss_bytes": 276631552,
+      "log": "runs/phase3d-main/seed-1600000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14643837,
+      "training_seconds": 39.731934387004,
+      "wall_seconds": 41.05956970015541,
+      "peak_rss_bytes": 277012480,
+      "log": "runs/phase3d-main/seed-1600000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24854477,
+      "training_seconds": 69.51960269827396,
+      "wall_seconds": 71.21578820003197,
+      "peak_rss_bytes": 277024768,
+      "log": "runs/phase3d-main/seed-1600000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8660319,
+      "training_seconds": 23.564721903996542,
+      "wall_seconds": 24.81221319991164,
+      "peak_rss_bytes": 276992000,
+      "log": "runs/phase3d-main/seed-1700000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 15087306,
+      "training_seconds": 41.457823985489085,
+      "wall_seconds": 42.86442510015331,
+      "peak_rss_bytes": 277000192,
+      "log": "runs/phase3d-main/seed-1700000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26145133,
+      "training_seconds": 72.11433927901089,
+      "wall_seconds": 73.85449689999223,
+      "peak_rss_bytes": 277000192,
+      "log": "runs/phase3d-main/seed-1700000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8353525,
+      "training_seconds": 23.435066003352404,
+      "wall_seconds": 24.679386500036344,
+      "peak_rss_bytes": 277000192,
+      "log": "runs/phase3d-main/seed-1310000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14886128,
+      "training_seconds": 41.03198831086047,
+      "wall_seconds": 42.41769440006465,
+      "peak_rss_bytes": 277053440,
+      "log": "runs/phase3d-main/seed-1310000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 25164686,
+      "training_seconds": 69.52881548088044,
+      "wall_seconds": 71.22764649987221,
+      "peak_rss_bytes": 277053440,
+      "log": "runs/phase3d-main/seed-1310000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8212592,
+      "training_seconds": 23.010274213273078,
+      "wall_seconds": 24.300202199956402,
+      "peak_rss_bytes": 277032960,
+      "log": "runs/phase3d-main/seed-1410000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14482235,
+      "training_seconds": 42.455605793045834,
+      "wall_seconds": 43.87961809989065,
+      "peak_rss_bytes": 277032960,
+      "log": "runs/phase3d-main/seed-1410000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24548534,
+      "training_seconds": 67.83716381387785,
+      "wall_seconds": 69.48319990001619,
+      "peak_rss_bytes": 277032960,
+      "log": "runs/phase3d-main/seed-1410000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8169450,
+      "training_seconds": 22.731106489896774,
+      "wall_seconds": 23.950299499789253,
+      "peak_rss_bytes": 277037056,
+      "log": "runs/phase3d-main/seed-1510000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14734711,
+      "training_seconds": 41.84905251022428,
+      "wall_seconds": 43.33025489980355,
+      "peak_rss_bytes": 277037056,
+      "log": "runs/phase3d-main/seed-1510000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24959552,
+      "training_seconds": 69.04847570997663,
+      "wall_seconds": 70.6696417001076,
+      "peak_rss_bytes": 277037056,
+      "log": "runs/phase3d-main/seed-1510000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8195287,
+      "training_seconds": 22.537845311220735,
+      "wall_seconds": 23.741754699964076,
+      "peak_rss_bytes": 277037056,
+      "log": "runs/phase3d-main/seed-1610000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 15003508,
+      "training_seconds": 41.65125541458838,
+      "wall_seconds": 43.0366865999531,
+      "peak_rss_bytes": 277041152,
+      "log": "runs/phase3d-main/seed-1610000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26233071,
+      "training_seconds": 71.15515510016121,
+      "wall_seconds": 72.82588010001928,
+      "peak_rss_bytes": 277061632,
+      "log": "runs/phase3d-main/seed-1610000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8262498,
+      "training_seconds": 22.844618788920343,
+      "wall_seconds": 24.046546099940315,
+      "peak_rss_bytes": 277065728,
+      "log": "runs/phase3d-main/seed-1710000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14710767,
+      "training_seconds": 41.2215847002808,
+      "wall_seconds": 42.730132000055164,
+      "peak_rss_bytes": 277065728,
+      "log": "runs/phase3d-main/seed-1710000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 24915839,
+      "training_seconds": 69.85017051780596,
+      "wall_seconds": 71.55942460009828,
+      "peak_rss_bytes": 277045248,
+      "log": "runs/phase3d-main/seed-1710000000/episodes-025000-050000.jsonl"
+    }
+  ],
+  "integrity": {
+    "1300000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 306.2529554156825,
+      "max_abs_weight": 3414.80126953125
+    },
+    "1300000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 443.8248475265147,
+      "max_abs_weight": 6249.130859375
+    },
+    "1300000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 440.45359258912504,
+      "max_abs_weight": 7127.814453125
+    },
+    "1400000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 371.9365452052672,
+      "max_abs_weight": 3456.149169921875
+    },
+    "1400000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 470.8567239897592,
+      "max_abs_weight": 6793.1142578125
+    },
+    "1400000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 473.2698443412781,
+      "max_abs_weight": 7609.08056640625
+    },
+    "1500000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 311.51693572905265,
+      "max_abs_weight": 3371.276123046875
+    },
+    "1500000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 457.76194044159314,
+      "max_abs_weight": 6413.67529296875
+    },
+    "1500000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 587.4004186754642,
+      "max_abs_weight": 7294.8212890625
+    },
+    "1600000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 296.0504287786286,
+      "max_abs_weight": 3403.517333984375
+    },
+    "1600000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 508.509081014432,
+      "max_abs_weight": 6217.71826171875
+    },
+    "1600000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 514.8726665392518,
+      "max_abs_weight": 7249.48779296875
+    },
+    "1700000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 354.3824381854917,
+      "max_abs_weight": 3571.537841796875
+    },
+    "1700000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 583.6870622737067,
+      "max_abs_weight": 5908.65966796875
+    },
+    "1700000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 527.5576485968255,
+      "max_abs_weight": 7873.529296875
+    },
+    "1310000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 323.61527219221546,
+      "max_abs_weight": 3490.921875
+    },
+    "1310000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 456.0674172149871,
+      "max_abs_weight": 6366.62451171875
+    },
+    "1310000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 563.5714456707824,
+      "max_abs_weight": 7313.87744140625
+    },
+    "1410000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 322.7751537767973,
+      "max_abs_weight": 3548.909423828125
+    },
+    "1410000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 476.7816392760528,
+      "max_abs_weight": 6902.1689453125
+    },
+    "1410000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 482.77572473091413,
+      "max_abs_weight": 7262.11669921875
+    },
+    "1510000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 350.95900384783266,
+      "max_abs_weight": 3459.870361328125
+    },
+    "1510000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 508.9804027657355,
+      "max_abs_weight": 6549.22607421875
+    },
+    "1510000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 479.4458115324378,
+      "max_abs_weight": 7479.2421875
+    },
+    "1610000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 312.56399841244684,
+      "max_abs_weight": 3426.03369140625
+    },
+    "1610000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 481.84945354912526,
+      "max_abs_weight": 6443.42919921875
+    },
+    "1610000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 506.57588472708744,
+      "max_abs_weight": 7738.49658203125
+    },
+    "1710000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 341.4394822330367,
+      "max_abs_weight": 3490.009765625
+    },
+    "1710000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 485.42515729586285,
+      "max_abs_weight": 7058.0263671875
+    },
+    "1710000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 623.0699779211294,
+      "max_abs_weight": 7627.04345703125
+    }
+  },
+  "model_sizes": {
+    "1300000000/10000": {
+      "model_bytes": 456669,
+      "raw_weight_bytes": 1410048
+    },
+    "1300000000/25000": {
+      "model_bytes": 571709,
+      "raw_weight_bytes": 1410048
+    },
+    "1300000000/50000": {
+      "model_bytes": 653804,
+      "raw_weight_bytes": 1410048
+    },
+    "1400000000/10000": {
+      "model_bytes": 454080,
+      "raw_weight_bytes": 1410048
+    },
+    "1400000000/25000": {
+      "model_bytes": 570726,
+      "raw_weight_bytes": 1410048
+    },
+    "1400000000/50000": {
+      "model_bytes": 660087,
+      "raw_weight_bytes": 1410048
+    },
+    "1500000000/10000": {
+      "model_bytes": 454366,
+      "raw_weight_bytes": 1410048
+    },
+    "1500000000/25000": {
+      "model_bytes": 572997,
+      "raw_weight_bytes": 1410048
+    },
+    "1500000000/50000": {
+      "model_bytes": 657614,
+      "raw_weight_bytes": 1410048
+    },
+    "1600000000/10000": {
+      "model_bytes": 459940,
+      "raw_weight_bytes": 1410048
+    },
+    "1600000000/25000": {
+      "model_bytes": 570795,
+      "raw_weight_bytes": 1410048
+    },
+    "1600000000/50000": {
+      "model_bytes": 650819,
+      "raw_weight_bytes": 1410048
+    },
+    "1700000000/10000": {
+      "model_bytes": 450501,
+      "raw_weight_bytes": 1410048
+    },
+    "1700000000/25000": {
+      "model_bytes": 580584,
+      "raw_weight_bytes": 1410048
+    },
+    "1700000000/50000": {
+      "model_bytes": 678114,
+      "raw_weight_bytes": 1410048
+    },
+    "1310000000/10000": {
+      "model_bytes": 451379,
+      "raw_weight_bytes": 1410048
+    },
+    "1310000000/25000": {
+      "model_bytes": 574919,
+      "raw_weight_bytes": 1410048
+    },
+    "1310000000/50000": {
+      "model_bytes": 662503,
+      "raw_weight_bytes": 1410048
+    },
+    "1410000000/10000": {
+      "model_bytes": 449868,
+      "raw_weight_bytes": 1410048
+    },
+    "1410000000/25000": {
+      "model_bytes": 561921,
+      "raw_weight_bytes": 1410048
+    },
+    "1410000000/50000": {
+      "model_bytes": 647666,
+      "raw_weight_bytes": 1410048
+    },
+    "1510000000/10000": {
+      "model_bytes": 462342,
+      "raw_weight_bytes": 1410048
+    },
+    "1510000000/25000": {
+      "model_bytes": 574976,
+      "raw_weight_bytes": 1410048
+    },
+    "1510000000/50000": {
+      "model_bytes": 660098,
+      "raw_weight_bytes": 1410048
+    },
+    "1610000000/10000": {
+      "model_bytes": 466960,
+      "raw_weight_bytes": 1410048
+    },
+    "1610000000/25000": {
+      "model_bytes": 588974,
+      "raw_weight_bytes": 1410048
+    },
+    "1610000000/50000": {
+      "model_bytes": 694352,
+      "raw_weight_bytes": 1410048
+    },
+    "1710000000/10000": {
+      "model_bytes": 458811,
+      "raw_weight_bytes": 1410048
+    },
+    "1710000000/25000": {
+      "model_bytes": 577011,
+      "raw_weight_bytes": 1410048
+    },
+    "1710000000/50000": {
+      "model_bytes": 662746,
+      "raw_weight_bytes": 1410048
+    }
+  },
+  "legacy_files_attributes_verified": 1135,
+  "permitted_content_sha_verified": 486,
+  "final_dataset_content_reads": 0,
+  "final_sets_used": false,
+  "interpretation": "One fixed primary 50k contrast. Ten learning seeds; shared500 games. Fresh validation subsequently reused at 10k/25k/50k; exploratory, not final evaluation. Total reward-policy effect includes reward-aware greedy Q and learned weights; weight-learning attribution is not isolated.",
+  "retained_sha256": {
+    "runs/phase3d-main/A/seed-1300000000.json": "ee687b9dfcdf9250ac0b4a12f38bd16310459f35865f5f1aea04196931b36f30",
+    "runs/phase3d-main/A/seed-1310000000.json": "889d9b04d10b7ec7684a84a6ee4a73b3d52ed72135fd6faf6a5429b873f6d3ad",
+    "runs/phase3d-main/A/seed-1400000000.json": "5b4f083fe88bbd8633118e812b4a3b624f8566c829749b84c8d6ad61a71ac8cf",
+    "runs/phase3d-main/A/seed-1410000000.json": "4bb7bbb5553f95d329ae2ea9b590eebc8d071332c6a93d887130aaaaa5988446",
+    "runs/phase3d-main/A/seed-1500000000.json": "28298518fc1050c67fa51ef2b936040df87c48c29aafce09a292f24fe42df09a",
+    "runs/phase3d-main/A/seed-1510000000.json": "e419b9b5efcbec46f5e0f9a192dc878c6acb5dc6f6efe8de3b641c48ff7a0336",
+    "runs/phase3d-main/A/seed-1600000000.json": "1622a2712b2e395c69d0800852cb80416ae6235ac33cfa84ff47f41550542d60",
+    "runs/phase3d-main/A/seed-1610000000.json": "87b8104610c1733cfdb2b438ef8a9cb3049434262c6257fd76d4d75cc09c297e",
+    "runs/phase3d-main/A/seed-1700000000.json": "d1fa85b8f5631c49ec8d14ccf804a6b17d6772de6d4814c0e9464920c8f34289",
+    "runs/phase3d-main/A/seed-1710000000.json": "e4bb6f2f8cf098334dd8280a2c0b4429d6971a4898112442bfc37cf992478dac",
+    "runs/phase3d-main/first-seed-gate.json": "b1749791d31b332e955d41d8e65bf489add39b8b7b74ab104e0e14b51ab72754",
+    "runs/phase3d-main/prediagnosis-episodes.jsonl": "2dfff1ea1cd0756c0ab9b871958306857faa4a2b6c1a96a8fa8b11814b827b08",
+    "runs/phase3d-main/prediagnosis-origin.json": "78e21b367502d6b12007f0b0ec698db7fdc8b30375cf5f9d9f67ec5e6cd31ccb",
+    "runs/phase3d-main/prediagnosis.json": "a2fc4996a1c2e6486d1c4046d851975fa8b86d9d4ce21714f9e6c96a1b643901",
+    "runs/phase3d-main/registration.json": "2bad383e3e4647a7c6228bae1805080d91735c3aa6181c630f6c51439cb20b6b",
+    "runs/phase3d-main/seed-1300000000/checkpoint-010000.json": "7eb483e8df9ae3cf476f073f7aaf1b85074920aaace42276c8af0e829caa3b8f",
+    "runs/phase3d-main/seed-1300000000/checkpoint-025000.json": "ba94d6906bbdcd28bb54356aa21adbfd7c56cc8cb6911cd8d813e502474d3bd2",
+    "runs/phase3d-main/seed-1300000000/checkpoint-050000.json": "0a3f3f21c27f4828e87469dbb51b9607c415ce0add5d364659b4228ca9439e3d",
+    "runs/phase3d-main/seed-1300000000/episodes-000000-010000.jsonl": "1123f6dbdfb1bce591398598f3c6ef6742195d988de940cebe81aeebf7d2e158",
+    "runs/phase3d-main/seed-1300000000/episodes-010000-025000.jsonl": "c38e6ab35959d92b21c55c689f85cbecfa4b79eff8172146e4231522cbc3f3c1",
+    "runs/phase3d-main/seed-1300000000/episodes-025000-050000.jsonl": "bd61a2e221f45c5f171b085f5da2e08aadb108a1a8e22a097cf6e14e21256a53",
+    "runs/phase3d-main/seed-1300000000/game-010000.npz": "d8ee0920dfe54a75bd42ff0a9be0d7700e0b66120f16c2f81ca8c855c7bc5c7c",
+    "runs/phase3d-main/seed-1300000000/game-025000.npz": "017a66b9c2ee9fff8c6a1ba57c7260a789f6273903ede0f3ad3a3fa72a85c74e",
+    "runs/phase3d-main/seed-1300000000/game-050000.npz": "9f19b65165380fedfbda49249881b8c9ca39c2685cf41605fc78c357c8714e5e",
+    "runs/phase3d-main/seed-1300000000/segment-000000-010000.json": "61f23fd90e86271584bd8100beed6bdd40d5a02f1e3b1c58126771be9ae20a37",
+    "runs/phase3d-main/seed-1300000000/segment-010000-025000.json": "137ab3862f433d64dc8c0f961f3d3ed7d3cb19dab268b91c6bab23b21dcba8e5",
+    "runs/phase3d-main/seed-1300000000/segment-025000-050000.json": "d61ff4739950903aaedba7cd4b824ee26735b7a461d836e1734487431f7965ee",
+    "runs/phase3d-main/seed-1310000000/checkpoint-010000.json": "9ef89c2338a7adea24511f372782265c23a5b02c411603c7865d57d6cbc38d5c",
+    "runs/phase3d-main/seed-1310000000/checkpoint-025000.json": "75be52fbc034426a1d0be784f20340a48ff151396e21229ca837d8d090eea605",
+    "runs/phase3d-main/seed-1310000000/checkpoint-050000.json": "0042397cdf8ff3a0c04e9eb781b8f7b08050611725c6ec81ec23823a054cfe9d",
+    "runs/phase3d-main/seed-1310000000/episodes-000000-010000.jsonl": "121332f4d8f48c85e614b264849b343552bb617589749256180feb63fdb5c435",
+    "runs/phase3d-main/seed-1310000000/episodes-010000-025000.jsonl": "17ff4ab529e8b341e8308888418e2231fa8a7d50a9ffc8730ff8ce71a718421d",
+    "runs/phase3d-main/seed-1310000000/episodes-025000-050000.jsonl": "54113f8f75d2177f72273ebfe4efdbb149a7d1490c82571ad1260ef635c59548",
+    "runs/phase3d-main/seed-1310000000/game-010000.npz": "e10c5b242e318b4d2ba2791eec959a0e587a31b1b8b955344447898ef8de9dff",
+    "runs/phase3d-main/seed-1310000000/game-025000.npz": "076b29ee426c2eb926a16779f06316ea1f5c46d8c2e872dc27ce2df8c14c2746",
+    "runs/phase3d-main/seed-1310000000/game-050000.npz": "f03faef71a2c71a747c3805cf17f40e642b120f5d706b5030019964f56246721",
+    "runs/phase3d-main/seed-1310000000/segment-000000-010000.json": "a8aeb5e9693334a25e1554c104d6044bf0189d577b0d565dff351acca3766d7a",
+    "runs/phase3d-main/seed-1310000000/segment-010000-025000.json": "24f67ba920d8740c4bc3c38af2d1d0a85891eaddf74c98da022518fd622f1b46",
+    "runs/phase3d-main/seed-1310000000/segment-025000-050000.json": "4012a4fd2bbc511768045164007770d903bc8bf33db2ec01fc1a8e2496346b62",
+    "runs/phase3d-main/seed-1400000000/checkpoint-010000.json": "fdb62c9f50efff0bb04713c3763a4cad582b889ca3e8167c9007c683ff5fa3e9",
+    "runs/phase3d-main/seed-1400000000/checkpoint-025000.json": "c1e40ad8b8d9ac62f0969312ceb3aa6cb943efaabac82fbf24bf96dc78866139",
+    "runs/phase3d-main/seed-1400000000/checkpoint-050000.json": "9df2339e9bba62ffc71b7e53435b94b9c2fe2274b4279a42636b5116d527e7dc",
+    "runs/phase3d-main/seed-1400000000/episodes-000000-010000.jsonl": "0ba1ab51509a2545ced5c0593765886a25e468d0d6cead2e649869861e83283b",
+    "runs/phase3d-main/seed-1400000000/episodes-010000-025000.jsonl": "f2bfbde3e9a66c4078f850d8c51a89339a48968a4a48680add1a988b086f7b85",
+    "runs/phase3d-main/seed-1400000000/episodes-025000-050000.jsonl": "4d0cf524ded04652f944b13c4584b1695872a84d462a2409152521be0678123a",
+    "runs/phase3d-main/seed-1400000000/game-010000.npz": "058e11af930944c867fbfd23b3912fee889785e3758dab03ed76dba0ea51699b",
+    "runs/phase3d-main/seed-1400000000/game-025000.npz": "7cecd65856227c7b374df9683057c42c4bfd15c89fc6cc5dc66d46588683538c",
+    "runs/phase3d-main/seed-1400000000/game-050000.npz": "e3e1188f5b2dc482bd6b14cf4725aaf4c2a3cc5246c7db561c98d2628fe22555",
+    "runs/phase3d-main/seed-1400000000/segment-000000-010000.json": "dd842762287fe96b6e256fbbb2f44dc90c9a010a7c769780511ccf8e5255559d",
+    "runs/phase3d-main/seed-1400000000/segment-010000-025000.json": "0415a894211aa40ba865dba10cf5791b5ab26490899c4020cf4f15964b6d29d2",
+    "runs/phase3d-main/seed-1400000000/segment-025000-050000.json": "985790eaa8f7d38ba37af5fd309567d8d527bbff140981f7d1394081fb05a89c",
+    "runs/phase3d-main/seed-1410000000/checkpoint-010000.json": "6bc4735f5148f1d3f840fd745dd7a079af09e2694f90d62e4a826bdca0067c8f",
+    "runs/phase3d-main/seed-1410000000/checkpoint-025000.json": "304cbbf0a6fbba58603053be63be45c6e6073e58bd07380088ad9c042c4b15de",
+    "runs/phase3d-main/seed-1410000000/checkpoint-050000.json": "9a8146f83126f65a64638f4045e0d0190ab7352b453ca112dacc4f928fd5b9eb",
+    "runs/phase3d-main/seed-1410000000/episodes-000000-010000.jsonl": "cf3cbd4bb7660ebdb8f7ad0460630432f3535043bdb964d78b72dd214fd4d88d",
+    "runs/phase3d-main/seed-1410000000/episodes-010000-025000.jsonl": "afc45550c613c883a6efb67086dca7ff67892440a2731b39e132c0d01f642eed",
+    "runs/phase3d-main/seed-1410000000/episodes-025000-050000.jsonl": "584509671df523cc4fe0702f0311a2daed967e8f9e52297f13bd327b0ab43984",
+    "runs/phase3d-main/seed-1410000000/game-010000.npz": "7f0256ffb5524c9dbc1eaa4393434749f12dcd5e3cf155fef80cd6818db83afe",
+    "runs/phase3d-main/seed-1410000000/game-025000.npz": "e372a1bdab20f63cc515576bcaf360cd8fa44cdad6778c1d021250e7a396f5d2",
+    "runs/phase3d-main/seed-1410000000/game-050000.npz": "8e11120971b6683ce3260dafbb8d6e06592bd3dc237d75f9ff28ea9c7f52cd58",
+    "runs/phase3d-main/seed-1410000000/segment-000000-010000.json": "dfda57151894a06a4a0f4a1121017f3706a51090138a8f888741a85a76c7bf71",
+    "runs/phase3d-main/seed-1410000000/segment-010000-025000.json": "9a4bdeceba0a8e4fa6ee7c324738336478fbc1af40ca839d0646d355a6ec111f",
+    "runs/phase3d-main/seed-1410000000/segment-025000-050000.json": "45f416563597ec8949f50ba2561c593011faf08ef02bb2137d4a1deb838d2b87",
+    "runs/phase3d-main/seed-1500000000/checkpoint-010000.json": "2be16168a4848963ca8d5cf7f153c12c5665d16d4677bd00ed84b2999130871d",
+    "runs/phase3d-main/seed-1500000000/checkpoint-025000.json": "fe9bab84cb2c5cf131e9c65d29a4e9b3b157f3695748e101c0c2d9e6f9301e45",
+    "runs/phase3d-main/seed-1500000000/checkpoint-050000.json": "e8fb45a926f8c7bcf9fd135f3dd7278ce8cc6a64aeec61f3640092119f3881ce",
+    "runs/phase3d-main/seed-1500000000/episodes-000000-010000.jsonl": "da55b50abe66ed157eea88a93e7bfc40702a18f26fe27dafd88646fceee6c459",
+    "runs/phase3d-main/seed-1500000000/episodes-010000-025000.jsonl": "2176658918959dabe7ddd3c9b913abcc428f15861559e3288aba31dcc975395e",
+    "runs/phase3d-main/seed-1500000000/episodes-025000-050000.jsonl": "6ee2a6aafea1317a774630429fc205832b82dcdf906c3588212119a7bf58919e",
+    "runs/phase3d-main/seed-1500000000/game-010000.npz": "a80d344db3a0fd03338a0a4722b469e6f0b9541396c6811294bc8e80e2777c1f",
+    "runs/phase3d-main/seed-1500000000/game-025000.npz": "c2ea42ac9c9141a49f288ad276050d07a7aed6de93b000561aefd93e71f44b4c",
+    "runs/phase3d-main/seed-1500000000/game-050000.npz": "99c67d0f8797d79896d3ae0fac4f12244ae7db5e18b538fcb540102f00462a01",
+    "runs/phase3d-main/seed-1500000000/segment-000000-010000.json": "e48205b625178f5c26550f24c0a6dd5095cace74feb067358acce567b66ebf4b",
+    "runs/phase3d-main/seed-1500000000/segment-010000-025000.json": "db7745ee43ecf5e52b3f12ace36733a52144f1bbd98bf08c31e873fae69ca89d",
+    "runs/phase3d-main/seed-1500000000/segment-025000-050000.json": "fe5c60aca1aeb5fd2ceac797aad8380166fdab196304588c5c82b33a9d015a0d",
+    "runs/phase3d-main/seed-1510000000/checkpoint-010000.json": "c301aaad8c3b695db53b6ef2a4f23c4a028c090a7534072dfe6ac93c57d8bf44",
+    "runs/phase3d-main/seed-1510000000/checkpoint-025000.json": "8510120ebe5410433343b982cd3484cbe899313ded44141396988730efe828b4",
+    "runs/phase3d-main/seed-1510000000/checkpoint-050000.json": "b392fcdc6639f2b9fdd55c0471a04ab131aa11ce3a4927b840c499e540e8ba4c",
+    "runs/phase3d-main/seed-1510000000/episodes-000000-010000.jsonl": "7fb7916b51b9a16cf4601ad388752e2a6d70072ff6f6c76fc1c7d994fe564b39",
+    "runs/phase3d-main/seed-1510000000/episodes-010000-025000.jsonl": "72cb7e9f049cfe09dc75f2a797b42c0ad94ec2db9b964c371551bcbc02cef141",
+    "runs/phase3d-main/seed-1510000000/episodes-025000-050000.jsonl": "c9a97c346b297313bde7f379ea5ac61f35a76526be0252abd7a4d5c9bf376f0b",
+    "runs/phase3d-main/seed-1510000000/game-010000.npz": "ce83b94e24d66cc46d4a87b9cae30953ccd49ad3c8e8dfc9af31ae610bdcfd76",
+    "runs/phase3d-main/seed-1510000000/game-025000.npz": "45f957c84d760a7cd6d44a521b28236447140ad38813d275b5b487b92c169f16",
+    "runs/phase3d-main/seed-1510000000/game-050000.npz": "0955cdecf583b8cef4332a5889b3c0b2af0d35b14926683dbd596e39855b039b",
+    "runs/phase3d-main/seed-1510000000/segment-000000-010000.json": "188bc4d29c4510e566150e2a7b381e1ef858a038cae98b175e572bfeaa39a19b",
+    "runs/phase3d-main/seed-1510000000/segment-010000-025000.json": "63b7eebb2435e6df38d00b4d82f0f9c0532c854c344db2ba8d75901d40451a18",
+    "runs/phase3d-main/seed-1510000000/segment-025000-050000.json": "9a944c9abda5e41667a2f13bf32d310cc62f5a1b00addea37282a9697a247330",
+    "runs/phase3d-main/seed-1600000000/checkpoint-010000.json": "a78daf4d7a21129ecae30d45168ab9bd4589b8f6f48efdc8a988427ad3d9655e",
+    "runs/phase3d-main/seed-1600000000/checkpoint-025000.json": "681d76c3b4d30ffad134d41f6988a402c7aadeff04d93ea31db92c248b9c3b14",
+    "runs/phase3d-main/seed-1600000000/checkpoint-050000.json": "3af5c5ff9848d1711322a3f5d325646118c8e85f39cf208497155c10d41ff811",
+    "runs/phase3d-main/seed-1600000000/episodes-000000-010000.jsonl": "869641e1dfeb79e9fe629db2c2970794c1498db009a342bacdc06068aa06b574",
+    "runs/phase3d-main/seed-1600000000/episodes-010000-025000.jsonl": "f8123a7dbaea3fa3936fca9d5683da921d76696fc6803fb719e15f9c946cddcf",
+    "runs/phase3d-main/seed-1600000000/episodes-025000-050000.jsonl": "ae738c7578101e6f0ca53ea524b66d81b0046e8e5c2d67d5ebc0d963aaf7fbd6",
+    "runs/phase3d-main/seed-1600000000/game-010000.npz": "cd989fc80c5a41aaa923281ec0d097443af687bbd4c6e663d35a769f1e3c09f3",
+    "runs/phase3d-main/seed-1600000000/game-025000.npz": "6e76c738cd0a22e42ae5ac004a862c3ac2d1c95eaa10e983a9199662507ea202",
+    "runs/phase3d-main/seed-1600000000/game-050000.npz": "bd7fc79d495d8ce8973fd4d2205e9b8da4035615dfbc46d937a4797ed36ed292",
+    "runs/phase3d-main/seed-1600000000/segment-000000-010000.json": "0f28931bdc376cb46991795dbdbf2fa55efa858439b36350ae3da79af3dfa615",
+    "runs/phase3d-main/seed-1600000000/segment-010000-025000.json": "0c074c2cb69b13d5d6a1048b4a147608d0dc92332418f92edac38e898781a06c",
+    "runs/phase3d-main/seed-1600000000/segment-025000-050000.json": "02f0e6651b75a64413cf7b04e02a80888a74aa78b7be46f2a14c3e79bb3dbf3a",
+    "runs/phase3d-main/seed-1610000000/checkpoint-010000.json": "b7e3d3f39c61fd03615a1bd856aecdffdc0eb3e56de66d50a5881cd0b3d52e65",
+    "runs/phase3d-main/seed-1610000000/checkpoint-025000.json": "26565cda13234daefceae80cc52811f5ae85a3193ec631a4530ac661beb5c5f9",
+    "runs/phase3d-main/seed-1610000000/checkpoint-050000.json": "b0381a6f25ece2089f11fcc11425e3a75362353ff09a130e71bee9eed41e6235",
+    "runs/phase3d-main/seed-1610000000/episodes-000000-010000.jsonl": "a6c2551c474a1d57c7901eff70de9fbcd9839a7bf113e8a7c0eb10e9c453c006",
+    "runs/phase3d-main/seed-1610000000/episodes-010000-025000.jsonl": "aa9a56a7b1c6e84b795a52038903ec894c96cd3bbb2a8980aad42f454dd0cd68",
+    "runs/phase3d-main/seed-1610000000/episodes-025000-050000.jsonl": "e2c67f689de677224a4a02d8ac5c4c2b1146e78ed878ad0e987bf4c80deb8c06",
+    "runs/phase3d-main/seed-1610000000/game-010000.npz": "2b64ae79401964419faeb78f61b39a508ca5c403179920eb4fe05ee76d772184",
+    "runs/phase3d-main/seed-1610000000/game-025000.npz": "a6793dad25e7ff708c9c603bfc03257d17215e4db1ef2d54d0bfe9755a81b848",
+    "runs/phase3d-main/seed-1610000000/game-050000.npz": "0fbb5a66683f21193f5300a7eb63b7e998ca70ca1f5bce47940b9a0d85475bb6",
+    "runs/phase3d-main/seed-1610000000/segment-000000-010000.json": "d639db791ccacaeffcf1d978befa13894627434ead48409bfa717f7d3db5eaa3",
+    "runs/phase3d-main/seed-1610000000/segment-010000-025000.json": "b5028adf6e0aa2d8b6e1cf57b0d6ee1294772d6a925a18a2c7942cab4cc7951c",
+    "runs/phase3d-main/seed-1610000000/segment-025000-050000.json": "81b0eccc1ae3b1e5470a760a58d4188dece81e68a89b234d2243138111d69a4a",
+    "runs/phase3d-main/seed-1700000000/checkpoint-010000.json": "c377a19292b572d4ce9e3ab166a133c2f9563d8ee56a2a4212f00fe83b22d2c6",
+    "runs/phase3d-main/seed-1700000000/checkpoint-025000.json": "e71c1c230d38d872857f79fa28c8844b13d6a12dbdecf0c740175aac4e7182b8",
+    "runs/phase3d-main/seed-1700000000/checkpoint-050000.json": "b711a9347574813ca1c833af8ddfa53d0639c579519404a2235e30adff4eced8",
+    "runs/phase3d-main/seed-1700000000/episodes-000000-010000.jsonl": "3134ad3f7407e8af14633400b24b6819921ff4beb01e23819df60a4ba7a74672",
+    "runs/phase3d-main/seed-1700000000/episodes-010000-025000.jsonl": "cd4ab7b60beb50be044b7aa4175ea57f15dd3a6577908cde8d4ef1099c0a794c",
+    "runs/phase3d-main/seed-1700000000/episodes-025000-050000.jsonl": "71223dd14e1107826835be608120c6b834d71a04069d17f1ab6c1547ea86fde2",
+    "runs/phase3d-main/seed-1700000000/game-010000.npz": "8e8595aef4f7da6cbc96747cfa9df9ae7be9dc633bbeb797cc1fbb2517015dda",
+    "runs/phase3d-main/seed-1700000000/game-025000.npz": "1449e032b08e2e6279550488ca87c21050fb64aef05d9c6b93df5bba6e399769",
+    "runs/phase3d-main/seed-1700000000/game-050000.npz": "316b742d8b576d92c54d59e8713a77a2ea2d54038cf18b80042411b097340451",
+    "runs/phase3d-main/seed-1700000000/segment-000000-010000.json": "2bd3d59cbe812a420ecadf48945b63c61b36efd78f36a2cd30b78bcf179f6263",
+    "runs/phase3d-main/seed-1700000000/segment-010000-025000.json": "c93aaf2d80efbf9aa5448d2cb5e754be0982d019bbb7035c7ccc515cfa01f118",
+    "runs/phase3d-main/seed-1700000000/segment-025000-050000.json": "ba71c22c23f6f03e4415b74e8cc128ca617053799bc68c2cb1d8f0d94c16a247",
+    "runs/phase3d-main/seed-1710000000/checkpoint-010000.json": "471834237daba4a58b635b4462887790569a01b0fa01483ab31f8567969c6093",
+    "runs/phase3d-main/seed-1710000000/checkpoint-025000.json": "855a2a7d79b74c9c2b2b56f1e36de7bace8f69ae1edc707f32779b7812e49431",
+    "runs/phase3d-main/seed-1710000000/checkpoint-050000.json": "57a1f3b86c138ae42dba3145d3b6820f3515bdc292310264e5c39d085c81693e",
+    "runs/phase3d-main/seed-1710000000/episodes-000000-010000.jsonl": "910c5de95cd009adce273da35f3ba8cc134a15f614a40e78f8e396aca0d0cb7a",
+    "runs/phase3d-main/seed-1710000000/episodes-010000-025000.jsonl": "b400fe57014acd3fdb124b9a390665ba68682d43a41975c8df03e7790ddd3e68",
+    "runs/phase3d-main/seed-1710000000/episodes-025000-050000.jsonl": "b2bb2b3530c26a37c41fde07d7b9ba347029952a6111ab4f8d48d2129d60f2f8",
+    "runs/phase3d-main/seed-1710000000/game-010000.npz": "ca31c64f9671db90b2464a23f4c89beb01e6537f5b959c516ab73b10fa86346c",
+    "runs/phase3d-main/seed-1710000000/game-025000.npz": "f64401f4b39f30e6385e61050dcab7082f01c4c02767d33247fea1fcac985a0b",
+    "runs/phase3d-main/seed-1710000000/game-050000.npz": "109f86019d3c3274cc81a27301cca4107bd854694015c04c105edd1da427f34e",
+    "runs/phase3d-main/seed-1710000000/segment-000000-010000.json": "7bfa384ebf9becb1602443bd46285daebe349e314561140df0a51ba4680c3af2",
+    "runs/phase3d-main/seed-1710000000/segment-010000-025000.json": "b43a522a9e62e8db1ca441c65b1d6fb41f829aaff1d808ccf229c596c6a4bb5a",
+    "runs/phase3d-main/seed-1710000000/segment-025000-050000.json": "ddc7f72cd95ea64b5a07452d67b369eaa7f2bae3503c60dfbc29549deca1b116",
+    "runs/phase3d-main/smoke/bonus-0-100.npz": "306d8cade003ef2caae16eac22f69cc22177a4688d0a28120096397618827314",
+    "runs/phase3d-main/smoke/bonus-0-50.npz": "a0ea20a13a867d0d456db15ccb9657e7b26526d2e336e2142fff16efd07bfa54",
+    "runs/phase3d-main/smoke/bonus-4096-100.npz": "90a6267dbca1a7ff6934706d815dd767d563ee60b364e6c73b8866581fb08f0f",
+    "runs/phase3d-main/smoke/bonus-4096-50.npz": "b2263313b6d232bc83aabed0d6431f4e76384298a739dea94a6ce23dd71b3de1",
+    "runs/phase3d-main/smoke-gate.json": "c81def1da6aef5931dedc229ebb82643277b82a7fcb68b783913f8cada21c4aa"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "training_measured": [
+    "seed", "training_game", "score", "max_tile", "length", "terminated",
+    "truncated", "won", "game_over", "td_abs_mean", "learning_reward",
+    "bonus_reward", "bonus_events", "first_1024_step"
+  ],
+  "training_not_measured_default_zero": [
+    "win_opportunity_steps", "declined_win_steps", "strict_declines",
+    "max_decline_q_gap", "sum_abs_afterstate_value", "max_abs_afterstate_value",
+    "max_abs_selected_q", "max_merge_reward"
+  ],
+  "evaluation_and_prediagnosis": "All diagnostic fields measured with diagnostics=True; no weight updates",
+  "bonus_events": "Nonzero bonus awards; A0 has zero awards even when won",
+  "score": "Original merge points only",
+  "learning_reward": "score + bonus_reward; never used as the original game score",
+  "first_1024_step": "Newly observed replay/learning step index, null if never reached",
+  "legacy_training_first_1024": "Unknown; replay of a checkpoint is not its historical training trajectory"
+}
