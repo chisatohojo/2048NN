@@ -1,0 +1,22 @@
+{
+  "base_commit": "69d8dd1",
+  "training_seeds": [700000000, 800000000, 900000000, 1000000000, 1100000000],
+  "conditions": ["baseline", "log2", "double"],
+  "checkpoints": [0, 10000, 25000, 50000, 100000],
+  "diagnostic_seeds": [60000, 60019],
+  "validation_seeds": [61000, 61049],
+  "reserved_final_seeds": [62000, 62099],
+  "final_policy": "reserved_unused",
+  "primary_step": 100000,
+  "primary_families": {"versus_baseline": 2, "versus_initialization": 3},
+  "bootstrap_resamples": 10000,
+  "threads": 2,
+  "memory_mib": 1024,
+  "growth_mib": 256,
+  "group_seconds": 600,
+  "smoke_seed": 1200000000,
+  "smoke_steps": 256,
+  "network": [128, 128],
+  "learning_rate": 0.0003,
+  "total_optimizer_steps_per_condition_per_seed": 24750
+}
