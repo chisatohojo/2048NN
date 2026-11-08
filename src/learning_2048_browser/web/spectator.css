@@ -1,0 +1,19 @@
+:root{font-family:system-ui,"Yu Gothic UI",sans-serif;color:#263b3b;background:#f2f5f3;font-synthesis:none}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0 auto;max-width:1100px;padding:32px 28px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.eyebrow{font-size:11px;letter-spacing:2px;color:#608078;font-weight:700}h1{font-size:30px;margin:8px 0}
+header p,.hint,.footnote{font-size:13px;line-height:1.8;color:#647571;margin:0}
+#status{background:#dfeae4;padding:9px 16px;border-radius:24px;font-size:13px;font-weight:700}
+main{display:grid;grid-template-columns:minmax(530px,1fr) 310px;gap:24px;align-items:start}
+.game-panel{border-radius:16px;background:#faf8ef;overflow:hidden;box-shadow:0 5px 25px #193f3010}
+iframe{display:block;width:100%;height:790px;border:0}aside{display:grid;gap:16px}
+.panel{background:#fff;border:1px solid #e2e8e3;border-radius:16px;padding:22px}
+h2{font-size:14px;margin:0 0 18px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:22px 12px}
+.metrics span{display:block;font-size:11px;color:#73827d;margin-bottom:5px}.metrics strong{font-size:27px;font-variant-numeric:tabular-nums}
+.buttons{display:flex;gap:8px}button,select{font:inherit;border-radius:8px;padding:11px 9px;border:1px solid #d5dfd8;background:#fff;color:inherit}
+button{cursor:pointer;font-size:13px;font-weight:600}button:hover{background:#edf4ee}button:disabled{opacity:.4;cursor:default}
+.primary{background:#2e6d57;color:#fff;border-color:#2e6d57}.primary:hover{background:#245944}.buttons button{flex:1}
+.wide{display:block;width:100%;margin-top:10px}label{display:block;font-size:12px;margin:20px 0 8px}select{width:100%;font-size:13px}
+.hint{font-size:11px;margin:9px 0 20px}.stop{border:0;color:#9c5348;margin-top:16px}.message{padding:16px;border-radius:10px;background:#fff0de;font-size:13px;line-height:1.7}
+.footnote{font-size:11px;padding:0 8px}a{color:#467564}button:focus-visible,select:focus-visible{outline:3px solid #85bba6;outline-offset:2px}
+@media(max-width:850px){body{padding:20px 12px}main{display:flex;flex-direction:column}.game-panel,aside{width:100%}iframe{height:740px}header{gap:12px}h1{font-size:24px}}

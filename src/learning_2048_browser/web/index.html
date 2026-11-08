@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2048 AI観戦</title><link rel="stylesheet" href="/spectator.css"></head>
+<body>
+<header><div><span class="eyebrow">AFTERSTATE TD · N-TUPLE</span><h1>2048 AI観戦</h1>
+<p>学習したAIの一手を、元のゲーム画面で。</p></div><span id="status" role="status">接続中</span></header>
+<main>
+  <section class="game-panel" aria-label="実際の2048ゲーム">
+    <iframe id="game" name="game" src="/game/" title="オリジナル2048"></iframe>
+  </section>
+  <aside>
+    <div class="panel"><h2>いまのゲーム</h2><div class="metrics">
+      <div><span>スコア</span><strong id="score">0</strong></div>
+      <div><span>最大タイル</span><strong id="tile">0</strong></div>
+      <div><span>AIの操作回数</span><strong id="moves">0</strong></div>
+      <div><span>選んだ方向</span><strong id="direction">—</strong></div>
+    </div></div>
+    <div class="panel"><h2>プレイ操作</h2>
+      <div class="buttons"><button id="play" data-command="play" class="primary">▶ 再生</button>
+      <button id="pause" data-command="pause">Ⅱ 一時停止</button></div>
+      <button id="step" data-command="step" class="wide">1手進める →</button>
+      <label for="speed">再生間隔</label><select id="speed"><option value="0">最速 · アニメーションのみ</option><option value="100">速い · 0.1秒</option>
+      <option value="300" selected>標準 · 0.3秒</option><option value="700">ゆっくり · 0.7秒</option>
+      <option value="1500">じっくり · 1.5秒</option></select>
+      <p class="hint">盤面のアニメーションが終わってから、次の手に進みます。</p>
+      <button id="new" data-command="new" class="wide">新しいゲーム</button>
+      <button id="continue" data-command="continue" class="wide" hidden>2048の先を手動で遊ぶ</button>
+      <button id="stop" data-command="stop" class="wide stop">観戦を終了</button>
+    </div>
+    <div id="message" role="alert" class="message" hidden></div>
+    <p class="footnote">2048に到達するとAIは自動停止します。<br>再開や新しいゲームは、このパネルから操作できます。</p>
+    <p class="footnote">Original game © 2014 Gabriele Cirulli<br><a href="/game/LICENSE.txt" target="_blank">MIT License</a></p>
+  </aside>
+</main><script src="/spectator.js"></script>
+</body></html>

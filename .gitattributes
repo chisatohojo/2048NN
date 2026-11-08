@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.ps1 text eol=crlf
+# Keep vendored bytes and upstream whitespace unchanged.
+third_party/2048-browser/** -text -whitespace

@@ -1,9 +1,10 @@
-# 2048攻略学習AI — Phase 0〜1.4
+# 2048攻略学習AI — Phase 0〜2
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
 実装しました。Phase 1.1では停滞診断と、合法操作を一貫して選択・学習する独立DQNを追加しました。
 Phase 1.4ではAfterstate TD(0)とN-Tuple Networkによる独立した学習・比較実験を追加しました。
+Phase 2では保存モデルで実際のChromiumを操作するローカル観戦画面を追加しました。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -679,3 +680,69 @@ pytest **172件PASS**、ruff check / format成功、Phase 0の100ゲームも再
 予約最終セットは未使用です。次の課題は達成率と学習の安定性を改善し、予算を揃えた比較と未使用データで確かめることです。
 
 ![Phase 1.4の学習曲線](artifacts/phase14/learning-curves.png)
+
+## Phase 2: ブラウザ実戦・AI観戦
+
+固定済みの原作コミット`478b6ec346e3787f589e4af751378d06ded4cbbc`をローカルで動かし、
+PlaywrightのChromiumで矢印キーを送ります。別パッケージ`learning_2048_browser`の追加で、
+既存ゲーム・学習コードとモデルは変更していません。Python標準HTTPサーバーとHTML/JavaScriptを使い、GUIフレームワークは追加していません。
+
+プロジェクトルートのPowerShellで実行します。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install_browser.ps1
+.\.venv\Scripts\python.exe scripts/watch_phase2.py
+# 同じ起動: .\.venv\Scripts\watch-2048.exe
+```
+
+ブラウザは表示ありで開き、最初は一時停止しています。
+「再生」「一時停止」「1手進める」「再生間隔」「新しいゲーム」「観戦を終了」をパネルから操作できます。
+スコア・最大タイル・AI操作回数・選んだ方向・勝利/敗北を表示します。
+一時停止・終了は進行中の一手を完了してから反映します。
+2048到達時は自動停止し、任意で「2048の先を手動で遊ぶ」を選べます。
+既存モデルの値域を保つため、継続は手動のみです。
+ブラウザを閉じる、終了ボタン、または実行コンソールのCtrl+Cで、所有するブラウザプロセスとローカルサーバーを終了します。
+
+既定モデルは`runs/phase14/seed-1300000000/game-050000.npz`です。
+Phase 1.4の既存検証データで、5つの固定50kモデル中の平均得点が最も高いモデルを選んでいます。
+ブラウザの実戦結果や最終評価セットによる再選択はしません。
+モデルと対応する`checkpoint-050000.json`はGit対象外なので、新しいcheckoutではPhase 1.4の保存手順で生成するか、
+手元の保存モデルを`--model パス`で指定します。重みは読み取り専用にして動かします。
+
+```powershell
+# アニメーションを保った表示ありの1ゲーム自動実行（完了後に閉じる）
+.\.venv\Scripts\python.exe scripts/watch_phase2.py --games 1 --interval-ms 0 --max-seconds 900
+
+# 画面描画だけを高速化した、表示なしの複数ゲーム動作確認
+.\.venv\Scripts\python.exe scripts/watch_phase2.py --headless --fast-render --games 2 --interval-ms 0 --max-seconds 600
+
+# 既存172件を含む全テスト。Chromiumのインストールが必要
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\ruff.exe check .
+.\.venv\Scripts\ruff.exe format --check .
+```
+
+新規セッションは`runs/phase2/sessions/日時-識別子/`へ保存します。
+`--output runs/phase2/別名`でも指定でき、既存先の上書きを拒否します。
+`events.jsonl`に全操作前後の盤面・得点・行動値・生成タイル・照合結果、`summary.json`に結果・モデルハッシュ・終了処理、
+`spectator.png`に最後の画面を残します。モデル・全ログ・ブラウザ本体（`.tools/playwright/`）はGit除外です。
+`--max-moves`（既定2000）や`--max-seconds`による停止は、ゲームの勝利/敗北と別の理由で記録します。
+
+原作全33ファイルを別ディレクトリ`third_party/2048-browser/`へ同一バイトで保存し、MITライセンスと著作権表示を保持しています。
+配信するHTMLに別の読み取り専用アダプターを挿入し、非公開のGameManager参照から16マスと状態のコピーだけを返します。
+DOMの合体タイルの重複を盤面とみなすことはありません。
+元の操作・乱数・得点計算は変更せず、各操作の移動・合体結果に2または4が1個生成されたことをPythonで照合します。
+タイルの描画完了を待ち、状態の矛盾・想定外の手動操作・観測失敗は安全停止します。
+AIの操作中はパネルを使い、ゲーム内のキーやNew Gameを直接操作するときは、この照合により停止する場合があります。
+
+実Chromiumで**4ゲーム・3,419操作**を完走し、全遷移と保存モデルの推論が一致しました。
+通常描画・表示ありのゲームは**19,384点、最大1024、1,054操作**でした。
+他の3ゲームは9,252 / 16,056 / 13,504点で、今回の4ゲームに2048達成はありません。
+原作Math.randomは無変更・シード設定なしで、これらは実戦動作の確認です。学習性能の新しい最終評価とは扱いません。
+
+最終検証は**201 passed（既存172＋追加29）**、ruff check / format成功です。
+既存741成果物のハッシュ、モデルのファイル/重み不変、全セッションのサーバー終了と所有プロセス残存0を確認しました。
+構成・制限・全結果は[Phase 2報告](docs/phase2-report.md)、[ブラウザ動作記録](artifacts/phase2/browser-report.json)にあります。
+
+![AI観戦画面](artifacts/phase2/spectator.png)
