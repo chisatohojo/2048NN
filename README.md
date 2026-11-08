@@ -1,4 +1,4 @@
-# 2048攻略学習AI — Phase 0〜3B
+# 2048攻略学習AI — Phase 0〜3C
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
@@ -7,6 +7,7 @@ Phase 1.4ではAfterstate TD(0)とN-Tuple Networkによる独立した学習・�
 Phase 2では保存モデルで実際のChromiumを操作するローカル観戦画面を追加しました。
 Phase 3Aでは同じAfterstate TDモデルを50kから100kへ延長し、学習量だけを変える比較を追加しました。
 Phase 3Bでは独立した新5シードを追加し、旧5シードと統合した10シードで同じ比較を再検証します。
+Phase 3Cでは学習量50kを固定し、有限履歴Afterstate TD(λ)と既存TD(0)を10シードで比較します。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -891,3 +892,85 @@ CPU単一スレッド、各区間900秒・RSS768MiB上限、非有限値と状�
 [検証記録](artifacts/phase3b/verification.json)に保存しました。
 
 ![10学習シードの達成率と対応差](artifacts/phase3b/win-rate-comparison.png)
+
+## Phase 3C: Afterstate TD(λ)の比較
+
+基準は`9a5ff00`です。既存TD(0)・DQN・ゲーム・観戦機能を変更せず、
+`learning_2048_phase3c`へ独立した学習器を追加しました。依存関係の追加はありません。
+既存17パターン・学習率0.1・割引率1・合法手greedy・同点一様乱数・float32を維持します。
+直近32 Afterstateの累積トレース近似を使い、λ=0 / 0.5 / 0.8を比較します。
+数式、切り捨て誤差、通常の無限履歴TD(λ)との違いは[アルゴリズム仕様](docs/phase3c-algorithm.md)にあります。
+
+[固定計画](configs/phase3c-plan.json)で既存10学習シード、各λ50k、10k/25k/50k保存、
+共通検証81000〜81199、2つの主比較とBonferroni調整を事前固定しました。
+TD(0)はPhase 3A/Bの保存済み50k結果を使用し、再学習しません。
+実行にはPhase 3A/Bで作成した旧10シードの50kモデルと共通検証200ゲームのcheckpoint JSONが必要です。
+5シードのパイロット後、資源・有限値・保存整合性に問題がなければ残り5シードを実行します。
+パイロットの得点は進行条件に使いません。過去・予約済みの最終評価セットは使いません。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
+.\.venv\Scripts\python.exe scripts/experiment_phase3c.py register
+.\.venv\Scripts\python.exe scripts/experiment_phase3c.py smoke
+.\.venv\Scripts\python.exe scripts/experiment_phase3c.py pilot
+.\.venv\Scripts\python.exe scripts/experiment_phase3c.py remaining
+.\.venv\Scripts\python.exe scripts/analyze_phase3c.py
+.\.venv\Scripts\python.exe scripts/verify_phase3c.py
+# 主比較とは別の、事後的な読み取り専用診断
+.\.venv\Scripts\python.exe scripts/diagnose_phase3c.py
+```
+
+スモークは各λ1000ゲームに別の保存・再開照合を加え、本学習と分けて記録します。
+CPU単一スレッド、各学習区間1800秒・RSS768MiB、非有限値検出で安全停止します。
+既存の出力は上書きせず、登録・スモーク・gate・分析の既存先への再作成を拒否します。
+完了済みの学習区間は保存モデルと区間記録を確認してスキップし、途中ログのある未完了区間は自動再実行しません。
+別の再現実行では全段階に共通の`--root runs/新しい名前`、分析に`--output artifacts/新しい名前`、
+検証に`--artifacts artifacts/新しい名前`を指定してください。旧50k入力のパスは固定です。
+
+モデルの再開はゲーム境界のみです。重み・λ・履歴長・設定・カウンターを読み込み、
+次ゲームseedと方策seedを既存規則から復元し、ゲーム間の履歴は持ち越しません。
+
+```python
+from pathlib import Path
+from learning_2048_phase3c.model import TraceTuple
+
+model = TraceTuple.load(Path("runs/phase3c/lambda-0.5/seed-1300000000/game-025000.npz"))
+result = model.episode(model.config.seed + model.games, learning=True)  # メモリ上で1ゲーム再開
+# 推論のみなら model.episode(81300) 。評価領域・最終評価領域は学習に渡さないこと。
+print(result["score"], result["max_tile"])
+```
+
+新モデルは独自schemaで、旧ローダーや観戦の既定モデルを置き換えません。
+モデル・全ログはGit除外の`runs/phase3c/`、統計・対応差・比較図は`artifacts/phase3c/`です。
+繰り返し利用した検証セットの探索的な結果であり、未使用最終セットでの一般化確認とは区別します。
+追加診断では新しい50kモデルの同じ検証プレイを再現し、2048を作れる合法手を見送った回数を調べます。
+主比較に含めない事後的な観測で、行動の上書きや学習の追加は行いません。
+
+全10シード・各条件50k、非ゼロλの本学習計1,000,000ゲームを完了しました。
+
+| 50k条件 | 平均得点 | 中央値 | 1024到達率 | 2048達成率 |
+| --- | ---: | ---: | ---: | ---: |
+| TD(0)（既存） | 20049.46 | 20972 | 91.40% | 33.95% |
+| λ=0.5、H=32 | 20046.26 | 20478 | 94.05% | 25.45% |
+| λ=0.8、H=32 | 16003.28 | 16034 | 90.80% | 21.95% |
+
+**両候補とも改善を確認できず、判定Bです。全10シードでTD(0)より達成率が低下しました。**
+率差はλ=0.5が−8.50、λ=0.8が−12.00ポイント。
+2比較を調整したseed単位t区間（各97.5%）は[−12.76, −4.24] / [−15.30, −8.70]、
+共通ゲーム差も含む調整後bootstrapは[−14.15, −2.70] / [−17.15, −6.85]ポイントでした。
+この結論は今回の固定条件と検証セットに限り、通常の無限履歴TD(λ)全体を否定するものではありません。
+
+学習合計3,234.39秒（約53.9分）、保存・検証込み3,269.30秒、最大観測RSS115.42MiBでした。
+数値の非有限化・異常中断・本学習と新checkpoint検証の打ち切りはいずれも0でした。
+**283テスト・ruff check / format成功**、旧877成果物の不変、
+別プロセスの66保存状態と新モデル12,000検証ゲームの一致を確認しました。
+
+事後診断ではλ=0.5の174/2000ゲームで、2048を作れる合法手を見送った後に失敗しました。
+目的関数と価値推定誤差の寄与は未分離ですが、次はTD(0)を基準に、
+2048達成を明示する報酬設計を単独要因で検証することを提案します。今回は報酬・行動を変更していません。
+
+全seedの表・近似の限界・資源測定・追加診断は[Phase 3C報告](docs/phase3c-report.md)、
+[統計要約](artifacts/phase3c/study-summary.json)、[対応差](artifacts/phase3c/paired-differences.json)、
+[再現照合](artifacts/phase3c/verification.json)、[事後診断](artifacts/phase3c/objective-diagnostics.json)にあります。
+
+![TD(λ)の学習曲線](artifacts/phase3c/learning-curves.png)

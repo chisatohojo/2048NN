@@ -1,0 +1,29 @@
+{
+  "base_commit": "9a5ff00",
+  "python": "3.12.12",
+  "initial_pytest": {"passed": 246, "seconds": 43.68},
+  "final_pytest": {"passed": 283, "seconds": 46.64},
+  "ruff_check": "passed",
+  "ruff_format_check": {"passed": true, "files": 97},
+  "wheel_build": "passed",
+  "wheel_phase3c_python_files": 6,
+  "wheel_original_mit_license_present": true,
+  "legacy_artifacts_unchanged": 877,
+  "protected_old_tracked_files_unchanged": 191,
+  "main_learning_executions": 1000000,
+  "smoke_learning_executions_including_resume_controls": 3060,
+  "verification_learning_executions": 0,
+  "post_hoc_diagnostic_learning_executions": 0,
+  "model_and_learning_logs_ignored_by_git": true,
+  "final_evaluation_sets_used": false,
+  "push_performed": false,
+  "commands": [
+    ".venv/Scripts/python.exe -m pytest -q",
+    ".venv/Scripts/python.exe -m ruff check .",
+    ".venv/Scripts/python.exe -m ruff format --check .",
+    ".tools/bootstrap/bin/uv.exe build --wheel --out-dir dist/phase3c --cache-dir .cache/uv",
+    ".venv/Scripts/python.exe scripts/analyze_phase3c.py",
+    ".venv/Scripts/python.exe scripts/verify_phase3c.py",
+    ".venv/Scripts/python.exe scripts/diagnose_phase3c.py"
+  ]
+}

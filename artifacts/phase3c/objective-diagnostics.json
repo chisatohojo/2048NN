@@ -1,0 +1,139 @@
+{
+  "post_hoc_descriptive": true,
+  "arms": {
+    "0.5": {
+      "games": 2000,
+      "winning_opportunity_steps": 1970,
+      "declined_steps": 1461,
+      "strictly_preferred_nonwin_steps": 1461,
+      "games_with_decline": 432,
+      "failed_after_decline": 174,
+      "wins_after_decline": 258,
+      "max_q_gap": 6446.263168334961,
+      "per_learning_seed": {
+        "1300000000": {
+          "games_with_decline": 40,
+          "failed_after_decline": 14,
+          "declined_steps": 138
+        },
+        "1400000000": {
+          "games_with_decline": 40,
+          "failed_after_decline": 17,
+          "declined_steps": 119
+        },
+        "1500000000": {
+          "games_with_decline": 45,
+          "failed_after_decline": 24,
+          "declined_steps": 150
+        },
+        "1600000000": {
+          "games_with_decline": 44,
+          "failed_after_decline": 23,
+          "declined_steps": 144
+        },
+        "1700000000": {
+          "games_with_decline": 41,
+          "failed_after_decline": 21,
+          "declined_steps": 112
+        },
+        "1310000000": {
+          "games_with_decline": 50,
+          "failed_after_decline": 11,
+          "declined_steps": 171
+        },
+        "1410000000": {
+          "games_with_decline": 43,
+          "failed_after_decline": 18,
+          "declined_steps": 169
+        },
+        "1510000000": {
+          "games_with_decline": 31,
+          "failed_after_decline": 12,
+          "declined_steps": 99
+        },
+        "1610000000": {
+          "games_with_decline": 44,
+          "failed_after_decline": 14,
+          "declined_steps": 159
+        },
+        "1710000000": {
+          "games_with_decline": 54,
+          "failed_after_decline": 20,
+          "declined_steps": 200
+        }
+      }
+    },
+    "0.8": {
+      "games": 2000,
+      "winning_opportunity_steps": 547,
+      "declined_steps": 108,
+      "strictly_preferred_nonwin_steps": 108,
+      "games_with_decline": 41,
+      "failed_after_decline": 8,
+      "wins_after_decline": 33,
+      "max_q_gap": 5667.603187561035,
+      "per_learning_seed": {
+        "1300000000": {
+          "games_with_decline": 2,
+          "failed_after_decline": 0,
+          "declined_steps": 4
+        },
+        "1400000000": {
+          "games_with_decline": 7,
+          "failed_after_decline": 1,
+          "declined_steps": 33
+        },
+        "1500000000": {
+          "games_with_decline": 3,
+          "failed_after_decline": 0,
+          "declined_steps": 10
+        },
+        "1600000000": {
+          "games_with_decline": 3,
+          "failed_after_decline": 0,
+          "declined_steps": 14
+        },
+        "1700000000": {
+          "games_with_decline": 2,
+          "failed_after_decline": 0,
+          "declined_steps": 3
+        },
+        "1310000000": {
+          "games_with_decline": 4,
+          "failed_after_decline": 1,
+          "declined_steps": 7
+        },
+        "1410000000": {
+          "games_with_decline": 5,
+          "failed_after_decline": 1,
+          "declined_steps": 10
+        },
+        "1510000000": {
+          "games_with_decline": 4,
+          "failed_after_decline": 2,
+          "declined_steps": 8
+        },
+        "1610000000": {
+          "games_with_decline": 8,
+          "failed_after_decline": 2,
+          "declined_steps": 16
+        },
+        "1710000000": {
+          "games_with_decline": 3,
+          "failed_after_decline": 1,
+          "declined_steps": 3
+        }
+      }
+    }
+  },
+  "old_model_reruns": 0,
+  "validation_replay_episodes": 4000,
+  "additional_independent_games": 0,
+  "learning_updates": 0,
+  "main_comparisons_changed": false,
+  "final_sets_used": false,
+  "raw": "runs/phase3c/objective-diagnostics.jsonl",
+  "raw_sha256": "c84473dee17ae05ebd778295f982b92809bde95424bef8a6ffa707a85a781df1",
+  "source_sha256": "83d15d63cfd4022a0d44e83cf885774c4cf08d27b0e039cdafbc5c10f0a20f8e",
+  "limits": "Only the two new 50k arms, reused validation. No TD(0) per-step comparison. Higher predicted score values can reflect objective mismatch or value error; this does not identify which caused the between-algorithm difference. No action is overridden and no winning-move rule is added."
+}

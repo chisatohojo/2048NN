@@ -28,7 +28,7 @@ dqn-2048 = "learning_2048.training.cli:main"
 watch-2048 = "learning_2048_browser.cli:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/learning_2048", "src/learning_2048_phase11", "src/learning_2048_phase12", "src/learning_2048_phase13", "src/learning_2048_phase14", "src/learning_2048_browser", "src/learning_2048_phase3a", "src/learning_2048_phase3b"]
+packages = ["src/learning_2048", "src/learning_2048_phase11", "src/learning_2048_phase12", "src/learning_2048_phase13", "src/learning_2048_phase14", "src/learning_2048_browser", "src/learning_2048_phase3a", "src/learning_2048_phase3b", "src/learning_2048_phase3c"]
 
 [tool.hatch.build.targets.wheel.force-include]
 "third_party/2048/LICENSE.txt" = "learning_2048/licenses/2048-MIT.txt"

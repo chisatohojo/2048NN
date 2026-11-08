@@ -1,0 +1,3875 @@
+{
+  "base_commit": "9a5ff00",
+  "plan": {
+    "base_commit": "9a5ff00",
+    "training_seeds": [
+      1300000000,
+      1400000000,
+      1500000000,
+      1600000000,
+      1700000000,
+      1310000000,
+      1410000000,
+      1510000000,
+      1610000000,
+      1710000000
+    ],
+    "pilot_count": 5,
+    "lambdas": [
+      0.5,
+      0.8
+    ],
+    "horizon": 32,
+    "checkpoints": [
+      10000,
+      25000,
+      50000
+    ],
+    "validation_seeds": [
+      81000,
+      81199
+    ],
+    "smoke_seed": 1800000000,
+    "smoke_games": 1000,
+    "alpha": 0.1,
+    "gamma": 1.0,
+    "max_steps": 2000,
+    "symmetry": false,
+    "numba_threads": 1,
+    "memory_mib": 768,
+    "segment_seconds": 1800,
+    "maximum_main_learning_games": 1000000,
+    "maximum_projected_main_seconds": 14400,
+    "smoke_max_seconds_per_game": 0.02,
+    "bootstrap_resamples": 10000,
+    "analysis_seed": 20261113,
+    "familywise_alpha": 0.05,
+    "comparisons": "two fixed lambda-versus-zero 50k win-rate paired contrasts; Bonferroni t97.5 and crossed bootstrap97.5",
+    "decision": "A: both adjusted lower bounds >0 and >=8/10 seeds positive; C: mean>0 otherwise; B: mean<=0",
+    "pilot_gate": "resources, finite weights and integrity only; never score or win rate",
+    "final_sets_used": false
+  },
+  "summaries": {
+    "0.0": {
+      "50000": {
+        "games": 2000,
+        "mean_score": 20049.464,
+        "median_score": 20972.0,
+        "score_std": 5260.144124147874,
+        "score_quantiles": {
+          "p05": 8079.8,
+          "p25": 18011.0,
+          "p50": 20972.0,
+          "p75": 23210.0,
+          "p95": 26696.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9885,
+          "1024": 0.914,
+          "2048": 0.3395
+        },
+        "mean_length": 1088.6315,
+        "median_length": 1113.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "0.5": {
+      "10000": {
+        "games": 2000,
+        "mean_score": 17417.674,
+        "median_score": 18764.0,
+        "score_std": 4550.752276147696,
+        "score_quantiles": {
+          "p05": 7263.4,
+          "p25": 15268.0,
+          "p50": 18764.0,
+          "p75": 20552.0,
+          "p95": 22554.399999999994
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9825,
+          "1024": 0.9175,
+          "2048": 0.2695
+        },
+        "mean_length": 955.8435,
+        "median_length": 992.5,
+        "truncation_rate": 0.0
+      },
+      "25000": {
+        "games": 2000,
+        "mean_score": 18174.174,
+        "median_score": 19178.0,
+        "score_std": 4619.093382641531,
+        "score_quantiles": {
+          "p05": 8171.6,
+          "p25": 15967.0,
+          "p50": 19178.0,
+          "p75": 20841.0,
+          "p95": 24476.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9855,
+          "1024": 0.9335,
+          "2048": 0.253
+        },
+        "mean_length": 995.6595,
+        "median_length": 1008.0,
+        "truncation_rate": 0.0
+      },
+      "50000": {
+        "games": 2000,
+        "mean_score": 20046.26,
+        "median_score": 20478.0,
+        "score_std": 5458.755725935876,
+        "score_quantiles": {
+          "p05": 8131.6,
+          "p25": 16873.0,
+          "p50": 20478.0,
+          "p75": 23172.0,
+          "p95": 29068.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9885,
+          "1024": 0.9405,
+          "2048": 0.2545
+        },
+        "mean_length": 1094.641,
+        "median_length": 1084.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "0.8": {
+      "10000": {
+        "games": 2000,
+        "mean_score": 13859.956,
+        "median_score": 14464.0,
+        "score_std": 4092.4517461677365,
+        "score_quantiles": {
+          "p05": 5611.4,
+          "p25": 12321.0,
+          "p50": 14464.0,
+          "p75": 15844.0,
+          "p95": 20476.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9635,
+          "1024": 0.856,
+          "2048": 0.0565
+        },
+        "mean_length": 805.077,
+        "median_length": 845.0,
+        "truncation_rate": 0.0
+      },
+      "25000": {
+        "games": 2000,
+        "mean_score": 15418.39,
+        "median_score": 15526.0,
+        "score_std": 4091.212046313898,
+        "score_quantiles": {
+          "p05": 7091.8,
+          "p25": 13952.0,
+          "p50": 15526.0,
+          "p75": 17857.0,
+          "p95": 21280.2
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9825,
+          "1024": 0.9135,
+          "2048": 0.1255
+        },
+        "mean_length": 871.969,
+        "median_length": 905.5,
+        "truncation_rate": 0.0
+      },
+      "50000": {
+        "games": 2000,
+        "mean_score": 16003.28,
+        "median_score": 16034.0,
+        "score_std": 4360.48343070751,
+        "score_quantiles": {
+          "p05": 7056.0,
+          "p25": 14271.0,
+          "p50": 16034.0,
+          "p75": 20197.0,
+          "p95": 21224.2
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.9795,
+          "1024": 0.908,
+          "2048": 0.2195
+        },
+        "mean_length": 885.4955,
+        "median_length": 939.0,
+        "truncation_rate": 0.0
+      }
+    }
+  },
+  "seed_metrics": {
+    "1300000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20839.44,
+          "median_score": 21552.0,
+          "score_std": 5071.773088150578,
+          "score_quantiles": {
+            "p05": 8891.0,
+            "p25": 19201.0,
+            "p50": 21552.0,
+            "p75": 24039.0,
+            "p95": 27132.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.92,
+            "2048": 0.34
+          },
+          "mean_length": 1131.08,
+          "median_length": 1154.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17633.2,
+          "median_score": 18902.0,
+          "score_std": 4174.082252815142,
+          "score_quantiles": {
+            "p05": 7907.0,
+            "p25": 15313.0,
+            "p50": 18902.0,
+            "p75": 20634.0,
+            "p95": 22352.799999999992
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.945,
+            "2048": 0.25
+          },
+          "mean_length": 969.315,
+          "median_length": 1000.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 17357.6,
+          "median_score": 18480.0,
+          "score_std": 4797.39634577887,
+          "score_quantiles": {
+            "p05": 7210.2,
+            "p25": 15076.0,
+            "p50": 18480.0,
+            "p75": 20361.0,
+            "p95": 23363.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.925,
+            "2048": 0.19
+          },
+          "mean_length": 963.51,
+          "median_length": 995.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 20213.82,
+          "median_score": 20450.0,
+          "score_std": 5464.1593125166855,
+          "score_quantiles": {
+            "p05": 9354.400000000001,
+            "p25": 17156.0,
+            "p50": 20450.0,
+            "p75": 22944.0,
+            "p95": 29681.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.94,
+            "2048": 0.285
+          },
+          "mean_length": 1101.795,
+          "median_length": 1092.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 14162.6,
+          "median_score": 14628.0,
+          "score_std": 4039.0005779080684,
+          "score_quantiles": {
+            "p05": 6664.4000000000015,
+            "p25": 13413.0,
+            "p50": 14628.0,
+            "p75": 16094.0,
+            "p95": 20372.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.96,
+            "1024": 0.87,
+            "2048": 0.045
+          },
+          "mean_length": 824.065,
+          "median_length": 855.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15184.78,
+          "median_score": 15616.0,
+          "score_std": 4072.4849440726593,
+          "score_quantiles": {
+            "p05": 7172.0,
+            "p25": 13691.0,
+            "p50": 15616.0,
+            "p75": 16584.0,
+            "p95": 20862.79999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.89,
+            "2048": 0.09
+          },
+          "mean_length": 867.785,
+          "median_length": 912.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 15475.06,
+          "median_score": 15402.0,
+          "score_std": 3722.3996794092827,
+          "score_quantiles": {
+            "p05": 7203.400000000001,
+            "p25": 13904.0,
+            "p50": 15402.0,
+            "p75": 18144.0,
+            "p95": 20700.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.935,
+            "2048": 0.16
+          },
+          "mean_length": 866.75,
+          "median_length": 901.0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1400000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20247.88,
+          "median_score": 20926.0,
+          "score_std": 4805.63876349712,
+          "score_quantiles": {
+            "p05": 8653.400000000001,
+            "p25": 19099.0,
+            "p50": 20926.0,
+            "p75": 22617.0,
+            "p95": 26697.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.935,
+            "2048": 0.355
+          },
+          "mean_length": 1095.41,
+          "median_length": 1114.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17894.0,
+          "median_score": 19150.0,
+          "score_std": 4695.924973504572,
+          "score_quantiles": {
+            "p05": 7123.8,
+            "p25": 16072.0,
+            "p50": 19150.0,
+            "p75": 20690.0,
+            "p95": 23305.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.91,
+            "2048": 0.255
+          },
+          "mean_length": 980.945,
+          "median_length": 1007.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 17562.6,
+          "median_score": 18722.0,
+          "score_std": 4780.767630378869,
+          "score_quantiles": {
+            "p05": 7382.2,
+            "p25": 15465.0,
+            "p50": 18722.0,
+            "p75": 20721.0,
+            "p95": 22667.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.93,
+            "2048": 0.235
+          },
+          "mean_length": 964.805,
+          "median_length": 999.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 20680.12,
+          "median_score": 20882.0,
+          "score_std": 5011.104595990768,
+          "score_quantiles": {
+            "p05": 12752.4,
+            "p25": 18252.0,
+            "p50": 20882.0,
+            "p75": 23922.0,
+            "p95": 29265.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.97,
+            "2048": 0.25
+          },
+          "mean_length": 1126.44,
+          "median_length": 1112.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 13529.48,
+          "median_score": 14298.0,
+          "score_std": 4235.422907529795,
+          "score_quantiles": {
+            "p05": 5611.4,
+            "p25": 12105.0,
+            "p50": 14298.0,
+            "p75": 15661.0,
+            "p95": 20378.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.835,
+            "2048": 0.04
+          },
+          "mean_length": 789.385,
+          "median_length": 825.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 14519.5,
+          "median_score": 15384.0,
+          "score_std": 4793.127759469067,
+          "score_quantiles": {
+            "p05": 5311.0,
+            "p25": 12050.0,
+            "p50": 15384.0,
+            "p75": 16716.0,
+            "p95": 21049.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.96,
+            "1024": 0.845,
+            "2048": 0.105
+          },
+          "mean_length": 829.375,
+          "median_length": 891.5,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 16327.48,
+          "median_score": 16790.0,
+          "score_std": 5006.90869529444,
+          "score_quantiles": {
+            "p05": 6478.200000000001,
+            "p25": 14271.0,
+            "p50": 16790.0,
+            "p75": 20362.0,
+            "p95": 21326.399999999994
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.96,
+            "1024": 0.885,
+            "2048": 0.255
+          },
+          "mean_length": 895.265,
+          "median_length": 962.5,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1500000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19713.16,
+          "median_score": 20872.0,
+          "score_std": 5314.606289695631,
+          "score_quantiles": {
+            "p05": 8067.0,
+            "p25": 17256.0,
+            "p50": 20872.0,
+            "p75": 22574.0,
+            "p95": 26656.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.915,
+            "2048": 0.345
+          },
+          "mean_length": 1067.32,
+          "median_length": 1087.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 16770.36,
+          "median_score": 17068.0,
+          "score_std": 4642.716934410855,
+          "score_quantiles": {
+            "p05": 7095.6,
+            "p25": 14658.0,
+            "p50": 17068.0,
+            "p75": 20497.0,
+            "p95": 22153.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.905,
+            "2048": 0.235
+          },
+          "mean_length": 927.825,
+          "median_length": 974.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 17812.66,
+          "median_score": 18672.0,
+          "score_std": 5099.89885449017,
+          "score_quantiles": {
+            "p05": 7046.2,
+            "p25": 15956.0,
+            "p50": 18672.0,
+            "p75": 20504.0,
+            "p95": 24434.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.91,
+            "2048": 0.22
+          },
+          "mean_length": 984.075,
+          "median_length": 996.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 19478.7,
+          "median_score": 20328.0,
+          "score_std": 5460.276311413638,
+          "score_quantiles": {
+            "p05": 7451.0,
+            "p25": 16204.0,
+            "p50": 20328.0,
+            "p75": 22585.0,
+            "p95": 27848.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.915,
+            "2048": 0.205
+          },
+          "mean_length": 1074.535,
+          "median_length": 1072.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 14261.28,
+          "median_score": 14684.0,
+          "score_std": 3574.554894679249,
+          "score_quantiles": {
+            "p05": 6572.400000000001,
+            "p25": 13554.0,
+            "p50": 14684.0,
+            "p75": 15847.0,
+            "p95": 20205.399999999994
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.9,
+            "2048": 0.04
+          },
+          "mean_length": 828.28,
+          "median_length": 854.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 16303.66,
+          "median_score": 15928.0,
+          "score_std": 3977.392914508436,
+          "score_quantiles": {
+            "p05": 9821.6,
+            "p25": 14230.0,
+            "p50": 15928.0,
+            "p75": 20185.0,
+            "p95": 21711.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.95,
+            "2048": 0.205
+          },
+          "mean_length": 904.705,
+          "median_length": 925.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 15691.92,
+          "median_score": 15886.0,
+          "score_std": 4376.732228340336,
+          "score_quantiles": {
+            "p05": 7115.6,
+            "p25": 13747.0,
+            "p50": 15886.0,
+            "p75": 19268.0,
+            "p95": 21149.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.89,
+            "2048": 0.225
+          },
+          "mean_length": 870.51,
+          "median_length": 926.0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1600000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19546.0,
+          "median_score": 20370.0,
+          "score_std": 5596.54178935528,
+          "score_quantiles": {
+            "p05": 7908.0,
+            "p25": 16576.0,
+            "p50": 20370.0,
+            "p75": 22768.0,
+            "p95": 27159.59999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.915,
+            "2048": 0.3
+          },
+          "mean_length": 1068.975,
+          "median_length": 1099.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 16976.72,
+          "median_score": 18362.0,
+          "score_std": 4809.131444225578,
+          "score_quantiles": {
+            "p05": 7214.6,
+            "p25": 14382.0,
+            "p50": 18362.0,
+            "p75": 20509.0,
+            "p95": 22734.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.9,
+            "2048": 0.275
+          },
+          "mean_length": 931.55,
+          "median_length": 984.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 18566.1,
+          "median_score": 19462.0,
+          "score_std": 4161.338534895959,
+          "score_quantiles": {
+            "p05": 9749.2,
+            "p25": 16102.0,
+            "p50": 19462.0,
+            "p75": 20874.0,
+            "p95": 24598.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.945,
+            "2048": 0.275
+          },
+          "mean_length": 1015.005,
+          "median_length": 1011.5,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 19996.16,
+          "median_score": 20510.0,
+          "score_std": 5559.828302037816,
+          "score_quantiles": {
+            "p05": 8552.0,
+            "p25": 16911.0,
+            "p50": 20510.0,
+            "p75": 23644.0,
+            "p95": 28573.19999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.93,
+            "2048": 0.24
+          },
+          "mean_length": 1092.435,
+          "median_length": 1096.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 14089.54,
+          "median_score": 15134.0,
+          "score_std": 4251.622955670685,
+          "score_quantiles": {
+            "p05": 4978.6,
+            "p25": 13623.0,
+            "p50": 15134.0,
+            "p75": 15994.0,
+            "p95": 20629.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.955,
+            "1024": 0.865,
+            "2048": 0.06
+          },
+          "mean_length": 817.735,
+          "median_length": 871.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15776.9,
+          "median_score": 15670.0,
+          "score_std": 3810.54510272474,
+          "score_quantiles": {
+            "p05": 7232.4,
+            "p25": 14065.0,
+            "p50": 15670.0,
+            "p75": 18815.0,
+            "p95": 21174.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 1.0,
+            "1024": 0.935,
+            "2048": 0.1
+          },
+          "mean_length": 892.26,
+          "median_length": 915.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 15622.88,
+          "median_score": 15898.0,
+          "score_std": 4428.27049801817,
+          "score_quantiles": {
+            "p05": 6189.6,
+            "p25": 14300.0,
+            "p50": 15898.0,
+            "p75": 19409.0,
+            "p95": 21108.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.905,
+            "2048": 0.2
+          },
+          "mean_length": 869.925,
+          "median_length": 931.5,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1700000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20788.8,
+          "median_score": 21528.0,
+          "score_std": 5198.95143660729,
+          "score_quantiles": {
+            "p05": 9084.0,
+            "p25": 19541.0,
+            "p50": 21528.0,
+            "p75": 24400.0,
+            "p95": 26591.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.92,
+            "2048": 0.355
+          },
+          "mean_length": 1125.115,
+          "median_length": 1167.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17503.66,
+          "median_score": 18472.0,
+          "score_std": 4432.117767379337,
+          "score_quantiles": {
+            "p05": 8908.400000000001,
+            "p25": 15507.0,
+            "p50": 18472.0,
+            "p75": 20534.0,
+            "p95": 21980.59999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.93,
+            "2048": 0.33
+          },
+          "mean_length": 951.505,
+          "median_length": 982.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 18768.32,
+          "median_score": 19614.0,
+          "score_std": 4285.626196611813,
+          "score_quantiles": {
+            "p05": 11759.6,
+            "p25": 16109.0,
+            "p50": 19614.0,
+            "p75": 21008.0,
+            "p95": 24854.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.955,
+            "2048": 0.34
+          },
+          "mean_length": 1012.89,
+          "median_length": 1006.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 19385.98,
+          "median_score": 20292.0,
+          "score_std": 4909.231701508443,
+          "score_quantiles": {
+            "p05": 10183.200000000003,
+            "p25": 16312.0,
+            "p50": 20292.0,
+            "p75": 21914.0,
+            "p95": 26329.799999999992
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.95,
+            "2048": 0.235
+          },
+          "mean_length": 1060.12,
+          "median_length": 1077.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 13842.94,
+          "median_score": 14886.0,
+          "score_std": 4339.3544012326865,
+          "score_quantiles": {
+            "p05": 4660.000000000001,
+            "p25": 12076.0,
+            "p50": 14886.0,
+            "p75": 16050.0,
+            "p95": 20606.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.95,
+            "1024": 0.845,
+            "2048": 0.055
+          },
+          "mean_length": 805.9,
+          "median_length": 861.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 16001.66,
+          "median_score": 15754.0,
+          "score_std": 3847.297238922815,
+          "score_quantiles": {
+            "p05": 8618.2,
+            "p25": 14342.0,
+            "p50": 15754.0,
+            "p75": 19207.0,
+            "p95": 21467.19999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.935,
+            "2048": 0.165
+          },
+          "mean_length": 896.01,
+          "median_length": 919.5,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 15843.86,
+          "median_score": 15960.0,
+          "score_std": 3931.9423129238307,
+          "score_quantiles": {
+            "p05": 7132.0,
+            "p25": 14319.0,
+            "p50": 15960.0,
+            "p75": 19267.0,
+            "p95": 20878.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.915,
+            "2048": 0.18
+          },
+          "mean_length": 884.32,
+          "median_length": 934.0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1310000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20280.0,
+          "median_score": 21248.0,
+          "score_std": 5150.960427593399,
+          "score_quantiles": {
+            "p05": 8893.0,
+            "p25": 18178.0,
+            "p50": 21248.0,
+            "p75": 23279.0,
+            "p95": 26629.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.915,
+            "2048": 0.36
+          },
+          "mean_length": 1098.18,
+          "median_length": 1113.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17599.6,
+          "median_score": 18986.0,
+          "score_std": 4279.824220313717,
+          "score_quantiles": {
+            "p05": 8658.2,
+            "p25": 15708.0,
+            "p50": 18986.0,
+            "p75": 20556.0,
+            "p95": 22122.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.935,
+            "2048": 0.245
+          },
+          "mean_length": 967.325,
+          "median_length": 1000.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 18759.7,
+          "median_score": 19578.0,
+          "score_std": 4424.055429378237,
+          "score_quantiles": {
+            "p05": 8784.8,
+            "p25": 16179.0,
+            "p50": 19578.0,
+            "p75": 21185.0,
+            "p95": 24670.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.94,
+            "2048": 0.27
+          },
+          "mean_length": 1021.445,
+          "median_length": 1022.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 20746.66,
+          "median_score": 21034.0,
+          "score_std": 5578.964559141848,
+          "score_quantiles": {
+            "p05": 9051.8,
+            "p25": 18132.0,
+            "p50": 21034.0,
+            "p75": 24629.0,
+            "p95": 29143.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.945,
+            "2048": 0.32
+          },
+          "mean_length": 1125.325,
+          "median_length": 1117.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 13615.72,
+          "median_score": 14374.0,
+          "score_std": 4401.804098116017,
+          "score_quantiles": {
+            "p05": 5063.800000000002,
+            "p25": 12127.0,
+            "p50": 14374.0,
+            "p75": 15874.0,
+            "p95": 20422.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.95,
+            "1024": 0.84,
+            "2048": 0.06
+          },
+          "mean_length": 790.625,
+          "median_length": 836.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15042.8,
+          "median_score": 15288.0,
+          "score_std": 4217.984371806517,
+          "score_quantiles": {
+            "p05": 6798.8,
+            "p25": 13940.0,
+            "p50": 15288.0,
+            "p75": 16244.0,
+            "p95": 21403.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.905,
+            "2048": 0.1
+          },
+          "mean_length": 855.795,
+          "median_length": 882.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 16762.5,
+          "median_score": 16310.0,
+          "score_std": 4266.257210121604,
+          "score_quantiles": {
+            "p05": 7139.8,
+            "p25": 15081.0,
+            "p50": 16310.0,
+            "p75": 20375.0,
+            "p95": 22034.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.925,
+            "2048": 0.265
+          },
+          "mean_length": 918.045,
+          "median_length": 956.5,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1410000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19755.68,
+          "median_score": 20708.0,
+          "score_std": 4720.30782336668,
+          "score_quantiles": {
+            "p05": 8892.4,
+            "p25": 16771.0,
+            "p50": 20708.0,
+            "p75": 22442.0,
+            "p95": 25547.199999999993
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 1.0,
+            "1024": 0.93,
+            "2048": 0.385
+          },
+          "mean_length": 1068.69,
+          "median_length": 1087.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17626.28,
+          "median_score": 19184.0,
+          "score_std": 4878.441064283594,
+          "score_quantiles": {
+            "p05": 7303.8,
+            "p25": 15192.0,
+            "p50": 19184.0,
+            "p75": 20589.0,
+            "p95": 24046.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.92,
+            "2048": 0.29
+          },
+          "mean_length": 962.64,
+          "median_length": 998.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 18384.72,
+          "median_score": 19292.0,
+          "score_std": 4852.093347293956,
+          "score_quantiles": {
+            "p05": 7432.0,
+            "p25": 15820.0,
+            "p50": 19292.0,
+            "p75": 20929.0,
+            "p95": 25157.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.935,
+            "2048": 0.285
+          },
+          "mean_length": 1001.505,
+          "median_length": 1009.5,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 20850.36,
+          "median_score": 20476.0,
+          "score_std": 5720.899155389006,
+          "score_quantiles": {
+            "p05": 12115.8,
+            "p25": 17083.0,
+            "p50": 20476.0,
+            "p75": 24368.0,
+            "p95": 30016.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.97,
+            "2048": 0.27
+          },
+          "mean_length": 1132.73,
+          "median_length": 1101.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 13525.48,
+          "median_score": 14328.0,
+          "score_std": 3848.169498873497,
+          "score_quantiles": {
+            "p05": 5704.6,
+            "p25": 12092.0,
+            "p50": 14328.0,
+            "p75": 15658.0,
+            "p95": 20318.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.86,
+            "2048": 0.05
+          },
+          "mean_length": 787.645,
+          "median_length": 831.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15626.08,
+          "median_score": 15618.0,
+          "score_std": 3610.9977620858403,
+          "score_quantiles": {
+            "p05": 9859.600000000002,
+            "p25": 14039.0,
+            "p50": 15618.0,
+            "p75": 16929.0,
+            "p95": 21197.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.95,
+            "2048": 0.135
+          },
+          "mean_length": 881.565,
+          "median_length": 911.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 15853.58,
+          "median_score": 16198.0,
+          "score_std": 5038.048356238653,
+          "score_quantiles": {
+            "p05": 5650.400000000001,
+            "p25": 13937.0,
+            "p50": 16198.0,
+            "p75": 20274.0,
+            "p95": 21202.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.965,
+            "1024": 0.865,
+            "2048": 0.245
+          },
+          "mean_length": 870.855,
+          "median_length": 951.5,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1510000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19877.34,
+          "median_score": 21010.0,
+          "score_std": 5337.628363527728,
+          "score_quantiles": {
+            "p05": 7996.2,
+            "p25": 18322.0,
+            "p50": 21010.0,
+            "p75": 22773.0,
+            "p95": 26709.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.915,
+            "2048": 0.345
+          },
+          "mean_length": 1075.07,
+          "median_length": 1077.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17245.26,
+          "median_score": 18726.0,
+          "score_std": 4383.756798769039,
+          "score_quantiles": {
+            "p05": 7175.400000000001,
+            "p25": 15734.0,
+            "p50": 18726.0,
+            "p75": 20508.0,
+            "p95": 21804.999999999993
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.915,
+            "2048": 0.285
+          },
+          "mean_length": 944.395,
+          "median_length": 990.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 18839.06,
+          "median_score": 19616.0,
+          "score_std": 4355.769336058181,
+          "score_quantiles": {
+            "p05": 12078.800000000003,
+            "p25": 16129.0,
+            "p50": 19616.0,
+            "p75": 20976.0,
+            "p95": 25156.4
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.955,
+            "2048": 0.275
+          },
+          "mean_length": 1024.965,
+          "median_length": 1015.5,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 19341.1,
+          "median_score": 20224.0,
+          "score_std": 6118.02491777145,
+          "score_quantiles": {
+            "p05": 7151.6,
+            "p25": 15907.0,
+            "p50": 20224.0,
+            "p75": 23741.0,
+            "p95": 28216.39999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.91,
+            "2048": 0.18
+          },
+          "mean_length": 1070.055,
+          "median_length": 1067.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 13667.7,
+          "median_score": 14492.0,
+          "score_std": 4039.962265359373,
+          "score_quantiles": {
+            "p05": 5496.2,
+            "p25": 12256.0,
+            "p50": 14492.0,
+            "p75": 15541.0,
+            "p95": 20281.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.955,
+            "1024": 0.845,
+            "2048": 0.055
+          },
+          "mean_length": 795.98,
+          "median_length": 844.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15236.62,
+          "median_score": 15296.0,
+          "score_std": 3619.6272130437733,
+          "score_quantiles": {
+            "p05": 7228.4,
+            "p25": 13807.0,
+            "p50": 15296.0,
+            "p75": 16203.0,
+            "p95": 21120.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.93,
+            "2048": 0.08
+          },
+          "mean_length": 870.665,
+          "median_length": 887.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 15841.76,
+          "median_score": 16032.0,
+          "score_std": 4263.619952328004,
+          "score_quantiles": {
+            "p05": 7033.0,
+            "p25": 14430.0,
+            "p50": 16032.0,
+            "p75": 19286.0,
+            "p95": 20930.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.905,
+            "2048": 0.2
+          },
+          "mean_length": 881.14,
+          "median_length": 940.0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1610000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19731.04,
+          "median_score": 20844.0,
+          "score_std": 6177.439468772783,
+          "score_quantiles": {
+            "p05": 7334.4,
+            "p25": 16808.0,
+            "p50": 20844.0,
+            "p75": 24022.0,
+            "p95": 28581.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.87,
+            "2048": 0.31
+          },
+          "mean_length": 1078.145,
+          "median_length": 1127.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17737.78,
+          "median_score": 18786.0,
+          "score_std": 4032.38934264206,
+          "score_quantiles": {
+            "p05": 8971.0,
+            "p25": 16005.0,
+            "p50": 18786.0,
+            "p75": 20572.0,
+            "p95": 22178.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.935,
+            "2048": 0.285
+          },
+          "mean_length": 968.845,
+          "median_length": 998.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 17704.88,
+          "median_score": 18752.0,
+          "score_std": 4432.256186199135,
+          "score_quantiles": {
+            "p05": 7830.200000000001,
+            "p25": 15775.0,
+            "p50": 18752.0,
+            "p75": 20579.0,
+            "p95": 23191.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.935,
+            "2048": 0.195
+          },
+          "mean_length": 979.14,
+          "median_length": 1005.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 20154.38,
+          "median_score": 20526.0,
+          "score_std": 5439.085159515551,
+          "score_quantiles": {
+            "p05": 7854.6,
+            "p25": 17413.0,
+            "p50": 20526.0,
+            "p75": 24077.0,
+            "p95": 29280.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.93,
+            "2048": 0.285
+          },
+          "mean_length": 1094.305,
+          "median_length": 1080.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 14378.3,
+          "median_score": 14572.0,
+          "score_std": 3814.7866646094917,
+          "score_quantiles": {
+            "p05": 6645.4,
+            "p25": 13654.0,
+            "p50": 14572.0,
+            "p75": 15939.0,
+            "p95": 20465.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.965,
+            "1024": 0.89,
+            "2048": 0.09
+          },
+          "mean_length": 825.775,
+          "median_length": 854.0,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15107.66,
+          "median_score": 15338.0,
+          "score_std": 4041.435732297553,
+          "score_quantiles": {
+            "p05": 6918.400000000001,
+            "p25": 13855.0,
+            "p50": 15338.0,
+            "p75": 16910.0,
+            "p95": 20930.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.91,
+            "2048": 0.125
+          },
+          "mean_length": 855.19,
+          "median_length": 889.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 16000.96,
+          "median_score": 16034.0,
+          "score_std": 4641.536848932689,
+          "score_quantiles": {
+            "p05": 7018.8,
+            "p25": 13990.0,
+            "p50": 16034.0,
+            "p75": 20302.0,
+            "p95": 21508.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.885,
+            "2048": 0.24
+          },
+          "mean_length": 881.41,
+          "median_length": 939.0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "1710000000": {
+      "0.0": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19715.3,
+          "median_score": 20680.0,
+          "score_std": 5009.662919080891,
+          "score_quantiles": {
+            "p05": 8314.0,
+            "p25": 16819.0,
+            "p50": 20680.0,
+            "p75": 23014.0,
+            "p95": 25909.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 1.0,
+            "1024": 0.905,
+            "2048": 0.3
+          },
+          "mean_length": 1078.33,
+          "median_length": 1106.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.5": {
+        "10000": {
+          "games": 200,
+          "mean_score": 17189.88,
+          "median_score": 18706.0,
+          "score_std": 5047.266563638393,
+          "score_quantiles": {
+            "p05": 7135.8,
+            "p25": 14414.0,
+            "p50": 18706.0,
+            "p75": 20590.0,
+            "p95": 23373.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.88,
+            "2048": 0.245
+          },
+          "mean_length": 954.09,
+          "median_length": 997.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 17986.1,
+          "median_score": 19204.0,
+          "score_std": 4717.263510248885,
+          "score_quantiles": {
+            "p05": 7869.6,
+            "p25": 15721.0,
+            "p50": 19204.0,
+            "p75": 20864.0,
+            "p95": 24083.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.905,
+            "2048": 0.245
+          },
+          "mean_length": 989.255,
+          "median_length": 1009.5,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 19615.32,
+          "median_score": 20406.0,
+          "score_std": 5062.398392563066,
+          "score_quantiles": {
+            "p05": 7876.0,
+            "p25": 16894.0,
+            "p50": 20406.0,
+            "p75": 22028.0,
+            "p95": 28047.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.945,
+            "2048": 0.275
+          },
+          "mean_length": 1068.67,
+          "median_length": 1056.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "0.8": {
+        "10000": {
+          "games": 200,
+          "mean_score": 13526.52,
+          "median_score": 14224.0,
+          "score_std": 4270.428678139395,
+          "score_quantiles": {
+            "p05": 6415.6,
+            "p25": 11827.0,
+            "p50": 14224.0,
+            "p75": 15648.0,
+            "p95": 20617.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.81,
+            "2048": 0.07
+          },
+          "mean_length": 785.38,
+          "median_length": 824.5,
+          "truncation_rate": 0.0
+        },
+        "25000": {
+          "games": 200,
+          "mean_score": 15384.24,
+          "median_score": 15662.0,
+          "score_std": 4552.862431923471,
+          "score_quantiles": {
+            "p05": 6357.8,
+            "p25": 14217.0,
+            "p50": 15662.0,
+            "p75": 19241.0,
+            "p95": 21085.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.96,
+            "1024": 0.885,
+            "2048": 0.15
+          },
+          "mean_length": 866.34,
+          "median_length": 910.0,
+          "truncation_rate": 0.0
+        },
+        "50000": {
+          "games": 200,
+          "mean_score": 16612.8,
+          "median_score": 16078.0,
+          "score_std": 3589.714373934528,
+          "score_quantiles": {
+            "p05": 11635.2,
+            "p25": 14408.0,
+            "p50": 16078.0,
+            "p75": 20297.0,
+            "p95": 21373.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.97,
+            "2048": 0.225
+          },
+          "mean_length": 916.735,
+          "median_length": 942.0,
+          "truncation_rate": 0.0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "0.5": {
+      "won": {
+        "mean_difference": -0.085,
+        "learning_seed_means": [
+          -0.055,
+          -0.105,
+          -0.14,
+          -0.06,
+          -0.12,
+          -0.04,
+          -0.115,
+          -0.165,
+          -0.025,
+          -0.025
+        ],
+        "learning_seed_sample_std": 0.050221730577731216,
+        "independent_units": 10,
+        "degrees_of_freedom": 9,
+        "positive_seeds": 0,
+        "negative_seeds": 10,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -0.12092646179857812,
+              -0.04907353820142189
+            ],
+            "crossed_bootstrap": [
+              -0.134,
+              -0.0345
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -0.12764201497724326,
+              -0.042357985022756756
+            ],
+            "crossed_bootstrap": [
+              -0.1415,
+              -0.027
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261113
+      },
+      "score": {
+        "mean_difference": -3.203999999999978,
+        "learning_seed_means": [
+          -625.62,
+          432.24,
+          -234.46,
+          450.16,
+          -1402.82,
+          466.66,
+          1094.68,
+          -536.24,
+          423.34,
+          -99.98
+        ],
+        "learning_seed_sample_std": 722.3811372460447,
+        "independent_units": 10,
+        "degrees_of_freedom": 9,
+        "positive_seeds": 5,
+        "negative_seeds": 5,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -519.9643352719005,
+              513.5563352719006
+            ],
+            "crossed_bootstrap": [
+              -631.32085,
+              600.5054999999995
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -616.5597509741119,
+              610.151750974112
+            ],
+            "crossed_bootstrap": [
+              -720.392125,
+              679.6682000000004
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261113
+      }
+    },
+    "0.8": {
+      "won": {
+        "mean_difference": -0.12000000000000002,
+        "learning_seed_means": [
+          -0.18,
+          -0.1,
+          -0.12,
+          -0.1,
+          -0.175,
+          -0.095,
+          -0.14,
+          -0.145,
+          -0.07,
+          -0.075
+        ],
+        "learning_seed_sample_std": 0.038873012632302,
+        "independent_units": 10,
+        "degrees_of_freedom": 9,
+        "positive_seeds": 0,
+        "negative_seeds": 10,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -0.14780807804240215,
+              -0.0921919219575979
+            ],
+            "crossed_bootstrap": [
+              -0.1645,
+              -0.075
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -0.15300610249405056,
+              -0.08699389750594949
+            ],
+            "crossed_bootstrap": [
+              -0.1715,
+              -0.0685
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261113
+      },
+      "score": {
+        "mean_difference": -4046.1839999999997,
+        "learning_seed_means": [
+          -5364.38,
+          -3920.4,
+          -4021.24,
+          -3923.12,
+          -4944.94,
+          -3517.5,
+          -3902.1,
+          -4035.58,
+          -3730.08,
+          -3102.5
+        ],
+        "learning_seed_sample_std": 655.5601721886405,
+        "independent_units": 10,
+        "degrees_of_freedom": 9,
+        "positive_seeds": 0,
+        "negative_seeds": 10,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -4515.1434964544615,
+              -3577.224503545538
+            ],
+            "crossed_bootstrap": [
+              -4611.57435,
+              -3499.7187000000004
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -4602.803741282818,
+              -3489.564258717181
+            ],
+            "crossed_bootstrap": [
+              -4702.006850000001,
+              -3423.8816499999994
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261113
+      }
+    }
+  },
+  "verdicts": {
+    "0.5": "B",
+    "0.8": "B"
+  },
+  "resources": {
+    "0.5": {
+      "learning_games": 500000,
+      "training_seconds": 1746.906976121245,
+      "wall_seconds": 1765.1988987999503,
+      "steps": 492541670,
+      "td_updates": 492541670,
+      "feature_writes": 263726668480,
+      "peak_rss_bytes": 121024512
+    },
+    "0.8": {
+      "learning_games": 500000,
+      "training_seconds": 1487.4807919356972,
+      "wall_seconds": 1504.0995717006736,
+      "steps": 421445856,
+      "td_updates": 421445856,
+      "feature_writes": 225050545664,
+      "peak_rss_bytes": 120991744
+    }
+  },
+  "segments": [
+    {
+      "seed": 1300000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8388671,
+      "updates": 8388671,
+      "feature_writes": 4479117024,
+      "training_seconds": 40.88679339387454,
+      "wall_seconds": 41.52027660002932,
+      "peak_rss_bytes": 119590912,
+      "log": "runs/phase3c/lambda-0.5/seed-1300000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14576614,
+      "updates": 14576614,
+      "feature_writes": 7803198016,
+      "training_seconds": 67.481442008866,
+      "wall_seconds": 68.3134115000721,
+      "peak_rss_bytes": 120774656,
+      "log": "runs/phase3c/lambda-0.5/seed-1300000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26163769,
+      "updates": 26163769,
+      "feature_writes": 14022290336,
+      "training_seconds": 138.22478748625144,
+      "wall_seconds": 139.54809809988365,
+      "peak_rss_bytes": 120393728,
+      "log": "runs/phase3c/lambda-0.5/seed-1300000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8420872,
+      "updates": 8420872,
+      "feature_writes": 4496634368,
+      "training_seconds": 45.568285080138594,
+      "wall_seconds": 46.39271720009856,
+      "peak_rss_bytes": 120528896,
+      "log": "runs/phase3c/lambda-0.5/seed-1400000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14730580,
+      "updates": 14730580,
+      "feature_writes": 7886955520,
+      "training_seconds": 64.68585950182751,
+      "wall_seconds": 65.3564218999818,
+      "peak_rss_bytes": 120291328,
+      "log": "runs/phase3c/lambda-0.5/seed-1400000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26459231,
+      "updates": 26459231,
+      "feature_writes": 14183021664,
+      "training_seconds": 87.1781727783382,
+      "wall_seconds": 87.87581570004113,
+      "peak_rss_bytes": 120680448,
+      "log": "runs/phase3c/lambda-0.5/seed-1400000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8370311,
+      "updates": 8370311,
+      "feature_writes": 4469129184,
+      "training_seconds": 27.999124402413145,
+      "wall_seconds": 28.428679100004956,
+      "peak_rss_bytes": 121004032,
+      "log": "runs/phase3c/lambda-0.5/seed-1500000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14545475,
+      "updates": 14545475,
+      "feature_writes": 7786258400,
+      "training_seconds": 48.14390122122131,
+      "wall_seconds": 48.67434570007026,
+      "peak_rss_bytes": 121024512,
+      "log": "runs/phase3c/lambda-0.5/seed-1500000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26211824,
+      "updates": 26211824,
+      "feature_writes": 14048432256,
+      "training_seconds": 86.18631908646785,
+      "wall_seconds": 86.87616929993965,
+      "peak_rss_bytes": 120643584,
+      "log": "runs/phase3c/lambda-0.5/seed-1500000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8310257,
+      "updates": 8310257,
+      "feature_writes": 4436459808,
+      "training_seconds": 27.28899268899113,
+      "wall_seconds": 27.707711399998516,
+      "peak_rss_bytes": 119320576,
+      "log": "runs/phase3c/lambda-0.5/seed-1600000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14569400,
+      "updates": 14569400,
+      "feature_writes": 7799273600,
+      "training_seconds": 47.51122978562489,
+      "wall_seconds": 48.036929899826646,
+      "peak_rss_bytes": 118702080,
+      "log": "runs/phase3c/lambda-0.5/seed-1600000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 25931164,
+      "updates": 25931164,
+      "feature_writes": 13895753216,
+      "training_seconds": 85.84832097194158,
+      "wall_seconds": 86.54529220005497,
+      "peak_rss_bytes": 119054336,
+      "log": "runs/phase3c/lambda-0.5/seed-1600000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8378542,
+      "updates": 8378542,
+      "feature_writes": 4473606848,
+      "training_seconds": 27.743773106252775,
+      "wall_seconds": 28.16909039998427,
+      "peak_rss_bytes": 118644736,
+      "log": "runs/phase3c/lambda-0.5/seed-1700000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14686489,
+      "updates": 14686489,
+      "feature_writes": 7862970016,
+      "training_seconds": 48.6440138083417,
+      "wall_seconds": 49.17570040002465,
+      "peak_rss_bytes": 118587392,
+      "log": "runs/phase3c/lambda-0.5/seed-1700000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 25695111,
+      "updates": 25695111,
+      "feature_writes": 13767340384,
+      "training_seconds": 84.97457568137906,
+      "wall_seconds": 85.65680280001834,
+      "peak_rss_bytes": 118992896,
+      "log": "runs/phase3c/lambda-0.5/seed-1700000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8454031,
+      "updates": 8454031,
+      "feature_writes": 4514672864,
+      "training_seconds": 28.085413402877748,
+      "wall_seconds": 28.547230400145054,
+      "peak_rss_bytes": 119951360,
+      "log": "runs/phase3c/lambda-0.5/seed-1310000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14777435,
+      "updates": 14777435,
+      "feature_writes": 7912444640,
+      "training_seconds": 48.61904320423491,
+      "wall_seconds": 49.145866699982435,
+      "peak_rss_bytes": 119771136,
+      "log": "runs/phase3c/lambda-0.5/seed-1310000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26139094,
+      "updates": 26139094,
+      "feature_writes": 14008867136,
+      "training_seconds": 86.61808451381512,
+      "wall_seconds": 87.32606439990923,
+      "peak_rss_bytes": 118894592,
+      "log": "runs/phase3c/lambda-0.5/seed-1310000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8438444,
+      "updates": 8438444,
+      "feature_writes": 4506193536,
+      "training_seconds": 27.762445296160877,
+      "wall_seconds": 28.221845699939877,
+      "peak_rss_bytes": 118247424,
+      "log": "runs/phase3c/lambda-0.5/seed-1410000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14693845,
+      "updates": 14693845,
+      "feature_writes": 7866971680,
+      "training_seconds": 48.45149869960733,
+      "wall_seconds": 48.97703250008635,
+      "peak_rss_bytes": 119078912,
+      "log": "runs/phase3c/lambda-0.5/seed-1410000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26632473,
+      "updates": 26632473,
+      "feature_writes": 14277265312,
+      "training_seconds": 87.75217470386997,
+      "wall_seconds": 88.45695040002465,
+      "peak_rss_bytes": 119078912,
+      "log": "runs/phase3c/lambda-0.5/seed-1410000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8421976,
+      "updates": 8421976,
+      "feature_writes": 4497234944,
+      "training_seconds": 27.684003106784075,
+      "wall_seconds": 28.110439100069925,
+      "peak_rss_bytes": 118939648,
+      "log": "runs/phase3c/lambda-0.5/seed-1510000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14728895,
+      "updates": 14728895,
+      "feature_writes": 7886038880,
+      "training_seconds": 48.5965802881401,
+      "wall_seconds": 49.11822589999065,
+      "peak_rss_bytes": 118517760,
+      "log": "runs/phase3c/lambda-0.5/seed-1510000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26841205,
+      "updates": 26841205,
+      "feature_writes": 14390815520,
+      "training_seconds": 88.30985141219571,
+      "wall_seconds": 88.9894886999391,
+      "peak_rss_bytes": 118411264,
+      "log": "runs/phase3c/lambda-0.5/seed-1510000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8382666,
+      "updates": 8382666,
+      "feature_writes": 4475850304,
+      "training_seconds": 27.966319595230743,
+      "wall_seconds": 28.408940399996936,
+      "peak_rss_bytes": 118411264,
+      "log": "runs/phase3c/lambda-0.5/seed-1610000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14673020,
+      "updates": 14673020,
+      "feature_writes": 7855642880,
+      "training_seconds": 48.36912220250815,
+      "wall_seconds": 48.880057299975306,
+      "peak_rss_bytes": 118812672,
+      "log": "runs/phase3c/lambda-0.5/seed-1610000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 26223721,
+      "updates": 26223721,
+      "feature_writes": 14054904224,
+      "training_seconds": 89.06881340709515,
+      "wall_seconds": 89.81756759993732,
+      "peak_rss_bytes": 118747136,
+      "log": "runs/phase3c/lambda-0.5/seed-1610000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "lambda": 0.5,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 8364589,
+      "updates": 8364589,
+      "feature_writes": 4466016416,
+      "training_seconds": 27.662063891999424,
+      "wall_seconds": 28.09537860006094,
+      "peak_rss_bytes": 119365632,
+      "log": "runs/phase3c/lambda-0.5/seed-1710000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "lambda": 0.5,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 14534954,
+      "updates": 14534954,
+      "feature_writes": 7780534976,
+      "training_seconds": 48.11204669508152,
+      "wall_seconds": 48.63090039999224,
+      "peak_rss_bytes": 119246848,
+      "log": "runs/phase3c/lambda-0.5/seed-1710000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "lambda": 0.5,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 25797012,
+      "updates": 25797012,
+      "feature_writes": 13822774528,
+      "training_seconds": 85.48392469971441,
+      "wall_seconds": 86.19544849987142,
+      "peak_rss_bytes": 119316480,
+      "log": "runs/phase3c/lambda-0.5/seed-1710000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7300251,
+      "updates": 7300251,
+      "feature_writes": 3887016544,
+      "training_seconds": 38.7654217001982,
+      "wall_seconds": 39.530683800112456,
+      "peak_rss_bytes": 120725504,
+      "log": "runs/phase3c/lambda-0.8/seed-1300000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12932216,
+      "updates": 12932216,
+      "feature_writes": 6908645504,
+      "training_seconds": 72.84114420367405,
+      "wall_seconds": 73.79844340006821,
+      "peak_rss_bytes": 120942592,
+      "log": "runs/phase3c/lambda-0.8/seed-1300000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1300000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21869554,
+      "updates": 21869554,
+      "feature_writes": 11686237376,
+      "training_seconds": 122.8653330183588,
+      "wall_seconds": 124.22343990020454,
+      "peak_rss_bytes": 120991744,
+      "log": "runs/phase3c/lambda-0.8/seed-1300000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7320345,
+      "updates": 7320345,
+      "feature_writes": 3897947680,
+      "training_seconds": 23.905860802624375,
+      "wall_seconds": 24.2806938001886,
+      "peak_rss_bytes": 120709120,
+      "log": "runs/phase3c/lambda-0.8/seed-1400000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12889020,
+      "updates": 12889020,
+      "feature_writes": 6885146880,
+      "training_seconds": 42.209326083539054,
+      "wall_seconds": 42.675034700194374,
+      "peak_rss_bytes": 120594432,
+      "log": "runs/phase3c/lambda-0.8/seed-1400000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1400000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21986457,
+      "updates": 21986457,
+      "feature_writes": 11749832608,
+      "training_seconds": 72.65009358129464,
+      "wall_seconds": 73.29718140000477,
+      "peak_rss_bytes": 120692736,
+      "log": "runs/phase3c/lambda-0.8/seed-1400000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7330806,
+      "updates": 7330806,
+      "feature_writes": 3903638464,
+      "training_seconds": 23.978943180525675,
+      "wall_seconds": 24.367128799902275,
+      "peak_rss_bytes": 118939648,
+      "log": "runs/phase3c/lambda-0.8/seed-1500000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12985641,
+      "updates": 12985641,
+      "feature_writes": 6937708704,
+      "training_seconds": 42.45094900857657,
+      "wall_seconds": 42.929298099828884,
+      "peak_rss_bytes": 119107584,
+      "log": "runs/phase3c/lambda-0.8/seed-1500000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1500000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21749783,
+      "updates": 21749783,
+      "feature_writes": 11621081952,
+      "training_seconds": 71.41050748364069,
+      "wall_seconds": 72.03355490020476,
+      "peak_rss_bytes": 119283712,
+      "log": "runs/phase3c/lambda-0.8/seed-1500000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7316444,
+      "updates": 7316444,
+      "feature_writes": 3895825536,
+      "training_seconds": 24.270369991660118,
+      "wall_seconds": 24.65715859993361,
+      "peak_rss_bytes": 119099392,
+      "log": "runs/phase3c/lambda-0.8/seed-1600000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12963023,
+      "updates": 12963023,
+      "feature_writes": 6925404512,
+      "training_seconds": 42.96170480828732,
+      "wall_seconds": 43.448642699979246,
+      "peak_rss_bytes": 119099392,
+      "log": "runs/phase3c/lambda-0.8/seed-1600000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1600000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21994088,
+      "updates": 21994088,
+      "feature_writes": 11753983872,
+      "training_seconds": 73.08836909942329,
+      "wall_seconds": 73.71815179986879,
+      "peak_rss_bytes": 118136832,
+      "log": "runs/phase3c/lambda-0.8/seed-1600000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7312078,
+      "updates": 7312078,
+      "feature_writes": 3893450432,
+      "training_seconds": 24.287821399513632,
+      "wall_seconds": 24.672282400075346,
+      "peak_rss_bytes": 119197696,
+      "log": "runs/phase3c/lambda-0.8/seed-1700000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12856988,
+      "updates": 12856988,
+      "feature_writes": 6867721472,
+      "training_seconds": 42.656291521620005,
+      "wall_seconds": 43.14312979998067,
+      "peak_rss_bytes": 119279616,
+      "log": "runs/phase3c/lambda-0.8/seed-1700000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1700000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21839061,
+      "updates": 21839061,
+      "feature_writes": 11669649184,
+      "training_seconds": 72.46052209706977,
+      "wall_seconds": 73.10158749995753,
+      "peak_rss_bytes": 119279616,
+      "log": "runs/phase3c/lambda-0.8/seed-1700000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7286801,
+      "updates": 7286801,
+      "feature_writes": 3879699744,
+      "training_seconds": 24.09757660049945,
+      "wall_seconds": 24.493386199930683,
+      "peak_rss_bytes": 118431744,
+      "log": "runs/phase3c/lambda-0.8/seed-1310000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12923143,
+      "updates": 12923143,
+      "feature_writes": 6903709792,
+      "training_seconds": 42.84892850625329,
+      "wall_seconds": 43.34004659997299,
+      "peak_rss_bytes": 117452800,
+      "log": "runs/phase3c/lambda-0.8/seed-1310000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1310000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21837022,
+      "updates": 21837022,
+      "feature_writes": 11668539968,
+      "training_seconds": 72.29665490053594,
+      "wall_seconds": 72.93341089994647,
+      "peak_rss_bytes": 118431744,
+      "log": "runs/phase3c/lambda-0.8/seed-1310000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7324682,
+      "updates": 7324682,
+      "feature_writes": 3900307008,
+      "training_seconds": 24.247115490492433,
+      "wall_seconds": 24.628877399954945,
+      "peak_rss_bytes": 119054336,
+      "log": "runs/phase3c/lambda-0.8/seed-1410000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12906657,
+      "updates": 12906657,
+      "feature_writes": 6894741408,
+      "training_seconds": 42.83480182103813,
+      "wall_seconds": 43.346192200202495,
+      "peak_rss_bytes": 119054336,
+      "log": "runs/phase3c/lambda-0.8/seed-1410000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1410000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 22062331,
+      "updates": 22062331,
+      "feature_writes": 11791108064,
+      "training_seconds": 73.19443640508689,
+      "wall_seconds": 73.82576940022409,
+      "peak_rss_bytes": 118915072,
+      "log": "runs/phase3c/lambda-0.8/seed-1410000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7351757,
+      "updates": 7351757,
+      "feature_writes": 3915035808,
+      "training_seconds": 24.284407119033858,
+      "wall_seconds": 24.665971599984914,
+      "peak_rss_bytes": 118493184,
+      "log": "runs/phase3c/lambda-0.8/seed-1510000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12835076,
+      "updates": 12835076,
+      "feature_writes": 6855801344,
+      "training_seconds": 42.20977648883127,
+      "wall_seconds": 42.68934840010479,
+      "peak_rss_bytes": 118644736,
+      "log": "runs/phase3c/lambda-0.8/seed-1510000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1510000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21795426,
+      "updates": 21795426,
+      "feature_writes": 11645911744,
+      "training_seconds": 71.95016521937214,
+      "wall_seconds": 72.57859649998136,
+      "peak_rss_bytes": 118411264,
+      "log": "runs/phase3c/lambda-0.8/seed-1510000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7336775,
+      "updates": 7336775,
+      "feature_writes": 3906885600,
+      "training_seconds": 24.27157880575396,
+      "wall_seconds": 24.667697899974883,
+      "peak_rss_bytes": 118534144,
+      "log": "runs/phase3c/lambda-0.8/seed-1610000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12942138,
+      "updates": 12942138,
+      "feature_writes": 6914043072,
+      "training_seconds": 42.676010414958,
+      "wall_seconds": 43.15357209998183,
+      "peak_rss_bytes": 119062528,
+      "log": "runs/phase3c/lambda-0.8/seed-1610000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1610000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 22054758,
+      "updates": 22054758,
+      "feature_writes": 11786988352,
+      "training_seconds": 72.71858669933863,
+      "wall_seconds": 73.35833330010064,
+      "peak_rss_bytes": 119353344,
+      "log": "runs/phase3c/lambda-0.8/seed-1610000000/episodes-025000-050000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "lambda": 0.8,
+      "start_games": 0,
+      "end_games": 10000,
+      "games": 10000,
+      "steps": 7354007,
+      "updates": 7354007,
+      "feature_writes": 3916259808,
+      "training_seconds": 24.259990204824135,
+      "wall_seconds": 24.637834399938583,
+      "peak_rss_bytes": 119316480,
+      "log": "runs/phase3c/lambda-0.8/seed-1710000000/episodes-000000-010000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "lambda": 0.8,
+      "start_games": 10000,
+      "end_games": 25000,
+      "games": 15000,
+      "steps": 12958428,
+      "updates": 12958428,
+      "feature_writes": 6922904832,
+      "training_seconds": 42.69333979394287,
+      "wall_seconds": 43.17804709984921,
+      "peak_rss_bytes": 119332864,
+      "log": "runs/phase3c/lambda-0.8/seed-1710000000/episodes-010000-025000.jsonl"
+    },
+    {
+      "seed": 1710000000,
+      "lambda": 0.8,
+      "start_games": 25000,
+      "end_games": 50000,
+      "games": 25000,
+      "steps": 21831100,
+      "updates": 21831100,
+      "feature_writes": 11665318400,
+      "training_seconds": 72.09476548573002,
+      "wall_seconds": 72.7260761000216,
+      "peak_rss_bytes": 119332864,
+      "log": "runs/phase3c/lambda-0.8/seed-1710000000/episodes-025000-050000.jsonl"
+    }
+  ],
+  "learning_integrity": {
+    "0.5/1300000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 400.5762915483096,
+      "finite": true
+    },
+    "0.5/1300000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 504.3579612211748,
+      "finite": true
+    },
+    "0.5/1300000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 625.8131677042948,
+      "finite": true
+    },
+    "0.5/1400000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 402.294654233748,
+      "finite": true
+    },
+    "0.5/1400000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 469.27185306640774,
+      "finite": true
+    },
+    "0.5/1400000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 578.4999714399639,
+      "finite": true
+    },
+    "0.5/1500000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 407.88719340272854,
+      "finite": true
+    },
+    "0.5/1500000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 591.1811963243688,
+      "finite": true
+    },
+    "0.5/1500000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 559.1790974934896,
+      "finite": true
+    },
+    "0.5/1600000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 408.3232928821101,
+      "finite": true
+    },
+    "0.5/1600000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 523.0086135864258,
+      "finite": true
+    },
+    "0.5/1600000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 493.3755541455512,
+      "finite": true
+    },
+    "0.5/1700000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 432.7884117762248,
+      "finite": true
+    },
+    "0.5/1700000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 459.74989715218544,
+      "finite": true
+    },
+    "0.5/1700000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 512.8875118967678,
+      "finite": true
+    },
+    "0.5/1310000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 356.0112067646098,
+      "finite": true
+    },
+    "0.5/1310000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 491.9405100948589,
+      "finite": true
+    },
+    "0.5/1310000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 521.6639941795402,
+      "finite": true
+    },
+    "0.5/1410000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 449.48277486430277,
+      "finite": true
+    },
+    "0.5/1410000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 416.6971098096282,
+      "finite": true
+    },
+    "0.5/1410000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 514.4289953112602,
+      "finite": true
+    },
+    "0.5/1510000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 467.46661230825606,
+      "finite": true
+    },
+    "0.5/1510000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 535.395694900345,
+      "finite": true
+    },
+    "0.5/1510000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 412.1193942594528,
+      "finite": true
+    },
+    "0.5/1610000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 498.9775703270224,
+      "finite": true
+    },
+    "0.5/1610000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 562.3261085582036,
+      "finite": true
+    },
+    "0.5/1610000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 559.4269231160482,
+      "finite": true
+    },
+    "0.5/1710000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 387.6753597084221,
+      "finite": true
+    },
+    "0.5/1710000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 443.728662090537,
+      "finite": true
+    },
+    "0.5/1710000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 485.51210711219096,
+      "finite": true
+    },
+    "0.8/1300000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 425.9152228581278,
+      "finite": true
+    },
+    "0.8/1300000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 470.59381011292174,
+      "finite": true
+    },
+    "0.8/1300000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 413.6075364947319,
+      "finite": true
+    },
+    "0.8/1400000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 426.4999198913574,
+      "finite": true
+    },
+    "0.8/1400000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 554.2444108888214,
+      "finite": true
+    },
+    "0.8/1400000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 668.405158075793,
+      "finite": true
+    },
+    "0.8/1500000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 495.28135243240666,
+      "finite": true
+    },
+    "0.8/1500000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 422.8423110560367,
+      "finite": true
+    },
+    "0.8/1500000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 477.7226495382921,
+      "finite": true
+    },
+    "0.8/1600000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 407.5553416325496,
+      "finite": true
+    },
+    "0.8/1600000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 453.76214970906574,
+      "finite": true
+    },
+    "0.8/1600000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 404.253140154339,
+      "finite": true
+    },
+    "0.8/1700000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 376.97517572349636,
+      "finite": true
+    },
+    "0.8/1700000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 460.4567438896666,
+      "finite": true
+    },
+    "0.8/1700000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 414.0418899617297,
+      "finite": true
+    },
+    "0.8/1310000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 423.49538320477484,
+      "finite": true
+    },
+    "0.8/1310000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 397.2901777809927,
+      "finite": true
+    },
+    "0.8/1310000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 517.0707258436415,
+      "finite": true
+    },
+    "0.8/1410000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 527.4272753837946,
+      "finite": true
+    },
+    "0.8/1410000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 429.4715379368175,
+      "finite": true
+    },
+    "0.8/1410000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 397.1558404219778,
+      "finite": true
+    },
+    "0.8/1510000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 481.26992368019694,
+      "finite": true
+    },
+    "0.8/1510000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 478.36040585940003,
+      "finite": true
+    },
+    "0.8/1510000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 430.8787547966181,
+      "finite": true
+    },
+    "0.8/1610000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 565.4030687267131,
+      "finite": true
+    },
+    "0.8/1610000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 532.2124580560097,
+      "finite": true
+    },
+    "0.8/1610000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 486.05951662930573,
+      "finite": true
+    },
+    "0.8/1710000000/10000": {
+      "games": 10000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 462.99046204206735,
+      "finite": true
+    },
+    "0.8/1710000000/25000": {
+      "games": 15000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 417.2036477272327,
+      "finite": true
+    },
+    "0.8/1710000000/50000": {
+      "games": 25000,
+      "truncated": 0,
+      "max_episode_mean_abs_td": 445.7994651119664,
+      "finite": true
+    }
+  },
+  "model_sizes_and_finiteness": {
+    "0.5/1300000000/10000": {
+      "model_bytes": 490797,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3713.09228515625
+    },
+    "0.5/1300000000/25000": {
+      "model_bytes": 669485,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3849.808349609375
+    },
+    "0.5/1300000000/50000": {
+      "model_bytes": 786091,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5888.6337890625
+    },
+    "0.5/1400000000/10000": {
+      "model_bytes": 498348,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3586.84521484375
+    },
+    "0.5/1400000000/25000": {
+      "model_bytes": 673482,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3743.466552734375
+    },
+    "0.5/1400000000/50000": {
+      "model_bytes": 786335,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5520.1181640625
+    },
+    "0.5/1500000000/10000": {
+      "model_bytes": 494333,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3751.376220703125
+    },
+    "0.5/1500000000/25000": {
+      "model_bytes": 669531,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3694.703857421875
+    },
+    "0.5/1500000000/50000": {
+      "model_bytes": 781099,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5440.0380859375
+    },
+    "0.5/1600000000/10000": {
+      "model_bytes": 489065,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3551.88720703125
+    },
+    "0.5/1600000000/25000": {
+      "model_bytes": 671689,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3515.407958984375
+    },
+    "0.5/1600000000/50000": {
+      "model_bytes": 784100,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5793.38623046875
+    },
+    "0.5/1700000000/10000": {
+      "model_bytes": 503127,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3479.71923828125
+    },
+    "0.5/1700000000/25000": {
+      "model_bytes": 678267,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3572.0751953125
+    },
+    "0.5/1700000000/50000": {
+      "model_bytes": 787666,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5572.4462890625
+    },
+    "0.5/1310000000/10000": {
+      "model_bytes": 495375,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3657.0556640625
+    },
+    "0.5/1310000000/25000": {
+      "model_bytes": 669016,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3846.12744140625
+    },
+    "0.5/1310000000/50000": {
+      "model_bytes": 783737,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5756.81201171875
+    },
+    "0.5/1410000000/10000": {
+      "model_bytes": 492104,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3611.578125
+    },
+    "0.5/1410000000/25000": {
+      "model_bytes": 673810,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3722.7138671875
+    },
+    "0.5/1410000000/50000": {
+      "model_bytes": 787796,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5165.44970703125
+    },
+    "0.5/1510000000/10000": {
+      "model_bytes": 498579,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3652.7763671875
+    },
+    "0.5/1510000000/25000": {
+      "model_bytes": 675345,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3565.82666015625
+    },
+    "0.5/1510000000/50000": {
+      "model_bytes": 784296,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5461.98681640625
+    },
+    "0.5/1610000000/10000": {
+      "model_bytes": 502241,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3593.1025390625
+    },
+    "0.5/1610000000/25000": {
+      "model_bytes": 676160,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3733.889404296875
+    },
+    "0.5/1610000000/50000": {
+      "model_bytes": 786946,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5423.2958984375
+    },
+    "0.5/1710000000/10000": {
+      "model_bytes": 495640,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 4011.06689453125
+    },
+    "0.5/1710000000/25000": {
+      "model_bytes": 666117,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 4103.65673828125
+    },
+    "0.5/1710000000/50000": {
+      "model_bytes": 781527,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 5997.8623046875
+    },
+    "0.8/1300000000/10000": {
+      "model_bytes": 550264,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2990.497314453125
+    },
+    "0.8/1300000000/25000": {
+      "model_bytes": 694755,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2747.173828125
+    },
+    "0.8/1300000000/50000": {
+      "model_bytes": 770448,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3236.404541015625
+    },
+    "0.8/1400000000/10000": {
+      "model_bytes": 551092,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2889.28076171875
+    },
+    "0.8/1400000000/25000": {
+      "model_bytes": 699395,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2553.706298828125
+    },
+    "0.8/1400000000/50000": {
+      "model_bytes": 774826,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3552.8173828125
+    },
+    "0.8/1500000000/10000": {
+      "model_bytes": 559911,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2931.502197265625
+    },
+    "0.8/1500000000/25000": {
+      "model_bytes": 700406,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2695.211181640625
+    },
+    "0.8/1500000000/50000": {
+      "model_bytes": 775133,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3109.639892578125
+    },
+    "0.8/1600000000/10000": {
+      "model_bytes": 551072,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2984.763427734375
+    },
+    "0.8/1600000000/25000": {
+      "model_bytes": 690871,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2594.01513671875
+    },
+    "0.8/1600000000/50000": {
+      "model_bytes": 768511,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3549.37939453125
+    },
+    "0.8/1700000000/10000": {
+      "model_bytes": 556586,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2931.420654296875
+    },
+    "0.8/1700000000/25000": {
+      "model_bytes": 699489,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2790.767822265625
+    },
+    "0.8/1700000000/50000": {
+      "model_bytes": 778413,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3304.572509765625
+    },
+    "0.8/1310000000/10000": {
+      "model_bytes": 554028,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2936.51220703125
+    },
+    "0.8/1310000000/25000": {
+      "model_bytes": 697547,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2609.197265625
+    },
+    "0.8/1310000000/50000": {
+      "model_bytes": 775887,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3427.203369140625
+    },
+    "0.8/1410000000/10000": {
+      "model_bytes": 559346,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3122.712890625
+    },
+    "0.8/1410000000/25000": {
+      "model_bytes": 701891,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2747.942138671875
+    },
+    "0.8/1410000000/50000": {
+      "model_bytes": 776299,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3505.638671875
+    },
+    "0.8/1510000000/10000": {
+      "model_bytes": 550542,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2880.599609375
+    },
+    "0.8/1510000000/25000": {
+      "model_bytes": 698681,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2653.389404296875
+    },
+    "0.8/1510000000/50000": {
+      "model_bytes": 774933,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3219.695068359375
+    },
+    "0.8/1610000000/10000": {
+      "model_bytes": 556734,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3026.354736328125
+    },
+    "0.8/1610000000/25000": {
+      "model_bytes": 703989,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2704.201416015625
+    },
+    "0.8/1610000000/50000": {
+      "model_bytes": 778716,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3544.810791015625
+    },
+    "0.8/1710000000/10000": {
+      "model_bytes": 558092,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3052.328125
+    },
+    "0.8/1710000000/25000": {
+      "model_bytes": 698468,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 2707.99609375
+    },
+    "0.8/1710000000/50000": {
+      "model_bytes": 774262,
+      "raw_weight_bytes": 1410048,
+      "max_abs_weight": 3604.805419921875
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "results": {
+      "0.0": {
+        "lambda": 0.0,
+        "unique_games": 1000,
+        "learning_executions_including_resume_controls": 1020,
+        "compilation_inclusive_seconds": 1.3515798987355083,
+        "steady_seconds": 1.157633198890835,
+        "seconds_per_game": 0.0011587919908817167,
+        "seconds_per_step": 2.1699044956200807e-06,
+        "learning_steps": 533601,
+        "td_updates": 533601,
+        "feature_writes": 9071217,
+        "feature_writes_per_update": 17.0,
+        "peak_rss_bytes": 120016896,
+        "model_bytes": 236522,
+        "resume_bit_exact": true,
+        "weight_finite": true,
+        "mean_length": 533.601
+      },
+      "0.5": {
+        "lambda": 0.5,
+        "unique_games": 1000,
+        "learning_executions_including_resume_controls": 1020,
+        "compilation_inclusive_seconds": 2.928256895625964,
+        "steady_seconds": 2.92732899566181,
+        "seconds_per_game": 0.0029302592549167268,
+        "seconds_per_step": 5.859216461730846e-06,
+        "learning_steps": 499808,
+        "td_updates": 499808,
+        "feature_writes": 263463552,
+        "feature_writes_per_update": 527.1295217363468,
+        "peak_rss_bytes": 119738368,
+        "model_bytes": 206569,
+        "resume_bit_exact": true,
+        "weight_finite": true,
+        "mean_length": 499.808
+      },
+      "0.8": {
+        "lambda": 0.8,
+        "unique_games": 1000,
+        "learning_executions_including_resume_controls": 1020,
+        "compilation_inclusive_seconds": 2.7986127980984747,
+        "steady_seconds": 2.795690798200667,
+        "seconds_per_game": 0.002798489287488155,
+        "seconds_per_step": 6.20918287399843e-06,
+        "learning_steps": 450434,
+        "td_updates": 450434,
+        "feature_writes": 236604096,
+        "feature_writes_per_update": 525.2802763556925,
+        "peak_rss_bytes": 120713216,
+        "model_bytes": 179308,
+        "resume_bit_exact": true,
+        "weight_finite": true,
+        "mean_length": 450.434
+      }
+    },
+    "conservative_main_seconds": 12068.399335729275,
+    "projection": "steady time per step times max 2000 steps times 500k games per lambda"
+  },
+  "pilot": {
+    "passed": true,
+    "seeds": [
+      1300000000,
+      1400000000,
+      1500000000,
+      1600000000,
+      1700000000
+    ],
+    "criteria": "all segments within resource limits; finite weights; no score gate"
+  },
+  "legacy_files_sha256_verified": 877,
+  "td0_main_learning_games": 0,
+  "final_sets_used": false,
+  "interpretation": "Two fixed 50k contrasts, familywise alpha .05 Bonferroni intervals. Ten learning seeds are independent units; 200 shared games are not 200 learning runs. Age-truncated H32 accumulating traces, not untruncated/true-online TD(lambda). Reused validation, exploratory; no final-set generalization claim.",
+  "retained_sha256": {
+    "runs/phase3c/lambda-0.5/seed-1300000000/checkpoint-010000.json": "a57576ca5df6fe2dabde9e48753684b17cdde4c9ba62a27cbaf8935550a104aa",
+    "runs/phase3c/lambda-0.5/seed-1300000000/checkpoint-025000.json": "0822505ccd0fc170b9de483860052e07a19772e9dc8867fadc796984d0732bc1",
+    "runs/phase3c/lambda-0.5/seed-1300000000/checkpoint-050000.json": "49835d5ecd740ce1d7180392c3869d4c32c6447d40b98372fdc99deb8563d285",
+    "runs/phase3c/lambda-0.5/seed-1300000000/episodes-000000-010000.jsonl": "0c1f1850f56818353f803a3275cf061c90c266c2399cdc7b7ffb6bf8748bc932",
+    "runs/phase3c/lambda-0.5/seed-1300000000/episodes-010000-025000.jsonl": "9f532acf620a051bf5590fd9f3f09d0d9f8fdbfcf677dff3c00ba686b5dcf0b6",
+    "runs/phase3c/lambda-0.5/seed-1300000000/episodes-025000-050000.jsonl": "1fe030914ff3b4ae721025a7502d0f31934d6677f0f1a7055b18f32642e9e0c3",
+    "runs/phase3c/lambda-0.5/seed-1300000000/game-010000.npz": "080f1e30c68f7ad67675500fcc67680803c3bb70eb352d6a0f8f4f3fc6d26195",
+    "runs/phase3c/lambda-0.5/seed-1300000000/game-025000.npz": "09c730fceda4e0149391de790547ac350b171c14b627e01de062341d78423530",
+    "runs/phase3c/lambda-0.5/seed-1300000000/game-050000.npz": "1e3ee304cbff266e851a60bb95a99834333579de75a3f1a2d16d4c40e9d90bde",
+    "runs/phase3c/lambda-0.5/seed-1300000000/segment-000000-010000.json": "7ae877da59ce3d8d64e522e24ac66a16518edf5656a977c871e1b4c25c010257",
+    "runs/phase3c/lambda-0.5/seed-1300000000/segment-010000-025000.json": "d68e08d51e585a7873ca5947def370697fd94f7be819026c0241a266b576a0fd",
+    "runs/phase3c/lambda-0.5/seed-1300000000/segment-025000-050000.json": "79653ff6f4b9f76d28ae98edec715362b46e2b39e93a8cdf34905085736a8163",
+    "runs/phase3c/lambda-0.5/seed-1310000000/checkpoint-010000.json": "7c3744326ff3312f23516a04f3cb0e8bfbff27f1a7935096fcc65f7d625d4934",
+    "runs/phase3c/lambda-0.5/seed-1310000000/checkpoint-025000.json": "38af047dad1d2d1c21e4b7318ed2d82c45f3bb06120424598a799c4c08eb12c5",
+    "runs/phase3c/lambda-0.5/seed-1310000000/checkpoint-050000.json": "54e983e28d48df96867a68e724dcf086aa27b7028717780b13eb1134d5c52ebb",
+    "runs/phase3c/lambda-0.5/seed-1310000000/episodes-000000-010000.jsonl": "0a947040aaa6cf871a0a263af20300f74cb15c3a7b8a8a6160242347d5d880fe",
+    "runs/phase3c/lambda-0.5/seed-1310000000/episodes-010000-025000.jsonl": "778c60e26dd7c4fcf36b605d42bed5f1971dd8233974a0cb59ca93d78c1d97ad",
+    "runs/phase3c/lambda-0.5/seed-1310000000/episodes-025000-050000.jsonl": "16878a5f47f766bc99bd3bfc4f5812d708a9d0a9606e390b397049c0cdedf0cc",
+    "runs/phase3c/lambda-0.5/seed-1310000000/game-010000.npz": "fa6785b7a436fd93e966281d395337d20d3cd7c668fd7c33d22a8262f9fbb3a4",
+    "runs/phase3c/lambda-0.5/seed-1310000000/game-025000.npz": "e37d5e6030aaed91740919c429dd2b5ce5d367dbd7b3c273fe6a403191340747",
+    "runs/phase3c/lambda-0.5/seed-1310000000/game-050000.npz": "a7d642c0268aaf3006924d8fafadece7a5bd486d1b0ce68ddf28fcd738f4e099",
+    "runs/phase3c/lambda-0.5/seed-1310000000/segment-000000-010000.json": "cd5146f2b7f67890275963d89f65672b810ecf6bc3f9aca156180845dda8953d",
+    "runs/phase3c/lambda-0.5/seed-1310000000/segment-010000-025000.json": "d63404e5daafaa5f254477a3b9a8a6c68e23fec4021899879620cf90c6fed860",
+    "runs/phase3c/lambda-0.5/seed-1310000000/segment-025000-050000.json": "cfb9d5a2e97da605388e82db1173d3245ee0c2aeabc19aac35ce84cdc1e1a398",
+    "runs/phase3c/lambda-0.5/seed-1400000000/checkpoint-010000.json": "23948129946059b82d47e8a23af4bf7b3082fce2086261681587945da07d3a9e",
+    "runs/phase3c/lambda-0.5/seed-1400000000/checkpoint-025000.json": "5b0c196fdac61a442680f8aafb813f3218ad4f53c79fe10fff7fcf18b6c28a13",
+    "runs/phase3c/lambda-0.5/seed-1400000000/checkpoint-050000.json": "64e58de806126d6ac50aa62fc2fea8c7a9192c8a3decf736e9d56f0e8b9cc3ea",
+    "runs/phase3c/lambda-0.5/seed-1400000000/episodes-000000-010000.jsonl": "ef3c8fbcda69ee4dfe82ac2f49570bcca51d7cb0962f887d8529bfcd3dfed7dd",
+    "runs/phase3c/lambda-0.5/seed-1400000000/episodes-010000-025000.jsonl": "a27fc4554b5bf46a092c08f04079321ceb82a781aa4ebbfae1438179ff8f5fb3",
+    "runs/phase3c/lambda-0.5/seed-1400000000/episodes-025000-050000.jsonl": "abac21ed65cdc576b58c503df90036838877b6f4d6c58b402cc66f513bc0b8a8",
+    "runs/phase3c/lambda-0.5/seed-1400000000/game-010000.npz": "a81107bfe70ca658e17053a6cadbaedd855237b41c97e081d60c3d10942c815d",
+    "runs/phase3c/lambda-0.5/seed-1400000000/game-025000.npz": "63591ecd8f509a4eded6e715ec7a06a1b1336f600beee689584d93d9fe1183e6",
+    "runs/phase3c/lambda-0.5/seed-1400000000/game-050000.npz": "b029d2bf1745241650339e3e949b88dc8936687ab1cb61457201ee7cd2ed07f2",
+    "runs/phase3c/lambda-0.5/seed-1400000000/segment-000000-010000.json": "7138515e8f1a0a17876b8f5c74b2555a47a05ceb30d487d6ede7f8de2d1495df",
+    "runs/phase3c/lambda-0.5/seed-1400000000/segment-010000-025000.json": "99c258a07f5d88335eadde2944da50c153da8110cfedae71aa5ab4d3d347e94d",
+    "runs/phase3c/lambda-0.5/seed-1400000000/segment-025000-050000.json": "78bb2a7af76f8c79a7dddf16e52236a1cd96b13dce0db45f29448ba1845832d0",
+    "runs/phase3c/lambda-0.5/seed-1410000000/checkpoint-010000.json": "60bfddbb9fabe4427336dad9d27f38b36331cf4d84f41488ba004262b9e889c0",
+    "runs/phase3c/lambda-0.5/seed-1410000000/checkpoint-025000.json": "b2c96335a2a9ee9685fa5b6881c590d5af6108ed723b1431de4bd4452c65dd78",
+    "runs/phase3c/lambda-0.5/seed-1410000000/checkpoint-050000.json": "5d1ce198ced6de3aa43b09170effa5f42d9a77785ca708191e887b46d4d3c20f",
+    "runs/phase3c/lambda-0.5/seed-1410000000/episodes-000000-010000.jsonl": "42a6385ce49560fb7d54db126bfb0a894daf1ac728038d07f5d865f2cbbd52ce",
+    "runs/phase3c/lambda-0.5/seed-1410000000/episodes-010000-025000.jsonl": "f157565a7528fbc70bdcd122144cc1ab7335c816641c4fa7e4f7031e3345a7fd",
+    "runs/phase3c/lambda-0.5/seed-1410000000/episodes-025000-050000.jsonl": "bd4fee8c91ee6a622486efa0c6c55200e6c2724030921c381310784056c6dcc0",
+    "runs/phase3c/lambda-0.5/seed-1410000000/game-010000.npz": "8b0a4c71fafbc52c29f155a4856e7f2530ee1807e10540c03acda5cdfec79236",
+    "runs/phase3c/lambda-0.5/seed-1410000000/game-025000.npz": "5da1078862f15f3b8814414b8e0c3b5ed2b7e5b06b42776cd556692952a1cfd1",
+    "runs/phase3c/lambda-0.5/seed-1410000000/game-050000.npz": "ba470c77edbea45bc20f5e893864cd4a6b7434b2fc4548506cc2521531440759",
+    "runs/phase3c/lambda-0.5/seed-1410000000/segment-000000-010000.json": "cc0d959e5f336ad779041d6c2f21f29d517207cd007ac0292d0907db616f7bb5",
+    "runs/phase3c/lambda-0.5/seed-1410000000/segment-010000-025000.json": "a7cf2e803930098e2be8f25d66717b351ae58522813c9c4ebbd41c8696bd4190",
+    "runs/phase3c/lambda-0.5/seed-1410000000/segment-025000-050000.json": "ace47b471e8b49c3e4574bb7f7f51a11926b589078df4e69cf1f0deb2f95dabc",
+    "runs/phase3c/lambda-0.5/seed-1500000000/checkpoint-010000.json": "c9d6c84b32a931c3ca7ac741bce53356261f4b735bd3689b82c95c3b3f00fdc2",
+    "runs/phase3c/lambda-0.5/seed-1500000000/checkpoint-025000.json": "2f78ad86916bc61745c8fabf919529aadb4c85af415545b713c0fc12cbb5d981",
+    "runs/phase3c/lambda-0.5/seed-1500000000/checkpoint-050000.json": "e1b57dc275e6b6ea3a9a24256235aff8baa0c194a25cdaedf4313f2850178ac7",
+    "runs/phase3c/lambda-0.5/seed-1500000000/episodes-000000-010000.jsonl": "993402ae4b9b9b0e5dca874b4b31c6ea61628d7f3bb333023967a8d8bc2f6a47",
+    "runs/phase3c/lambda-0.5/seed-1500000000/episodes-010000-025000.jsonl": "64aba1c2e810a4efe3eb5e5d63d8a14ed209d672d8372f29a26494d8ffe81690",
+    "runs/phase3c/lambda-0.5/seed-1500000000/episodes-025000-050000.jsonl": "a6fc402c8141da39fa1537f357b790b89e984dd5db4a130f0aba3bfbd79f645d",
+    "runs/phase3c/lambda-0.5/seed-1500000000/game-010000.npz": "723449a617a54bb200410f861809d15347619a41135cc751631cdb20cba21764",
+    "runs/phase3c/lambda-0.5/seed-1500000000/game-025000.npz": "ccc1afdebbbfc8e330e4508a5871216ca8072a81ec893d33219a614136f86d25",
+    "runs/phase3c/lambda-0.5/seed-1500000000/game-050000.npz": "9c595da8f0ffda9ed9d004f922a3c1079b16d8301573a51ba57b4e81f79b5d62",
+    "runs/phase3c/lambda-0.5/seed-1500000000/segment-000000-010000.json": "9b81c2fe5476053f4893d0354c649b74c8ad1277f332b981ae3be5fe488ff498",
+    "runs/phase3c/lambda-0.5/seed-1500000000/segment-010000-025000.json": "cc1e567908edda2bfedd284f5513e007280db4303e287c0c9b7bc1ca29001261",
+    "runs/phase3c/lambda-0.5/seed-1500000000/segment-025000-050000.json": "029d641b6d109d0ae83bbabfc184f94871605a8d7ff51bad4a8ce11bfc672a5d",
+    "runs/phase3c/lambda-0.5/seed-1510000000/checkpoint-010000.json": "d8fbf0d70949b0b2ce3fcb8fb446b29da3060a46bc333ff660f0e534e428685f",
+    "runs/phase3c/lambda-0.5/seed-1510000000/checkpoint-025000.json": "90f5fb0a108e6070490e042a025bbdc3b34fbe0ea208568d903c9ebb91b1fd7c",
+    "runs/phase3c/lambda-0.5/seed-1510000000/checkpoint-050000.json": "52f0c90e786604816f34243777eff9fb5f73305db777c18877152ae740a8536c",
+    "runs/phase3c/lambda-0.5/seed-1510000000/episodes-000000-010000.jsonl": "65fe377a17afe7c6e901b210951df07583829d921ba143963d9538c4469be326",
+    "runs/phase3c/lambda-0.5/seed-1510000000/episodes-010000-025000.jsonl": "aec1ecd091f5e093733a5e052546a6adbee084c9fa49765caad303b8fd87e995",
+    "runs/phase3c/lambda-0.5/seed-1510000000/episodes-025000-050000.jsonl": "76b94bc656d940926f22ddc063a7b3ee092fc2d0a85f8fa2d8cae5fe016aa845",
+    "runs/phase3c/lambda-0.5/seed-1510000000/game-010000.npz": "b4c57938faaac86f2a1325484ac1cf9bc9a5737b7ff6030091324f1f6b9ffd5b",
+    "runs/phase3c/lambda-0.5/seed-1510000000/game-025000.npz": "079a1c7592423f1586f37c3886b4ccd1ef82118b0863a254f71563e492953293",
+    "runs/phase3c/lambda-0.5/seed-1510000000/game-050000.npz": "9d0225790ad31aac2042739df12b38b77e7fd90cd872d5262d897409f93845bd",
+    "runs/phase3c/lambda-0.5/seed-1510000000/segment-000000-010000.json": "dd4ab53f35ddc3f8b35a0f335878a5756ab9a9dc3762b9da939a5d068d4b13b9",
+    "runs/phase3c/lambda-0.5/seed-1510000000/segment-010000-025000.json": "9daea662a2ff8b983ac36279bd7bc60f8872e94a9c03f8429129b8d080bde27e",
+    "runs/phase3c/lambda-0.5/seed-1510000000/segment-025000-050000.json": "33ec00aba05eafb116a5aa369bad67e3b706775a2d462ba8a4377967e2366fae",
+    "runs/phase3c/lambda-0.5/seed-1600000000/checkpoint-010000.json": "dc4f7b80da1d393c80c125a3bd4e8812ea1b49b3c05eb6870b66d0982fa1f595",
+    "runs/phase3c/lambda-0.5/seed-1600000000/checkpoint-025000.json": "a05783283e274365ef0f185f493ff5a382d5b2627973039a55abc522ef770167",
+    "runs/phase3c/lambda-0.5/seed-1600000000/checkpoint-050000.json": "25ed5512824f5b0f418fa709c671a049e361609b9df78e98c0f4bc35a1be212f",
+    "runs/phase3c/lambda-0.5/seed-1600000000/episodes-000000-010000.jsonl": "0fe53975f491f7273f3c40255a090c004bbecdd9051da1f51a750bc4040ea9d5",
+    "runs/phase3c/lambda-0.5/seed-1600000000/episodes-010000-025000.jsonl": "d19588800f35494edab979bce033e5cda324007dc563cb1cbff2b80d079a64bf",
+    "runs/phase3c/lambda-0.5/seed-1600000000/episodes-025000-050000.jsonl": "b3a911dd08289e49bb771eab88eaa580a4b8848eb3cf81faf13fbef3beb84156",
+    "runs/phase3c/lambda-0.5/seed-1600000000/game-010000.npz": "f398f8ac2ef7da615247137b64fb26f40bac986ca9e98dc3609e20ec5e7617af",
+    "runs/phase3c/lambda-0.5/seed-1600000000/game-025000.npz": "051311f1f870239f1d33fc99944d343b441a239aa2b28fcc7b122b09f5c5801d",
+    "runs/phase3c/lambda-0.5/seed-1600000000/game-050000.npz": "60020a8b82b7fdbc48b8ec66930378457f727a464ae393689a07cd11997dfb8d",
+    "runs/phase3c/lambda-0.5/seed-1600000000/segment-000000-010000.json": "c22869ffc322659d87710522ad0d856306872470a8d1592b939a6caf18d8361c",
+    "runs/phase3c/lambda-0.5/seed-1600000000/segment-010000-025000.json": "72663eb158e8d99ed152d6ff9b7b6ccc0056c8e5f42c17ff3cb0ec405a51540c",
+    "runs/phase3c/lambda-0.5/seed-1600000000/segment-025000-050000.json": "9b2fe1d737b9c4dd3efefb016e260146858ec0d4919dc24b76d58f83222de9ff",
+    "runs/phase3c/lambda-0.5/seed-1610000000/checkpoint-010000.json": "695856a16871c45ebf6260a02e465c1db9c9caa4fbbf4716caab1c1b726c8c88",
+    "runs/phase3c/lambda-0.5/seed-1610000000/checkpoint-025000.json": "6efc4a40cde8dabcbef222d49d0f13227ded3e548f96eec5d0dee900fe9b230d",
+    "runs/phase3c/lambda-0.5/seed-1610000000/checkpoint-050000.json": "1465a752a8820f5cf6a010ac7bc959dbe840ba4d2f5e5df78413d5635e32e6c1",
+    "runs/phase3c/lambda-0.5/seed-1610000000/episodes-000000-010000.jsonl": "9bfd29b44c4e49b5aa97096b82dbc67ab145b26330d820f88fb9fe47d6748a07",
+    "runs/phase3c/lambda-0.5/seed-1610000000/episodes-010000-025000.jsonl": "527f9d6ffa160cc05df1d2a33cd4dd5b5821483686b1c76de93e007bcc3e058b",
+    "runs/phase3c/lambda-0.5/seed-1610000000/episodes-025000-050000.jsonl": "035db8e4db525ba08c66e942d8741030f2ced9c79f88ea4a5ad43cd6e5a82d01",
+    "runs/phase3c/lambda-0.5/seed-1610000000/game-010000.npz": "7cb851765cd9982a83395697d31458547527a3fad0b3e3b490c35a562b828991",
+    "runs/phase3c/lambda-0.5/seed-1610000000/game-025000.npz": "dc20a0f1bdef4fba134d5685723a0d9f02a65f6b3cb7e1d6ee56d112272b6f18",
+    "runs/phase3c/lambda-0.5/seed-1610000000/game-050000.npz": "d904c2d2501d7c0545b986da48bcbbe4cb5dd08b82a86f6e2e92deda7cb67e95",
+    "runs/phase3c/lambda-0.5/seed-1610000000/segment-000000-010000.json": "3f7ce2f0f3cb3225df97bb246df6cc33ff3860d4635bc78bc47d28aaacc9bddd",
+    "runs/phase3c/lambda-0.5/seed-1610000000/segment-010000-025000.json": "2370d9627b4df200e831b438dcf11efa41d00add2316ec610dca782c16fc7aa9",
+    "runs/phase3c/lambda-0.5/seed-1610000000/segment-025000-050000.json": "a3676e3a4cd868125c683a7a5a4a434df24e814870641f9872b7152054a994c4",
+    "runs/phase3c/lambda-0.5/seed-1700000000/checkpoint-010000.json": "dc28d270e6ebc95457daecb52bea18e3c06c335bc88ed24e3b5fd51bf1f64383",
+    "runs/phase3c/lambda-0.5/seed-1700000000/checkpoint-025000.json": "69563df1ca1a27f2953f8da262b1572f034611eaa20a5dc8c6e21656555d879e",
+    "runs/phase3c/lambda-0.5/seed-1700000000/checkpoint-050000.json": "a007cdb9930850932cce0c0b03134b1ebd9aa2e69e92bb81b1e1f6b9879fdddd",
+    "runs/phase3c/lambda-0.5/seed-1700000000/episodes-000000-010000.jsonl": "8fc3f520303fc65f44cbf1aea07f5b8a2ca316d9472eaee8d15260a1d5f62d19",
+    "runs/phase3c/lambda-0.5/seed-1700000000/episodes-010000-025000.jsonl": "6a114e4ab2393eb6d4b3be7d8605f898e187219880cb611a2605e1b2301e88e4",
+    "runs/phase3c/lambda-0.5/seed-1700000000/episodes-025000-050000.jsonl": "6623ec92e420e13e2dc7ad55967753b5bab6a256b265bb20bbbe87d870fc46b4",
+    "runs/phase3c/lambda-0.5/seed-1700000000/game-010000.npz": "5cb1a0ec12efec033c2bffffb832bf60faaa4d33085d6595d87f74879d97b363",
+    "runs/phase3c/lambda-0.5/seed-1700000000/game-025000.npz": "ffcc80b931b4067cd76b203b5c6ce9915f43bffe473f97819efabe2c236737e1",
+    "runs/phase3c/lambda-0.5/seed-1700000000/game-050000.npz": "88f7b8b2bdd0b8397924e246337987285558b726a79ae41eea6b1a4a239cf742",
+    "runs/phase3c/lambda-0.5/seed-1700000000/segment-000000-010000.json": "c9f8777547fe26716fa6d616ca85e533bb6989706c0179175b46f51326ee5906",
+    "runs/phase3c/lambda-0.5/seed-1700000000/segment-010000-025000.json": "c19d5fc6b9453b0d1208d44f8b80eeeb5e0b9d56c600f2a17de4d570c44c7ba4",
+    "runs/phase3c/lambda-0.5/seed-1700000000/segment-025000-050000.json": "7ff7871030d6265ca6e6d14803fec032a07867426c45611b476b0ff063105325",
+    "runs/phase3c/lambda-0.5/seed-1710000000/checkpoint-010000.json": "e5d08a87aab54d859c2b0d41c0519a0415f12eedb527d36b076abdda1954fd60",
+    "runs/phase3c/lambda-0.5/seed-1710000000/checkpoint-025000.json": "658d91ddf2208b66422dad1f9207af67b475968947e6955ff953733b08bbbf77",
+    "runs/phase3c/lambda-0.5/seed-1710000000/checkpoint-050000.json": "024d0591331b205e3e66d24d77cb18bbd5a7d2cf2584dc39d903be445c911909",
+    "runs/phase3c/lambda-0.5/seed-1710000000/episodes-000000-010000.jsonl": "c84aebd27c4162d970f93d4c2de69ff996c554382fc73fa563b9f1ade07ae8ad",
+    "runs/phase3c/lambda-0.5/seed-1710000000/episodes-010000-025000.jsonl": "d1e5b75ceca5a86bf48996d79fb9aa6f6d2b8e0eee1263630145dbb6f37e8858",
+    "runs/phase3c/lambda-0.5/seed-1710000000/episodes-025000-050000.jsonl": "31a05254e26d470e9e3eb6decc55dd3152e38bf5c891a37277b4840703f18a6b",
+    "runs/phase3c/lambda-0.5/seed-1710000000/game-010000.npz": "87ae32d9532ca7880c57e8da6d60920f39395c497dbf9a506619b5028edea55d",
+    "runs/phase3c/lambda-0.5/seed-1710000000/game-025000.npz": "5ea2dc89a44519869ed326a937e0e3e65c4245a6c64829118a36d54516570d5e",
+    "runs/phase3c/lambda-0.5/seed-1710000000/game-050000.npz": "b16888a09864df7b6ba3f29faea77e83df9a3967c0fdc5e32a2a4f96ab79f3e5",
+    "runs/phase3c/lambda-0.5/seed-1710000000/segment-000000-010000.json": "990866e56e8d0e72c62c72c3b213fc5fbfbc587362daee8c2b1cd7e4aad79e4f",
+    "runs/phase3c/lambda-0.5/seed-1710000000/segment-010000-025000.json": "ec2d114e584e915861288d9249449259aede1be48c916e0bf6d05c791467ae76",
+    "runs/phase3c/lambda-0.5/seed-1710000000/segment-025000-050000.json": "bdf6b20c2f02fd0788cb44ced88e688a9503bc74070989ba6d03cea759c0d7b1",
+    "runs/phase3c/lambda-0.8/seed-1300000000/checkpoint-010000.json": "7fe063379f39f64951b306648280d8e2f5c5fe36b1da1cb97eda8b06d9b0d960",
+    "runs/phase3c/lambda-0.8/seed-1300000000/checkpoint-025000.json": "10ee19e8071c4208d85c0dc865c2c27e4bf152f3b6a11c9c27ce18883db15935",
+    "runs/phase3c/lambda-0.8/seed-1300000000/checkpoint-050000.json": "8365d6e8b3553a7da9507ac9251fcccc1d391bda3a2460ff9d2715763b08514a",
+    "runs/phase3c/lambda-0.8/seed-1300000000/episodes-000000-010000.jsonl": "5a172da62793d2aa5d835d7ae1071a918a388594d796f8ac8a6cd948c807276c",
+    "runs/phase3c/lambda-0.8/seed-1300000000/episodes-010000-025000.jsonl": "49747795aa926823207514402af1c38eb5f98e9d04e19d95db0d022f7c6f289c",
+    "runs/phase3c/lambda-0.8/seed-1300000000/episodes-025000-050000.jsonl": "1e0c6d945e4a53c0a1f449a938a631903d9e4a413e0b4a76a5cd86d733379f33",
+    "runs/phase3c/lambda-0.8/seed-1300000000/game-010000.npz": "0568cd749697d4a893cd14e7915f0078d7ca8ac969cde306d6def1fa402efd64",
+    "runs/phase3c/lambda-0.8/seed-1300000000/game-025000.npz": "b374526f6aaa2bbf98f6b981ce52d87e77ae76e11ff9f1e1f98ed9e1111c1835",
+    "runs/phase3c/lambda-0.8/seed-1300000000/game-050000.npz": "7816ada411d5d1f00087b0a9e44a25cde10ab08120b772aa97c5da24e0096965",
+    "runs/phase3c/lambda-0.8/seed-1300000000/segment-000000-010000.json": "220a0280969d4168a3e596e909a4531f67bbca865cd255f5744ac3edc17ea8c7",
+    "runs/phase3c/lambda-0.8/seed-1300000000/segment-010000-025000.json": "8dfb6be782b34bb72a888ae94bd342636aae0962bcdc6f78175c17289e3be668",
+    "runs/phase3c/lambda-0.8/seed-1300000000/segment-025000-050000.json": "ec9defafbb8a61608b1f615fdc2c7cf1899b6b40d43b05f98180fa4f84766bf1",
+    "runs/phase3c/lambda-0.8/seed-1310000000/checkpoint-010000.json": "09cd40f55214df98792e1aee8ba3722bb3986a8907bbd95027f31fbe7fb7f108",
+    "runs/phase3c/lambda-0.8/seed-1310000000/checkpoint-025000.json": "cdd0a34734edac7909015218856971b47edf9fb1bb5e2b1a6395b51305b002c5",
+    "runs/phase3c/lambda-0.8/seed-1310000000/checkpoint-050000.json": "e27ad28ae3e06e413bcf1558afdec7c0c509e718a6f0318797c20e104678af05",
+    "runs/phase3c/lambda-0.8/seed-1310000000/episodes-000000-010000.jsonl": "fb6f8b68b8c0bee70b310d6677d93425524616a287161d91206d4dcf1f18da7e",
+    "runs/phase3c/lambda-0.8/seed-1310000000/episodes-010000-025000.jsonl": "b43dc7bfa67864e33390f09bb7b3e43894049f04b24f860eb090513720bc36e1",
+    "runs/phase3c/lambda-0.8/seed-1310000000/episodes-025000-050000.jsonl": "04a6ff0a2a8fe605d814368fa9edfbfebc70bbe13a146b2626ff16ed663850bd",
+    "runs/phase3c/lambda-0.8/seed-1310000000/game-010000.npz": "9b3d8add34f4d624d8693899da5449a857dad873eea6a24c9014afe5cf244de1",
+    "runs/phase3c/lambda-0.8/seed-1310000000/game-025000.npz": "9b24eb7f4c1874088e565ccfb1157b62e0c3902ec2926c5eae8b7fc0e7de91d9",
+    "runs/phase3c/lambda-0.8/seed-1310000000/game-050000.npz": "b940219ba35f06d56974d586a26385b5053e582dfe42a0ea7946468563d71932",
+    "runs/phase3c/lambda-0.8/seed-1310000000/segment-000000-010000.json": "c9829a82f9a0a3e271d7773b596bb3b9f69143e20919c07fce8372b862ca11c1",
+    "runs/phase3c/lambda-0.8/seed-1310000000/segment-010000-025000.json": "2ddf247fec529c99ecc3ef5826ed66f1974ee0279d6fb6b77c329c75e54058b4",
+    "runs/phase3c/lambda-0.8/seed-1310000000/segment-025000-050000.json": "fc7be5a349c9f1d5033f27409cb4282029e01a08fb7b598db8444cfab6c592df",
+    "runs/phase3c/lambda-0.8/seed-1400000000/checkpoint-010000.json": "54316ac7df9e71825fc3fd74e5b2137f32b1a5ef0a7454ce618cb84507e5305e",
+    "runs/phase3c/lambda-0.8/seed-1400000000/checkpoint-025000.json": "c178a1bd17255521029e46ce8c9e1f4679a8440bce503d3aeaa620a5f6c99dae",
+    "runs/phase3c/lambda-0.8/seed-1400000000/checkpoint-050000.json": "ba1474e213b64586f5732cefa88dc796d1ce10bba1f78580ad311fed19c76fea",
+    "runs/phase3c/lambda-0.8/seed-1400000000/episodes-000000-010000.jsonl": "e2e820a1b7dfba7fe45c6ba01bbb3dfe4304a8fc99eaa3ed86fbb1008e334a0b",
+    "runs/phase3c/lambda-0.8/seed-1400000000/episodes-010000-025000.jsonl": "fe93adba32cb7a90eebb77fd2c692d8eefe9a4ec5a3b0697b9a063b3b7a0b1b6",
+    "runs/phase3c/lambda-0.8/seed-1400000000/episodes-025000-050000.jsonl": "f0a9a7d08b5f312d1ae440b3cc5bde4531012762131a186e87195c0172267e37",
+    "runs/phase3c/lambda-0.8/seed-1400000000/game-010000.npz": "57b231d09fbdec656a184dab79ddffd039419088c1c64605f40fe3607270a05e",
+    "runs/phase3c/lambda-0.8/seed-1400000000/game-025000.npz": "0d6fb270692dfa9b2b65e07fd88a526be17aa34af18274ea73d0be3cffad357f",
+    "runs/phase3c/lambda-0.8/seed-1400000000/game-050000.npz": "0052c5321f2ad1053d2e3816dbe6ee2ab6627e69283b37c303caa5ff26b5f050",
+    "runs/phase3c/lambda-0.8/seed-1400000000/segment-000000-010000.json": "f8d31dd4da5db89bce117492861174cde4ded22b77783d5637bba797ab6d8ebd",
+    "runs/phase3c/lambda-0.8/seed-1400000000/segment-010000-025000.json": "6ededb0fac34fbd24d5aec14f7132e705948d6c47be4e9916fefb71acf7cd357",
+    "runs/phase3c/lambda-0.8/seed-1400000000/segment-025000-050000.json": "25747ae93341c437da8664563783d54431a75c311b22889c71e252e827f098cd",
+    "runs/phase3c/lambda-0.8/seed-1410000000/checkpoint-010000.json": "316bef533d278a32330f38a99ff0df4561dc7653eb41218a2b421784b1b96052",
+    "runs/phase3c/lambda-0.8/seed-1410000000/checkpoint-025000.json": "536ad3c5116fc1fb4be367862cffba70fd9dc76c382ec9fc186b5c749439845f",
+    "runs/phase3c/lambda-0.8/seed-1410000000/checkpoint-050000.json": "3ad593198809b8791fa70c2002afa759749435c1a64bc5272cc00af2fc52a557",
+    "runs/phase3c/lambda-0.8/seed-1410000000/episodes-000000-010000.jsonl": "618096a3eb483a63ddf716b0a6d6bf4927b22a909871d0fb963f462d0544d007",
+    "runs/phase3c/lambda-0.8/seed-1410000000/episodes-010000-025000.jsonl": "80118ca4a083e6dc37b9481406c104e50e23511fdefd933356411294253913e0",
+    "runs/phase3c/lambda-0.8/seed-1410000000/episodes-025000-050000.jsonl": "7652e18eb21ac1a24c839d09deca73756fc240852731b4c495e376a4b923d0ca",
+    "runs/phase3c/lambda-0.8/seed-1410000000/game-010000.npz": "e4b3926f7cca2d6af91126d4a905dd28ee3017d63b4341be3f233e0c9dfca64b",
+    "runs/phase3c/lambda-0.8/seed-1410000000/game-025000.npz": "f6b8cae7fd1ecd0895059e3133a0b1847b8ab96e84e5878643c5c3675ac3a23d",
+    "runs/phase3c/lambda-0.8/seed-1410000000/game-050000.npz": "74743b6a967404ef1a0bc433e3f96b37bacdd2e9ed0cf8e80ffe192fa978a44f",
+    "runs/phase3c/lambda-0.8/seed-1410000000/segment-000000-010000.json": "1a8cab933ba990d0ac2009a11a34e8e37f28353e79594b570935024c5cd9c7e8",
+    "runs/phase3c/lambda-0.8/seed-1410000000/segment-010000-025000.json": "0872ca4233c5cd905102af0bb0dcb34d8aff8abbade539cfc020bf7ca1adbe4e",
+    "runs/phase3c/lambda-0.8/seed-1410000000/segment-025000-050000.json": "e53fc270563c53dc1b33fa42c47cb8c81640ecb85535a2a7b7dcaca9042dd2cd",
+    "runs/phase3c/lambda-0.8/seed-1500000000/checkpoint-010000.json": "980a0c85a3dc971cebe65a3d1c1841108b574a7b622ff2e9a42fb1a5953f8825",
+    "runs/phase3c/lambda-0.8/seed-1500000000/checkpoint-025000.json": "d36ac5c2923345ee03f0b3665cfc114cf5bfe1166e5fb4d0afae076798aa4a69",
+    "runs/phase3c/lambda-0.8/seed-1500000000/checkpoint-050000.json": "bcebbb028892b42024094bd5f4a8aca0c2dd2b49cfeab31ad60ff4c267bfe7e2",
+    "runs/phase3c/lambda-0.8/seed-1500000000/episodes-000000-010000.jsonl": "81fb9c046e6e51b970c0fac66a08fd88734cdde497094115eb76502e46e0a862",
+    "runs/phase3c/lambda-0.8/seed-1500000000/episodes-010000-025000.jsonl": "9509036453bd5a2151ecc2dfe06598b8fcd6bf74fab0ee823607bb1529f21b67",
+    "runs/phase3c/lambda-0.8/seed-1500000000/episodes-025000-050000.jsonl": "5f4baabb3185e601ee47e38ff21505071f0c357dadafda5c8995bb0b5c0932b8",
+    "runs/phase3c/lambda-0.8/seed-1500000000/game-010000.npz": "64b08c8584533f8c406aca3c40f9a2c8d0c814581b5cbe3060ef9d4bd5037562",
+    "runs/phase3c/lambda-0.8/seed-1500000000/game-025000.npz": "2eadca7872005604176e73206c224f612bb2598bacba72113458f5a028137097",
+    "runs/phase3c/lambda-0.8/seed-1500000000/game-050000.npz": "2be864c82112a7eb7570c268129b62f070c4f1b6331818cf2e9aa4f4de85e359",
+    "runs/phase3c/lambda-0.8/seed-1500000000/segment-000000-010000.json": "658f803d907b5e7f627060f7ff67341426a30af025275e3e45f84043e8cdc255",
+    "runs/phase3c/lambda-0.8/seed-1500000000/segment-010000-025000.json": "4748e5f8de058741a5085e89856be6e5b90b7e9536c4fac8ef041ee0d66b1deb",
+    "runs/phase3c/lambda-0.8/seed-1500000000/segment-025000-050000.json": "2d3a405d7b2c6ee54530ca26032a857e8595fde275dc6b49fc2786fa6c050159",
+    "runs/phase3c/lambda-0.8/seed-1510000000/checkpoint-010000.json": "c1fb39a1af754963262c55ba135f764b101b5979c964d78c908079f23ac42a6f",
+    "runs/phase3c/lambda-0.8/seed-1510000000/checkpoint-025000.json": "04a1078e5aa0ad9631b1dcb51c725696bf860fd38723c88fbe62d76fcb119c9c",
+    "runs/phase3c/lambda-0.8/seed-1510000000/checkpoint-050000.json": "305bb02a2a81ffc5f2e5351ba5617309d59ddbb8bba1a664385e1b8b74d3676e",
+    "runs/phase3c/lambda-0.8/seed-1510000000/episodes-000000-010000.jsonl": "4672605223cfdc56100627ffdeb3ab32263e0967ef2c34958ca57a642eb898c9",
+    "runs/phase3c/lambda-0.8/seed-1510000000/episodes-010000-025000.jsonl": "df36a46352c4ee829a5acb004e7c72cf2e9d2d8c5b98e5ab0dbcf5937332ab28",
+    "runs/phase3c/lambda-0.8/seed-1510000000/episodes-025000-050000.jsonl": "62a2e6cb085aac7d33017e745881762b476f85b5ac2835e526fd53af25c81e17",
+    "runs/phase3c/lambda-0.8/seed-1510000000/game-010000.npz": "1636b7f44602ffa75e35dc07c1d87e26d6d7acbdd424ccffed1a719b3e6266fa",
+    "runs/phase3c/lambda-0.8/seed-1510000000/game-025000.npz": "8e11fb23f838d156060ac34eaecc9c402d8658c32a6de39ff38b7b15c0c00ca2",
+    "runs/phase3c/lambda-0.8/seed-1510000000/game-050000.npz": "63b8fd9d6a834640e4398275e9d032272c12edc8b66417092941111dc8eef968",
+    "runs/phase3c/lambda-0.8/seed-1510000000/segment-000000-010000.json": "0e0d550902c7a4c3c07c99876cd69aecb7a4fcf6f219200d40894755904170ad",
+    "runs/phase3c/lambda-0.8/seed-1510000000/segment-010000-025000.json": "073699097f0427dc61830b36afb5037908079595bc334c5f556cff425c34a2b7",
+    "runs/phase3c/lambda-0.8/seed-1510000000/segment-025000-050000.json": "43fe390ce5028c873a6f9d9c8a2d7ddf9e0b2b1c1847197b6f308a7bb49f0b83",
+    "runs/phase3c/lambda-0.8/seed-1600000000/checkpoint-010000.json": "15d5bafc5569e264bd3a31bffca303c0af97b07dd428d5f63441def40e919fd5",
+    "runs/phase3c/lambda-0.8/seed-1600000000/checkpoint-025000.json": "b8a8eba493f6ea340ae253923224f16b0630931891e54d6784da7a78daef57ed",
+    "runs/phase3c/lambda-0.8/seed-1600000000/checkpoint-050000.json": "529c6bdaae28650f1d67a5c731680cb08b1776864a52fc4a82bfc0ed1043e795",
+    "runs/phase3c/lambda-0.8/seed-1600000000/episodes-000000-010000.jsonl": "19b24ddb414b490989d883b21012db7fd9b6a48bf36da926cb13482a0421ad9a",
+    "runs/phase3c/lambda-0.8/seed-1600000000/episodes-010000-025000.jsonl": "cad518cb2bdbf692d9f3d53eb7f96b3123fb3ec14df6c21da5c4864d91c4079b",
+    "runs/phase3c/lambda-0.8/seed-1600000000/episodes-025000-050000.jsonl": "e77d281ebca607839ad5f311b8687a5971b861bec8ce8b0293f415c0fed016ab",
+    "runs/phase3c/lambda-0.8/seed-1600000000/game-010000.npz": "18dbb0d79fad0b61bf42ef529676af260c70547ba21b722fab9ad7885e6bc993",
+    "runs/phase3c/lambda-0.8/seed-1600000000/game-025000.npz": "7fbbe7cdaaea9245ab53b2d0d17c59300ba432b8dc692ce16116bbea4bf7da0b",
+    "runs/phase3c/lambda-0.8/seed-1600000000/game-050000.npz": "e4302b6205deef54903f3dabd2d994fa7ce21b354577adb82b240f3b2734184c",
+    "runs/phase3c/lambda-0.8/seed-1600000000/segment-000000-010000.json": "be1f81a0098b102e60bce5fccf55b3524808fb6a5c0a300b63489b028102cb81",
+    "runs/phase3c/lambda-0.8/seed-1600000000/segment-010000-025000.json": "b4dccc1286738e5547ef4a8672f3c04e1cab8f1e18c10f90ef8001064e3360a4",
+    "runs/phase3c/lambda-0.8/seed-1600000000/segment-025000-050000.json": "79269af37ce51ba7aa8d498ce29c5df9d29ff0726e63f34a9546716e1fd573a9",
+    "runs/phase3c/lambda-0.8/seed-1610000000/checkpoint-010000.json": "ff014acd3f5f50f9b47d257aa6f1d3a5c5e5e2c302150cfc6266ae1240a4f7e9",
+    "runs/phase3c/lambda-0.8/seed-1610000000/checkpoint-025000.json": "8a66fb5b4f90bfea65b5c5a7bb6420df001cf2a6eb77e584cd1453b1ce1c8618",
+    "runs/phase3c/lambda-0.8/seed-1610000000/checkpoint-050000.json": "1dd9b4bc28e07b789faca2e1f2db77dad01a12b44d25ea649a451887b4ce3259",
+    "runs/phase3c/lambda-0.8/seed-1610000000/episodes-000000-010000.jsonl": "649921c1f9e3325e270fec91248a5b4fc55b1271e46a7de9be41ed2f16172ae5",
+    "runs/phase3c/lambda-0.8/seed-1610000000/episodes-010000-025000.jsonl": "774c5ce8d81a964e587c8b3deb3f138d8f39e41b871cdab7c018542e174a68f1",
+    "runs/phase3c/lambda-0.8/seed-1610000000/episodes-025000-050000.jsonl": "c272117529a678d85d50eb33fa8c88c1d99057ab073b1ae957a45745a6f71f85",
+    "runs/phase3c/lambda-0.8/seed-1610000000/game-010000.npz": "f2423a3830ae2be3fda2e45d3c441afb0a4eb86571925b6c7243065126008cf7",
+    "runs/phase3c/lambda-0.8/seed-1610000000/game-025000.npz": "7e82ce24c3b31e87b3af129d3fcfe8381163e38980023c1d7a815b5620adbe93",
+    "runs/phase3c/lambda-0.8/seed-1610000000/game-050000.npz": "6d5e79bc5d98b4a5a8b23925af65cdd9a099b497cd9a16940f83da70c778fe9f",
+    "runs/phase3c/lambda-0.8/seed-1610000000/segment-000000-010000.json": "62ab600f822e9758c32525656143b2f3f0fccbed3a933fa68c3c446101a8778c",
+    "runs/phase3c/lambda-0.8/seed-1610000000/segment-010000-025000.json": "96eccee3439b74b45bbc421a650ba9fb87c9e935252cbf38996111bd7f674f0d",
+    "runs/phase3c/lambda-0.8/seed-1610000000/segment-025000-050000.json": "767a3afd9c6deaf398742ddd60163534ddbcb5d100b9fc9a1280bac7ca1cde31",
+    "runs/phase3c/lambda-0.8/seed-1700000000/checkpoint-010000.json": "9e876b8aa3ec548725d825b49fa3fc3d8a1f17e0bfaf3dc7e4da10e95b64dfda",
+    "runs/phase3c/lambda-0.8/seed-1700000000/checkpoint-025000.json": "456bd67b746125d64137932918aa74cd2f927106167b940642200aeb87b8df22",
+    "runs/phase3c/lambda-0.8/seed-1700000000/checkpoint-050000.json": "79f278bfdfdd4ea751247429c1957269e1fbad81d3a53726bad64e2d4511c073",
+    "runs/phase3c/lambda-0.8/seed-1700000000/episodes-000000-010000.jsonl": "cb4f406e45ac13851599879e34bdf9a16bf3a4e41f06eb937f3827b01ecfa5d8",
+    "runs/phase3c/lambda-0.8/seed-1700000000/episodes-010000-025000.jsonl": "10321bf36774dd620adec4c131fa4cadbc4646bbd44ae7d19da63539f8c8570d",
+    "runs/phase3c/lambda-0.8/seed-1700000000/episodes-025000-050000.jsonl": "21a92b88610d8e2bd096b1cc89b9a50d269031129b915238ea09e6f5ca10bf85",
+    "runs/phase3c/lambda-0.8/seed-1700000000/game-010000.npz": "2753e16a1159d28ae661f8e4083b05b38082a0b753d4ac4315f5bd014ec36c6d",
+    "runs/phase3c/lambda-0.8/seed-1700000000/game-025000.npz": "6c1aabbefb091d065bd5d0523ea7d086cb4d62577820048afc087798f8ed7d8d",
+    "runs/phase3c/lambda-0.8/seed-1700000000/game-050000.npz": "2a229896374bf70db1411122dcaa5c1a2705824545f4bc7f684bbb31b21d98ee",
+    "runs/phase3c/lambda-0.8/seed-1700000000/segment-000000-010000.json": "b5074a29d68077f75e4dad28e1387417a662379b0d61d38c25e4559d0808c447",
+    "runs/phase3c/lambda-0.8/seed-1700000000/segment-010000-025000.json": "453aaaa0b818bdf0d91324e9f18deb9dc1fda7338fc18724b59513e28ae1a3e5",
+    "runs/phase3c/lambda-0.8/seed-1700000000/segment-025000-050000.json": "52c1bda72c29e7fe37e8e30b042dbb11a5077f94dd2c50099c150f5139feb7af",
+    "runs/phase3c/lambda-0.8/seed-1710000000/checkpoint-010000.json": "82adea1cfb33a5058330ddd7eff8a55e229276be79c0a14c0e291c1b443986d0",
+    "runs/phase3c/lambda-0.8/seed-1710000000/checkpoint-025000.json": "ff1ad8f88c438855d2ce568677f5b9f1754d54cd88a191b1807356a5947a264f",
+    "runs/phase3c/lambda-0.8/seed-1710000000/checkpoint-050000.json": "68cd1beb048a3d5262c86b04a82e11d2f44637fc7397769bb6a841b156fc0104",
+    "runs/phase3c/lambda-0.8/seed-1710000000/episodes-000000-010000.jsonl": "da83d4ab81132f85093b8796e1be353992570161d6d551ed236555d0957af7ba",
+    "runs/phase3c/lambda-0.8/seed-1710000000/episodes-010000-025000.jsonl": "bc5adebbe487eafa4c0faa423a79ec8e7d9ca039878a761f1dd9800d3feff9cc",
+    "runs/phase3c/lambda-0.8/seed-1710000000/episodes-025000-050000.jsonl": "007d2a5aa88224dbb982b55296b79ede7ebd34a262db906ace1bc92f367cb400",
+    "runs/phase3c/lambda-0.8/seed-1710000000/game-010000.npz": "f4c8d9e4f616b8119793c2221a2ea0b37dfdcd3f9411aab56257484e3b4a0cbe",
+    "runs/phase3c/lambda-0.8/seed-1710000000/game-025000.npz": "70630983044c3956c0fedb2fb45e974df33a370ec6fbf5c303d81dcd621bf4d8",
+    "runs/phase3c/lambda-0.8/seed-1710000000/game-050000.npz": "c018ac08d1832d4e8fe2a3737155c1ab7375c9bd6a0ef563febd5b809450abe0",
+    "runs/phase3c/lambda-0.8/seed-1710000000/segment-000000-010000.json": "4ca4183c2a883ddd074c85327d43c159d61011231afc69c711cd1d1fa6d031e7",
+    "runs/phase3c/lambda-0.8/seed-1710000000/segment-010000-025000.json": "31917d0d3489a0bda47b7d6082d5609902325c92854cf37e3d4b3acac0b066ad",
+    "runs/phase3c/lambda-0.8/seed-1710000000/segment-025000-050000.json": "1e7131f7476155d5eecd1f67bc343f222f06eaa6d4fcd0f84632e416d80e4f4d",
+    "runs/phase3c/pilot-gate.json": "62d38d49cf4db44dde1a3aff0166601328b815b5f09fb2a963bb772dcd2d15d4",
+    "runs/phase3c/registration.json": "ee508cc9208b9a94175ff4958f8562edf237658bad8f3d8d8fda4f7046809424",
+    "runs/phase3c/smoke/lambda-0.0-1000.npz": "23a4e3baddb363b8d5d6799fa32a1aa7f5f534b89dcf7daa132208872fa0593d",
+    "runs/phase3c/smoke/lambda-0.0-500.npz": "cb651181b571f0dd24d61d04adfd5a6e617500020a226070ed31b77ff648def5",
+    "runs/phase3c/smoke/lambda-0.5-1000.npz": "b7ab4ed31cd745db234eebfe52a31a32d658eede208fc9c41c9e0e98d87ce4f7",
+    "runs/phase3c/smoke/lambda-0.5-500.npz": "7aaf5054ce1cb48510980599c8dd3190716f953fabc08bd4f41e81057e2df49b",
+    "runs/phase3c/smoke/lambda-0.8-1000.npz": "1e2e4c60f37094cfbd1a8a0028c559e2ed81e3f7d9528218f45bed29123fd9ab",
+    "runs/phase3c/smoke/lambda-0.8-500.npz": "a7504f39dd63e502cd0286e310b81d2d58490e0045b4868ad02148aeb8e67380",
+    "runs/phase3c/smoke-gate.json": "0871b4c6c4ef6c6a3c70adc838c7e95a11e45c847d948862ddfb7d375714fad1"
+  }
+}

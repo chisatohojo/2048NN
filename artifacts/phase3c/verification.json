@@ -1,0 +1,11 @@
+{
+  "legacy_sha256_verified": 877,
+  "protected_tracked_files": 191,
+  "fresh_process_states_identical": 66,
+  "new_checkpoint_validation_games_identical": 12000,
+  "old_model_learning_or_evaluation_reruns": 0,
+  "verification_learning_games": 0,
+  "main_learning_games": 1000000,
+  "paired_statistics_identical": true,
+  "final_sets_used": false
+}
