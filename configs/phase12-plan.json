@@ -1,0 +1,20 @@
+{
+  "base_commit": "b97628f",
+  "training_seeds": [100000000, 200000000, 300000000, 400000000, 500000000],
+  "checkpoints": [0, 5000, 20000, 50000],
+  "validation_start": 40000,
+  "validation_games": 50,
+  "final_start": 50000,
+  "final_games": 100,
+  "primary_contrast": "C_fixed_50000_minus_B_initial",
+  "secondary_contrast": "C_validation_selected_minus_B_initial",
+  "selection": "maximum validation mean score; ties retain earlier checkpoint; step 0 included",
+  "bootstrap_resamples": 10000,
+  "analysis_seed": 20261108,
+  "memory_limit_mib": 1024,
+  "memory_growth_limit_mib": 256,
+  "seconds_per_pair": 240,
+  "cpu_threads": 2,
+  "smoke_seed": 600000000,
+  "smoke_steps": 256
+}
