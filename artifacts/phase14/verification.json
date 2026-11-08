@@ -1,0 +1,9 @@
+{
+  "legacy_files_sha256_verified": 635,
+  "old_source_unchanged": true,
+  "phase13_validation_games_identical": 750,
+  "phase14_saved_inference_games_identical": 1500,
+  "trained_games_replayed_in_original_environment": 50,
+  "past_final_sets_used": false,
+  "reserved_final_used": false
+}

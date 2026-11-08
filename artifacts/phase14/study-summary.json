@@ -1,0 +1,1435 @@
+{
+  "base_commit": "c808612",
+  "registration": {
+    "plan": {
+      "base_commit": "c808612",
+      "training_seeds": [
+        1300000000,
+        1400000000,
+        1500000000,
+        1600000000,
+        1700000000
+      ],
+      "smoke_seed": 1800000000,
+      "smoke_games": 100,
+      "smoke_evaluation_seeds": [
+        71300,
+        71303
+      ],
+      "validation_seeds": [
+        71000,
+        71049
+      ],
+      "reserved_final_seeds": [
+        72000,
+        72099
+      ],
+      "final_policy": "reserved_unused",
+      "checkpoints": [
+        0,
+        1000,
+        5000,
+        10000,
+        25000,
+        50000
+      ],
+      "first_stage_games": 10000,
+      "primary_games": 50000,
+      "alpha": 0.1,
+      "gamma": 1.0,
+      "max_episode_steps": 2000,
+      "symmetry": false,
+      "initial_weights": 0.0,
+      "tie_rule": "uniform_exact_max_pcg64_seed_plus_2pow40",
+      "exploration": "greedy_with_random_ties_and_stochastic_tiles",
+      "patterns": "4 horizontal lines + 4 vertical lines + 9 squares; independent tables",
+      "radix": 12,
+      "numba_threads": 1,
+      "memory_mib": 768,
+      "segment_seconds": 900,
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261110,
+      "dqn_reference": "Phase 1.3 baseline fixed 100k, all five seeds, no reselection",
+      "extension_rule": "extend all five to 50k only if 10k has no resource or numerical anomalies; no score gate"
+    },
+    "plan_sha256": "6d37883c956de97199780c025a570d02d014ba21e19b0d2fbc441495692e8cab",
+    "runtime": {
+      "python": "3.12.12",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.3.4",
+        "numba": "0.62.1",
+        "llvmlite": "0.45.1",
+        "gymnasium": "1.2.2",
+        "torch": "2.9.0+cpu",
+        "stable-baselines3": "2.7.0",
+        "psutil": "7.1.3"
+      },
+      "source": {
+        "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+        "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+        "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+        "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+        "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+        "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+      },
+      "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "games": 100,
+    "duplicate_resume_games": 50,
+    "compile_and_table_seconds": 0.1988295998889953,
+    "wall_seconds": 0.12731799995526671,
+    "measured_game_executions_per_second": 1178.1523433662376,
+    "steps_in_primary_100_games": 24924,
+    "bit_exact_resume": true,
+    "config": {
+      "seed": 1800000000,
+      "alpha": 0.1,
+      "max_steps": 2000,
+      "symmetry": false
+    },
+    "runtime": {
+      "python": "3.12.12",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.3.4",
+        "numba": "0.62.1",
+        "llvmlite": "0.45.1",
+        "gymnasium": "1.2.2",
+        "torch": "2.9.0+cpu",
+        "stable-baselines3": "2.7.0",
+        "psutil": "7.1.3"
+      },
+      "source": {
+        "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+        "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+        "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+        "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+        "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+        "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+      },
+      "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+    },
+    "estimate_seconds_250k_at_smoke_rate": 212.1966665921112,
+    "note": "Early short games understate cost; use 10k stage rate for extension estimate"
+  },
+  "curve": {
+    "0": {
+      "metrics": {
+        "games": 250,
+        "mean_score": 1936.64,
+        "median_score": 1900.0,
+        "score_std": 798.2460129488621,
+        "score_quantiles": {
+          "p05": 700.0,
+          "p25": 1316.0,
+          "p50": 1900.0,
+          "p75": 2572.0,
+          "p95": 3112.0
+        },
+        "max_tile": 256,
+        "reach_rates": {
+          "256": 0.5,
+          "512": 0.0,
+          "1024": 0.0,
+          "2048": 0.0
+        },
+        "mean_length": 175.46,
+        "truncation_rate": 0.0
+      },
+      "per_seed_mean_scores": [
+        1936.64,
+        1936.64,
+        1936.64,
+        1936.64,
+        1936.64
+      ],
+      "seed_mean_sample_std": 0.0,
+      "per_seed_win_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "steps_per_seed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates_per_seed": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "compressed_model_bytes": [
+        2254,
+        2255,
+        2254,
+        2255,
+        2254
+      ],
+      "raw_weight_bytes": 1410048,
+      "score_gain": {
+        "mean_difference": 0.0,
+        "learning_seed_means": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "learning_seed_sample_std": 0.0,
+        "learning_seed_t_ci95_df4": [
+          0.0,
+          0.0
+        ],
+        "crossed_seed_game_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 0.0,
+            "median_difference": 0.0,
+            "game_difference_std": 0.0,
+            "paired_game_bootstrap_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "mean_difference": 0.0,
+            "median_difference": 0.0,
+            "game_difference_std": 0.0,
+            "paired_game_bootstrap_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "mean_difference": 0.0,
+            "median_difference": 0.0,
+            "game_difference_std": 0.0,
+            "paired_game_bootstrap_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "mean_difference": 0.0,
+            "median_difference": 0.0,
+            "game_difference_std": 0.0,
+            "paired_game_bootstrap_ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "mean_difference": 0.0,
+            "median_difference": 0.0,
+            "game_difference_std": 0.0,
+            "paired_game_bootstrap_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261110,
+        "unit": "learning seed x shared game seed; paired before/after"
+      }
+    },
+    "1000": {
+      "metrics": {
+        "games": 250,
+        "mean_score": 10231.056,
+        "median_score": 9252.0,
+        "score_std": 3781.8983191579596,
+        "score_quantiles": {
+          "p05": 4366.6,
+          "p25": 7890.0,
+          "p50": 9252.0,
+          "p75": 12787.0,
+          "p95": 16863.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "256": 0.992,
+          "512": 0.92,
+          "1024": 0.392,
+          "2048": 0.012
+        },
+        "mean_length": 654.456,
+        "truncation_rate": 0.0
+      },
+      "per_seed_mean_scores": [
+        9277.92,
+        10738.32,
+        10030.72,
+        10566.88,
+        10541.44
+      ],
+      "seed_mean_sample_std": 594.7763234023357,
+      "per_seed_win_rates": [
+        0.0,
+        0.02,
+        0.02,
+        0.02,
+        0.0
+      ],
+      "steps_per_seed": [
+        560155,
+        548661,
+        527300,
+        535604,
+        569984
+      ],
+      "updates_per_seed": [
+        560155,
+        548661,
+        527300,
+        535604,
+        569984
+      ],
+      "compressed_model_bytes": [
+        240863,
+        239346,
+        238900,
+        235618,
+        244916
+      ],
+      "raw_weight_bytes": 1410048,
+      "score_gain": {
+        "mean_difference": 8294.416000000001,
+        "learning_seed_means": [
+          7341.28,
+          8801.68,
+          8094.08,
+          8630.24,
+          8604.8
+        ],
+        "learning_seed_sample_std": 594.7763234023358,
+        "learning_seed_t_ci95_df4": [
+          7555.903652247321,
+          9032.928347752682
+        ],
+        "crossed_seed_game_bootstrap_ci95": [
+          7454.9352,
+          9109.809200000002
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 7341.28,
+            "median_difference": 6780.0,
+            "game_difference_std": 3773.647523853508,
+            "paired_game_bootstrap_ci95": [
+              6332.0779999999995,
+              8398.815999999999
+            ]
+          },
+          {
+            "mean_difference": 8801.68,
+            "median_difference": 7788.0,
+            "game_difference_std": 3968.099331376858,
+            "paired_game_bootstrap_ci95": [
+              7728.156,
+              9899.286
+            ]
+          },
+          {
+            "mean_difference": 8094.08,
+            "median_difference": 7162.0,
+            "game_difference_std": 3524.1046791189046,
+            "paired_game_bootstrap_ci95": [
+              7143.584000000001,
+              9111.903999999999
+            ]
+          },
+          {
+            "mean_difference": 8630.24,
+            "median_difference": 8412.0,
+            "game_difference_std": 3782.9575437690523,
+            "paired_game_bootstrap_ci95": [
+              7621.072,
+              9685.706
+            ]
+          },
+          {
+            "mean_difference": 8604.8,
+            "median_difference": 7330.0,
+            "game_difference_std": 4160.786267924242,
+            "paired_game_bootstrap_ci95": [
+              7452.958,
+              9740.016
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261110,
+        "unit": "learning seed x shared game seed; paired before/after"
+      }
+    },
+    "5000": {
+      "metrics": {
+        "games": 250,
+        "mean_score": 14780.624,
+        "median_score": 15424.0,
+        "score_std": 5138.634106115177,
+        "score_quantiles": {
+          "p05": 6573.8,
+          "p25": 10454.0,
+          "p50": 15424.0,
+          "p75": 19484.0,
+          "p95": 21958.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "256": 1.0,
+          "512": 0.956,
+          "1024": 0.744,
+          "2048": 0.144
+        },
+        "mean_length": 861.784,
+        "truncation_rate": 0.0
+      },
+      "per_seed_mean_scores": [
+        14406.08,
+        15263.2,
+        13388.24,
+        14525.2,
+        16320.4
+      ],
+      "seed_mean_sample_std": 1089.5007523081385,
+      "per_seed_win_rates": [
+        0.16,
+        0.16,
+        0.08,
+        0.08,
+        0.24
+      ],
+      "steps_per_seed": [
+        3542019,
+        3567815,
+        3553802,
+        3511418,
+        3785147
+      ],
+      "updates_per_seed": [
+        3542019,
+        3567815,
+        3553802,
+        3511418,
+        3785147
+      ],
+      "compressed_model_bytes": [
+        396874,
+        392495,
+        391362,
+        391725,
+        381653
+      ],
+      "raw_weight_bytes": 1410048,
+      "score_gain": {
+        "mean_difference": 12843.984,
+        "learning_seed_means": [
+          12469.44,
+          13326.56,
+          11451.6,
+          12588.56,
+          14383.76
+        ],
+        "learning_seed_sample_std": 1089.5007523081385,
+        "learning_seed_t_ci95_df4": [
+          11491.190139843065,
+          14196.777860156935
+        ],
+        "crossed_seed_game_bootstrap_ci95": [
+          11641.2032,
+          14088.988
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 12469.44,
+            "median_difference": 13302.0,
+            "game_difference_std": 5002.148290158409,
+            "paired_game_bootstrap_ci95": [
+              11072.717999999999,
+              13899.614
+            ]
+          },
+          {
+            "mean_difference": 13326.56,
+            "median_difference": 12898.0,
+            "game_difference_std": 5554.658292030617,
+            "paired_game_bootstrap_ci95": [
+              11839.512,
+              14828.412
+            ]
+          },
+          {
+            "mean_difference": 11451.6,
+            "median_difference": 12406.0,
+            "game_difference_std": 5047.9804812197435,
+            "paired_game_bootstrap_ci95": [
+              10044.119999999999,
+              12811.84
+            ]
+          },
+          {
+            "mean_difference": 12588.56,
+            "median_difference": 13426.0,
+            "game_difference_std": 4870.298285966242,
+            "paired_game_bootstrap_ci95": [
+              11249.164,
+              13868.969999999998
+            ]
+          },
+          {
+            "mean_difference": 14383.76,
+            "median_difference": 15042.0,
+            "game_difference_std": 4941.201797794804,
+            "paired_game_bootstrap_ci95": [
+              13019.758,
+              15737.32
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261110,
+        "unit": "learning seed x shared game seed; paired before/after"
+      }
+    },
+    "10000": {
+      "metrics": {
+        "games": 250,
+        "mean_score": 18613.136,
+        "median_score": 20150.0,
+        "score_std": 4872.419095776094,
+        "score_quantiles": {
+          "p05": 8025.400000000001,
+          "p25": 16632.0,
+          "p50": 20150.0,
+          "p75": 21831.0,
+          "p95": 24548.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "256": 1.0,
+          "512": 0.988,
+          "1024": 0.904,
+          "2048": 0.268
+        },
+        "mean_length": 1034.768,
+        "truncation_rate": 0.0
+      },
+      "per_seed_mean_scores": [
+        17597.36,
+        18677.52,
+        19538.32,
+        18568.56,
+        18683.92
+      ],
+      "seed_mean_sample_std": 689.00453734355,
+      "per_seed_win_rates": [
+        0.16,
+        0.24,
+        0.36,
+        0.26,
+        0.32
+      ],
+      "steps_per_seed": [
+        8292304,
+        8357981,
+        8321016,
+        8244852,
+        8641826
+      ],
+      "updates_per_seed": [
+        8292304,
+        8357981,
+        8321016,
+        8244852,
+        8641826
+      ],
+      "compressed_model_bytes": [
+        491931,
+        491767,
+        492562,
+        492094,
+        483738
+      ],
+      "raw_weight_bytes": 1410048,
+      "score_gain": {
+        "mean_difference": 16676.496,
+        "learning_seed_means": [
+          15660.72,
+          16740.88,
+          17601.68,
+          16631.92,
+          16747.28
+        ],
+        "learning_seed_sample_std": 689.0045373435509,
+        "learning_seed_t_ci95_df4": [
+          15820.98387138147,
+          17532.00812861853
+        ],
+        "crossed_seed_game_bootstrap_ci95": [
+          15599.9156,
+          17711.7188
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 15660.72,
+            "median_difference": 17028.0,
+            "game_difference_std": 5700.753387518716,
+            "paired_game_bootstrap_ci95": [
+              14059.66,
+              17179.546
+            ]
+          },
+          {
+            "mean_difference": 16740.88,
+            "median_difference": 17794.0,
+            "game_difference_std": 4781.532043099123,
+            "paired_game_bootstrap_ci95": [
+              15366.036,
+              18010.166
+            ]
+          },
+          {
+            "mean_difference": 17601.68,
+            "median_difference": 19026.0,
+            "game_difference_std": 5198.939300924168,
+            "paired_game_bootstrap_ci95": [
+              16117.264000000001,
+              18978.971999999998
+            ]
+          },
+          {
+            "mean_difference": 16631.92,
+            "median_difference": 18032.0,
+            "game_difference_std": 4650.977127267704,
+            "paired_game_bootstrap_ci95": [
+              15301.262,
+              17843.688000000002
+            ]
+          },
+          {
+            "mean_difference": 16747.28,
+            "median_difference": 17536.0,
+            "game_difference_std": 4391.832098943005,
+            "paired_game_bootstrap_ci95": [
+              15517.964,
+              17899.234
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261110,
+        "unit": "learning seed x shared game seed; paired before/after"
+      }
+    },
+    "25000": {
+      "metrics": {
+        "games": 250,
+        "mean_score": 19345.44,
+        "median_score": 20564.0,
+        "score_std": 5140.667433421868,
+        "score_quantiles": {
+          "p05": 9113.4,
+          "p25": 16635.0,
+          "p50": 20564.0,
+          "p75": 22783.0,
+          "p95": 25473.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "256": 0.996,
+          "512": 0.988,
+          "1024": 0.904,
+          "2048": 0.232
+        },
+        "mean_length": 1070.492,
+        "truncation_rate": 0.0
+      },
+      "per_seed_mean_scores": [
+        20059.52,
+        18654.96,
+        18823.36,
+        18848.56,
+        20340.8
+      ],
+      "seed_mean_sample_std": 790.0746273612383,
+      "per_seed_win_rates": [
+        0.22,
+        0.18,
+        0.28,
+        0.24,
+        0.24
+      ],
+      "steps_per_seed": [
+        24060395,
+        24087121,
+        23994840,
+        23890054,
+        24419096
+      ],
+      "updates_per_seed": [
+        24060395,
+        24087121,
+        23994840,
+        23890054,
+        24419096
+      ],
+      "compressed_model_bytes": [
+        657616,
+        648640,
+        652479,
+        646898,
+        657102
+      ],
+      "raw_weight_bytes": 1410048,
+      "score_gain": {
+        "mean_difference": 17408.8,
+        "learning_seed_means": [
+          18122.88,
+          16718.32,
+          16886.72,
+          16911.92,
+          18404.16
+        ],
+        "learning_seed_sample_std": 790.0746273612389,
+        "learning_seed_t_ci95_df4": [
+          16427.792779311294,
+          18389.807220688705
+        ],
+        "crossed_seed_game_bootstrap_ci95": [
+          16242.8192,
+          18531.586
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 18122.88,
+            "median_difference": 20012.0,
+            "game_difference_std": 5553.169378703609,
+            "paired_game_bootstrap_ci95": [
+              16554.154,
+              19571.848
+            ]
+          },
+          {
+            "mean_difference": 16718.32,
+            "median_difference": 17660.0,
+            "game_difference_std": 4687.388975294699,
+            "paired_game_bootstrap_ci95": [
+              15354.714,
+              17973.376
+            ]
+          },
+          {
+            "mean_difference": 16886.72,
+            "median_difference": 18258.0,
+            "game_difference_std": 6080.133695629948,
+            "paired_game_bootstrap_ci95": [
+              15166.856,
+              18514.156
+            ]
+          },
+          {
+            "mean_difference": 16911.92,
+            "median_difference": 18100.0,
+            "game_difference_std": 5286.79429831094,
+            "paired_game_bootstrap_ci95": [
+              15414.684,
+              18313.318
+            ]
+          },
+          {
+            "mean_difference": 18404.16,
+            "median_difference": 19356.0,
+            "game_difference_std": 4235.619065949714,
+            "paired_game_bootstrap_ci95": [
+              17210.95,
+              19510.492
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261110,
+        "unit": "learning seed x shared game seed; paired before/after"
+      }
+    },
+    "50000": {
+      "metrics": {
+        "games": 250,
+        "mean_score": 19874.608,
+        "median_score": 20556.0,
+        "score_std": 5140.184940176068,
+        "score_quantiles": {
+          "p05": 9594.4,
+          "p25": 17871.0,
+          "p50": 20556.0,
+          "p75": 23221.0,
+          "p95": 26770.199999999997
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "256": 0.996,
+          "512": 0.984,
+          "1024": 0.936,
+          "2048": 0.296
+        },
+        "mean_length": 1087.34,
+        "truncation_rate": 0.0
+      },
+      "per_seed_mean_scores": [
+        21268.24,
+        20106.96,
+        19516.4,
+        19022.24,
+        19459.2
+      ],
+      "seed_mean_sample_std": 869.4259008794252,
+      "per_seed_win_rates": [
+        0.48,
+        0.22,
+        0.24,
+        0.26,
+        0.28
+      ],
+      "steps_per_seed": [
+        51080449,
+        51133270,
+        50836825,
+        50844127,
+        51831149
+      ],
+      "updates_per_seed": [
+        51080449,
+        51133270,
+        50836825,
+        50844127,
+        51831149
+      ],
+      "compressed_model_bytes": [
+        784295,
+        783505,
+        777971,
+        777131,
+        788368
+      ],
+      "raw_weight_bytes": 1410048,
+      "score_gain": {
+        "mean_difference": 17937.968,
+        "learning_seed_means": [
+          19331.6,
+          18170.32,
+          17579.76,
+          17085.6,
+          17522.56
+        ],
+        "learning_seed_sample_std": 869.425900879425,
+        "learning_seed_t_ci95_df4": [
+          16858.433159772143,
+          19017.50284022786
+        ],
+        "crossed_seed_game_bootstrap_ci95": [
+          16804.5192,
+          19076.1
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 19331.6,
+            "median_difference": 19682.0,
+            "game_difference_std": 4914.882239542615,
+            "paired_game_bootstrap_ci95": [
+              17972.208000000002,
+              20636.582000000002
+            ]
+          },
+          {
+            "mean_difference": 18170.32,
+            "median_difference": 18942.0,
+            "game_difference_std": 4632.406812349498,
+            "paired_game_bootstrap_ci95": [
+              16824.917999999998,
+              19383.074
+            ]
+          },
+          {
+            "mean_difference": 17579.76,
+            "median_difference": 18556.0,
+            "game_difference_std": 5449.679108920459,
+            "paired_game_bootstrap_ci95": [
+              16013.748,
+              19016.760000000002
+            ]
+          },
+          {
+            "mean_difference": 17085.6,
+            "median_difference": 17566.0,
+            "game_difference_std": 5118.526446116288,
+            "paired_game_bootstrap_ci95": [
+              15621.916,
+              18425.286
+            ]
+          },
+          {
+            "mean_difference": 17522.56,
+            "median_difference": 18742.0,
+            "game_difference_std": 5671.728830338943,
+            "paired_game_bootstrap_ci95": [
+              15918.472,
+              19030.502
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261110,
+        "unit": "learning seed x shared game seed; paired before/after"
+      }
+    }
+  },
+  "references": {
+    "legal_random": {
+      "games": 50,
+      "mean_score": 1051.84,
+      "median_score": 1036.0,
+      "score_std": 582.3156924850006,
+      "score_quantiles": {
+        "p05": 329.6,
+        "p25": 632.0,
+        "p50": 1036.0,
+        "p75": 1276.0,
+        "p95": 2319.0
+      },
+      "max_tile": 256,
+      "reach_rates": {
+        "256": 0.1,
+        "512": 0.0,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "mean_length": 114.18,
+      "truncation_rate": 0.0
+    },
+    "zero_network": {
+      "games": 50,
+      "mean_score": 1936.64,
+      "median_score": 1900.0,
+      "score_std": 804.7359247426627,
+      "score_quantiles": {
+        "p05": 709.0,
+        "p25": 1322.0,
+        "p50": 1900.0,
+        "p75": 2562.0,
+        "p95": 3083.2
+      },
+      "max_tile": 256,
+      "reach_rates": {
+        "256": 0.5,
+        "512": 0.0,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "mean_length": 175.46,
+      "truncation_rate": 0.0
+    },
+    "dqn": {
+      "games": 250,
+      "mean_score": 2011.872,
+      "median_score": 1776.0,
+      "score_std": 1063.9187620042135,
+      "score_quantiles": {
+        "p05": 689.8,
+        "p25": 1194.0,
+        "p50": 1776.0,
+        "p75": 2701.0,
+        "p95": 3806.9999999999995
+      },
+      "max_tile": 512,
+      "reach_rates": {
+        "256": 0.324,
+        "512": 0.032,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "mean_length": 187.868,
+      "truncation_rate": 0.0
+    },
+    "dqn_per_learning_seed": [
+      1608.64,
+      2229.36,
+      1991.6,
+      2245.04,
+      1984.72
+    ],
+    "dqn_model_sha256": {
+      "runs/phase13/seed-1000000000/baseline-000100000.pt": "a383414ac0ed6c02411fa4dd2c42b3acfb4dbd7a4001fe1c9d9bd55ad10bd8c0",
+      "runs/phase13/seed-1100000000/baseline-000100000.pt": "89f933d082639e749d3df670e16938c419258487c23e83cdd3461e3a883da27d",
+      "runs/phase13/seed-700000000/baseline-000100000.pt": "fae1483fe8ad4d688be774829cc1f29e05c6344415cc33b8fbec4c7a615ed290",
+      "runs/phase13/seed-800000000/baseline-000100000.pt": "5e364bc8b3d74692268c301d0e5cc533e28a2f7a80feded96d2578cc08bd587f",
+      "runs/phase13/seed-900000000/baseline-000100000.pt": "50a4bb11a608e3a440da60bc6a698044f3a4402dc8ea856b6e80a6ef4a1fb7e2"
+    }
+  },
+  "resources": {
+    "training_games": 250000,
+    "training_steps": 255725820,
+    "weight_updates": 255725820,
+    "training_seconds": 527.0336032663472,
+    "wall_seconds": 533.6316765004303,
+    "peak_rss_bytes": 118435840,
+    "segments": [
+      {
+        "seed": 1300000000,
+        "start_games": 0,
+        "end_games": 10000,
+        "games": 10000,
+        "steps": 8292304,
+        "updates": 8292304,
+        "training_seconds": 17.182068119524047,
+        "wall_seconds": 17.790546000003815,
+        "peak_rss_bytes": 116801536,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1300000000/episodes-from-000000-a0d2ors3.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1300000000,
+        "start_games": 10000,
+        "end_games": 50000,
+        "games": 40000,
+        "steps": 42788145,
+        "updates": 42788145,
+        "training_seconds": 86.58547947509214,
+        "wall_seconds": 87.39780300017446,
+        "peak_rss_bytes": 117301248,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1300000000/episodes-from-010000-pl15_7cy.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1400000000,
+        "start_games": 0,
+        "end_games": 10000,
+        "games": 10000,
+        "steps": 8357981,
+        "updates": 8357981,
+        "training_seconds": 17.428553393110633,
+        "wall_seconds": 17.870460500009358,
+        "peak_rss_bytes": 117432320,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1400000000/episodes-from-000000-7kbjblb3.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1400000000,
+        "start_games": 10000,
+        "end_games": 50000,
+        "games": 40000,
+        "steps": 42775289,
+        "updates": 42775289,
+        "training_seconds": 86.85971168614924,
+        "wall_seconds": 87.66961609991267,
+        "peak_rss_bytes": 118239232,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1400000000/episodes-from-010000-q6mut5l4.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1500000000,
+        "start_games": 0,
+        "end_games": 10000,
+        "games": 10000,
+        "steps": 8321016,
+        "updates": 8321016,
+        "training_seconds": 17.524145800620317,
+        "wall_seconds": 17.95516090001911,
+        "peak_rss_bytes": 117334016,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1500000000/episodes-from-000000-4tu3hyu1.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1500000000,
+        "start_games": 10000,
+        "end_games": 50000,
+        "games": 40000,
+        "steps": 42515809,
+        "updates": 42515809,
+        "training_seconds": 88.87852048780769,
+        "wall_seconds": 89.76584480004385,
+        "peak_rss_bytes": 118304768,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1500000000/episodes-from-010000-jh68vllm.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1600000000,
+        "start_games": 0,
+        "end_games": 10000,
+        "games": 10000,
+        "steps": 8244852,
+        "updates": 8244852,
+        "training_seconds": 16.85131949884817,
+        "wall_seconds": 17.277542700059712,
+        "peak_rss_bytes": 117829632,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1600000000/episodes-from-000000-vqkv3iw6.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1600000000,
+        "start_games": 10000,
+        "end_games": 50000,
+        "games": 40000,
+        "steps": 42599275,
+        "updates": 42599275,
+        "training_seconds": 89.61286381375976,
+        "wall_seconds": 90.50889500021003,
+        "peak_rss_bytes": 118423552,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1600000000/episodes-from-010000-_l731iv9.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1700000000,
+        "start_games": 0,
+        "end_games": 10000,
+        "games": 10000,
+        "steps": 8641826,
+        "updates": 8641826,
+        "training_seconds": 17.633619618369266,
+        "wall_seconds": 18.061254099942744,
+        "peak_rss_bytes": 117772288,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1700000000/episodes-from-000000-r9r8p2_l.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      },
+      {
+        "seed": 1700000000,
+        "start_games": 10000,
+        "end_games": 50000,
+        "games": 40000,
+        "steps": 43189323,
+        "updates": 43189323,
+        "training_seconds": 88.47732137306593,
+        "wall_seconds": 89.33455340005457,
+        "peak_rss_bytes": 118435840,
+        "episode_log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase14/seed-1700000000/episodes-from-010000-vtgs1fq7.jsonl",
+        "runtime": {
+          "python": "3.12.12",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "numpy": "2.3.4",
+            "numba": "0.62.1",
+            "llvmlite": "0.45.1",
+            "gymnasium": "1.2.2",
+            "torch": "2.9.0+cpu",
+            "stable-baselines3": "2.7.0",
+            "psutil": "7.1.3"
+          },
+          "source": {
+            "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+            "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+            "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+            "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+            "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+            "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+          },
+          "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+        }
+      }
+    ]
+  },
+  "positive_learning_seed_count": 5,
+  "positive_learning_supported_by_seed_t95": true,
+  "legacy_hash_count": 635,
+  "legacy_hashes_unchanged": true,
+  "reserved_final_used": false,
+  "uncertainty": "Primary: fixed 50k C-B score contrast. Five independent learning seeds; shared validation games. Score/win intervals are marginal 95%, not simultaneous. DQN uses a different training budget and is contextual only.",
+  "retained_artifact_sha256": {
+    "runs/phase14/development-findings.json": "38c7a326ca3db2b7a2164d507313677cb7cc6764f0ca5e700f4258ed0fb88923",
+    "runs/phase14/extension-estimate.json": "db0b51e43efde540c5e016b7d7cf85baba969aab8417b274fab9f232396ee855",
+    "runs/phase14/legacy-inventory.json": "dbc73fb45bdbbd0d62d2b725cccb4a0c96fbcc743e0a8a3b217190bce62f43b2",
+    "runs/phase14/packages-before.json": "61b8a7117206abbeb2b7e26811a96fd5303f0425f146cf7233f153e4a2ee8c98",
+    "runs/phase14/preregistered.json": "c0543af8412c873384488a7ea0abe4bb40b7f8a8133f57abf788728862c00b89",
+    "runs/phase14/references/dqn-1000000000.json": "7903dc068c1bc5ae4f7c7131c045c417204a140ed052516b81cc79c85ce9254c",
+    "runs/phase14/references/dqn-1100000000.json": "dd756263092484deb58533e76fdc93d4f47cb26bb9f2f0d3cb5efea67cee8111",
+    "runs/phase14/references/dqn-700000000.json": "53efa474597183a116715af2e459f08be96e196ca3d943bee97aaa7e378d4fa1",
+    "runs/phase14/references/dqn-800000000.json": "7c89ab154c0b4e9f8498be8f0a818c0e578454c033220fdfcb53c50f9d817d69",
+    "runs/phase14/references/dqn-900000000.json": "1acb0d27c9e0ccd5ad6c723a167628beb743136389f15b9383bd0d8d36bcbf1a",
+    "runs/phase14/references/legal-random.json": "6dadbb03fb9e2ad10b939469123f290da7b77fc704c97f0241e56c4d848d8ae7",
+    "runs/phase14/references/zero-network.json": "6cf2e02214f89917f529f5546e234a0b3ba083e7e5db9c9d5cfc9b06656fe3e6",
+    "runs/phase14/seed-1300000000/checkpoint-000000.json": "2a03926c444ea134306f25ddaa67541414e5e569e9e7cf59a795ba9fe29273bc",
+    "runs/phase14/seed-1300000000/checkpoint-001000.json": "38037ecaa387ae8a530e9d53ecc627b4414899a85ee3c8b1c347782063991601",
+    "runs/phase14/seed-1300000000/checkpoint-005000.json": "75383ee4b721d87cf803afeb5296b993cf4b4d5471fcdd6970aeefaea53a6614",
+    "runs/phase14/seed-1300000000/checkpoint-010000.json": "80cb4fa1a18338634839bb802e8d6fdef092f5fe8595987ab51e788bc8fc193f",
+    "runs/phase14/seed-1300000000/checkpoint-025000.json": "3477d3e9ad683795a63c3a79d3fa110b161957eb945f5729784db7a4dd3f794a",
+    "runs/phase14/seed-1300000000/checkpoint-050000.json": "017fd496e8f9ba3b38a4ff048b4b7d25f15486d200c80e9b1ac0832912424f01",
+    "runs/phase14/seed-1300000000/episodes-from-000000-a0d2ors3.jsonl": "732eb97fda479b1125e3560c70b9b12f683c65111adc4230b79cec663d3b24d5",
+    "runs/phase14/seed-1300000000/episodes-from-010000-pl15_7cy.jsonl": "dcc6df3daf5a3ab27f0d75740c1c916de27896dcd57c1befd1989e599d5aac75",
+    "runs/phase14/seed-1300000000/game-000000.npz": "438b84f9e5ba8cf532d51821eacb07278289c34f2311dc4d2b6d5c81ecbc1624",
+    "runs/phase14/seed-1300000000/game-001000.npz": "27dcffd6b7ab21a611c06287ecc4edf802c9e3931986c026d802617fe0f91553",
+    "runs/phase14/seed-1300000000/game-005000.npz": "2061a0050fdfdad5c2100092e39f9a893a105da1b8a50a2f552e6531832121e1",
+    "runs/phase14/seed-1300000000/game-010000.npz": "ef4da0b26e883b669c4ef74f8731725614e74f721ac437a3632a1fe445130423",
+    "runs/phase14/seed-1300000000/game-025000.npz": "8fa39ccf076df4ff909771dbb135faa3097448286eaec3514509a48c88877ba8",
+    "runs/phase14/seed-1300000000/game-050000.npz": "0b2be494bb6cc820d4c00dd749b324aa7dbd2fc6180e89ab3f6c7968288a0ef6",
+    "runs/phase14/seed-1300000000/segment-000000-010000.json": "4aa010967508f11577d242a0fa07ddd96e93fcc1aba365c4abcb028f1b91f848",
+    "runs/phase14/seed-1300000000/segment-010000-050000.json": "b7f7d03f04ae948c3c92db5576a8ef150f23f9b43fd0d3ed20c125f22e149879",
+    "runs/phase14/seed-1400000000/checkpoint-000000.json": "7c9a2c248c1bb4879e47c9aa7f443f256654de566cadbc7aee18b419a61f3c5a",
+    "runs/phase14/seed-1400000000/checkpoint-001000.json": "2ed293b3ecc35f3b996d1c97bd82d763fe8cec7199162441b69f20b35a4efd68",
+    "runs/phase14/seed-1400000000/checkpoint-005000.json": "a9ada641ed2383d0d035f679ab6c5813ff6faca9a7386658cb3a8f88d9fdffe3",
+    "runs/phase14/seed-1400000000/checkpoint-010000.json": "f68d3a27b2c91402aa50cdcd4df642a1fb053f9ccb3ebd4b07f0b7f86ed44ae0",
+    "runs/phase14/seed-1400000000/checkpoint-025000.json": "96abea48ae883fb10b24adf7a84aa75aa41af258d558003b917d676c1a6f6c99",
+    "runs/phase14/seed-1400000000/checkpoint-050000.json": "8bdcf942696bf666d60d4d2410e836a70d66f1c61e7f1d7ff442e898d84a036c",
+    "runs/phase14/seed-1400000000/episodes-from-000000-7kbjblb3.jsonl": "2035c32544254d53ab991d5d8d680a5e970f82bdf7aa2e924b4b43c6845e6564",
+    "runs/phase14/seed-1400000000/episodes-from-010000-q6mut5l4.jsonl": "b48d36b9e6cae4878e238c72aee056c6c8f5c2b909de884be6befce6a73d2b9c",
+    "runs/phase14/seed-1400000000/game-000000.npz": "746142433e284e0c2bd2d03797c605f35007c00df9a782707a790a1ac45d8d0b",
+    "runs/phase14/seed-1400000000/game-001000.npz": "220178a4215637928e897a16aba826ef80ea54a05842773e495189213d54b4f2",
+    "runs/phase14/seed-1400000000/game-005000.npz": "1db4bf6f61ec668303b86c1624cdc67e430dc33d8cbc15fd5389b112ac423a14",
+    "runs/phase14/seed-1400000000/game-010000.npz": "77e938c0ac84dea423e5551b8971c2d7a6016f3b3db122a116c803e305466f57",
+    "runs/phase14/seed-1400000000/game-025000.npz": "29d6871d6dcf3933239a313ac229f052f3902d7c0573b1847ae6acdf743370db",
+    "runs/phase14/seed-1400000000/game-050000.npz": "3d284cc65f795c7bd23caff554e3fe4aeda0ccc4577b43a904e5efd1b7efee5f",
+    "runs/phase14/seed-1400000000/segment-000000-010000.json": "b1261cf05fa4c678e37c6747930edcaedc73fcacd919640062962434a0088561",
+    "runs/phase14/seed-1400000000/segment-010000-050000.json": "f6614071643d8ce4878f9c24a93e77f527d8fc16364029c3bdcb78caf831268f",
+    "runs/phase14/seed-1500000000/checkpoint-000000.json": "ee80a456b3ed1d9a4446ea2e65189f89053484726e3be921b74bd71b3946009c",
+    "runs/phase14/seed-1500000000/checkpoint-001000.json": "4875c2e3139102448f7f2876fd016038c3f6afce76000c7d4db8fc6e1963aee7",
+    "runs/phase14/seed-1500000000/checkpoint-005000.json": "aefce08d8cc3dda8f8621d27094c5732522e71a2c3037e968cfd6dc93b422c24",
+    "runs/phase14/seed-1500000000/checkpoint-010000.json": "c6d51e59c3f8c68a398e1840f47ff0ad03d5ea9acd97170d1922fd0e0d5f95a8",
+    "runs/phase14/seed-1500000000/checkpoint-025000.json": "61ef31eb7381e4cfb3eace5fd18b5b7fbfac277193f267745bd0307b1d03a0b0",
+    "runs/phase14/seed-1500000000/checkpoint-050000.json": "a566392fd3d3461e3dfdba30b84f8183cd2b9ebc2b9e979b22c7ad3649450c64",
+    "runs/phase14/seed-1500000000/episodes-from-000000-4tu3hyu1.jsonl": "2ab9b67ff3f00e99a02696daade3713d7ec65b4f0f5e97900e82716d008c0d5a",
+    "runs/phase14/seed-1500000000/episodes-from-010000-jh68vllm.jsonl": "597c838b9856c827eb1f31f057f974e2ecc049ca84759acf0f7f8dd7b0926165",
+    "runs/phase14/seed-1500000000/game-000000.npz": "d4866dc857b6983a1a84340af352592530e4e893b0b0aee37176f11a2aa14ceb",
+    "runs/phase14/seed-1500000000/game-001000.npz": "e48b55849557682c28667d47ecdb7c9812d3d945440f6b7de14b2c8836815752",
+    "runs/phase14/seed-1500000000/game-005000.npz": "8a80df30eb8c053df36599b2625fc762cd31bd12bf7967f5016154660f6c23cc",
+    "runs/phase14/seed-1500000000/game-010000.npz": "05578839df52b50454fd65ffa183e55d68d55010556aa68a948c5ab66629910b",
+    "runs/phase14/seed-1500000000/game-025000.npz": "ae75ca234b003261f3c568ae03b309bae8ba8988ac8081f926900006a67daaa5",
+    "runs/phase14/seed-1500000000/game-050000.npz": "719c80d1214afed0b52912a42554fde70a5f5e3e192761203b5424f2b517413f",
+    "runs/phase14/seed-1500000000/segment-000000-010000.json": "95a04bfa2da54674e5e056df65d8ddf0200ae8661692d96437038256f451e36c",
+    "runs/phase14/seed-1500000000/segment-010000-050000.json": "820fef73712e2f246ee4699cdaeea6afb695082e2bd4b59bb43f9d3748da4265",
+    "runs/phase14/seed-1600000000/checkpoint-000000.json": "54f41eec3dbc040a0c82c0cf4cd5ae76dbf080db5cb29663b85ba22f23ef2e4b",
+    "runs/phase14/seed-1600000000/checkpoint-001000.json": "70a39f15470328b9be345f04d3ad18ac55acb7e080aa513b98022259e4b698e7",
+    "runs/phase14/seed-1600000000/checkpoint-005000.json": "e70be89e6044c065b40c53ac648e3f3dfac01237b6ec740c92298c1cab273d66",
+    "runs/phase14/seed-1600000000/checkpoint-010000.json": "61757a820153173aa5b81575dbb3a43cb273f3112babdcdc3f2bc8a471a9a990",
+    "runs/phase14/seed-1600000000/checkpoint-025000.json": "a23f9b32fa156a7952b03bd10f994b474b26aeb99c52814d4162f47bfdef78a1",
+    "runs/phase14/seed-1600000000/checkpoint-050000.json": "7e709778fe23a1673d349bafdb0918b162548ca27fd24d006cad102298e3b3cf",
+    "runs/phase14/seed-1600000000/episodes-from-000000-vqkv3iw6.jsonl": "d463eb2dfa028e5bb9708d8d69c9a02a264e7cfc226a41bcdcece79f1778470a",
+    "runs/phase14/seed-1600000000/episodes-from-010000-_l731iv9.jsonl": "97e8f08646086e50b9ed6e03543aad3f28d2ae53d25e130eaedfa1809934d7f8",
+    "runs/phase14/seed-1600000000/game-000000.npz": "e88c074e0a930cfae731197dfc8dfd5f6f80904184f2c221ed159e7a0ca2bfd7",
+    "runs/phase14/seed-1600000000/game-001000.npz": "ffa9de0d65086674fefb2e7161040603b30e10e2adf12f0da8952c7571a9bdf0",
+    "runs/phase14/seed-1600000000/game-005000.npz": "51ed5ef152d933f9e1e7daa844d5998368d3a5ca0f9371f3ccf4e5b89a8ffe18",
+    "runs/phase14/seed-1600000000/game-010000.npz": "06c20cbd4b8ded60b7813bdb4365d90626a315163f94b0a85b0a9f667fdfc533",
+    "runs/phase14/seed-1600000000/game-025000.npz": "4e2d2959e6e6225812fc89bf6c6d5adb993f0a39f9d5fdba5d2d1728a762ee02",
+    "runs/phase14/seed-1600000000/game-050000.npz": "8e18558ca97faeb3fac387282497bcbdce862ddf6755c2f6da9d925e5b20e329",
+    "runs/phase14/seed-1600000000/segment-000000-010000.json": "af8ec19ba479d60f345de60fdb15ab8c8519854f86e294f763b143d433a3996f",
+    "runs/phase14/seed-1600000000/segment-010000-050000.json": "80435714478d5f440f757c1266f4d9a2d22dc02c507e03ada758081fe0c2cbfa",
+    "runs/phase14/seed-1700000000/checkpoint-000000.json": "5e0902038cd0ffb6fadbb6f79c52658b05576f83880798711df16ea065a04b2c",
+    "runs/phase14/seed-1700000000/checkpoint-001000.json": "9fce6b8c5ecafb8ba087b61427045c08a86660a50107e3540ef820d16b4e7c2c",
+    "runs/phase14/seed-1700000000/checkpoint-005000.json": "46138f6bd2c4866943b96c5cf6ca056d5e59cf525867a782992f12f715692bc7",
+    "runs/phase14/seed-1700000000/checkpoint-010000.json": "b888a07eb79c681dce62676d414a0c96be4176c3876a8fdc5111fa059253e29d",
+    "runs/phase14/seed-1700000000/checkpoint-025000.json": "9a4793e87686a96dc23337d8526bf5fc8c1aacf513620b42aae0462640bcf160",
+    "runs/phase14/seed-1700000000/checkpoint-050000.json": "6f4e568417289098380496fbaf23a4796c85778afc6d950488413272945d3216",
+    "runs/phase14/seed-1700000000/episodes-from-000000-r9r8p2_l.jsonl": "7f7ab6025aea065a69e091e892de647bb6d7142bc669bacac219cf0020dbac0c",
+    "runs/phase14/seed-1700000000/episodes-from-010000-vtgs1fq7.jsonl": "db173e38f8c59f875fe70d104ec18074c08edff74ce0f2f3fbce2ed922606aff",
+    "runs/phase14/seed-1700000000/game-000000.npz": "e3c8d6b21d6e644dea096372ca32568745f37afb675660cc244cb4059adf4767",
+    "runs/phase14/seed-1700000000/game-001000.npz": "ccbb70d60379dea8810dc4137ade9331d2f1792ef94fd96d5ca532a7d90f55b1",
+    "runs/phase14/seed-1700000000/game-005000.npz": "4c2080226ea89be9cc0211ba02016532c1d793a40f017629c685f129a60fc29b",
+    "runs/phase14/seed-1700000000/game-010000.npz": "11b957f885db40d6a15ac482f982efece9bd0bcba84c9e98128722f2434b4a24",
+    "runs/phase14/seed-1700000000/game-025000.npz": "cf092847faa2f81ba939f4ee745346b3c87359a048fb4da3f6fd0385aac12b75",
+    "runs/phase14/seed-1700000000/game-050000.npz": "ce19bb60dc95e7aebe851a5717d92625118376d7b4feb1dd64d179dfdfc75042",
+    "runs/phase14/seed-1700000000/segment-000000-010000.json": "ded3ee26111056e80276ba2269582bac68c9c4623e9c0dc654af345b82ff2916",
+    "runs/phase14/seed-1700000000/segment-010000-050000.json": "593ee422f48ad46acfbf526df723dc455a970bfbcfa93f996d7abb46c74129ff",
+    "runs/phase14/smoke/halfway.npz": "f30264149ba90eca06d2b35b771d746fbdd019bc2e6a0dab0f8665ec5be8900c",
+    "runs/phase14/smoke-gate.json": "1b9383e3f05e919576e6540b331d05c6670e4e81f6618005f3ed2652d714371d"
+  }
+}

@@ -1,8 +1,9 @@
-# 2048攻略学習AI — Phase 0〜1.3
+# 2048攻略学習AI — Phase 0〜1.4
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
 実装しました。Phase 1.1では停滞診断と、合法操作を一貫して選択・学習する独立DQNを追加しました。
+Phase 1.4ではAfterstate TD(0)とN-Tuple Networkによる独立した学習・比較実験を追加しました。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -574,3 +575,107 @@ NaN・異常中断はなく、勾配clipも発生していません。最終用6
 ゲーム別の差は[対応差データ](artifacts/phase13/paired-differences.json)にあります。
 
 ![Phase 1.3の学習曲線と対応差](artifacts/phase13/learning-curves.png)
+
+## Phase 1.4: Afterstate TD LearningとN-Tuple Network
+
+基準は`c808612`です。既存ゲーム・DQNは維持し、独立した`learning_2048_phase14`を追加しました。
+Afterstateは既存ルールで移動・合体した直後、新規タイルが出る前の盤面です。
+行動値を`合体得点 + 学習したAfterstate価値`として合法方向から選びます。
+学習前の対照も合体得点を比較するため、合法ランダムとは別の方策です。
+
+表現は空き0、タイル2**kをkとするlog₂整数です。
+横4本・縦4本・2×2全9個の計17パターンの重み表をゼロで初期化し、TD(0)で更新します。
+表の和に対する学習率0.1、割引率1、合体得点のみの報酬に固定しました。
+同点は一様乱数で選び、固定方向の優先順や対称性による重み共有はありません。
+2048で終了する実験なので、タイル値0〜2048を損失なく表す12値の表を使います。
+原作の継続プレイ・2048を超えるタイルに対応する旧環境は変更していません。
+
+[参考論文](https://mszubert.github.io/papers/Szubert_2014_CIG.pdf)
+（Szubert & Jaśkowski, 2014; DOI: 10.1109/CIG.2014.6932907）を基にした独立実装で、
+論文のゲーム数・評価条件・性能を再現したものではありません。
+CPU高速化用にNumba 0.62.1とllvmlite 0.45.1を追加し、既存依存の版は維持しています。
+高速な移動参照表は既存合体関数から生成し、タイル生成の乱数順・セル列挙順を含めて旧環境と照合します。
+
+固定計画は[phase14-plan.json](configs/phase14-plan.json)です。
+学習seedは1,300,000,000 / 1,400,000,000 / 1,500,000,000 / 1,600,000,000 / 1,700,000,000、
+独立検証は71000〜71049、予約最終セット72000〜72099は未使用です。
+過去の最終セットも選択・調整には使いません。
+評価は0 / 1000 / 5000 / 10000 / 25000 / 50000ゲームで、主比較は固定50,000とゼロ初期化との差です。
+Phase 1.3の5つのBaseline固定100kモデルも同じ検証セットで読み取り評価しますが、
+学習量と価値表現が異なる参考比較として扱います。
+
+```powershell
+# Python 3.12.12専用venvにlockどおり同期
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
+
+# 旧成果物のハッシュを読み取り保存（新しい実験先の準備）
+.\.venv\Scripts\python.exe scripts/prepare_phase14.py
+
+# 100ゲームの単一seed試験。50ゲームで保存・復元し完全一致を確認
+.\.venv\Scripts\python.exe scripts/experiment_phase14.py smoke
+
+# 全5seedを0 / 1000 / 5000 / 10000で評価・保存
+.\.venv\Scripts\python.exe scripts/experiment_phase14.py train --until 10000
+
+# 処理時間・資源の確認後、10k保存モデルから50kへ再開
+.\.venv\Scripts\python.exe scripts/experiment_phase14.py train --until 50000
+
+# 合法ランダム、更新なしN-Tuple、旧DQNを共通検証seedで評価
+.\.venv\Scripts\python.exe scripts/experiment_phase14.py references
+.\.venv\Scripts\python.exe scripts/analyze_phase14.py
+.\.venv\Scripts\python.exe scripts/verify_phase14.py
+```
+
+既定の出力先には今回の結果が存在します。再実行は各コマンドに共通の`--root runs/新しい名前`、
+分析には同じ`--root`と`--output artifacts/新しい名前`を指定します。
+保存/旧環境の検証にも同じ`--root`と`--output artifacts/新しい名前/verification.json`を指定します。
+参考比較と旧モデル再現の検証には、保存済みの`runs/phase13/`のモデル・検証結果が必要です。
+既存のモデル・評価ファイルの上書きは拒否します。
+各段階は事前計画・ソース・依存の一致を確認し、スモーク合格前の学習を拒否します。
+全5seedの10k完了前に50kへ延長することも拒否します。
+Numbaは単一スレッド、各seedの段階ごとに900秒・RSS768MiBを上限とし、非有限値では中断してログを残します。
+
+保存モデルの読込と推論のみの実行例です。
+
+```python
+from pathlib import Path
+from learning_2048_phase14.experiment import load_verified
+
+model = load_verified(Path("runs/phase14/seed-1300000000/game-050000.npz"))
+result = model.episode(71330)  # learning=Falseが既定。重みは変わらない
+print(result["score"], result["max_tile"], result["won"])
+```
+
+再開はゲーム境界単位です。次のゲームseedは`学習seed + 完了ゲーム数`、
+タイル生成と方策の乱数列はそのseedから復元するので、隠れたグローバル乱数状態を持ちません。
+同じCPU・固定依存で、保存・復元後の行動列・全重みの一致を検証しています。
+ゲーム途中の復旧や異なるCPU・LLVM版でのビット一致は保証していません。
+モデル・全ゲームログはGit除外の`runs/phase14/`に保存します。
+
+5seed×50,000ゲームを完了し、**独立検証セット上で正の学習効果を確認しました。**
+
+| 共通検証セット | 平均得点 | 中央値 | 最大タイル | 2048達成率 |
+| --- | ---: | ---: | ---: | ---: |
+| A 合法ランダム | 1051.84 | 1036 | 256 | 0% |
+| B 未学習N-Tuple | 1936.64 | 1900 | 256 | 0% |
+| C 学習済みN-Tuple 50k | 19874.61 | 20556 | 2048 | 29.6% |
+| D Phase 1.3 DQN固定100k（参考） | 2011.87 | 1776 | 512 | 0% |
+
+C−Bは全5seedで正、平均**+17,937.97点**、学習seed単位t95区間**[16,858.43, 19,017.50]**、
+学習seedとゲームseedのcrossed bootstrap 95%区間**[16,804.52, 19,076.10]**でした。
+2048達成率は22〜48%とseed差があり、全体29.6%のseed単位t95区間は[16.53%, 42.67%]です。
+主比較は同じゼロ初期化と即時合体得点を使うC−Bです。
+DQNとは学習操作数が約511倍異なるため、同じ学習予算での優位性の証拠とは扱いません。
+
+25万ゲーム・255,725,820操作の学習処理は527.03秒（約474ゲーム/秒）、
+検証・保存を含む壁時計合計533.63秒、最大RSS112.95MiBでした。
+モデルは重み約1.35MiB、圧縮保存約0.74〜0.75MiBです。異常中断・NaN・打ち切りはありません。
+pytest **172件PASS**、ruff check / format成功、Phase 0の100ゲームも再現しました。
+既存635成果物のハッシュ、旧DQN750ゲーム、全新保存モデル1500ゲームの再推論、
+学習済み方策50ゲームの既存環境での再生が一致しました。
+
+条件・全結果・不確実性・残課題は[Phase 1.4報告](docs/phase1.4-report.md)、
+[統計要約](artifacts/phase14/study-summary.json)、[対応差](artifacts/phase14/paired-differences.json)に保存しています。
+予約最終セットは未使用です。次の課題は達成率と学習の安定性を改善し、予算を揃えた比較と未使用データで確かめることです。
+
+![Phase 1.4の学習曲線](artifacts/phase14/learning-curves.png)

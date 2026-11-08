@@ -1,0 +1,42 @@
+{
+  "seed-1300000000": {
+    "games": 50000,
+    "steps": 51080449,
+    "wins": 13017,
+    "truncated": 0,
+    "maximum_episode_mean_abs_td": 436.14551875231075,
+    "nonfinite_or_aborted": 0
+  },
+  "seed-1400000000": {
+    "games": 50000,
+    "steps": 51133270,
+    "wins": 13739,
+    "truncated": 0,
+    "maximum_episode_mean_abs_td": 580.1721788354822,
+    "nonfinite_or_aborted": 0
+  },
+  "seed-1500000000": {
+    "games": 50000,
+    "steps": 50836825,
+    "wins": 13119,
+    "truncated": 0,
+    "maximum_episode_mean_abs_td": 453.3758500149993,
+    "nonfinite_or_aborted": 0
+  },
+  "seed-1600000000": {
+    "games": 50000,
+    "steps": 50844127,
+    "wins": 13081,
+    "truncated": 0,
+    "maximum_episode_mean_abs_td": 506.1309124040015,
+    "nonfinite_or_aborted": 0
+  },
+  "seed-1700000000": {
+    "games": 50000,
+    "steps": 51831149,
+    "wins": 12527,
+    "truncated": 0,
+    "maximum_episode_mean_abs_td": 426.3849743476281,
+    "nonfinite_or_aborted": 0
+  }
+}
