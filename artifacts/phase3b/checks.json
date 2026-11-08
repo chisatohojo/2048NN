@@ -1,0 +1,22 @@
+{
+  "base_commit": "26b6f5f",
+  "python": "3.12.12",
+  "initial_pytest": {"passed": 223, "seconds": 47.23},
+  "final_pytest": {"passed": 246, "seconds": 48.42},
+  "ruff_check": "passed",
+  "ruff_format_check": {"passed": true, "files": 86},
+  "wheel_build": "passed",
+  "wheel_phase3b_python_files": 5,
+  "wheel_original_mit_license_present": true,
+  "model_and_learning_logs_ignored_by_git": true,
+  "final_evaluation_sets_used": false,
+  "push_performed": false,
+  "commands": [
+    ".venv/Scripts/python.exe -m pytest -q",
+    ".venv/Scripts/python.exe -m ruff check .",
+    ".venv/Scripts/python.exe -m ruff format --check .",
+    ".tools/bootstrap/bin/uv.exe build --wheel --out-dir dist/phase3b --cache-dir .cache/uv",
+    ".venv/Scripts/python.exe scripts/analyze_phase3b.py",
+    ".venv/Scripts/python.exe scripts/verify_phase3b.py"
+  ]
+}

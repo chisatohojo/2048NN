@@ -1,0 +1,2129 @@
+{
+  "base_commit": "26b6f5f",
+  "registration": {
+    "plan": {
+      "base_commit": "26b6f5f",
+      "old_training_seeds": [
+        1300000000,
+        1400000000,
+        1500000000,
+        1600000000,
+        1700000000
+      ],
+      "new_training_seeds": [
+        1310000000,
+        1410000000,
+        1510000000,
+        1610000000,
+        1710000000
+      ],
+      "old_root": "runs/phase3a",
+      "checkpoints": [
+        50000,
+        100000
+      ],
+      "validation_seeds": [
+        81000,
+        81199
+      ],
+      "primary_comparison": "pooled ten seeds: 100k minus 50k 2048 reach rate",
+      "practical_improvement": 0.05,
+      "alpha": 0.1,
+      "gamma": 1.0,
+      "max_episode_steps": 2000,
+      "symmetry": false,
+      "radix": 12,
+      "initial_weights": 0.0,
+      "smoke_games_included_in_budget": 10,
+      "maximum_learning_executions": 500000,
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261112,
+      "ci_method": "seed t95 df4/df9; crossed seed-game bootstrap sensitivity",
+      "decision_rule": "A if both CI lower bounds >=0.05; B if both upper bounds <0.05; C otherwise",
+      "future_precision_half_width": 0.025,
+      "diagnostics": "terminal logs only; no inference replay to fill missing first-1024 times",
+      "numba_threads": 1,
+      "memory_mib": 768,
+      "segment_seconds": 900,
+      "final_sets_used": false,
+      "no_model_or_checkpoint_selection": true
+    },
+    "plan_sha256": "3a44d0ad6bf46ad029ebd1a23afbee8a64999551e90b9234e438f93498f532a7",
+    "runtime": {
+      "learner": {
+        "python": "3.12.12",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "packages": {
+          "numpy": "2.3.4",
+          "numba": "0.62.1",
+          "llvmlite": "0.45.1",
+          "gymnasium": "1.2.2",
+          "torch": "2.9.0+cpu",
+          "stable-baselines3": "2.7.0",
+          "psutil": "7.1.3"
+        },
+        "source": {
+          "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+          "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+          "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+          "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+          "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+          "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+        },
+        "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+      },
+      "source": {
+        "__init__.py": "90071db9ae018e84938d53640382a1f7a5578c877de690d31150af4b18b89707",
+        "diagnostics.py": "05951e572c143eb8d3d425ec9fd447572e0bad64149b05d6f3e2cd5daa394d94",
+        "experiment.py": "c7f1c27af6bcf7aaa6ae37b09815bc1b357fe50491a7d768701a3187e1fc0ad9",
+        "protocol.py": "77e6598c15cff47c7e8e37e0ecbef01f3c197cb9dc25286cdecbb55030316d29",
+        "statistics.py": "3513b90c65a4983199fd749bc071d0c3c7aa9265bab9972230885a8559aa0752"
+      },
+      "driver": "2c7cb8943c8cf62045fe1539b42b5a22a48ae337221cc46440903e43d2284285"
+    },
+    "old_checkpoint_sha256": {
+      "runs/phase3a/seed-1300000000/game-050000.npz": "0b2be494bb6cc820d4c00dd749b324aa7dbd2fc6180e89ab3f6c7968288a0ef6",
+      "runs/phase3a/seed-1300000000/checkpoint-050000.json": "3b6227a41fbafaf956566619287425031ab42ad7e2f76902f48c54b8df22960c",
+      "runs/phase3a/seed-1300000000/game-100000.npz": "542e23ed0c7eb3de3f237580b3636327143c876cde90a1537c3dfe90e8b146c2",
+      "runs/phase3a/seed-1300000000/checkpoint-100000.json": "30351cfac2be939b3a237767810c640f3a476b0611251976e7cef996f43e6a1e",
+      "runs/phase3a/seed-1400000000/game-050000.npz": "3d284cc65f795c7bd23caff554e3fe4aeda0ccc4577b43a904e5efd1b7efee5f",
+      "runs/phase3a/seed-1400000000/checkpoint-050000.json": "f7781f7689ba14813a939389e5e7d759fe93d8af627270f4a49278e900500abe",
+      "runs/phase3a/seed-1400000000/game-100000.npz": "770a2d5dccf3b38b9e696ad01a3c05f48031cd75a4de464c39d06ab435ed77f2",
+      "runs/phase3a/seed-1400000000/checkpoint-100000.json": "0ec07288325f50221c0a548d2fd6f7ff31ab9ebaa1db426151b6e3bfe48a9c8c",
+      "runs/phase3a/seed-1500000000/game-050000.npz": "719c80d1214afed0b52912a42554fde70a5f5e3e192761203b5424f2b517413f",
+      "runs/phase3a/seed-1500000000/checkpoint-050000.json": "b28bd0cb252ba50fb1fa615534dced46a2e09650c98ec7dc0589f7d87328b9d6",
+      "runs/phase3a/seed-1500000000/game-100000.npz": "990e439919e057a810db88b85d20d46990bba45c38a93d56cf0646e64e646ce6",
+      "runs/phase3a/seed-1500000000/checkpoint-100000.json": "6e5c19bb670134f63699bf1a1a66f4086a8bb8f615efd91eb3d0833a1bce9ceb",
+      "runs/phase3a/seed-1600000000/game-050000.npz": "8e18558ca97faeb3fac387282497bcbdce862ddf6755c2f6da9d925e5b20e329",
+      "runs/phase3a/seed-1600000000/checkpoint-050000.json": "283b8f3db307c42b2f0f84d5ee1666ee240c358e1c4ad6ffb80cfe50a8d96ae0",
+      "runs/phase3a/seed-1600000000/game-100000.npz": "a6b796b70f4aedc18dfdcb29ca140bdfeff8a90be16a8f5a67a1c27f27aeb77b",
+      "runs/phase3a/seed-1600000000/checkpoint-100000.json": "8551f3a8f2b6577c96bf42ca8c37afbcd52596d438f7e0abdf93a1a3bf99d883",
+      "runs/phase3a/seed-1700000000/game-050000.npz": "ce19bb60dc95e7aebe851a5717d92625118376d7b4feb1dd64d179dfdfc75042",
+      "runs/phase3a/seed-1700000000/checkpoint-050000.json": "53429d43a9d08b8075e2e5f008a579611684d98e05a4be9d8f6a2f69a424f5fe",
+      "runs/phase3a/seed-1700000000/game-100000.npz": "9d7c2ccba5300b5e833fd884deab8b615069981214be4068044e0fe628ed0374",
+      "runs/phase3a/seed-1700000000/checkpoint-100000.json": "28482d615864b9d6e8f1129e69f2fe49a7acd3b5e9c77027c3cc44246febaaa8"
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "counted_learning_games": 10,
+    "seed": 1310000000,
+    "weight_sha256": "3fba2c4f8077e9bcd4fe734287be93b43e51fb7f31c41f651366b6aeabdf7225",
+    "next_game_seed": 1310000010,
+    "next_policy_seed": 1100821627786,
+    "state_roundtrip_identical": true,
+    "note": "No duplicate learning control: these ten games are continued by main training"
+  },
+  "cohorts": {
+    "old_five": {
+      "learning_seeds": [
+        1300000000,
+        1400000000,
+        1500000000,
+        1600000000,
+        1700000000
+      ],
+      "checkpoints": {
+        "50000": {
+          "games": 1000,
+          "mean_score": 20227.056,
+          "median_score": 21002.0,
+          "score_std": 5220.931354564344,
+          "score_quantiles": {
+            "p05": 8166.6,
+            "p25": 18598.0,
+            "p50": 21002.0,
+            "p75": 23373.0,
+            "p95": 26764.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.988,
+            "1024": 0.921,
+            "2048": 0.339
+          },
+          "mean_length": 1097.58,
+          "median_length": 1118.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 1000,
+          "mean_score": 20966.244,
+          "median_score": 21486.0,
+          "score_std": 5401.637247485009,
+          "score_quantiles": {
+            "p05": 8850.400000000001,
+            "p25": 18811.0,
+            "p50": 21486.0,
+            "p75": 24372.0,
+            "p95": 29044.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.989,
+            "1024": 0.937,
+            "2048": 0.32
+          },
+          "mean_length": 1140.166,
+          "median_length": 1174.0,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "new_five": {
+      "learning_seeds": [
+        1310000000,
+        1410000000,
+        1510000000,
+        1610000000,
+        1710000000
+      ],
+      "checkpoints": {
+        "50000": {
+          "games": 1000,
+          "mean_score": 19871.872,
+          "median_score": 20934.0,
+          "score_std": 5295.721295504103,
+          "score_quantiles": {
+            "p05": 8000.0,
+            "p25": 17146.0,
+            "p50": 20934.0,
+            "p75": 23007.0,
+            "p95": 26432.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.989,
+            "1024": 0.907,
+            "2048": 0.34
+          },
+          "mean_length": 1079.683,
+          "median_length": 1102.5,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 1000,
+          "mean_score": 20564.128,
+          "median_score": 21290.0,
+          "score_std": 5799.12818407313,
+          "score_quantiles": {
+            "p05": 7875.4,
+            "p25": 18677.0,
+            "p50": 21290.0,
+            "p75": 24293.0,
+            "p95": 29332.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.979,
+            "1024": 0.914,
+            "2048": 0.304
+          },
+          "mean_length": 1119.213,
+          "median_length": 1155.5,
+          "truncation_rate": 0.0
+        }
+      }
+    },
+    "all_ten": {
+      "learning_seeds": [
+        1300000000,
+        1400000000,
+        1500000000,
+        1600000000,
+        1700000000,
+        1310000000,
+        1410000000,
+        1510000000,
+        1610000000,
+        1710000000
+      ],
+      "checkpoints": {
+        "50000": {
+          "games": 2000,
+          "mean_score": 20049.464,
+          "median_score": 20972.0,
+          "score_std": 5260.144124147874,
+          "score_quantiles": {
+            "p05": 8079.8,
+            "p25": 18011.0,
+            "p50": 20972.0,
+            "p75": 23210.0,
+            "p95": 26696.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.9885,
+            "1024": 0.914,
+            "2048": 0.3395
+          },
+          "mean_length": 1088.6315,
+          "median_length": 1113.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 2000,
+          "mean_score": 20765.186,
+          "median_score": 21410.0,
+          "score_std": 5606.114618696533,
+          "score_quantiles": {
+            "p05": 8160.2,
+            "p25": 18743.0,
+            "p50": 21410.0,
+            "p75": 24333.0,
+            "p95": 29233.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.984,
+            "1024": 0.9255,
+            "2048": 0.312
+          },
+          "mean_length": 1129.6895,
+          "median_length": 1168.0,
+          "truncation_rate": 0.0
+        }
+      }
+    }
+  },
+  "seed_results": {
+    "1300000000": {
+      "cohort": "old",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20839.44,
+          "median_score": 21552.0,
+          "score_std": 5071.773088150578,
+          "score_quantiles": {
+            "p05": 8891.0,
+            "p25": 19201.0,
+            "p50": 21552.0,
+            "p75": 24039.0,
+            "p95": 27132.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.92,
+            "2048": 0.34
+          },
+          "mean_length": 1131.08,
+          "median_length": 1154.5,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 21084.18,
+          "median_score": 22322.0,
+          "score_std": 5709.272469259215,
+          "score_quantiles": {
+            "p05": 7920.6,
+            "p25": 18989.0,
+            "p50": 22322.0,
+            "p75": 24328.0,
+            "p95": 28837.999999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.92,
+            "2048": 0.35
+          },
+          "mean_length": 1141.845,
+          "median_length": 1182.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": 0.009999999999999953,
+      "score_difference": 244.7400000000016
+    },
+    "1400000000": {
+      "cohort": "old",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20247.88,
+          "median_score": 20926.0,
+          "score_std": 4805.63876349712,
+          "score_quantiles": {
+            "p05": 8653.400000000001,
+            "p25": 19099.0,
+            "p50": 20926.0,
+            "p75": 22617.0,
+            "p95": 26697.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.935,
+            "2048": 0.355
+          },
+          "mean_length": 1095.41,
+          "median_length": 1114.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 20938.38,
+          "median_score": 21208.0,
+          "score_std": 5615.274704378063,
+          "score_quantiles": {
+            "p05": 9427.2,
+            "p25": 17835.0,
+            "p50": 21208.0,
+            "p75": 24456.0,
+            "p95": 29929.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.945,
+            "2048": 0.305
+          },
+          "mean_length": 1138.495,
+          "median_length": 1146.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.04999999999999999,
+      "score_difference": 690.5
+    },
+    "1500000000": {
+      "cohort": "old",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19713.16,
+          "median_score": 20872.0,
+          "score_std": 5314.606289695631,
+          "score_quantiles": {
+            "p05": 8067.0,
+            "p25": 17256.0,
+            "p50": 20872.0,
+            "p75": 22574.0,
+            "p95": 26656.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.915,
+            "2048": 0.345
+          },
+          "mean_length": 1067.32,
+          "median_length": 1087.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 20362.8,
+          "median_score": 21048.0,
+          "score_std": 5409.435285734803,
+          "score_quantiles": {
+            "p05": 8626.2,
+            "p25": 18289.0,
+            "p50": 21048.0,
+            "p75": 23694.0,
+            "p95": 27429.8
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.93,
+            "2048": 0.305
+          },
+          "mean_length": 1112.015,
+          "median_length": 1152.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.03999999999999998,
+      "score_difference": 649.6399999999994
+    },
+    "1600000000": {
+      "cohort": "old",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19546.0,
+          "median_score": 20370.0,
+          "score_std": 5596.54178935528,
+          "score_quantiles": {
+            "p05": 7908.0,
+            "p25": 16576.0,
+            "p50": 20370.0,
+            "p75": 22768.0,
+            "p95": 27159.59999999999
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.975,
+            "1024": 0.915,
+            "2048": 0.3
+          },
+          "mean_length": 1068.975,
+          "median_length": 1099.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 21107.26,
+          "median_score": 21310.0,
+          "score_std": 4989.501066928879,
+          "score_quantiles": {
+            "p05": 13199.6,
+            "p25": 18924.0,
+            "p50": 21310.0,
+            "p75": 24355.0,
+            "p95": 29044.6
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.96,
+            "2048": 0.28
+          },
+          "mean_length": 1154.58,
+          "median_length": 1174.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.019999999999999962,
+      "score_difference": 1561.2599999999984
+    },
+    "1700000000": {
+      "cohort": "old",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20788.8,
+          "median_score": 21528.0,
+          "score_std": 5198.95143660729,
+          "score_quantiles": {
+            "p05": 9084.0,
+            "p25": 19541.0,
+            "p50": 21528.0,
+            "p75": 24400.0,
+            "p95": 26591.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.92,
+            "2048": 0.355
+          },
+          "mean_length": 1125.115,
+          "median_length": 1167.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 21338.6,
+          "median_score": 22774.0,
+          "score_std": 5258.38691661465,
+          "score_quantiles": {
+            "p05": 7986.8,
+            "p25": 19808.0,
+            "p50": 22774.0,
+            "p75": 24553.0,
+            "p95": 27378.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.93,
+            "2048": 0.36
+          },
+          "mean_length": 1153.895,
+          "median_length": 1197.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": 0.0050000000000000044,
+      "score_difference": 549.7999999999993
+    },
+    "1310000000": {
+      "cohort": "new",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 20280.0,
+          "median_score": 21248.0,
+          "score_std": 5150.960427593399,
+          "score_quantiles": {
+            "p05": 8893.0,
+            "p25": 18178.0,
+            "p50": 21248.0,
+            "p75": 23279.0,
+            "p95": 26629.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.995,
+            "1024": 0.915,
+            "2048": 0.36
+          },
+          "mean_length": 1098.18,
+          "median_length": 1113.5,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 21149.24,
+          "median_score": 22430.0,
+          "score_std": 5090.686822425841,
+          "score_quantiles": {
+            "p05": 8836.4,
+            "p25": 19188.0,
+            "p50": 22430.0,
+            "p75": 24363.0,
+            "p95": 27040.0
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.99,
+            "1024": 0.94,
+            "2048": 0.3
+          },
+          "mean_length": 1150.925,
+          "median_length": 1193.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.06,
+      "score_difference": 869.2400000000016
+    },
+    "1410000000": {
+      "cohort": "new",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19755.68,
+          "median_score": 20708.0,
+          "score_std": 4720.30782336668,
+          "score_quantiles": {
+            "p05": 8892.4,
+            "p25": 16771.0,
+            "p50": 20708.0,
+            "p75": 22442.0,
+            "p95": 25547.199999999993
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 1.0,
+            "1024": 0.93,
+            "2048": 0.385
+          },
+          "mean_length": 1068.69,
+          "median_length": 1087.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 20533.14,
+          "median_score": 21060.0,
+          "score_std": 5061.4776538677925,
+          "score_quantiles": {
+            "p05": 10113.600000000002,
+            "p25": 19268.0,
+            "p50": 21060.0,
+            "p75": 23070.0,
+            "p95": 29351.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.94,
+            "2048": 0.325
+          },
+          "mean_length": 1107.91,
+          "median_length": 1122.0,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.06,
+      "score_difference": 777.4599999999991
+    },
+    "1510000000": {
+      "cohort": "new",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19877.34,
+          "median_score": 21010.0,
+          "score_std": 5337.628363527728,
+          "score_quantiles": {
+            "p05": 7996.2,
+            "p25": 18322.0,
+            "p50": 21010.0,
+            "p75": 22773.0,
+            "p95": 26709.2
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.98,
+            "1024": 0.915,
+            "2048": 0.345
+          },
+          "mean_length": 1075.07,
+          "median_length": 1077.0,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 21325.68,
+          "median_score": 21816.0,
+          "score_std": 5259.438422512522,
+          "score_quantiles": {
+            "p05": 9935.4,
+            "p25": 20018.0,
+            "p50": 21816.0,
+            "p75": 24393.0,
+            "p95": 29239.199999999997
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.985,
+            "1024": 0.95,
+            "2048": 0.34
+          },
+          "mean_length": 1153.635,
+          "median_length": 1187.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.004999999999999949,
+      "score_difference": 1448.3400000000001
+    },
+    "1610000000": {
+      "cohort": "new",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19731.04,
+          "median_score": 20844.0,
+          "score_std": 6177.439468772783,
+          "score_quantiles": {
+            "p05": 7334.4,
+            "p25": 16808.0,
+            "p50": 20844.0,
+            "p75": 24022.0,
+            "p95": 28581.799999999996
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.87,
+            "2048": 0.31
+          },
+          "mean_length": 1078.145,
+          "median_length": 1127.5,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 20175.9,
+          "median_score": 21268.0,
+          "score_std": 6841.836321577437,
+          "score_quantiles": {
+            "p05": 6375.6,
+            "p25": 16220.0,
+            "p50": 21268.0,
+            "p75": 24512.0,
+            "p95": 29972.799999999992
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.965,
+            "1024": 0.875,
+            "2048": 0.265
+          },
+          "mean_length": 1106.02,
+          "median_length": 1147.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.044999999999999984,
+      "score_difference": 444.8600000000006
+    },
+    "1710000000": {
+      "cohort": "new",
+      "checkpoints": {
+        "50000": {
+          "games": 200,
+          "mean_score": 19715.3,
+          "median_score": 20680.0,
+          "score_std": 5009.662919080891,
+          "score_quantiles": {
+            "p05": 8314.0,
+            "p25": 16819.0,
+            "p50": 20680.0,
+            "p75": 23014.0,
+            "p95": 25909.399999999998
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 1.0,
+            "1024": 0.905,
+            "2048": 0.3
+          },
+          "mean_length": 1078.33,
+          "median_length": 1106.5,
+          "truncation_rate": 0.0
+        },
+        "100000": {
+          "games": 200,
+          "mean_score": 19636.68,
+          "median_score": 21096.0,
+          "score_std": 6393.392922612732,
+          "score_quantiles": {
+            "p05": 6679.6,
+            "p25": 16355.0,
+            "p50": 21096.0,
+            "p75": 24086.0,
+            "p95": 28379.599999999995
+          },
+          "max_tile": 2048,
+          "reach_rates": {
+            "512": 0.97,
+            "1024": 0.865,
+            "2048": 0.29
+          },
+          "mean_length": 1077.575,
+          "median_length": 1119.5,
+          "truncation_rate": 0.0
+        }
+      },
+      "win_difference": -0.010000000000000009,
+      "score_difference": -78.61999999999898
+    }
+  },
+  "primary": {
+    "mean_difference": -0.027500000000000004,
+    "learning_seed_means": [
+      0.01,
+      -0.05,
+      -0.04,
+      -0.02,
+      0.005,
+      -0.06,
+      -0.06,
+      -0.005,
+      -0.045,
+      -0.01
+    ],
+    "learning_seed_sample_std": 0.02669269563007828,
+    "crossed_seed_game_bootstrap_ci95": [
+      -0.07201249999999998,
+      0.016
+    ],
+    "per_learning_seed": [
+      {
+        "mean_difference": 0.01,
+        "median_difference": 0.0,
+        "game_difference_std": 0.7088103133430745,
+        "paired_game_bootstrap_ci95": [
+          -0.085,
+          0.105
+        ]
+      },
+      {
+        "mean_difference": -0.05,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6554755839892361,
+        "paired_game_bootstrap_ci95": [
+          -0.14,
+          0.04
+        ]
+      },
+      {
+        "mean_difference": -0.04,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6166859067123946,
+        "paired_game_bootstrap_ci95": [
+          -0.125,
+          0.045
+        ]
+      },
+      {
+        "mean_difference": -0.02,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6493909013172019,
+        "paired_game_bootstrap_ci95": [
+          -0.11,
+          0.07
+        ]
+      },
+      {
+        "mean_difference": 0.005,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6535369559281395,
+        "paired_game_bootstrap_ci95": [
+          -0.085,
+          0.095
+        ]
+      },
+      {
+        "mean_difference": -0.06,
+        "median_difference": 0.0,
+        "game_difference_std": 0.654631738894349,
+        "paired_game_bootstrap_ci95": [
+          -0.15,
+          0.035
+        ]
+      },
+      {
+        "mean_difference": -0.06,
+        "median_difference": 0.0,
+        "game_difference_std": 0.713403619011069,
+        "paired_game_bootstrap_ci95": [
+          -0.155,
+          0.04
+        ]
+      },
+      {
+        "mean_difference": -0.005,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6909137493531491,
+        "paired_game_bootstrap_ci95": [
+          -0.1,
+          0.09
+        ]
+      },
+      {
+        "mean_difference": -0.045,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6204026897809496,
+        "paired_game_bootstrap_ci95": [
+          -0.13,
+          0.04
+        ]
+      },
+      {
+        "mean_difference": -0.01,
+        "median_difference": 0.0,
+        "game_difference_std": 0.6573129403165114,
+        "paired_game_bootstrap_ci95": [
+          -0.1,
+          0.08
+        ]
+      }
+    ],
+    "bootstrap_resamples": 10000,
+    "analysis_seed": 20261112,
+    "unit": "learning seed x shared game seed; paired before/after",
+    "seed_t_ci95": [
+      -0.046594804157949476,
+      -0.008405195842050527
+    ],
+    "learning_seed_count": 10,
+    "degrees_of_freedom": 9,
+    "positive_seed_count": 2,
+    "negative_seed_count": 8
+  },
+  "cohort_contrasts": {
+    "old_five": {
+      "won": {
+        "mean_difference": -0.019,
+        "learning_seed_means": [
+          0.01,
+          -0.05,
+          -0.04,
+          -0.02,
+          0.005
+        ],
+        "learning_seed_sample_std": 0.02655183609470351,
+        "crossed_seed_game_bootstrap_ci95": [
+          -0.08,
+          0.04102499999999964
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 0.01,
+            "median_difference": 0.0,
+            "game_difference_std": 0.7088103133430745,
+            "paired_game_bootstrap_ci95": [
+              -0.085,
+              0.105
+            ]
+          },
+          {
+            "mean_difference": -0.05,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6554755839892361,
+            "paired_game_bootstrap_ci95": [
+              -0.14,
+              0.04
+            ]
+          },
+          {
+            "mean_difference": -0.04,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6166859067123946,
+            "paired_game_bootstrap_ci95": [
+              -0.125,
+              0.045
+            ]
+          },
+          {
+            "mean_difference": -0.02,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6493909013172019,
+            "paired_game_bootstrap_ci95": [
+              -0.11,
+              0.07
+            ]
+          },
+          {
+            "mean_difference": 0.005,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6535369559281395,
+            "paired_game_bootstrap_ci95": [
+              -0.085,
+              0.095
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261112,
+        "unit": "learning seed x shared game seed; paired before/after",
+        "seed_t_ci95": [
+          -0.051968458965000575,
+          0.013968458965000579
+        ],
+        "learning_seed_count": 5,
+        "degrees_of_freedom": 4,
+        "positive_seed_count": 2,
+        "negative_seed_count": 3
+      },
+      "score": {
+        "mean_difference": 739.1880000000001,
+        "learning_seed_means": [
+          244.74,
+          690.5,
+          649.64,
+          1561.26,
+          549.8
+        ],
+        "learning_seed_sample_std": 491.5634186145263,
+        "crossed_seed_game_bootstrap_ci95": [
+          45.884000000000015,
+          1458.3715999999997
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 244.74,
+            "median_difference": 752.0,
+            "game_difference_std": 7759.438057439223,
+            "paired_game_bootstrap_ci95": [
+              -814.225,
+              1300.2299999999998
+            ]
+          },
+          {
+            "mean_difference": 690.5,
+            "median_difference": 480.0,
+            "game_difference_std": 7306.392167308881,
+            "paired_game_bootstrap_ci95": [
+              -294.60949999999997,
+              1704.2324999999998
+            ]
+          },
+          {
+            "mean_difference": 649.64,
+            "median_difference": 226.0,
+            "game_difference_std": 7335.061213475123,
+            "paired_game_bootstrap_ci95": [
+              -350.33949999999993,
+              1670.2579999999996
+            ]
+          },
+          {
+            "mean_difference": 1561.26,
+            "median_difference": 1038.0,
+            "game_difference_std": 7332.354333552343,
+            "paired_game_bootstrap_ci95": [
+              562.9705,
+              2568.1509999999994
+            ]
+          },
+          {
+            "mean_difference": 549.8,
+            "median_difference": 502.0,
+            "game_difference_std": 6686.267354486986,
+            "paired_game_bootstrap_ci95": [
+              -375.22499999999997,
+              1475.8084999999999
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261112,
+        "unit": "learning seed x shared game seed; paired before/after",
+        "seed_t_ci95": [
+          128.83140027237675,
+          1349.5445997276233
+        ],
+        "learning_seed_count": 5,
+        "degrees_of_freedom": 4,
+        "positive_seed_count": 5,
+        "negative_seed_count": 0
+      }
+    },
+    "new_five": {
+      "won": {
+        "mean_difference": -0.036,
+        "learning_seed_means": [
+          -0.06,
+          -0.06,
+          -0.005,
+          -0.045,
+          -0.01
+        ],
+        "learning_seed_sample_std": 0.026786190471957745,
+        "crossed_seed_game_bootstrap_ci95": [
+          -0.095,
+          0.025
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": -0.06,
+            "median_difference": 0.0,
+            "game_difference_std": 0.654631738894349,
+            "paired_game_bootstrap_ci95": [
+              -0.15,
+              0.03
+            ]
+          },
+          {
+            "mean_difference": -0.06,
+            "median_difference": 0.0,
+            "game_difference_std": 0.713403619011069,
+            "paired_game_bootstrap_ci95": [
+              -0.16,
+              0.04
+            ]
+          },
+          {
+            "mean_difference": -0.005,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6909137493531491,
+            "paired_game_bootstrap_ci95": [
+              -0.1,
+              0.09
+            ]
+          },
+          {
+            "mean_difference": -0.045,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6204026897809496,
+            "paired_game_bootstrap_ci95": [
+              -0.13,
+              0.04
+            ]
+          },
+          {
+            "mean_difference": -0.01,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6573129403165114,
+            "paired_game_bootstrap_ci95": [
+              -0.1,
+              0.08
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261112,
+        "unit": "learning seed x shared game seed; paired before/after",
+        "seed_t_ci95": [
+          -0.06925944835805861,
+          -0.002740551641941376
+        ],
+        "learning_seed_count": 5,
+        "degrees_of_freedom": 4,
+        "positive_seed_count": 0,
+        "negative_seed_count": 5
+      },
+      "score": {
+        "mean_difference": 692.2560000000001,
+        "learning_seed_means": [
+          869.24,
+          777.46,
+          1448.34,
+          444.86,
+          -78.62
+        ],
+        "learning_seed_sample_std": 562.5168133309438,
+        "crossed_seed_game_bootstrap_ci95": [
+          -122.07279999999999,
+          1488.714599999999
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 869.24,
+            "median_difference": 730.0,
+            "game_difference_std": 7096.949355403759,
+            "paired_game_bootstrap_ci95": [
+              -100.561,
+              1854.8984999999993
+            ]
+          },
+          {
+            "mean_difference": 777.46,
+            "median_difference": 670.0,
+            "game_difference_std": 6964.477716073793,
+            "paired_game_bootstrap_ci95": [
+              -189.572,
+              1732.643
+            ]
+          },
+          {
+            "mean_difference": 1448.34,
+            "median_difference": 726.0,
+            "game_difference_std": 7851.028544748278,
+            "paired_game_bootstrap_ci95": [
+              382.1355,
+              2504.6664999999994
+            ]
+          },
+          {
+            "mean_difference": 444.86,
+            "median_difference": 300.0,
+            "game_difference_std": 9201.497845099288,
+            "paired_game_bootstrap_ci95": [
+              -836.5295,
+              1718.0984999999991
+            ]
+          },
+          {
+            "mean_difference": -78.62,
+            "median_difference": 212.0,
+            "game_difference_std": 8657.979669378816,
+            "paired_game_bootstrap_ci95": [
+              -1284.435,
+              1117.0204999999996
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261112,
+        "unit": "learning seed x shared game seed; paired before/after",
+        "seed_t_ci95": [
+          -6.200875497340007,
+          1390.71287549734
+        ],
+        "learning_seed_count": 5,
+        "degrees_of_freedom": 4,
+        "positive_seed_count": 4,
+        "negative_seed_count": 1
+      }
+    },
+    "all_ten": {
+      "won": {
+        "mean_difference": -0.027500000000000004,
+        "learning_seed_means": [
+          0.01,
+          -0.05,
+          -0.04,
+          -0.02,
+          0.005,
+          -0.06,
+          -0.06,
+          -0.005,
+          -0.045,
+          -0.01
+        ],
+        "learning_seed_sample_std": 0.02669269563007828,
+        "crossed_seed_game_bootstrap_ci95": [
+          -0.07201249999999998,
+          0.016
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 0.01,
+            "median_difference": 0.0,
+            "game_difference_std": 0.7088103133430745,
+            "paired_game_bootstrap_ci95": [
+              -0.085,
+              0.105
+            ]
+          },
+          {
+            "mean_difference": -0.05,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6554755839892361,
+            "paired_game_bootstrap_ci95": [
+              -0.14,
+              0.04
+            ]
+          },
+          {
+            "mean_difference": -0.04,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6166859067123946,
+            "paired_game_bootstrap_ci95": [
+              -0.125,
+              0.045
+            ]
+          },
+          {
+            "mean_difference": -0.02,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6493909013172019,
+            "paired_game_bootstrap_ci95": [
+              -0.11,
+              0.07
+            ]
+          },
+          {
+            "mean_difference": 0.005,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6535369559281395,
+            "paired_game_bootstrap_ci95": [
+              -0.085,
+              0.095
+            ]
+          },
+          {
+            "mean_difference": -0.06,
+            "median_difference": 0.0,
+            "game_difference_std": 0.654631738894349,
+            "paired_game_bootstrap_ci95": [
+              -0.15,
+              0.035
+            ]
+          },
+          {
+            "mean_difference": -0.06,
+            "median_difference": 0.0,
+            "game_difference_std": 0.713403619011069,
+            "paired_game_bootstrap_ci95": [
+              -0.155,
+              0.04
+            ]
+          },
+          {
+            "mean_difference": -0.005,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6909137493531491,
+            "paired_game_bootstrap_ci95": [
+              -0.1,
+              0.09
+            ]
+          },
+          {
+            "mean_difference": -0.045,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6204026897809496,
+            "paired_game_bootstrap_ci95": [
+              -0.13,
+              0.04
+            ]
+          },
+          {
+            "mean_difference": -0.01,
+            "median_difference": 0.0,
+            "game_difference_std": 0.6573129403165114,
+            "paired_game_bootstrap_ci95": [
+              -0.1,
+              0.08
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261112,
+        "unit": "learning seed x shared game seed; paired before/after",
+        "seed_t_ci95": [
+          -0.046594804157949476,
+          -0.008405195842050527
+        ],
+        "learning_seed_count": 10,
+        "degrees_of_freedom": 9,
+        "positive_seed_count": 2,
+        "negative_seed_count": 8
+      },
+      "score": {
+        "mean_difference": 715.722,
+        "learning_seed_means": [
+          244.74,
+          690.5,
+          649.64,
+          1561.26,
+          549.8,
+          869.24,
+          777.46,
+          1448.34,
+          444.86,
+          -78.62
+        ],
+        "learning_seed_sample_std": 498.63653772172677,
+        "crossed_seed_game_bootstrap_ci95": [
+          167.49650000000003,
+          1257.81785
+        ],
+        "per_learning_seed": [
+          {
+            "mean_difference": 244.74,
+            "median_difference": 752.0,
+            "game_difference_std": 7759.438057439223,
+            "paired_game_bootstrap_ci95": [
+              -814.225,
+              1300.2299999999998
+            ]
+          },
+          {
+            "mean_difference": 690.5,
+            "median_difference": 480.0,
+            "game_difference_std": 7306.392167308881,
+            "paired_game_bootstrap_ci95": [
+              -294.60949999999997,
+              1704.2324999999998
+            ]
+          },
+          {
+            "mean_difference": 649.64,
+            "median_difference": 226.0,
+            "game_difference_std": 7335.061213475123,
+            "paired_game_bootstrap_ci95": [
+              -350.33949999999993,
+              1670.2579999999996
+            ]
+          },
+          {
+            "mean_difference": 1561.26,
+            "median_difference": 1038.0,
+            "game_difference_std": 7332.354333552343,
+            "paired_game_bootstrap_ci95": [
+              562.9705,
+              2568.1509999999994
+            ]
+          },
+          {
+            "mean_difference": 549.8,
+            "median_difference": 502.0,
+            "game_difference_std": 6686.267354486986,
+            "paired_game_bootstrap_ci95": [
+              -375.22499999999997,
+              1475.8084999999999
+            ]
+          },
+          {
+            "mean_difference": 869.24,
+            "median_difference": 730.0,
+            "game_difference_std": 7096.949355403759,
+            "paired_game_bootstrap_ci95": [
+              -93.53249999999998,
+              1854.975
+            ]
+          },
+          {
+            "mean_difference": 777.46,
+            "median_difference": 670.0,
+            "game_difference_std": 6964.477716073793,
+            "paired_game_bootstrap_ci95": [
+              -190.58950000000002,
+              1746.7154999999996
+            ]
+          },
+          {
+            "mean_difference": 1448.34,
+            "median_difference": 726.0,
+            "game_difference_std": 7851.028544748278,
+            "paired_game_bootstrap_ci95": [
+              370.56500000000005,
+              2493.9205
+            ]
+          },
+          {
+            "mean_difference": 444.86,
+            "median_difference": 300.0,
+            "game_difference_std": 9201.497845099288,
+            "paired_game_bootstrap_ci95": [
+              -839.6995,
+              1719.0194999999997
+            ]
+          },
+          {
+            "mean_difference": -78.62,
+            "median_difference": 212.0,
+            "game_difference_std": 8657.979669378816,
+            "paired_game_bootstrap_ci95": [
+              -1272.234,
+              1087.5949999999998
+            ]
+          }
+        ],
+        "bootstrap_resamples": 10000,
+        "analysis_seed": 20261112,
+        "unit": "learning seed x shared game seed; paired before/after",
+        "seed_t_ci95": [
+          359.01890917146096,
+          1072.425090828539
+        ],
+        "learning_seed_count": 10,
+        "degrees_of_freedom": 9,
+        "positive_seed_count": 9,
+        "negative_seed_count": 1
+      }
+    }
+  },
+  "recommendation": "B",
+  "practical_improvement": 0.05,
+  "practical_gain_supported_by_primary_seed_ci": false,
+  "practical_gain_supported_by_both_intervals": false,
+  "precision_planning": {
+    "target_half_width": 0.025,
+    "learning_seed_variance": 0.0,
+    "shared_game_variance": 0.008915131211613615,
+    "residual_variance": 0.43038386376326077,
+    "normal_seed_only_total": 5,
+    "total_seeds_at_current_game_count": 19,
+    "additional_seeds_at_current_game_count": 9,
+    "total_games_at_current_seed_count": 320,
+    "assumptions": "Exploratory two-way random-effects moment estimates; normal approximation; binary outcomes and truncated variance estimates; not a power guarantee. No proposed extra experiments are run."
+  },
+  "diagnostics": {
+    "1300000000": {
+      "50000": {
+        "games": 200,
+        "wins": 68,
+        "completed_failures": 132,
+        "failed_max_tile_counts": {
+          "1024": 116,
+          "256": 2,
+          "512": 14
+        },
+        "censored_games": 0,
+        "reached_1024": 184,
+        "wins_after_1024": 68,
+        "win_rate_given_1024": 0.3695652173913043,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 184,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 70,
+        "completed_failures": 130,
+        "failed_max_tile_counts": {
+          "1024": 114,
+          "256": 1,
+          "512": 15
+        },
+        "censored_games": 0,
+        "reached_1024": 184,
+        "wins_after_1024": 70,
+        "win_rate_given_1024": 0.3804347826086957,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 184,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1400000000": {
+      "50000": {
+        "games": 200,
+        "wins": 71,
+        "completed_failures": 129,
+        "failed_max_tile_counts": {
+          "1024": 116,
+          "256": 1,
+          "512": 12
+        },
+        "censored_games": 0,
+        "reached_1024": 187,
+        "wins_after_1024": 71,
+        "win_rate_given_1024": 0.37967914438502676,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 187,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 61,
+        "completed_failures": 139,
+        "failed_max_tile_counts": {
+          "1024": 128,
+          "256": 2,
+          "512": 9
+        },
+        "censored_games": 0,
+        "reached_1024": 189,
+        "wins_after_1024": 61,
+        "win_rate_given_1024": 0.32275132275132273,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 189,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1500000000": {
+      "50000": {
+        "games": 200,
+        "wins": 69,
+        "completed_failures": 131,
+        "failed_max_tile_counts": {
+          "1024": 114,
+          "256": 2,
+          "512": 15
+        },
+        "censored_games": 0,
+        "reached_1024": 183,
+        "wins_after_1024": 69,
+        "win_rate_given_1024": 0.3770491803278688,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 183,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 61,
+        "completed_failures": 139,
+        "failed_max_tile_counts": {
+          "1024": 125,
+          "128": 2,
+          "256": 2,
+          "512": 10
+        },
+        "censored_games": 0,
+        "reached_1024": 186,
+        "wins_after_1024": 61,
+        "win_rate_given_1024": 0.3279569892473118,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 186,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1600000000": {
+      "50000": {
+        "games": 200,
+        "wins": 60,
+        "completed_failures": 140,
+        "failed_max_tile_counts": {
+          "1024": 123,
+          "256": 5,
+          "512": 12
+        },
+        "censored_games": 0,
+        "reached_1024": 183,
+        "wins_after_1024": 60,
+        "win_rate_given_1024": 0.32786885245901637,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 183,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 56,
+        "completed_failures": 144,
+        "failed_max_tile_counts": {
+          "1024": 136,
+          "256": 2,
+          "512": 6
+        },
+        "censored_games": 0,
+        "reached_1024": 192,
+        "wins_after_1024": 56,
+        "win_rate_given_1024": 0.2916666666666667,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 192,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1700000000": {
+      "50000": {
+        "games": 200,
+        "wins": 71,
+        "completed_failures": 129,
+        "failed_max_tile_counts": {
+          "1024": 113,
+          "256": 2,
+          "512": 14
+        },
+        "censored_games": 0,
+        "reached_1024": 184,
+        "wins_after_1024": 71,
+        "win_rate_given_1024": 0.3858695652173913,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 184,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 72,
+        "completed_failures": 128,
+        "failed_max_tile_counts": {
+          "1024": 114,
+          "256": 1,
+          "32": 1,
+          "512": 12
+        },
+        "censored_games": 0,
+        "reached_1024": 186,
+        "wins_after_1024": 72,
+        "win_rate_given_1024": 0.3870967741935484,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 186,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1310000000": {
+      "50000": {
+        "games": 200,
+        "wins": 72,
+        "completed_failures": 128,
+        "failed_max_tile_counts": {
+          "1024": 111,
+          "256": 1,
+          "512": 16
+        },
+        "censored_games": 0,
+        "reached_1024": 183,
+        "wins_after_1024": 72,
+        "win_rate_given_1024": 0.39344262295081966,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 183,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 60,
+        "completed_failures": 140,
+        "failed_max_tile_counts": {
+          "1024": 128,
+          "256": 2,
+          "512": 10
+        },
+        "censored_games": 0,
+        "reached_1024": 188,
+        "wins_after_1024": 60,
+        "win_rate_given_1024": 0.3191489361702128,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 188,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1410000000": {
+      "50000": {
+        "games": 200,
+        "wins": 77,
+        "completed_failures": 123,
+        "failed_max_tile_counts": {
+          "1024": 109,
+          "512": 14
+        },
+        "censored_games": 0,
+        "reached_1024": 186,
+        "wins_after_1024": 77,
+        "win_rate_given_1024": 0.41397849462365593,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 186,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 65,
+        "completed_failures": 135,
+        "failed_max_tile_counts": {
+          "1024": 123,
+          "256": 3,
+          "512": 9
+        },
+        "censored_games": 0,
+        "reached_1024": 188,
+        "wins_after_1024": 65,
+        "win_rate_given_1024": 0.34574468085106386,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 188,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1510000000": {
+      "50000": {
+        "games": 200,
+        "wins": 69,
+        "completed_failures": 131,
+        "failed_max_tile_counts": {
+          "1024": 114,
+          "256": 4,
+          "512": 13
+        },
+        "censored_games": 0,
+        "reached_1024": 183,
+        "wins_after_1024": 69,
+        "win_rate_given_1024": 0.3770491803278688,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 183,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 68,
+        "completed_failures": 132,
+        "failed_max_tile_counts": {
+          "1024": 122,
+          "256": 2,
+          "512": 7,
+          "64": 1
+        },
+        "censored_games": 0,
+        "reached_1024": 190,
+        "wins_after_1024": 68,
+        "win_rate_given_1024": 0.35789473684210527,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 190,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1610000000": {
+      "50000": {
+        "games": 200,
+        "wins": 62,
+        "completed_failures": 138,
+        "failed_max_tile_counts": {
+          "1024": 112,
+          "256": 6,
+          "512": 20
+        },
+        "censored_games": 0,
+        "reached_1024": 174,
+        "wins_after_1024": 62,
+        "win_rate_given_1024": 0.3563218390804598,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 174,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 53,
+        "completed_failures": 147,
+        "failed_max_tile_counts": {
+          "1024": 122,
+          "256": 7,
+          "512": 18
+        },
+        "censored_games": 0,
+        "reached_1024": 175,
+        "wins_after_1024": 53,
+        "win_rate_given_1024": 0.3028571428571429,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 175,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    },
+    "1710000000": {
+      "50000": {
+        "games": 200,
+        "wins": 60,
+        "completed_failures": 140,
+        "failed_max_tile_counts": {
+          "1024": 121,
+          "512": 19
+        },
+        "censored_games": 0,
+        "reached_1024": 181,
+        "wins_after_1024": 60,
+        "win_rate_given_1024": 0.3314917127071823,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 181,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      },
+      "100000": {
+        "games": 200,
+        "wins": 58,
+        "completed_failures": 142,
+        "failed_max_tile_counts": {
+          "1024": 115,
+          "256": 6,
+          "512": 21
+        },
+        "censored_games": 0,
+        "reached_1024": 173,
+        "wins_after_1024": 58,
+        "win_rate_given_1024": 0.3352601156069364,
+        "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+        "remaining_steps_coverage": 0,
+        "reached_games_missing_first_hit": 173,
+        "mean_remaining_steps_after_1024": null,
+        "median_remaining_steps_after_1024": null,
+        "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+      }
+    }
+  },
+  "training_integrity": {
+    "1310000000": {
+      "learning_games": 100000,
+      "steps": 107414484,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1410000000": {
+      "learning_games": 100000,
+      "steps": 106658806,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1510000000": {
+      "learning_games": 100000,
+      "steps": 106451518,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1610000000": {
+      "learning_games": 100000,
+      "steps": 107553743,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1710000000": {
+      "learning_games": 100000,
+      "steps": 105571366,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    }
+  },
+  "resources": {
+    "learning_games": 500000,
+    "learning_steps": 533649917,
+    "training_seconds": 1169.3253011696506,
+    "wall_seconds": 1182.6887377004605,
+    "peak_rss_bytes": 117403648,
+    "segments": [
+      {
+        "seed": 1310000000,
+        "start_games": 0,
+        "end_games": 10,
+        "games": 10,
+        "steps": 2534,
+        "training_seconds": 0.19868419994600117,
+        "wall_seconds": 0.2135353002231568,
+        "peak_rss_bytes": 115150848,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1310000000/episodes-000000-000010-rl083lyq.jsonl"
+      },
+      {
+        "seed": 1310000000,
+        "start_games": 10,
+        "end_games": 50000,
+        "games": 49990,
+        "steps": 51552200,
+        "training_seconds": 109.67157520120963,
+        "wall_seconds": 110.89738949993625,
+        "peak_rss_bytes": 116596736,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1310000000/episodes-000010-050000-0fm1x4yq.jsonl"
+      },
+      {
+        "seed": 1310000000,
+        "start_games": 50000,
+        "end_games": 100000,
+        "games": 50000,
+        "steps": 55859750,
+        "training_seconds": 119.2606864948757,
+        "wall_seconds": 120.50009260000661,
+        "peak_rss_bytes": 116445184,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1310000000/episodes-050000-100000-e9dynf4_.jsonl"
+      },
+      {
+        "seed": 1410000000,
+        "start_games": 0,
+        "end_games": 50000,
+        "games": 50000,
+        "steps": 51102996,
+        "training_seconds": 108.88985507120378,
+        "wall_seconds": 110.0722165000625,
+        "peak_rss_bytes": 117157888,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1410000000/episodes-000000-050000-bdnltqtr.jsonl"
+      },
+      {
+        "seed": 1410000000,
+        "start_games": 50000,
+        "end_games": 100000,
+        "games": 50000,
+        "steps": 55555810,
+        "training_seconds": 119.45052160392515,
+        "wall_seconds": 120.73866809997708,
+        "peak_rss_bytes": 117403648,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1410000000/episodes-050000-100000-h8qo5bmi.jsonl"
+      },
+      {
+        "seed": 1510000000,
+        "start_games": 0,
+        "end_games": 50000,
+        "games": 50000,
+        "steps": 50964057,
+        "training_seconds": 109.46059309272096,
+        "wall_seconds": 110.69892000011168,
+        "peak_rss_bytes": 117317632,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1510000000/episodes-000000-050000-utpyf2lg.jsonl"
+      },
+      {
+        "seed": 1510000000,
+        "start_games": 50000,
+        "end_games": 100000,
+        "games": 50000,
+        "steps": 55487461,
+        "training_seconds": 120.01484095747583,
+        "wall_seconds": 121.34070709999651,
+        "peak_rss_bytes": 116707328,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1510000000/episodes-050000-100000-u0j3ls9c.jsonl"
+      },
+      {
+        "seed": 1610000000,
+        "start_games": 0,
+        "end_games": 50000,
+        "games": 50000,
+        "steps": 51265016,
+        "training_seconds": 114.38909651618451,
+        "wall_seconds": 115.7673114000354,
+        "peak_rss_bytes": 117374976,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1610000000/episodes-000000-050000-8ocvq5gc.jsonl"
+      },
+      {
+        "seed": 1610000000,
+        "start_games": 50000,
+        "end_games": 100000,
+        "games": 50000,
+        "steps": 56288727,
+        "training_seconds": 126.99553280323744,
+        "wall_seconds": 128.5194133000914,
+        "peak_rss_bytes": 117350400,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1610000000/episodes-050000-100000-1e7pma4u.jsonl"
+      },
+      {
+        "seed": 1710000000,
+        "start_games": 0,
+        "end_games": 50000,
+        "games": 50000,
+        "steps": 50621974,
+        "training_seconds": 113.70551881100982,
+        "wall_seconds": 115.10282110003754,
+        "peak_rss_bytes": 117366784,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1710000000/episodes-000000-050000-wlp69334.jsonl"
+      },
+      {
+        "seed": 1710000000,
+        "start_games": 50000,
+        "end_games": 100000,
+        "games": 50000,
+        "steps": 54949392,
+        "training_seconds": 127.2883964178618,
+        "wall_seconds": 128.83766279998235,
+        "peak_rss_bytes": 117362688,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3b/seed-1710000000/episodes-050000-100000-7z4cem63.jsonl"
+      }
+    ]
+  },
+  "legacy_files_verified": 817,
+  "legacy_artifacts_unchanged": true,
+  "old_seeds_retrained": false,
+  "final_sets_used": false,
+  "interpretation": "Single primary pooled win-rate difference, nominal seed t95 df9; crossed bootstrap sensitivity. Old/new five-seed cohorts and all score metrics are descriptive. Reused validation does not establish final-set generalization.",
+  "retained_artifact_sha256": {
+    "runs/phase3b/legacy-inventory.json": "3d37323dde5a8eec24a70b27bd259c9cc48ace367390a67a76630f666c8a058b",
+    "runs/phase3b/preregistered.json": "5906f73216b5f1d2ec79eba2a00746c89c5c01576cb16db0736462498fb8ffd4",
+    "runs/phase3b/seed-1310000000/checkpoint-000010.json": "40d5b4814d1fd7dbf0c786551dbb64770d2da6b65c529ff5d303f8e3f77e7380",
+    "runs/phase3b/seed-1310000000/checkpoint-050000.json": "a30f35cd1c10b8f0527b78d785b4979396f9e206b594b62efb6cd67a0b1d85ff",
+    "runs/phase3b/seed-1310000000/checkpoint-100000.json": "2cdea8b497d6622df82f7107b370a2c72d95d3b5e16ecc80ed77d2e2d8aa2d30",
+    "runs/phase3b/seed-1310000000/episodes-000000-000010-rl083lyq.jsonl": "b60669be65537ab689cf3e8f807cd8083355e5a8a422dcf488083333c8d5091a",
+    "runs/phase3b/seed-1310000000/episodes-000010-050000-0fm1x4yq.jsonl": "56954c280d4de66c46a96790e300aaf6445733cb997fd4489a0da92ba43760a1",
+    "runs/phase3b/seed-1310000000/episodes-050000-100000-e9dynf4_.jsonl": "a4ceaecace2ecd1a44793df442dab58c7fe098d1156dba846810d74404ec6533",
+    "runs/phase3b/seed-1310000000/game-000010.npz": "18773989ce79dd1ed23a4669a30b2b7fdd3fb96c5f798d1882b2ac1a68411ce3",
+    "runs/phase3b/seed-1310000000/game-050000.npz": "1fce13f3d458b1152245928a873d693bb1d9a0358b02df083b687cba90046944",
+    "runs/phase3b/seed-1310000000/game-100000.npz": "3026b4458bec5f884d15d3f954b2fb9250c6137140b4727808f0e686eb5c96c4",
+    "runs/phase3b/seed-1310000000/initialization.json": "4b849b797f2a32e0e43c415a9773adafde5cc84542cf461a3fc454792da59d93",
+    "runs/phase3b/seed-1310000000/segment-000000-000010.json": "f0cdddef186900a6a64064868ba89d270c27b74304d5bdac145a4f45310e5605",
+    "runs/phase3b/seed-1310000000/segment-000010-050000.json": "02e2ec85b896a0b0574703b8f44dc4fa526cb8054fc7eb20bf47e2fc0f55851c",
+    "runs/phase3b/seed-1310000000/segment-050000-100000.json": "e2eef40c422afbcdcf529a5b789b2e8693553ada0edde6c7bd0a86638646c8e6",
+    "runs/phase3b/seed-1410000000/checkpoint-050000.json": "a5a3e2fc7d8bd8e89b42fea09be414ecf7c475c9d55c4071656730c1931380ee",
+    "runs/phase3b/seed-1410000000/checkpoint-100000.json": "844daeafd0aa765db0aa6c9b9f37650f066ea5b4647ecd480cc8c9f6f19ebcb8",
+    "runs/phase3b/seed-1410000000/episodes-000000-050000-bdnltqtr.jsonl": "216ac2381781fcbec3056a8f8ad632d2370e55256408e8e08ae9d6d507f9fc33",
+    "runs/phase3b/seed-1410000000/episodes-050000-100000-h8qo5bmi.jsonl": "50bfbd3161e9b1275445477c2469c6998c450299d1e3e87100863b2e12ba8231",
+    "runs/phase3b/seed-1410000000/game-050000.npz": "1f20d7c74546aef58bc9e93c2cbb7eb31a4cd5fe6788dee43b655813ba019f40",
+    "runs/phase3b/seed-1410000000/game-100000.npz": "68112a2d3cb4bce03376c9b4e4c71e58f482f6492f730fb930cfae0ec2b4b476",
+    "runs/phase3b/seed-1410000000/initialization.json": "e5a0278dd6034385db1dfa2ec2192c3673e8198e2c13fc5b8d056e57129cc2c2",
+    "runs/phase3b/seed-1410000000/segment-000000-050000.json": "ae1b63910d5610a03e0c1384cd9b58febdd651b06ec1c8c85ec9fd540af84a27",
+    "runs/phase3b/seed-1410000000/segment-050000-100000.json": "f1140f61a4b3cbf74d7f39614ce283c0f1c1f75b53ef203ad4e7d002fa250c2b",
+    "runs/phase3b/seed-1510000000/checkpoint-050000.json": "4fe7e614389986358ea4b9728d4e6dfd752dc7abe9dcc4ac3ab8a8a9745ea10f",
+    "runs/phase3b/seed-1510000000/checkpoint-100000.json": "46a975ebbfdad3be7aa28bb0cd2b1c2ec2931e6164337248b00b6a5d52697527",
+    "runs/phase3b/seed-1510000000/episodes-000000-050000-utpyf2lg.jsonl": "ad20317c61485a72e81782f381d12364533fc06c448f9ea14834f5f403c0297a",
+    "runs/phase3b/seed-1510000000/episodes-050000-100000-u0j3ls9c.jsonl": "4db57c5b33ef85a74a85af08c9bb81adcdb616c99be09886adb1dbe563c25fa3",
+    "runs/phase3b/seed-1510000000/game-050000.npz": "046462944de4208e8a6fc1666d8a6bd5cb95a7cc4e6968eec66fc06ffb630e92",
+    "runs/phase3b/seed-1510000000/game-100000.npz": "caf263eff8b89dc0e9350befcf7bcd917786bf51d7779f2ab71262622c927f8e",
+    "runs/phase3b/seed-1510000000/initialization.json": "840d1f3250e2542fd8ce11c5b9e8d5f5daf10f3c3b3ea1e20445745a6c126056",
+    "runs/phase3b/seed-1510000000/segment-000000-050000.json": "ecb7202b9648bdfa44f2331da85be57e752ce3638cff3280f1897e4a3249628d",
+    "runs/phase3b/seed-1510000000/segment-050000-100000.json": "29bbccf2e69860432b9be9246baa85ae70cf30d206ae38faeb937ec3848e44b6",
+    "runs/phase3b/seed-1610000000/checkpoint-050000.json": "c8c4e49dbeb1aee615bd1fe17265c3fbc64ccaa4d1f17acb95600ec6fad0e6b0",
+    "runs/phase3b/seed-1610000000/checkpoint-100000.json": "1fdbe416df023bd6b55c9e4e8a33f5c4a9ccaf5950ff8c38782f455d11a2f6d7",
+    "runs/phase3b/seed-1610000000/episodes-000000-050000-8ocvq5gc.jsonl": "a37101796aee06f01d823476057e822999aba70a26fe7f580efca11d33c37d92",
+    "runs/phase3b/seed-1610000000/episodes-050000-100000-1e7pma4u.jsonl": "f8559f921518a675416db8b1aeef93ef7a5f19c448e43cdb7fb65aa15ba574eb",
+    "runs/phase3b/seed-1610000000/game-050000.npz": "236edfd2f50157fdda3c7d5a1955cd910ae69773daaf208387ea11b8f9aef49d",
+    "runs/phase3b/seed-1610000000/game-100000.npz": "527c7ad16778e7ac54f6436a2eb63da208f36bed8b1ac8c4984f5eb64525f0ba",
+    "runs/phase3b/seed-1610000000/initialization.json": "4768d143346350bb15eece832409de18be24467587df5550fc0790fa7e017135",
+    "runs/phase3b/seed-1610000000/segment-000000-050000.json": "13839b2e5aa93fb6c7edd96c3e1c1d9dad35f3e4216bb0c994b79603cd9f6cb6",
+    "runs/phase3b/seed-1610000000/segment-050000-100000.json": "7e4f2af617e60fe4ac596d0d287e65eaa6db8216052becace9f98ba7066a8acd",
+    "runs/phase3b/seed-1710000000/checkpoint-050000.json": "5f24d3467842ce31ee1350c12d32a9f26a1e4f4d982f3dead60222fffd3b2773",
+    "runs/phase3b/seed-1710000000/checkpoint-100000.json": "b90df6328fdc0c8040a9f6c976ef4f3b4ee8e51808f471fec2757ba960069c64",
+    "runs/phase3b/seed-1710000000/episodes-000000-050000-wlp69334.jsonl": "1238c8c1a9c3e25337a96fe883a31934e186bb68adec829913ded6e423c74e1b",
+    "runs/phase3b/seed-1710000000/episodes-050000-100000-7z4cem63.jsonl": "480a13f7a36d1d438ddac8aef2b7df591b9487fd14358dcb6497bba36451a6d4",
+    "runs/phase3b/seed-1710000000/game-050000.npz": "5261b56c21b5d789e6fe615128c7d75930f65f0f48aca02fa3c8cc658b9470af",
+    "runs/phase3b/seed-1710000000/game-100000.npz": "44be99fecc481530da079a24c8b0b87bec0bde8438e30ead5da5faadddc57759",
+    "runs/phase3b/seed-1710000000/initialization.json": "03dba0e5207d1cfdfaaf7e37f3d87f77cc822f40aea818587c74651cf6e2a74c",
+    "runs/phase3b/seed-1710000000/segment-000000-050000.json": "4d74b5b0415acd038dcce8373c54b7fb58acead7972a35320678a8c3e3ce2dda",
+    "runs/phase3b/seed-1710000000/segment-050000-100000.json": "bc197d83e17076c46409e734434ae4ee7c54f988c8c478b88297e989bc73d846",
+    "runs/phase3b/smoke-gate.json": "d27e9de407c9bbf2a2ac3d390437656f31e56c14988f03ff98988afdd669260f"
+  }
+}

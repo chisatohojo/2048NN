@@ -1,0 +1,423 @@
+{
+  "1300000000": {
+    "50000": {
+      "games": 200,
+      "wins": 68,
+      "completed_failures": 132,
+      "failed_max_tile_counts": {
+        "1024": 116,
+        "256": 2,
+        "512": 14
+      },
+      "censored_games": 0,
+      "reached_1024": 184,
+      "wins_after_1024": 68,
+      "win_rate_given_1024": 0.3695652173913043,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 184,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 70,
+      "completed_failures": 130,
+      "failed_max_tile_counts": {
+        "1024": 114,
+        "256": 1,
+        "512": 15
+      },
+      "censored_games": 0,
+      "reached_1024": 184,
+      "wins_after_1024": 70,
+      "win_rate_given_1024": 0.3804347826086957,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 184,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1400000000": {
+    "50000": {
+      "games": 200,
+      "wins": 71,
+      "completed_failures": 129,
+      "failed_max_tile_counts": {
+        "1024": 116,
+        "256": 1,
+        "512": 12
+      },
+      "censored_games": 0,
+      "reached_1024": 187,
+      "wins_after_1024": 71,
+      "win_rate_given_1024": 0.37967914438502676,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 187,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 61,
+      "completed_failures": 139,
+      "failed_max_tile_counts": {
+        "1024": 128,
+        "256": 2,
+        "512": 9
+      },
+      "censored_games": 0,
+      "reached_1024": 189,
+      "wins_after_1024": 61,
+      "win_rate_given_1024": 0.32275132275132273,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 189,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1500000000": {
+    "50000": {
+      "games": 200,
+      "wins": 69,
+      "completed_failures": 131,
+      "failed_max_tile_counts": {
+        "1024": 114,
+        "256": 2,
+        "512": 15
+      },
+      "censored_games": 0,
+      "reached_1024": 183,
+      "wins_after_1024": 69,
+      "win_rate_given_1024": 0.3770491803278688,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 183,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 61,
+      "completed_failures": 139,
+      "failed_max_tile_counts": {
+        "1024": 125,
+        "128": 2,
+        "256": 2,
+        "512": 10
+      },
+      "censored_games": 0,
+      "reached_1024": 186,
+      "wins_after_1024": 61,
+      "win_rate_given_1024": 0.3279569892473118,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 186,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1600000000": {
+    "50000": {
+      "games": 200,
+      "wins": 60,
+      "completed_failures": 140,
+      "failed_max_tile_counts": {
+        "1024": 123,
+        "256": 5,
+        "512": 12
+      },
+      "censored_games": 0,
+      "reached_1024": 183,
+      "wins_after_1024": 60,
+      "win_rate_given_1024": 0.32786885245901637,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 183,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 56,
+      "completed_failures": 144,
+      "failed_max_tile_counts": {
+        "1024": 136,
+        "256": 2,
+        "512": 6
+      },
+      "censored_games": 0,
+      "reached_1024": 192,
+      "wins_after_1024": 56,
+      "win_rate_given_1024": 0.2916666666666667,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 192,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1700000000": {
+    "50000": {
+      "games": 200,
+      "wins": 71,
+      "completed_failures": 129,
+      "failed_max_tile_counts": {
+        "1024": 113,
+        "256": 2,
+        "512": 14
+      },
+      "censored_games": 0,
+      "reached_1024": 184,
+      "wins_after_1024": 71,
+      "win_rate_given_1024": 0.3858695652173913,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 184,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 72,
+      "completed_failures": 128,
+      "failed_max_tile_counts": {
+        "1024": 114,
+        "256": 1,
+        "32": 1,
+        "512": 12
+      },
+      "censored_games": 0,
+      "reached_1024": 186,
+      "wins_after_1024": 72,
+      "win_rate_given_1024": 0.3870967741935484,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 186,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1310000000": {
+    "50000": {
+      "games": 200,
+      "wins": 72,
+      "completed_failures": 128,
+      "failed_max_tile_counts": {
+        "1024": 111,
+        "256": 1,
+        "512": 16
+      },
+      "censored_games": 0,
+      "reached_1024": 183,
+      "wins_after_1024": 72,
+      "win_rate_given_1024": 0.39344262295081966,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 183,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 60,
+      "completed_failures": 140,
+      "failed_max_tile_counts": {
+        "1024": 128,
+        "256": 2,
+        "512": 10
+      },
+      "censored_games": 0,
+      "reached_1024": 188,
+      "wins_after_1024": 60,
+      "win_rate_given_1024": 0.3191489361702128,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 188,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1410000000": {
+    "50000": {
+      "games": 200,
+      "wins": 77,
+      "completed_failures": 123,
+      "failed_max_tile_counts": {
+        "1024": 109,
+        "512": 14
+      },
+      "censored_games": 0,
+      "reached_1024": 186,
+      "wins_after_1024": 77,
+      "win_rate_given_1024": 0.41397849462365593,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 186,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 65,
+      "completed_failures": 135,
+      "failed_max_tile_counts": {
+        "1024": 123,
+        "256": 3,
+        "512": 9
+      },
+      "censored_games": 0,
+      "reached_1024": 188,
+      "wins_after_1024": 65,
+      "win_rate_given_1024": 0.34574468085106386,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 188,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1510000000": {
+    "50000": {
+      "games": 200,
+      "wins": 69,
+      "completed_failures": 131,
+      "failed_max_tile_counts": {
+        "1024": 114,
+        "256": 4,
+        "512": 13
+      },
+      "censored_games": 0,
+      "reached_1024": 183,
+      "wins_after_1024": 69,
+      "win_rate_given_1024": 0.3770491803278688,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 183,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 68,
+      "completed_failures": 132,
+      "failed_max_tile_counts": {
+        "1024": 122,
+        "256": 2,
+        "512": 7,
+        "64": 1
+      },
+      "censored_games": 0,
+      "reached_1024": 190,
+      "wins_after_1024": 68,
+      "win_rate_given_1024": 0.35789473684210527,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 190,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1610000000": {
+    "50000": {
+      "games": 200,
+      "wins": 62,
+      "completed_failures": 138,
+      "failed_max_tile_counts": {
+        "1024": 112,
+        "256": 6,
+        "512": 20
+      },
+      "censored_games": 0,
+      "reached_1024": 174,
+      "wins_after_1024": 62,
+      "win_rate_given_1024": 0.3563218390804598,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 174,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 53,
+      "completed_failures": 147,
+      "failed_max_tile_counts": {
+        "1024": 122,
+        "256": 7,
+        "512": 18
+      },
+      "censored_games": 0,
+      "reached_1024": 175,
+      "wins_after_1024": 53,
+      "win_rate_given_1024": 0.3028571428571429,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 175,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  },
+  "1710000000": {
+    "50000": {
+      "games": 200,
+      "wins": 60,
+      "completed_failures": 140,
+      "failed_max_tile_counts": {
+        "1024": 121,
+        "512": 19
+      },
+      "censored_games": 0,
+      "reached_1024": 181,
+      "wins_after_1024": 60,
+      "win_rate_given_1024": 0.3314917127071823,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 181,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    },
+    "100000": {
+      "games": 200,
+      "wins": 58,
+      "completed_failures": 142,
+      "failed_max_tile_counts": {
+        "1024": 115,
+        "256": 6,
+        "512": 21
+      },
+      "censored_games": 0,
+      "reached_1024": 173,
+      "wins_after_1024": 58,
+      "win_rate_given_1024": 0.3352601156069364,
+      "reach_inference": "Maximum tile cannot decrease under the original rules; stop at 2048. Final maximum >=1024 therefore identifies having reached 1024.",
+      "remaining_steps_coverage": 0,
+      "reached_games_missing_first_hit": 173,
+      "mean_remaining_steps_after_1024": null,
+      "median_remaining_steps_after_1024": null,
+      "remaining_steps_note": "Unknown when first_1024_step or per-step history is not recorded; episode length is not substituted and no replay fills missing records."
+    }
+  }
+}
