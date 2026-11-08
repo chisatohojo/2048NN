@@ -1,0 +1,14 @@
+{
+  "fresh_policy_identities_identical": 40,
+  "fresh_episodes_identical": 20000,
+  "learning_executions": 0,
+  "source_model_files_unchanged": 20,
+  "legacy_files_attributes_verified": 1289,
+  "permitted_legacy_sha_verified": 654,
+  "protected_old_tracked_paths": 237,
+  "phase3d_episodes_and_full_legacy_trajectories_identical": 10000,
+  "factorial_decomposition_identical": true,
+  "statistics_identical": true,
+  "browser_default_changed": false,
+  "final_sets_used": false
+}

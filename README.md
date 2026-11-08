@@ -1,4 +1,4 @@
-# 2048攻略学習AI — Phase 0〜3D
+# 2048攻略学習AI — Phase 0〜3E
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
@@ -9,6 +9,7 @@ Phase 3Aでは同じAfterstate TDモデルを50kから100kへ延長し、学習�
 Phase 3Bでは独立した新5シードを追加し、旧5シードと統合した10シードで同じ比較を再検証します。
 Phase 3Cでは学習量50kを固定し、有限履歴Afterstate TD(λ)と既存TD(0)を10シードで比較します。
 Phase 3DではTD(0)を固定し、初回2048ボーナス4096の効果を新しい検証500ゲームで比較します。
+Phase 3Eでは追加学習を行わず、学習条件と推論ボーナスを2×2で切り替えて寄与を分けます。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -1055,3 +1056,68 @@ print(result["score"], result["learning_reward"], result["bonus_reward"])
 [再現照合](artifacts/phase3d/verification.json)にあります。
 
 ![初回2048ボーナスの学習曲線](artifacts/phase3d/learning-curves.png)
+
+## Phase 3E: 学習済み重みと推論ボーナスの2×2比較
+
+基準は`81cdc78`です。既存10seed・50kのA/B重みを保存したまま、推論専用の読み取り専用コピーで
+A0/A1/B0/B1を評価します。A/Bは学習条件、0/1は推論ボーナス0/4096です。
+ゲーム、重み、元の学習設定、観戦既定モデルは変更しません。
+[既存実装の監査](docs/phase3e-audit.md)では、Phase 3Dのボーナスが選択QとTDバックアップの両方に
+使われる設計と実装の一致を確認しました。
+
+新しい`InferencePolicy`に学習・保存機能はなく、カーネルにもTD更新分岐がありません。
+元の学習設定を変更せず、独立した`inference_bonus`だけを指定します。
+
+```python
+from pathlib import Path
+from learning_2048_phase3d.model import load_policy
+from learning_2048_phase3e.inference import InferencePolicy
+
+source = load_policy(Path("runs/phase3d-main/seed-1300000000/game-050000.npz"))
+policy = InferencePolicy.from_model(source, inference_bonus=0)  # B0
+result = policy.episode(91900)  # 推論のみ。learning引数は受け付けません。
+print(result["score"], result["won"])
+```
+
+[固定計画](configs/phase3e-plan.json)はPhase 3Dと同じ92000〜92499の500ゲーム、4条件×10seedです。
+共通seedでも、各方策が使う乱数のprefix長・空マスの対応・遷移系列は異なります。
+4つの主な率差に対して、学習seedを独立単位とするt95、ゲームのみ・crossed bootstrap95、
+4比較Bonferroni区間（各98.75%）を保存します。
+モデル選択・ハイパーパラメーター調整・最終評価は行いません。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/experiment_phase3e.py register
+.\.venv\Scripts\python.exe scripts/experiment_phase3e.py run
+.\.venv\Scripts\python.exe scripts/analyze_phase3e.py
+.\.venv\Scripts\python.exe scripts/verify_phase3e.py
+```
+
+入力は既存A50k（Phase 3A/B）とB50k（Phase 3D）の20モデルとPhase 3Dの検証記録です。
+出力は`runs/phase3e/`、集計・グラフは`artifacts/phase3e/`です。既存先への登録・分析は上書きしません。
+完了セルの再実行はハッシュ確認後スキップし、未完了ログは保存して停止します。
+再現時は全段階へ`--root runs/新しい名前`、分析へ`--output artifacts/新しい名前`、
+検証へ`--artifacts artifacts/新しい名前`を指定してください。
+CPU単一スレッド、各500件ブロック300秒・RSS768MiBを上限とします。
+
+| 条件 | 2048達成率 | 平均ゲーム得点 |
+| --- | ---: | ---: |
+| A0 | 32.86% | 20012.41 |
+| A1 | 53.50% | 19781.74 |
+| B0 | 46.18% | 19635.21 |
+| B1 | **57.66%** | 19491.52 |
+
+推論ボーナスだけの効果A1−A0は**+20.64ポイント**、B1−B0は+11.48、
+推論ボーナスなしの学習条件差B0−A0は+13.32、交互作用は**−9.16ポイント**でした。
+4比較調整後も①〜③は正、④は負の区間でした。単純加算の相乗効果は確認されませんでした。
+Phase 3Dの総差は20.64＋13.32−9.16＝24.80ポイントと分解できます。
+この等式を、互いに独立した因果寄与率とは解釈しません。
+
+最高の点推定B1でもゲーム得点はA0より520.90点低く、達成率と得点にはトレードオフがあります。
+学習条件差には行動選択・経験分布の差が残るため、次は同一経験列を使った対照学習を提案します。
+今回は**研究用追加学習0、モデル・設定変更0**、A0/B1の保存結果と全操作列10,000件が一致しました。
+**327テスト・ruff成功**、別プロセスの全20,000ケース再現、元20モデルの不変を確認しました。
+詳細な区間、全seed、推論速度、限界は[Phase 3E報告](docs/phase3e-report.md)、
+[統計要約](artifacts/phase3e/study-summary.json)、[対応差](artifacts/phase3e/paired-differences.json)、
+[検証](artifacts/phase3e/verification.json)にあります。
+
+![学習重みと推論ボーナスの比較](artifacts/phase3e/factorial-comparison.png)
