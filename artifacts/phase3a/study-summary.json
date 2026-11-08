@@ -1,0 +1,999 @@
+{
+  "base_commit": "a104b4e",
+  "registration": {
+    "plan": {
+      "base_commit": "a104b4e",
+      "training_seeds": [
+        1300000000,
+        1400000000,
+        1500000000,
+        1600000000,
+        1700000000
+      ],
+      "source_root": "runs/phase14",
+      "source_games": 50000,
+      "checkpoints": [
+        50000,
+        75000,
+        100000
+      ],
+      "validation_seeds": [
+        81000,
+        81199
+      ],
+      "reserved_final_seeds": [
+        82000,
+        82099
+      ],
+      "final_policy": "reserved_unused",
+      "primary_games": 100000,
+      "primary_metrics": [
+        "score",
+        "won"
+      ],
+      "primary_family_size": 2,
+      "intermediate_comparisons": "75k versus 50k is descriptive; never select checkpoints",
+      "alpha": 0.1,
+      "gamma": 1.0,
+      "max_episode_steps": 2000,
+      "symmetry": false,
+      "radix": 12,
+      "patterns": "unchanged Phase 1.4 17 independent four-cell tables",
+      "exploration": "unchanged greedy with uniform exact ties and stochastic tiles",
+      "smoke_games_per_seed": 10,
+      "numba_threads": 1,
+      "memory_mib": 768,
+      "segment_seconds": 900,
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261111,
+      "stop_rule": "stop on nonfinite values, resume mismatch or resource anomalies; no score gate",
+      "no_additional_training_seeds_this_phase": true
+    },
+    "plan_sha256": "451656b6acec51331dbd17b75899d86df58fdfdfacd1b80f5fd3d426b3b8c769",
+    "runtime": {
+      "legacy": {
+        "python": "3.12.12",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "packages": {
+          "numpy": "2.3.4",
+          "numba": "0.62.1",
+          "llvmlite": "0.45.1",
+          "gymnasium": "1.2.2",
+          "torch": "2.9.0+cpu",
+          "stable-baselines3": "2.7.0",
+          "psutil": "7.1.3"
+        },
+        "source": {
+          "__init__.py": "844dba299c8a290a68a2a1c48d1f31c4d2af947788a982608f8564b2715aa80d",
+          "experiment.py": "c73e59b6e102921a46ecf16bf2349333758aaae4eb2adeb9d8827d310d1479ca",
+          "kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+          "mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+          "model.py": "361f48910ddc3a94874d0111386cbb92a36b558920e39ef3c5a28782aabec55a",
+          "protocol.py": "18d88362d11383fed1cc2aedc0fc3dcc81da3f67b377c44bd00688a175d62632"
+        },
+        "driver": "47e343c997b78db8014bd826482610ff888e5801e8e05272253654bd6eed311a"
+      },
+      "extension_source": {
+        "__init__.py": "c6d608b4e0928c5d3a3c5e25aac5aa2693952fc7655c1635bf21b0972e1bc11c",
+        "experiment.py": "3d86e42938944fd5782b7dbca96c6e48bc3bea170e059de97eee641b7a5b0ae2",
+        "model.py": "71ab4d3115fa6f71e14e4b067f66d0d8050573fa413cdc7989fc54dbab800aa0",
+        "protocol.py": "ad2a18b8c2d467cfff16404d3942344b8e62b9a54a14f8d7112bac255f3aa2a1"
+      },
+      "driver_sha256": "0f0bb672a9fa754a68ca056f4134a0623406fbadd5749155bfd85419105f2209"
+    },
+    "sources": {
+      "1300000000": {
+        "model": "runs/phase14/seed-1300000000/game-050000.npz",
+        "model_sha256": "0b2be494bb6cc820d4c00dd749b324aa7dbd2fc6180e89ab3f6c7968288a0ef6",
+        "sidecar_sha256": "017fd496e8f9ba3b38a4ff048b4b7d25f15486d200c80e9b1ac0832912424f01",
+        "expected_config": {
+          "seed": 1300000000,
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "symmetry": false
+        }
+      },
+      "1400000000": {
+        "model": "runs/phase14/seed-1400000000/game-050000.npz",
+        "model_sha256": "3d284cc65f795c7bd23caff554e3fe4aeda0ccc4577b43a904e5efd1b7efee5f",
+        "sidecar_sha256": "8bdcf942696bf666d60d4d2410e836a70d66f1c61e7f1d7ff442e898d84a036c",
+        "expected_config": {
+          "seed": 1400000000,
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "symmetry": false
+        }
+      },
+      "1500000000": {
+        "model": "runs/phase14/seed-1500000000/game-050000.npz",
+        "model_sha256": "719c80d1214afed0b52912a42554fde70a5f5e3e192761203b5424f2b517413f",
+        "sidecar_sha256": "a566392fd3d3461e3dfdba30b84f8183cd2b9ebc2b9e979b22c7ad3649450c64",
+        "expected_config": {
+          "seed": 1500000000,
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "symmetry": false
+        }
+      },
+      "1600000000": {
+        "model": "runs/phase14/seed-1600000000/game-050000.npz",
+        "model_sha256": "8e18558ca97faeb3fac387282497bcbdce862ddf6755c2f6da9d925e5b20e329",
+        "sidecar_sha256": "7e709778fe23a1673d349bafdb0918b162548ca27fd24d006cad102298e3b3cf",
+        "expected_config": {
+          "seed": 1600000000,
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "symmetry": false
+        }
+      },
+      "1700000000": {
+        "model": "runs/phase14/seed-1700000000/game-050000.npz",
+        "model_sha256": "ce19bb60dc95e7aebe851a5717d92625118376d7b4feb1dd64d179dfdfc75042",
+        "sidecar_sha256": "6f4e568417289098380496fbaf23a4796c85778afc6d950488413272945d3216",
+        "expected_config": {
+          "seed": 1700000000,
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "symmetry": false
+        }
+      }
+    }
+  },
+  "smoke": {
+    "passed": true,
+    "seeds": {
+      "1300000000": {
+        "initial_weight_sha256": "698f0669d33aea3646c81851fb072f19f7e2712820e37662c53267ab6569c346",
+        "final_weight_sha256": "c5b3d2830f476aa9736583f035d3a1a7574a5e6da983fa5765029475b6bdeb24",
+        "final_games": 50010,
+        "next_episode_seed": 1300050010,
+        "alpha": 0.1,
+        "episode_sha256": [
+          "6ea5a170cff8179f62ca8fd0b7481ec53ab0c4b22431958f7869f3e3ce5b4c0a",
+          "df2990a4091a17bbb8869c13cc4874e14d3dca47ce61da0b9e3ac47346e4410c",
+          "038e0d40e0d4a7ef69546ed7de04d69921ee02cd3c65d299135becb05a1dec1e",
+          "15791fe99ab92c3651f4e691b60fd0b8e81a2158e6275d0df19ee65139d6edf1",
+          "d54ce3830534fc93d501e0eb1dc78431115283c95ac469a79c997b00808ba26f",
+          "41a911eeaf661d3b1ceeda53c1e5c55ebfe7f54e68b1b19d3ca9bac9b46943de",
+          "648c120dc2cc494d82a80d7dc96471653e923bc4efde60a4bfaf9048103e1243",
+          "d39460078f6e0b95af14b9f3a84766e2fd9223c77cbaf08522cd988360650172",
+          "601086a8f326d21c97aa497e1336c4bbeffdf8641a15e571b381738a5e53ec48",
+          "8108dd086675e63a1fe2d3cf625a03b76acd70177b10a2edd7f965ce5067956d"
+        ],
+        "bit_exact_weights_actions_and_counters": true
+      },
+      "1400000000": {
+        "initial_weight_sha256": "63fe16109db48d952b68593fcc071a33b4c6f3164aae4a3b1f70012ffc636731",
+        "final_weight_sha256": "25a858fb79a08a2e542a43f61e8e13100227d0a71bc0aeb6c531c61af4f730c3",
+        "final_games": 50010,
+        "next_episode_seed": 1400050010,
+        "alpha": 0.1,
+        "episode_sha256": [
+          "0245d4ba451e641aac98dcb3f260f29289fb426acc9f1a7e9802bcca243c10e2",
+          "a3b7f8f6a085b470417532ae683e7fe6557ce1bfdd764d18279a86510af344d1",
+          "339ca6825b29247e37b1dbc267d8e1e7913e98df140e9d61c237c4829532c556",
+          "0029c544673cbb75573a971ea00f2863f8cf6185b282b57648fa83644f5ef9d7",
+          "e6974b26527f1825d4f2df7afb5438d368f520b5bdbbd662b953fb3c869569da",
+          "c0370dbc6f9a26ff5aa28cb40dc4c2c950604d255fd9f52fbf7e0a77621826c3",
+          "7d2ce32250610516243e86f9334daa9205285f5d485c1b226e75efdb8904c062",
+          "45feb326432570b9529e78cf58ed11e90853aaee232936a8496e30420cfcc3e4",
+          "65fca7f9b8266a08c7e860ec8fa6e7a6ce9d67d1991f0d8f573d7d5615e21a69",
+          "ed333d397a7c8706b8d7e5a5300448d6a936528f0034f640f7d163e617ea345f"
+        ],
+        "bit_exact_weights_actions_and_counters": true
+      },
+      "1500000000": {
+        "initial_weight_sha256": "9d5443adbadf531b6ded8fb01f2098ed379d16094f506a9f1e0039c7a533e75d",
+        "final_weight_sha256": "5db01410b34305d8f610a326c547ce8582ad7b31a4b0701971703d8b989dbfb5",
+        "final_games": 50010,
+        "next_episode_seed": 1500050010,
+        "alpha": 0.1,
+        "episode_sha256": [
+          "a172bcd445a7f90dd02ffba29ae61775e8c30cf084e85c28a5d3d61588c240c1",
+          "08496a0e41fd39f4e087b77dd25c4e74bd145b54e808cea32709e573f66f15ef",
+          "2fb198d44b28babb010e8921051ad51eb3af18d67a751f7ea806f3eae96c2075",
+          "dc9735fb2ac42fa38ea0e7cce45d540d0f39be10a01f7e92fb5efccd3f48622c",
+          "3b1627cc6f84b3cdd47de160c81061d4a72eb7094ef861bc0af413fa93f2ebad",
+          "1039e0fb245442b1ed6a8314e7378d5e85cb30f8a994779109c1dbec8be2587a",
+          "aa39f812bfc5f05f580f35d638c828ed8770212865c86a4ed655f18dc60cb1f0",
+          "e58c3410585814930a41a7646169361a87a6cd7b56b3f8b96675f1dc4e73fe11",
+          "b73677cabeed6241fc7efe14c588995b6986db9c88403601457c9fc5fc01faa2",
+          "2bcb41e2cd9224244d8b7ddbf957e9f923526b06bb3489605f891e848de4fde7"
+        ],
+        "bit_exact_weights_actions_and_counters": true
+      },
+      "1600000000": {
+        "initial_weight_sha256": "eba6a9c459e212e4ecc6c328b549cc8338c4e9a8f1ebb9d8ee6012e585210675",
+        "final_weight_sha256": "3fecf39f2c0b6941b16b78e38b58694c6eb8582340016dd13deada8b458c229b",
+        "final_games": 50010,
+        "next_episode_seed": 1600050010,
+        "alpha": 0.1,
+        "episode_sha256": [
+          "b890a6c23c824e1deeae3a23f768389a9c6135c2abbe306f8984dff9844395ff",
+          "8e819123dc87ebf2ad805d0dd3c724a657381da159d8a39875bcba3f2b6693b0",
+          "f6f0a980689b35ff94d643ef067e38851eb45c1c80ff641348005d9961ace0a0",
+          "0d1ee6267e6205e7115ac1301cdb7df9d8ab4627df4baf0848e21253490c672e",
+          "df80b043a13f0bf45264381317194bb3afb93d98eea4034334a61a1f5914102b",
+          "453718987007aba06fd34809dc171ba582691d27317752df060cd4ec12229979",
+          "9147472fb507b6c2b94fcceda1b580334c6c978882fc038cf219ccdedf859176",
+          "decf1050f8e6189c16aa35aa95be1d9905e0dc3738abcc0f3a3205c48acded66",
+          "aaaf7edcf9c99b784a7686cee020ea1491aa7edb90c58e40e4c9e3b75a1785bf",
+          "3f1de2035701738be9a17d6817cbc0df34bc9461336c0907eac09862221bdfb3"
+        ],
+        "bit_exact_weights_actions_and_counters": true
+      },
+      "1700000000": {
+        "initial_weight_sha256": "e21179aba082ad987c677c7ccaebda6ef0569142326e012ecfa9ae192dc2a7c3",
+        "final_weight_sha256": "c563fe1c6049c01605f0a2ad32eb5c7a27fb638ea6c3d1577004f54b4970f63f",
+        "final_games": 50010,
+        "next_episode_seed": 1700050010,
+        "alpha": 0.1,
+        "episode_sha256": [
+          "8dceb6f3202a7bed7972f301033cb29be5377259589c60a0d09de8e3073856e2",
+          "4936ba52c98ba6655d49032be2255c4da45e12e6dc833a4ad09bbaac1606ee3f",
+          "f1e452c7900e4781716391e74bb5e56323f9635a4dc30d923787c1bd2f36ff05",
+          "06de51c6a2e322e6292451a520c607cfea3123f58fb751e25ab03f7bc5594f3c",
+          "e9855e6061e370da1bc67dd4212a9c54a27721af2ee72beb7fff6de648187c88",
+          "02472941c694367614f705b41a79020acbdb619a6f67de690838003de0c94c4a",
+          "48995917d7a28f36ac68b3f2b0c06b60893d665320e704bf6326464e4a0428d9",
+          "c591e11f7c98b687e2af1672ca607537217ef51f8f2eb775a6f9cc0057f00803",
+          "c5319728b6bf7648f5d96b22525499bf20916bced9d9b401543b0eeca9a8ba3f",
+          "edf9bd378bf84601e33a15500de5fe80b9c21991c5e20b6c09c2bfb3b53c8c04"
+        ],
+        "bit_exact_weights_actions_and_counters": true
+      }
+    },
+    "wall_seconds": 0.9535312000662088,
+    "unique_training_games": 50,
+    "executions_including_continuous_control": 100,
+    "note": "Only a restore gate; main training restarts from preserved 50k sources"
+  },
+  "curves": {
+    "50000": {
+      "metrics": {
+        "games": 1000,
+        "mean_score": 20227.056,
+        "median_score": 21002.0,
+        "score_std": 5220.931354564344,
+        "score_quantiles": {
+          "p05": 8166.6,
+          "p25": 18598.0,
+          "p50": 21002.0,
+          "p75": 23373.0,
+          "p95": 26764.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.988,
+          "1024": 0.921,
+          "2048": 0.339
+        },
+        "truncation_rate": 0.0,
+        "mean_length": 1097.58
+      },
+      "seed_mean_scores": [
+        20839.44,
+        20247.88,
+        19713.16,
+        19546.0,
+        20788.8
+      ],
+      "seed_median_scores": [
+        21552.0,
+        20926.0,
+        20872.0,
+        20370.0,
+        21528.0
+      ],
+      "seed_win_rates": [
+        0.34,
+        0.355,
+        0.345,
+        0.3,
+        0.355
+      ],
+      "seed_mean_score_std": 595.5943455742334,
+      "seed_win_rate_std": 0.02274862633215465,
+      "model_bytes": [
+        784295,
+        783505,
+        777971,
+        777131,
+        788368
+      ],
+      "raw_weight_bytes": 1410048,
+      "steps": [
+        51080449,
+        51133270,
+        50836825,
+        50844127,
+        51831149
+      ],
+      "updates": [
+        51080449,
+        51133270,
+        50836825,
+        50844127,
+        51831149
+      ]
+    },
+    "75000": {
+      "metrics": {
+        "games": 1000,
+        "mean_score": 20267.844,
+        "median_score": 20936.0,
+        "score_std": 5289.38784354328,
+        "score_quantiles": {
+          "p05": 8151.8,
+          "p25": 18389.0,
+          "p50": 20936.0,
+          "p75": 23541.0,
+          "p95": 27396.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.991,
+          "1024": 0.92,
+          "2048": 0.315
+        },
+        "truncation_rate": 0.0,
+        "mean_length": 1102.155
+      },
+      "seed_mean_scores": [
+        20379.54,
+        20535.86,
+        20115.0,
+        20083.06,
+        20225.76
+      ],
+      "seed_median_scores": [
+        21196.0,
+        20676.0,
+        20974.0,
+        20768.0,
+        21020.0
+      ],
+      "seed_win_rates": [
+        0.315,
+        0.365,
+        0.28,
+        0.3,
+        0.315
+      ],
+      "seed_mean_score_std": 189.46375030596232,
+      "seed_win_rate_std": 0.03142451272494133,
+      "model_bytes": [
+        851261,
+        850692,
+        845858,
+        843638,
+        858198
+      ],
+      "raw_weight_bytes": 1410048,
+      "steps": [
+        78865237,
+        78728473,
+        78187926,
+        78233748,
+        79294208
+      ],
+      "updates": [
+        78865237,
+        78728473,
+        78187926,
+        78233748,
+        79294208
+      ]
+    },
+    "100000": {
+      "metrics": {
+        "games": 1000,
+        "mean_score": 20966.244,
+        "median_score": 21486.0,
+        "score_std": 5401.637247485009,
+        "score_quantiles": {
+          "p05": 8850.400000000001,
+          "p25": 18811.0,
+          "p50": 21486.0,
+          "p75": 24372.0,
+          "p95": 29044.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.989,
+          "1024": 0.937,
+          "2048": 0.32
+        },
+        "truncation_rate": 0.0,
+        "mean_length": 1140.166
+      },
+      "seed_mean_scores": [
+        21084.18,
+        20938.38,
+        20362.8,
+        21107.26,
+        21338.6
+      ],
+      "seed_median_scores": [
+        22322.0,
+        21208.0,
+        21048.0,
+        21310.0,
+        22774.0
+      ],
+      "seed_win_rates": [
+        0.35,
+        0.305,
+        0.305,
+        0.28,
+        0.36
+      ],
+      "seed_mean_score_std": 366.5257380866995,
+      "seed_win_rate_std": 0.03372684390808009,
+      "model_bytes": [
+        894346,
+        893599,
+        888550,
+        885403,
+        899045
+      ],
+      "raw_weight_bytes": 1410048,
+      "steps": [
+        107138580,
+        106871580,
+        106382994,
+        106128474,
+        107497405
+      ],
+      "updates": [
+        107138580,
+        106871580,
+        106382994,
+        106128474,
+        107497405
+      ]
+    }
+  },
+  "primary_100k_minus_50k": {
+    "score": {
+      "mean_difference": 739.1880000000001,
+      "learning_seed_means": [
+        244.74,
+        690.5,
+        649.64,
+        1561.26,
+        549.8
+      ],
+      "learning_seed_sample_std": 491.5634186145263,
+      "learning_seed_t_ci95_df4": [
+        128.83140027237562,
+        1349.5445997276247
+      ],
+      "crossed_seed_game_bootstrap_ci95": [
+        28.373800000000013,
+        1458.6959
+      ],
+      "per_learning_seed": [
+        {
+          "mean_difference": 244.74,
+          "median_difference": 752.0,
+          "game_difference_std": 7759.438057439223,
+          "paired_game_bootstrap_ci95": [
+            -850.3335000000001,
+            1304.001
+          ]
+        },
+        {
+          "mean_difference": 690.5,
+          "median_difference": 480.0,
+          "game_difference_std": 7306.392167308881,
+          "paired_game_bootstrap_ci95": [
+            -317.09799999999996,
+            1700.9835
+          ]
+        },
+        {
+          "mean_difference": 649.64,
+          "median_difference": 226.0,
+          "game_difference_std": 7335.061213475123,
+          "paired_game_bootstrap_ci95": [
+            -371.1695,
+            1670.4154999999996
+          ]
+        },
+        {
+          "mean_difference": 1561.26,
+          "median_difference": 1038.0,
+          "game_difference_std": 7332.354333552343,
+          "paired_game_bootstrap_ci95": [
+            554.1995000000001,
+            2561.0834999999997
+          ]
+        },
+        {
+          "mean_difference": 549.8,
+          "median_difference": 502.0,
+          "game_difference_std": 6686.267354486986,
+          "paired_game_bootstrap_ci95": [
+            -372.5805,
+            1482.9825
+          ]
+        }
+      ],
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261111,
+      "unit": "learning seed x shared game seed; paired before/after",
+      "adjusted_seed_t95": [
+        -29.220521978145825,
+        1507.596521978146
+      ],
+      "family_size": 2,
+      "positive_seed_count": 5,
+      "negative_seed_count": 0,
+      "positive_supported": false
+    },
+    "won": {
+      "mean_difference": -0.019,
+      "learning_seed_means": [
+        0.01,
+        -0.05,
+        -0.04,
+        -0.02,
+        0.005
+      ],
+      "learning_seed_sample_std": 0.02655183609470351,
+      "learning_seed_t_ci95_df4": [
+        -0.051968458965000644,
+        0.013968458965000641
+      ],
+      "crossed_seed_game_bootstrap_ci95": [
+        -0.079,
+        0.042
+      ],
+      "per_learning_seed": [
+        {
+          "mean_difference": 0.01,
+          "median_difference": 0.0,
+          "game_difference_std": 0.7088103133430745,
+          "paired_game_bootstrap_ci95": [
+            -0.09,
+            0.11
+          ]
+        },
+        {
+          "mean_difference": -0.05,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6554755839892361,
+          "paired_game_bootstrap_ci95": [
+            -0.14,
+            0.04
+          ]
+        },
+        {
+          "mean_difference": -0.04,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6166859067123946,
+          "paired_game_bootstrap_ci95": [
+            -0.125,
+            0.045
+          ]
+        },
+        {
+          "mean_difference": -0.02,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6493909013172019,
+          "paired_game_bootstrap_ci95": [
+            -0.11,
+            0.075
+          ]
+        },
+        {
+          "mean_difference": 0.005,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6535369559281395,
+          "paired_game_bootstrap_ci95": [
+            -0.085,
+            0.095
+          ]
+        }
+      ],
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261111,
+      "unit": "learning seed x shared game seed; paired before/after",
+      "adjusted_seed_t95": [
+        -0.06050564577576194,
+        0.022505645775761942
+      ],
+      "family_size": 2,
+      "positive_seed_count": 2,
+      "negative_seed_count": 3,
+      "positive_supported": false
+    }
+  },
+  "intermediate_75k_minus_50k": {
+    "score": {
+      "mean_difference": 40.78800000000001,
+      "learning_seed_means": [
+        -459.9,
+        287.98,
+        401.84,
+        537.06,
+        -563.04
+      ],
+      "learning_seed_sample_std": 513.0899181624991,
+      "learning_seed_t_ci95_df4": [
+        -596.2972792236919,
+        677.873279223692
+      ],
+      "crossed_seed_game_bootstrap_ci95": [
+        -691.9033999999999,
+        739.4634999999996
+      ],
+      "per_learning_seed": [
+        {
+          "mean_difference": -459.9,
+          "median_difference": -726.0,
+          "game_difference_std": 7667.821420500311,
+          "paired_game_bootstrap_ci95": [
+            -1527.6129999999998,
+            604.0029999999999
+          ]
+        },
+        {
+          "mean_difference": 287.98,
+          "median_difference": -142.0,
+          "game_difference_std": 6723.870989617894,
+          "paired_game_bootstrap_ci95": [
+            -634.6824999999999,
+            1226.5959999999998
+          ]
+        },
+        {
+          "mean_difference": 401.84,
+          "median_difference": 276.0,
+          "game_difference_std": 7707.485196526385,
+          "paired_game_bootstrap_ci95": [
+            -663.2379999999999,
+            1464.0859999999996
+          ]
+        },
+        {
+          "mean_difference": 537.06,
+          "median_difference": -32.0,
+          "game_difference_std": 7369.037912453421,
+          "paired_game_bootstrap_ci95": [
+            -466.203,
+            1568.7709999999993
+          ]
+        },
+        {
+          "mean_difference": -563.04,
+          "median_difference": -374.0,
+          "game_difference_std": 7162.6804812712335,
+          "paired_game_bootstrap_ci95": [
+            -1565.7845,
+            415.16549999999995
+          ]
+        }
+      ],
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261111,
+      "unit": "learning seed x shared game seed; paired before/after",
+      "adjusted_seed_t95": [
+        -596.2972792236907,
+        677.8732792236907
+      ],
+      "family_size": 1,
+      "positive_seed_count": 3,
+      "negative_seed_count": 2,
+      "positive_supported": false
+    },
+    "won": {
+      "mean_difference": -0.024,
+      "learning_seed_means": [
+        -0.025,
+        0.01,
+        -0.065,
+        0.0,
+        -0.04
+      ],
+      "learning_seed_sample_std": 0.03029026246172192,
+      "learning_seed_t_ci95_df4": [
+        -0.0616103283948631,
+        0.013610328394863098
+      ],
+      "crossed_seed_game_bootstrap_ci95": [
+        -0.085,
+        0.038
+      ],
+      "per_learning_seed": [
+        {
+          "mean_difference": -0.025,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6375006158239217,
+          "paired_game_bootstrap_ci95": [
+            -0.115,
+            0.065
+          ]
+        },
+        {
+          "mean_difference": 0.01,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6798610558609619,
+          "paired_game_bootstrap_ci95": [
+            -0.085,
+            0.105
+          ]
+        },
+        {
+          "mean_difference": -0.065,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6805074961095627,
+          "paired_game_bootstrap_ci95": [
+            -0.155,
+            0.03
+          ]
+        },
+        {
+          "mean_difference": 0.0,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6419192328537429,
+          "paired_game_bootstrap_ci95": [
+            -0.09,
+            0.09
+          ]
+        },
+        {
+          "mean_difference": -0.04,
+          "median_difference": 0.0,
+          "game_difference_std": 0.6484616508035105,
+          "paired_game_bootstrap_ci95": [
+            -0.13,
+            0.05
+          ]
+        }
+      ],
+      "bootstrap_resamples": 10000,
+      "analysis_seed": 20261111,
+      "unit": "learning seed x shared game seed; paired before/after",
+      "adjusted_seed_t95": [
+        -0.06161032839486302,
+        0.013610328394863022
+      ],
+      "family_size": 1,
+      "positive_seed_count": 1,
+      "negative_seed_count": 3,
+      "positive_supported": false
+    }
+  },
+  "resources": {
+    "additional_games": 250000,
+    "additional_steps": 278293213,
+    "training_seconds": 580.1879830313846,
+    "wall_seconds": 587.5763766998425,
+    "peak_rss_bytes": 118267904,
+    "segments": [
+      {
+        "seed": 1300000000,
+        "start_games": 50000,
+        "end_games": 75000,
+        "games": 25000,
+        "steps": 27784788,
+        "updates": 27784788,
+        "training_seconds": 57.92172610992566,
+        "wall_seconds": 58.64739189995453,
+        "peak_rss_bytes": 118185984,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1300000000/episodes-50000-75000-e4guygq0.jsonl"
+      },
+      {
+        "seed": 1300000000,
+        "start_games": 75000,
+        "end_games": 100000,
+        "games": 25000,
+        "steps": 28273343,
+        "updates": 28273343,
+        "training_seconds": 58.794783391291276,
+        "wall_seconds": 59.546081100124866,
+        "peak_rss_bytes": 118190080,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1300000000/episodes-75000-100000-qzg65z9i.jsonl"
+      },
+      {
+        "seed": 1400000000,
+        "start_games": 50000,
+        "end_games": 75000,
+        "games": 25000,
+        "steps": 27595203,
+        "updates": 27595203,
+        "training_seconds": 57.673779780976474,
+        "wall_seconds": 58.4189774999395,
+        "peak_rss_bytes": 118124544,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1400000000/episodes-50000-75000-hht9omyv.jsonl"
+      },
+      {
+        "seed": 1400000000,
+        "start_games": 75000,
+        "end_games": 100000,
+        "games": 25000,
+        "steps": 28143107,
+        "updates": 28143107,
+        "training_seconds": 58.29908689833246,
+        "wall_seconds": 59.043203700101,
+        "peak_rss_bytes": 118095872,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1400000000/episodes-75000-100000-k4cbr6on.jsonl"
+      },
+      {
+        "seed": 1500000000,
+        "start_games": 50000,
+        "end_games": 75000,
+        "games": 25000,
+        "steps": 27351101,
+        "updates": 27351101,
+        "training_seconds": 57.3854196111206,
+        "wall_seconds": 58.11804589978419,
+        "peak_rss_bytes": 118116352,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1500000000/episodes-50000-75000-h8_sx7aw.jsonl"
+      },
+      {
+        "seed": 1500000000,
+        "start_games": 75000,
+        "end_games": 100000,
+        "games": 25000,
+        "steps": 28195068,
+        "updates": 28195068,
+        "training_seconds": 59.30965883587487,
+        "wall_seconds": 60.0633745000232,
+        "peak_rss_bytes": 118251520,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1500000000/episodes-75000-100000-h7bmjj86.jsonl"
+      },
+      {
+        "seed": 1600000000,
+        "start_games": 50000,
+        "end_games": 75000,
+        "games": 25000,
+        "steps": 27389621,
+        "updates": 27389621,
+        "training_seconds": 57.295710287522525,
+        "wall_seconds": 58.02784029999748,
+        "peak_rss_bytes": 117751808,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1600000000/episodes-50000-75000-hebrl4qu.jsonl"
+      },
+      {
+        "seed": 1600000000,
+        "start_games": 75000,
+        "end_games": 100000,
+        "games": 25000,
+        "steps": 27894726,
+        "updates": 27894726,
+        "training_seconds": 58.03775609633885,
+        "wall_seconds": 58.774101099930704,
+        "peak_rss_bytes": 118267904,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1600000000/episodes-75000-100000-5pye7_z6.jsonl"
+      },
+      {
+        "seed": 1700000000,
+        "start_games": 50000,
+        "end_games": 75000,
+        "games": 25000,
+        "steps": 27463059,
+        "updates": 27463059,
+        "training_seconds": 58.5439587989822,
+        "wall_seconds": 59.3199314000085,
+        "peak_rss_bytes": 118267904,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1700000000/episodes-50000-75000-jrqsisgo.jsonl"
+      },
+      {
+        "seed": 1700000000,
+        "start_games": 75000,
+        "end_games": 100000,
+        "games": 25000,
+        "steps": 28203197,
+        "updates": 28203197,
+        "training_seconds": 56.92610322101973,
+        "wall_seconds": 57.61742929997854,
+        "peak_rss_bytes": 118251520,
+        "log": "C:/Users/megum/Documents/__SoftDev/2048-Learning-AI/runs/phase3a/seed-1700000000/episodes-75000-100000-4f5ya33x.jsonl"
+      }
+    ]
+  },
+  "training_integrity": {
+    "1300000000": {
+      "additional_games": 50000,
+      "additional_steps": 56058131,
+      "truncations": 1,
+      "nonfinite_or_aborted": 0
+    },
+    "1400000000": {
+      "additional_games": 50000,
+      "additional_steps": 55738310,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1500000000": {
+      "additional_games": 50000,
+      "additional_steps": 55546169,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1600000000": {
+      "additional_games": 50000,
+      "additional_steps": 55284347,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    },
+    "1700000000": {
+      "additional_games": 50000,
+      "additional_steps": 55666256,
+      "truncations": 0,
+      "nonfinite_or_aborted": 0
+    }
+  },
+  "legacy_files_verified": 749,
+  "legacy_artifacts_unchanged": true,
+  "final_sets_used": false,
+  "uncertainty": "5 independent learning seeds, 200 shared validation games. Nominal t95 df4 and crossed bootstrap; two co-primary 100k-vs-50k endpoints use Bonferroni familywise 95% t intervals. 75k is descriptive. No checkpoint selection.",
+  "retained_artifact_sha256": {
+    "runs/phase3a/legacy-inventory.json": "2ce7fc43199ea015340f773eef67c9a1b6bc859af0774d0942865bd9af5332fe",
+    "runs/phase3a/preregistered.json": "0198e52edb6f3d2b4a4c0f705df6d8f6987c9aa14920ffa178b16b65dc832a35",
+    "runs/phase3a/seed-1300000000/checkpoint-050000.json": "3b6227a41fbafaf956566619287425031ab42ad7e2f76902f48c54b8df22960c",
+    "runs/phase3a/seed-1300000000/checkpoint-075000.json": "3381f78398afd72a193b8a869d6182f1f85019f7c754506e6aad60ee70703745",
+    "runs/phase3a/seed-1300000000/checkpoint-100000.json": "30351cfac2be939b3a237767810c640f3a476b0611251976e7cef996f43e6a1e",
+    "runs/phase3a/seed-1300000000/episodes-50000-75000-e4guygq0.jsonl": "6839226f3384b800721e20dd72b8b0aa8757828737cbb90e104bf23ba2db90ce",
+    "runs/phase3a/seed-1300000000/episodes-75000-100000-qzg65z9i.jsonl": "7126cfcc4297d4b8b57094cdd438ff61934bab5c51d19ca2821f4184e8cd87a7",
+    "runs/phase3a/seed-1300000000/game-050000.npz": "0b2be494bb6cc820d4c00dd749b324aa7dbd2fc6180e89ab3f6c7968288a0ef6",
+    "runs/phase3a/seed-1300000000/game-075000.npz": "e709a9b122ab2806d172e81166fb935188dd376fbb37a5103f1e0a8d9760ad4b",
+    "runs/phase3a/seed-1300000000/game-100000.npz": "542e23ed0c7eb3de3f237580b3636327143c876cde90a1537c3dfe90e8b146c2",
+    "runs/phase3a/seed-1300000000/segment-050000-075000.json": "ddd74fdfaba543b3a2d261331354d7a79435d92a02a967036d8ada5cf9db0ec3",
+    "runs/phase3a/seed-1300000000/segment-075000-100000.json": "1dfbe02787a241ee29a65156f6f6de46ee7332f026b21e623542ef5e4fdf2277",
+    "runs/phase3a/seed-1400000000/checkpoint-050000.json": "f7781f7689ba14813a939389e5e7d759fe93d8af627270f4a49278e900500abe",
+    "runs/phase3a/seed-1400000000/checkpoint-075000.json": "1fb99a101524488e8c002ffad1a450f7f5937889c609dcf693796ac2a935600a",
+    "runs/phase3a/seed-1400000000/checkpoint-100000.json": "0ec07288325f50221c0a548d2fd6f7ff31ab9ebaa1db426151b6e3bfe48a9c8c",
+    "runs/phase3a/seed-1400000000/episodes-50000-75000-hht9omyv.jsonl": "9b3f1ef7de84ac4af3dd1a6d5d4cec7b2ee5552366e4ba8ffaf7436d184886cb",
+    "runs/phase3a/seed-1400000000/episodes-75000-100000-k4cbr6on.jsonl": "087162a08e0b934069a0b287dc7e57fffdb2855f6eee2ccaa3325f6dde7c9f5d",
+    "runs/phase3a/seed-1400000000/game-050000.npz": "3d284cc65f795c7bd23caff554e3fe4aeda0ccc4577b43a904e5efd1b7efee5f",
+    "runs/phase3a/seed-1400000000/game-075000.npz": "77848057f28dead4f0370ba732c822c34d3c3e3f58f1db2cc4686dbfec734572",
+    "runs/phase3a/seed-1400000000/game-100000.npz": "770a2d5dccf3b38b9e696ad01a3c05f48031cd75a4de464c39d06ab435ed77f2",
+    "runs/phase3a/seed-1400000000/segment-050000-075000.json": "7a035b4d32003f9201bf2b3c68b8a8de1044186fa39387b740318a57af62fa42",
+    "runs/phase3a/seed-1400000000/segment-075000-100000.json": "83cd8145498c5707fe0437ad856116ac3c5051cae889571dfcd0dcf3f81fb1f5",
+    "runs/phase3a/seed-1500000000/checkpoint-050000.json": "b28bd0cb252ba50fb1fa615534dced46a2e09650c98ec7dc0589f7d87328b9d6",
+    "runs/phase3a/seed-1500000000/checkpoint-075000.json": "0cf8ddc62cb7d9fa85fbf8d1f282a501c17b4f0705f89433386823449b7918a0",
+    "runs/phase3a/seed-1500000000/checkpoint-100000.json": "6e5c19bb670134f63699bf1a1a66f4086a8bb8f615efd91eb3d0833a1bce9ceb",
+    "runs/phase3a/seed-1500000000/episodes-50000-75000-h8_sx7aw.jsonl": "8797c96bf75a32a2680ec3533fcb8d7d12edf509580e7d79034e57dbda53b8db",
+    "runs/phase3a/seed-1500000000/episodes-75000-100000-h7bmjj86.jsonl": "4ec2236676e7b011c4509700a258b61bbd9a8ecae0546536c3c3f84680e3b328",
+    "runs/phase3a/seed-1500000000/game-050000.npz": "719c80d1214afed0b52912a42554fde70a5f5e3e192761203b5424f2b517413f",
+    "runs/phase3a/seed-1500000000/game-075000.npz": "4529d2b5e35fd122105da34f09125ca5e8773cd074cfb9597821fb04288f5027",
+    "runs/phase3a/seed-1500000000/game-100000.npz": "990e439919e057a810db88b85d20d46990bba45c38a93d56cf0646e64e646ce6",
+    "runs/phase3a/seed-1500000000/segment-050000-075000.json": "e02e06aaec5dafcd5264c15bfca8a297c1d9befd41eabd94f83df71cc0f2e3b9",
+    "runs/phase3a/seed-1500000000/segment-075000-100000.json": "46d73bea175d41b207fa582d4577f48baf0f29acfe81ed2d3f9b375ef73998d4",
+    "runs/phase3a/seed-1600000000/checkpoint-050000.json": "283b8f3db307c42b2f0f84d5ee1666ee240c358e1c4ad6ffb80cfe50a8d96ae0",
+    "runs/phase3a/seed-1600000000/checkpoint-075000.json": "dd96f3889dc83ace439344d9b0300e97c4d8783b65306174c2e4509b7f895ccc",
+    "runs/phase3a/seed-1600000000/checkpoint-100000.json": "8551f3a8f2b6577c96bf42ca8c37afbcd52596d438f7e0abdf93a1a3bf99d883",
+    "runs/phase3a/seed-1600000000/episodes-50000-75000-hebrl4qu.jsonl": "360631d8dbffdf6c1ae3f4a5f02084152384b9473a7425010b4950ab1f16cfa9",
+    "runs/phase3a/seed-1600000000/episodes-75000-100000-5pye7_z6.jsonl": "3b86a3ef58a22521c9090e0f6733ed8c6aa5408a9d0c62958dc13f3d0ae9c618",
+    "runs/phase3a/seed-1600000000/game-050000.npz": "8e18558ca97faeb3fac387282497bcbdce862ddf6755c2f6da9d925e5b20e329",
+    "runs/phase3a/seed-1600000000/game-075000.npz": "c1237c0013265d7ce5b598eabf8a39b9b2002453886a2bef99b4dd9b3dd8e583",
+    "runs/phase3a/seed-1600000000/game-100000.npz": "a6b796b70f4aedc18dfdcb29ca140bdfeff8a90be16a8f5a67a1c27f27aeb77b",
+    "runs/phase3a/seed-1600000000/segment-050000-075000.json": "7492d348cbc14f06cd6799bcde2ccbf61f3e371c85826c43de0b0a73f8ee6988",
+    "runs/phase3a/seed-1600000000/segment-075000-100000.json": "f792038cad00613fdeec3555efff3ebf74b9e564883b78db734547982749833c",
+    "runs/phase3a/seed-1700000000/checkpoint-050000.json": "53429d43a9d08b8075e2e5f008a579611684d98e05a4be9d8f6a2f69a424f5fe",
+    "runs/phase3a/seed-1700000000/checkpoint-075000.json": "ec6e83f047ec6fc408feffceeabf5c1d8b698bde2779b1f0859724885270fdc1",
+    "runs/phase3a/seed-1700000000/checkpoint-100000.json": "28482d615864b9d6e8f1129e69f2fe49a7acd3b5e9c77027c3cc44246febaaa8",
+    "runs/phase3a/seed-1700000000/episodes-50000-75000-jrqsisgo.jsonl": "eaaaed46fdb82c1cf750e2e8132f74911a67d637c4eead95385d05c78ae86d14",
+    "runs/phase3a/seed-1700000000/episodes-75000-100000-4f5ya33x.jsonl": "72392b8d157fc908603cfe5028144ce45da60be0dceed8d9988ce4be932c654d",
+    "runs/phase3a/seed-1700000000/game-050000.npz": "ce19bb60dc95e7aebe851a5717d92625118376d7b4feb1dd64d179dfdfc75042",
+    "runs/phase3a/seed-1700000000/game-075000.npz": "6682224987f5d00e3799cfd8bcdb1be120a83a13a6d8e604e2617b1032e1e499",
+    "runs/phase3a/seed-1700000000/game-100000.npz": "9d7c2ccba5300b5e833fd884deab8b615069981214be4068044e0fe628ed0374",
+    "runs/phase3a/seed-1700000000/segment-050000-075000.json": "bf13920342611eab36d58d4472fe4c0c1263a9b27027649dc68c297aa7cfaec7",
+    "runs/phase3a/seed-1700000000/segment-075000-100000.json": "c903900da377a58e8a05b459648837b9cd2154b68d954342c15b56825e72ed41",
+    "runs/phase3a/smoke/checkpoint-1300000000.json": "07d2fffcf660b07a4f71f4c5a432a3d5239dacfe14b84eeec898261a5cb972ec",
+    "runs/phase3a/smoke/checkpoint-1400000000.json": "b25206786a4e5853e5a37d97f1eec425e7f01935a65670791abe30743299a99f",
+    "runs/phase3a/smoke/checkpoint-1500000000.json": "01106d6f5807c692ec78da2efbaa812aa89a49e3ecb9841871b48321a2c733ed",
+    "runs/phase3a/smoke/checkpoint-1600000000.json": "c7607ecf2eb4d48e5f82179313c11315107778092a6619f5fdf3fa52a549186e",
+    "runs/phase3a/smoke/checkpoint-1700000000.json": "f872758790da2b246a9d0d72080cee459037aaf7961fdfc4a5eb8b8570e1807e",
+    "runs/phase3a/smoke/game-1300000000.npz": "c549c50fc29f1148a10248d89ed4ab7965ced05b3a793b5becab28773a88e7d2",
+    "runs/phase3a/smoke/game-1400000000.npz": "1aed68b468b670c5c0ad4ede56c6958cda7a6bf5fe1a066154d8b0c6d1085948",
+    "runs/phase3a/smoke/game-1500000000.npz": "c1c3d23f8a4544816ecceb69c8657bd88236c2a74caad24bfb2e3621d6d3366a",
+    "runs/phase3a/smoke/game-1600000000.npz": "38974fe6223d32ec41f7ea12a7e50814a8d3acff486a683e87821e6673bbda2d",
+    "runs/phase3a/smoke/game-1700000000.npz": "e57b9e7dc66de62f30cabdd71086fbda10b521e8706158ad5785080cabf7a291",
+    "runs/phase3a/smoke-gate.json": "b209e71adf8354fa6be0901480165d0c6c48dd0da58c657a63eb079394018f7a"
+  }
+}

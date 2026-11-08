@@ -1,10 +1,11 @@
-# 2048攻略学習AI — Phase 0〜2
+# 2048攻略学習AI — Phase 0〜3A
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
 実装しました。Phase 1.1では停滞診断と、合法操作を一貫して選択・学習する独立DQNを追加しました。
 Phase 1.4ではAfterstate TD(0)とN-Tuple Networkによる独立した学習・比較実験を追加しました。
 Phase 2では保存モデルで実際のChromiumを操作するローカル観戦画面を追加しました。
+Phase 3Aでは同じAfterstate TDモデルを50kから100kへ延長し、学習量だけを変える比較を追加しました。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -746,3 +747,80 @@ AIの操作中はパネルを使い、ゲーム内のキーやNew Gameを直接�
 構成・制限・全結果は[Phase 2報告](docs/phase2-report.md)、[ブラウザ動作記録](artifacts/phase2/browser-report.json)にあります。
 
 ![AI観戦画面](artifacts/phase2/spectator.png)
+
+## Phase 3A: 50kから100kへの追加学習と安定性評価
+
+基準は`a104b4e`です。Phase 1.4の5シードの保存済み50,000ゲームモデルから、
+それぞれ100,000ゲームへ延長します。学習率0.1、割引率1、17個の4マスパターン、
+float32重み、報酬、greedy・一様同点選択、2000操作上限と2048での終了は全て同じです。
+旧ゲーム・学習・DQN・観戦機能は変更せず、`learning_2048_phase3a`を追加しました。
+
+[固定計画](configs/phase3a-plan.json)で全条件を事前登録します。
+共通検証は新規の81000〜81199の200ゲーム、予約最終82000〜82099は未使用です。
+過去の最終セットも使いません。50kを含め全モデルをこの共通検証セットで評価するため、
+過去フェーズの別セットの得点とは直接比較しません。
+主比較は固定100k−50kの得点と2048達成率、75kは中間の記述比較です。
+
+```powershell
+# プロジェクトルート、専用Python 3.12.12環境で実行
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
+.\.venv\Scripts\python.exe scripts/experiment_phase3a.py register
+.\.venv\Scripts\python.exe scripts/experiment_phase3a.py smoke
+.\.venv\Scripts\python.exe scripts/experiment_phase3a.py train
+.\.venv\Scripts\python.exe scripts/analyze_phase3a.py
+.\.venv\Scripts\python.exe scripts/verify_phase3a.py
+```
+
+入力は`runs/phase14/seed-各seed/game-050000.npz`と対応JSONです。
+出力は新しい`runs/phase3a/seed-各seed/`で、50kモデルを同一バイトでコピーし、
+75k・100kはそれぞれ`game-075000.npz`・`game-100000.npz`として別保存します。
+登録・スモークの出力先は上書きを拒否します。再実行時は各段階に共通の`--root runs/新しい名前`、
+分析に同じ`--root`と`--output artifacts/新しい名前`、検証に同じ`--root`と`--output artifacts/新しい名前/verification.json`を指定します。
+
+学習コマンドの再実行は、完了したseed/区間を検証してスキップし、最後の25k区間境界から再開します。
+失敗ログは保持し、ゲーム途中からの復旧は行いません。
+CPUはNumba単一スレッド、各25k区間を900秒・RSS768MiB以内で実行し、非有限値や再開不一致で停止します。
+各ゲームの履歴・TD誤差要約・資源・設定・モデルハッシュをGit除外の`runs/phase3a/`に保存します。
+
+旧ローダーの50k制限は維持しています。延長モデルは専用ローダーで読みます。
+
+```python
+from pathlib import Path
+from learning_2048_phase3a.model import load_extended
+
+model = load_extended(Path("runs/phase3a/seed-1300000000/game-100000.npz"))
+result = model.episode(81300)  # 推論のみ。学習・検証・最終セットとは別の例示seed
+print(result["score"], result["max_tile"])
+```
+
+重み・学習率・完了ゲーム/操作/更新数を復元し、次ゲームのPCG64を`学習seed＋完了ゲーム数`から再構成します。
+方策乱数もそこから独立に生成する旧メソッドをそのまま使い、TD(0)に追加のオプティマイザー状態はありません。
+同一CPU・固定依存での完全一致を検証します。異なるCPU/Numba/NumPyの版でのビット一致は保証していません。
+観戦機能の既定モデルと旧ローダーは変更していないため、75k/100kの観戦への接続は今回の対象外です。
+
+全5seedの100kまでの延長を完了しました。共通の新しい検証セットでの結果です。
+
+| 時点 | 平均得点 | 中央値 | 512到達率 | 1024到達率 | 2048達成率 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 50k | 20227.06 | 21002 | 98.8% | 92.1% | 33.9% |
+| 75k | 20267.84 | 20936 | 99.1% | 92.0% | 31.5% |
+| 100k | 20966.24 | 21486 | 98.9% | 93.7% | 32.0% |
+
+**追加学習による2048達成率の改善は確認できませんでした。**
+100k−50kは−1.90ポイント、通常の学習seed単位t95区間[−5.20, 1.40]、
+2主指標の調整後は[−6.05, 2.25]ポイントです。達成率が上がったのは2/5seedでした。
+得点は全5seedで増え、平均+739.19点、通常t95区間[128.83, 1349.54]でしたが、
+事前固定した調整後の区間は[−29.22, 1507.60]で0を含みます。
+得点の上昇傾向と、達成率改善の未確認を分けて報告しています。
+
+追加25万ゲーム・278,293,213操作の学習は580.19秒、検証/保存を含む壁時計合計587.58秒、
+最大RSS112.79MiBでした。資源異常・NaN・異常中断はなく、
+学習1ゲームのみ既定の2000操作上限で打ち切られました（全検証では打ち切り0）。
+
+最終検証は**223 passed、ruff check / format成功**です。
+旧749成果物のハッシュ、別プロセスでの全5seedの再開一致、旧50k検証250ゲームと新保存モデル3000ゲームの再現を確認しました。
+詳細・seedごとの達成率・全信頼区間・次の候補は[Phase 3A報告](docs/phase3a-report.md)、
+[統計要約](artifacts/phase3a/study-summary.json)、[対応差](artifacts/phase3a/paired-differences.json)にあります。
+次は追加の独立学習seedで不確実性を減らす比較が候補です。今回は実行していません。
+
+![50k・75k・100kの比較](artifacts/phase3a/continuation-curves.png)

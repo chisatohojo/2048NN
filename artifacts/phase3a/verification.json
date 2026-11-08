@@ -1,0 +1,10 @@
+{
+  "legacy_files_sha256_verified": 749,
+  "legacy_code_and_viewer_unchanged": true,
+  "fresh_process_resume_seeds": 5,
+  "fresh_process_resume_games": 50,
+  "fresh_process_weights_actions_rng_counters_alpha_identical": true,
+  "legacy_50k_validation_games_identical": 250,
+  "new_checkpoint_validation_games_identical": 3000,
+  "final_sets_used": false
+}
