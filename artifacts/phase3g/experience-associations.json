@@ -1,0 +1,267 @@
+{
+  "source_sha256": "c6c2e0c93a3880cff69994aaa9af824fab9b5ee8d437f4c758aca38d7f18c576",
+  "n_paired_learning_seeds": 10,
+  "records": [
+    {
+      "learning_seed": 2300000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.32914,
+        "behavior_mean_score": 20113.95568,
+        "mean_steps_per_game": 1094.30614,
+        "mean_empty_cells_per_decision": 4.230569116609361
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.5932,
+        "behavior_mean_score": 19304.73824,
+        "mean_steps_per_game": 1009.1044,
+        "mean_empty_cells_per_decision": 4.1313031040197625
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.26405999999999996,
+        "behavior_mean_score": -809.2174400000004,
+        "mean_steps_per_game": -85.20173999999986,
+        "mean_empty_cells_per_decision": -0.09926601258959877
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": -0.028,
+        "infer4096": 0.102
+      }
+    },
+    {
+      "learning_seed": 2310000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.30578,
+        "behavior_mean_score": 19788.88768,
+        "mean_steps_per_game": 1079.849,
+        "mean_empty_cells_per_decision": 4.284752294070745
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.56666,
+        "behavior_mean_score": 19440.0604,
+        "mean_steps_per_game": 1021.48918,
+        "mean_empty_cells_per_decision": 3.947838644751969
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.26088000000000006,
+        "behavior_mean_score": -348.82728000000134,
+        "mean_steps_per_game": -58.3598199999999,
+        "mean_empty_cells_per_decision": -0.33691364931877565
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": -0.096,
+        "infer4096": 0.01
+      }
+    },
+    {
+      "learning_seed": 2320000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.33042,
+        "behavior_mean_score": 19897.61888,
+        "mean_steps_per_game": 1082.3938,
+        "mean_empty_cells_per_decision": 4.197091502187097
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.58586,
+        "behavior_mean_score": 19055.61904,
+        "mean_steps_per_game": 994.2723,
+        "mean_empty_cells_per_decision": 4.278057409423957
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.25544000000000006,
+        "behavior_mean_score": -841.9998400000004,
+        "mean_steps_per_game": -88.12150000000008,
+        "mean_empty_cells_per_decision": 0.0809659072368607
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": 0.074,
+        "infer4096": 0.254
+      }
+    },
+    {
+      "learning_seed": 2330000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.3173,
+        "behavior_mean_score": 19777.71576,
+        "mean_steps_per_game": 1077.4076,
+        "mean_empty_cells_per_decision": 4.159149127962342
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.62404,
+        "behavior_mean_score": 19356.0208,
+        "mean_steps_per_game": 1003.30442,
+        "mean_empty_cells_per_decision": 4.097215160280068
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.30674,
+        "behavior_mean_score": -421.6949600000007,
+        "mean_steps_per_game": -74.10317999999995,
+        "mean_empty_cells_per_decision": -0.06193396768227455
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": 0.09,
+        "infer4096": 0.222
+      }
+    },
+    {
+      "learning_seed": 2340000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.34266,
+        "behavior_mean_score": 20629.58616,
+        "mean_steps_per_game": 1118.7328,
+        "mean_empty_cells_per_decision": 4.1536733168098765
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.54526,
+        "behavior_mean_score": 20056.65712,
+        "mean_steps_per_game": 1056.89384,
+        "mean_empty_cells_per_decision": 4.26414957627154
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.20259999999999995,
+        "behavior_mean_score": -572.9290399999991,
+        "mean_steps_per_game": -61.83896000000004,
+        "mean_empty_cells_per_decision": 0.11047625946166306
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": -0.026,
+        "infer4096": 0.084
+      }
+    },
+    {
+      "learning_seed": 2350000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.31154,
+        "behavior_mean_score": 19976.60184,
+        "mean_steps_per_game": 1091.59026,
+        "mean_empty_cells_per_decision": 4.068930332888826
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.5732,
+        "behavior_mean_score": 19462.5252,
+        "mean_steps_per_game": 1021.65224,
+        "mean_empty_cells_per_decision": 4.039737885760423
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.26166000000000006,
+        "behavior_mean_score": -514.0766399999993,
+        "mean_steps_per_game": -69.93801999999994,
+        "mean_empty_cells_per_decision": -0.029192447128402854
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": 0.1,
+        "infer4096": 0.214
+      }
+    },
+    {
+      "learning_seed": 2360000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.31736,
+        "behavior_mean_score": 19878.2516,
+        "mean_steps_per_game": 1083.06322,
+        "mean_empty_cells_per_decision": 4.206191176910245
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.58356,
+        "behavior_mean_score": 19108.87624,
+        "mean_steps_per_game": 998.15742,
+        "mean_empty_cells_per_decision": 4.147961711289989
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.2662,
+        "behavior_mean_score": -769.3753599999982,
+        "mean_steps_per_game": -84.9058,
+        "mean_empty_cells_per_decision": -0.058229465620255993
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": -0.014,
+        "infer4096": 0.096
+      }
+    },
+    {
+      "learning_seed": 2370000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.32738,
+        "behavior_mean_score": 19983.54504,
+        "mean_steps_per_game": 1084.25562,
+        "mean_empty_cells_per_decision": 3.8688572903131457
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.59292,
+        "behavior_mean_score": 19216.80656,
+        "mean_steps_per_game": 1001.11084,
+        "mean_empty_cells_per_decision": 4.185421766085362
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.26554,
+        "behavior_mean_score": -766.73848,
+        "mean_steps_per_game": -83.14477999999986,
+        "mean_empty_cells_per_decision": 0.31656447577221636
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": 0.08,
+        "infer4096": 0.244
+      }
+    },
+    {
+      "learning_seed": 2380000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.30864,
+        "behavior_mean_score": 19913.65,
+        "mean_steps_per_game": 1086.08404,
+        "mean_empty_cells_per_decision": 4.1784472774316805
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.53086,
+        "behavior_mean_score": 20365.64008,
+        "mean_steps_per_game": 1078.92888,
+        "mean_empty_cells_per_decision": 4.0175623067944946
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.22221999999999997,
+        "behavior_mean_score": 451.9900799999996,
+        "mean_steps_per_game": -7.1551600000000235,
+        "mean_empty_cells_per_decision": -0.160884970637186
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": -0.046,
+        "infer4096": -0.016
+      }
+    },
+    {
+      "learning_seed": 2390000000,
+      "experience_p0": {
+        "behavior_win_rate": 0.33436,
+        "behavior_mean_score": 20124.43536,
+        "mean_steps_per_game": 1092.8596,
+        "mean_empty_cells_per_decision": 4.0464039113532975
+      },
+      "experience_p1": {
+        "behavior_win_rate": 0.58698,
+        "behavior_mean_score": 19331.61968,
+        "mean_steps_per_game": 1009.59948,
+        "mean_empty_cells_per_decision": 4.090522669445115
+      },
+      "experience_p1_minus_p0": {
+        "behavior_win_rate": 0.25261999999999996,
+        "behavior_mean_score": -792.8156799999997,
+        "mean_steps_per_game": -83.26012000000003,
+        "mean_empty_cells_per_decision": 0.04411875809181787
+      },
+      "update_effect_p1_minus_p0": {
+        "infer0": 0.164,
+        "infer4096": 0.25
+      }
+    }
+  ],
+  "pearson_correlations": {
+    "infer0/behavior_win_rate": 0.3641303155313313,
+    "infer0/behavior_mean_score": -0.42072739380240326,
+    "infer0/mean_steps_per_game": -0.48044307275002957,
+    "infer0/mean_empty_cells_per_decision": 0.589890391883691,
+    "infer4096/behavior_win_rate": 0.46838773478811735,
+    "infer4096/behavior_mean_score": -0.6410925017007337,
+    "infer4096/mean_steps_per_game": -0.701922929172958,
+    "infer4096/mean_empty_cells_per_decision": 0.6792703978371354
+  },
+  "interpretation": "Exploratory descriptive association; ten paired seeds, no multiplicity correction, no causal or significance claim. Teacher changes may alter the entire experience distribution and update count."
+}

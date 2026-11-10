@@ -1,4 +1,4 @@
-# 2048攻略学習AI — Phase 0〜3F
+# 2048攻略学習AI — Phase 0〜3G
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
@@ -11,6 +11,7 @@ Phase 3Cでは学習量50kを固定し、有限履歴Afterstate TD(λ)と既存T
 Phase 3DではTD(0)を固定し、初回2048ボーナス4096の効果を新しい検証500ゲームで比較します。
 Phase 3Eでは追加学習を行わず、学習条件と推論ボーナスを2×2で切り替えて寄与を分けます。
 Phase 3Fでは固定教師が生成する同一経験を2学習器へ渡し、TD更新報酬だけを変えて比較します。
+Phase 3Gでは教師B1の選択確率を0・0.5・1に固定して、報酬更新効果の経験分布への依存を検証します。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -1212,3 +1213,66 @@ CPU単一スレッド、1,000ゲーム区間300秒・RSS768MiB、非有限値・
 [再現検証](artifacts/phase3f/verification.json)を保存しています。
 
 ![固定経験下の達成率と得点](artifacts/phase3f/factorial-comparison.png)
+
+## Phase 3G: 教師混合率と報酬更新効果
+
+基準は`2e545c7`です。[事前固定計画](configs/phase3g-plan.json)と
+[実験仕様](docs/phase3g-protocol.md)に従い、Phase 3Fの教師と学習seedの対応、初期重み、
+17パターン、学習率、報酬以外のTD更新、乱数系列、50,000ゲームを維持します。
+新規p=0はA0教師のみ、p=1はB1教師のみです。p=0.5は旧Phase 3Fの保存済みモデルを利用し、再学習しません。
+各pで同じ経験を通常報酬Uとボーナス報酬Bに与え、それぞれ推論ボーナス0/4096で評価します。
+
+空きマス数の分布は**操作前の盤面を1操作につき1件**集計します。長いゲームは多くの盤面を寄与します。
+最大タイルは各ゲームの最終盤面を1件として集計します。
+旧p=0.5では50万ゲームを保存済み教師とseedから再生し、全経験SHAと両学習器の入力ハッシュ鎖を
+旧ログと照合してから空きマス分布を算出します。この再生に重み更新はありません。
+
+新しい検証seed 94000〜94499を3混合率・10学習seed・4条件のすべてに使用します。
+各混合率のB0−U0、B1−U1の6件と、両推論条件それぞれのp=1とp=0の効果差2件を事前固定し、
+通常95%区間と8比較Bonferroni調整後の99.375%区間を報告します。
+学習seed単位の区間と、ゲームseedのみ・学習seedとゲームseed両方のbootstrapを分けます。
+教師によってゲーム長や更新回数が変化するため、混合率間の絶対性能差には経験分布と更新回数の差が含まれます。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/experiment_phase3g.py register
+.\.venv\Scripts\python.exe scripts/experiment_phase3g.py smoke
+.\.venv\Scripts\python.exe scripts/experiment_phase3g.py train
+.\.venv\Scripts\python.exe scripts/experiment_phase3g.py replay
+.\.venv\Scripts\python.exe scripts/experiment_phase3g.py evaluate
+.\.venv\Scripts\python.exe scripts/analyze_phase3g.py
+.\.venv\Scripts\python.exe scripts/diagnose_phase3g.py
+.\.venv\Scripts\python.exe scripts/verify_phase3g.py
+```
+
+既定rootは`runs/phase3g/`です。`train`と`replay`は別ディレクトリを使うため、各1スレッド・計2プロセスまで
+並行実行できます。上記の順に1プロセスずつ実行しても結果は同じです。
+出力先への上書きは拒否します。再実行は`--root`、分析には`--output`、検証には`--artifacts`を指定します。
+入力にはPhase 3Fの保存済みモデル・経験ログと、その元の20教師モデルが必要です。
+
+ゲーム境界の保存状態から再開する場合は、両学習器のcheckpointがそろい、その後の出力がまだないことを確認して
+`learning_2048_phase3g.experiment.train_seed(root, mix, seed, resume=25000, target=50000)`を使用します。
+後続の完了ログや部分ログがある場合は保持し、別の登録先へ必要なcheckpointと以前の記録をコピーして再開します。
+`train`コマンドは完了シードを自動でスキップしません。技術スモークは各新条件の先頭100ゲームを利用し、
+新規学習の100万共有ゲームに含めます。
+
+10学習seedの評価が完了しました。下表は同一p・同一推論条件における更新報酬差B−Uです。
+
+| B1教師の確率 | 推論ボーナス0 | 推論ボーナス4096 |
+| ---: | ---: | ---: |
+| 0 | +15.92ポイント | +3.42ポイント |
+| 0.5 | +21.36ポイント | +12.76ポイント |
+| 1 | +18.90ポイント | +18.02ポイント |
+
+推論0では3条件とも8比較調整後の学習seed区間・crossed区間が正でした。
+推論4096のp=0はseed t95が[−0.48, +7.32]ポイントで0を含み、改善を確認できませんでした。
+推論4096でのp=1とp=0の効果差は+14.60ポイント、seed t95は[+7.23, +21.97]、
+8比較調整後は[+3.05, +26.15]でした。推論0の端点差は+2.98で、調整後区間が0を含みました。
+混合率間では経験分布に加えてゲーム長・更新数・2048報酬の発生数も変わるため、その単独原因は未確定です。
+
+新規100万共有ゲームと、更新を行わない旧50万ゲームの診断再生を完了しました。
+旧再生の経験SHA・入力鎖を全件照合し、**361テスト・ruff・wheelビルド成功**。
+結果、教師別の経験分布、各seed、再現性と最終評価計画は[Phase 3G報告](docs/phase3g-report.md)、
+[統計要約](artifacts/phase3g/study-summary.json)、[対応差](artifacts/phase3g/paired-differences.json)、
+[再現検証](artifacts/phase3g/verification.json)にあります。
+
+![教師構成と更新報酬効果](artifacts/phase3g/teacher-mixtures.png)
