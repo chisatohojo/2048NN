@@ -1,4 +1,4 @@
-# 2048攻略学習AI — Phase 0〜3E
+# 2048攻略学習AI — Phase 0〜3F
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
@@ -10,6 +10,7 @@ Phase 3Bでは独立した新5シードを追加し、旧5シードと統合し�
 Phase 3Cでは学習量50kを固定し、有限履歴Afterstate TD(λ)と既存TD(0)を10シードで比較します。
 Phase 3DではTD(0)を固定し、初回2048ボーナス4096の効果を新しい検証500ゲームで比較します。
 Phase 3Eでは追加学習を行わず、学習条件と推論ボーナスを2×2で切り替えて寄与を分けます。
+Phase 3Fでは固定教師が生成する同一経験を2学習器へ渡し、TD更新報酬だけを変えて比較します。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -1121,3 +1122,93 @@ Phase 3Dの総差は20.64＋13.32−9.16＝24.80ポイントと分解できま�
 [検証](artifacts/phase3e/verification.json)にあります。
 
 ![学習重みと推論ボーナスの比較](artifacts/phase3e/factorial-comparison.png)
+
+## Phase 3F: 固定経験によるTD更新報酬の寄与
+
+基準は`d9e254f`です。[実装前の計画](configs/phase3f-plan.json)と
+[アルゴリズム仕様](docs/phase3f-algorithm.md)を固定し、既存20モデルを読み取り専用の教師に使います。
+各ゲームで教師A0/B1を独立に確率0.5で選び、ゲームが終わるまで同じ教師を使います。
+経験は1ゲームずつ生成してからU/Bへ同じ順序で渡し、学習器の値や行動は収集に使いません。
+
+| 学習条件 | TD更新報酬 | 初期重み | 次状態のバックアップ |
+| --- | --- | --- | --- |
+| U | 合体得点 | 0 | 固定教師の実際の次行動 |
+| B | 合体得点＋初回2048ボーナス4096 | Uと同じ0 | Uと同じ次行動 |
+
+これは固定教師方策のAfterstate TD(0)評価です。従来の自律TD(0)のmax Qバックアップと異なります。
+現在の合体報酬を現在のAfterstateへ重複加算せず、**次行動の得点・ボーナスと次Afterstate価値**を
+現在のAfterstateの目標に使います。終端の残余価値は0、時間上限は未実行の教師の次行動でブートストラップします。
+ボーナス0で同じ目標を与えた更新が既存関数と一致することを確認し、既存TD(0)は変更しません。
+
+入力にはA50k（Phase 3A/B）とB50k（Phase 3D）の20モデルが必要です。
+新しい学習seedは2300000000〜2390000000（間隔10000000）、各50,000共有ゲームです。
+U/B各々50万ゲーム分の更新を行いますが、生成する研究経験は共有50万ゲームです。
+別の100ゲームの技術スモークでは50ゲーム時点で保存・復元して再開します。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/experiment_phase3f.py register --root runs/phase3f-smoke
+.\.venv\Scripts\python.exe scripts/experiment_phase3f.py smoke --root runs/phase3f-smoke
+.\.venv\Scripts\python.exe scripts/experiment_phase3f.py register
+.\.venv\Scripts\python.exe scripts/experiment_phase3f.py run
+.\.venv\Scripts\python.exe scripts/analyze_phase3f.py
+.\.venv\Scripts\python.exe scripts/verify_phase3f.py
+```
+
+登録と本実験は既存ログを上書きせず、既定の本実験rootは`runs/phase3f-main/`です。
+再現実行はスモーク・本実験それぞれに別の`--root`、分析に`--output`、検証に`--root`・`--smoke`・
+`--artifacts`を指定します。既存ファイルがあれば停止し、失敗ログは保持します。
+全モデル・大容量のゲームログはGit除外です。最初のゲームは全遷移を保存し、他はseed・教師・遷移SHAと
+学習器ごとの同一入力ハッシュ鎖を保存します。固定教師とseedから経験を再生成できます。
+
+10k/25k/50kでU/Bを別名保存します。モデルと共同checkpointには元教師の識別、学習設定、重み、
+ゲーム/更新数、得点・報酬台帳、入力ハッシュ鎖を保持します。再開はゲーム境界のみです。
+
+```python
+from pathlib import Path
+from learning_2048_phase3f.model import FixedTuple
+from learning_2048_phase3e.inference import InferencePolicy
+from learning_2048_phase3f.experiment import train_seed, verify
+
+root = Path("runs/phase3f-main")
+source = FixedTuple.load(root / "seed-2300000000/B-game-050000.npz")
+policy = InferencePolicy.from_model(source, inference_bonus=0)  # B0、更新しない
+print(policy.episode(93500)["score"])
+
+# 中断後、25kのU/Bがそろい、それ以降の出力がまだ存在しない場合:
+# verify(root)
+# train_seed(root, 2300000000, resume=25000, target=50000)
+```
+
+checkpointより後の完了ログや部分ログがある場合も削除せず、別の登録先へcheckpointと必要な以前の
+記録をコピーして再開してください。`run`は完了シードを自動で飛ばすコマンドではありません。
+同一実行環境の重み・台帳・入力列のビット一致を検証し、異なるCPU/Numbaでの浮動小数点一致は保証しません。
+
+CPU単一スレッド、1,000ゲーム区間300秒・RSS768MiB、非有限値・極端なTD誤差/重みで停止します。
+独立の新検証93000〜93499を50kのU0/U1/B0/B1へ共通適用します。
+10学習seedを独立単位に対応差とt95、ゲームのみ/crossed bootstrap95、4比較調整98.75区間を算出します。
+見送り率は各方策が訪問した盤面の機会数を分母にするため、盤面集合の違いを含みます。
+同じ評価seedでも方策によって実際の遷移や使用乱数のprefixは異なります。
+過去の最終評価セット、モデル選択、追加のパラメーター探索、観戦既定モデルの変更は行いません。
+
+10学習seed・各50,000共有ゲームが完了し、共通の新検証500ゲームで次の結果を得ました。
+
+| 条件 | 更新ボーナス | 推論ボーナス | 2048達成率 | 平均ゲーム得点 |
+| --- | ---: | ---: | ---: | ---: |
+| U0 | 0 | 0 | 25.28% | 19,009.31 |
+| U1 | 0 | 4096 | 41.32% | 18,882.69 |
+| B0 | 4096 | 0 | 47.70% | 19,449.33 |
+| B1 | 4096 | 4096 | **54.70%** | 19,369.13 |
+
+同じ経験・推論条件での更新報酬差は、B0−U0が**+22.42ポイント**、B1−U1が**+13.38ポイント**でした。
+学習seed単位の95%信頼区間はそれぞれ[+19.39, +25.45]、[+9.48, +17.28]ポイントで、
+両比較とも10/10 seedで正でした。推論ボーナス差U1−U0は+16.04、B1−B0は+7.00ポイントです。
+4比較の調整後区間とゲームseed由来の不確実性も[Phase 3F報告](docs/phase3f-report.md)に記載しています。
+
+この効果は固定教師が作る経験分布に条件付けた結果です。Phase 3Eは自律学習・max Qバックアップ・
+別の検証seedを使うため、絶対性能差を報酬更新だけに帰属させることはできません。
+50万共有ゲーム・各学習器527,324,967更新で入力ハッシュ鎖が一致し、**346テスト・ruff・wheelビルド成功**、
+保存状態60件と評価20,000件の別プロセス再現を確認しました。
+[統計要約](artifacts/phase3f/study-summary.json)、[対応差](artifacts/phase3f/paired-differences.json)、
+[再現検証](artifacts/phase3f/verification.json)を保存しています。
+
+![固定経験下の達成率と得点](artifacts/phase3f/factorial-comparison.png)

@@ -1,0 +1,195 @@
+{
+  "preflight": {
+    "base_commit": "d9e254f",
+    "client_start_date": "2026-11-11",
+    "timezone": "Asia/Tokyo",
+    "python": "3.12.12",
+    "initial_pytest": {
+      "passed": 327,
+      "seconds": 51.76
+    },
+    "final_pytest": {
+      "passed": 346,
+      "new_tests": 19,
+      "seconds": 43.55
+    },
+    "ruff_check": "passed",
+    "ruff_format": {
+      "passed": true,
+      "python_files": 124
+    },
+    "wheel": {
+      "build": "passed",
+      "new_modules": 4,
+      "original_MIT_license_bytes_identical": true
+    },
+    "smoke": {
+      "shared_games": 100,
+      "steps_and_updates_per_learner": 104300,
+      "input_chains_identical": true,
+      "teacher_A0_games": 51,
+      "teacher_B1_games": 49,
+      "first_win_events": 48,
+      "sampled_peak_rss_bytes": 122109952,
+      "segment_seconds": 0.5521617000922561,
+      "steady_seconds_per_game": 0.003035180000588298,
+      "estimated_main_minutes_before_main": 25.29316667156915,
+      "saved_50_restored_then_100": true,
+      "inference_smoke_cases": 16,
+      "models_100_bytes": {
+        "U": 155449,
+        "B": 155545
+      }
+    },
+    "seed_registry": {
+      "historical_final_intervals": [
+        [
+          0,
+          99
+        ],
+        [
+          30000,
+          30099
+        ],
+        [
+          50000,
+          50099
+        ],
+        [
+          62000,
+          62099
+        ],
+        [
+          72000,
+          72099
+        ],
+        [
+          82000,
+          82099
+        ]
+      ],
+      "prior_validation_intervals": [
+        [
+          10000,
+          10019
+        ],
+        [
+          20000,
+          20019
+        ],
+        [
+          40000,
+          40049
+        ],
+        [
+          61000,
+          61049
+        ],
+        [
+          71000,
+          71049
+        ],
+        [
+          81000,
+          81199
+        ],
+        [
+          92000,
+          92499
+        ]
+      ],
+      "new_validation": [
+        93000,
+        93499
+      ],
+      "new_smoke_validation": [
+        93500,
+        93503
+      ],
+      "content_source": "existing source/config seed ledgers; no final-set content reads"
+    },
+    "final_sets_used": false,
+    "browser_default_changed": false,
+    "remote_push": false
+  },
+  "post_training_handoff_checks": {
+    "pytest": {
+      "passed": 346,
+      "seconds": 44.47
+    },
+    "ruff_check": "passed",
+    "ruff_format_check": {
+      "passed": true,
+      "python_files": 124
+    },
+    "wheel_build": "passed",
+    "wheel_phase3f_modules": [
+      "learning_2048_phase3f/__init__.py",
+      "learning_2048_phase3f/experience.py",
+      "learning_2048_phase3f/experiment.py",
+      "learning_2048_phase3f/model.py"
+    ],
+    "original_license_bytes_identical": true
+  },
+  "verification": {
+    "fresh_checkpoint_states_identical": 60,
+    "fresh_inference_cases_identical": 20000,
+    "smoke_replay_games": 100,
+    "smoke_inference_cases_identical": 16,
+    "smoke_uninterrupted_and_resumed_bit_identical": true,
+    "full_first_experience_samples_identical": 10,
+    "restored_main_checkpoint_continuations_identical": 20,
+    "continuation_weight_sha256": {
+      "2300000000/10000/U": "960500deea84ecad4585002217f17dcc5edcabb4198219a4f6876e2c187070d8",
+      "2300000000/10000/B": "0a23ef6ec3c95fdc304d8679432adaecefd2a3c1cf4e6a34181441a08cd01158",
+      "2300000000/25000/U": "f0d856197d142788ce6722520d5fea769aedd373adec25aff7692a326cd1315a",
+      "2300000000/25000/B": "fc97ff9d5514279d671ab6972c793d2cca33917ec39125cbaaeb243622203e97",
+      "2310000000/10000/U": "fb608808634779399caf64d8415d5a94a141dbedf844558458abff3e83b279c9",
+      "2310000000/10000/B": "871f3d0732913f1a8e0787e2218e62465679273fdc335fdc07dcd3064c778cef",
+      "2310000000/25000/U": "3b3008a721997db9768143c8537dfc9c2b0e6be46ef8171d953869a478e742c1",
+      "2310000000/25000/B": "6729fec3e64a339a41512401ddb1e33cfaf8b683cd3252338ea8b725ce3ea2ef",
+      "2320000000/10000/U": "77c00fbd68ebbf7dfc87bd621f86ca138debf73ff1c13603fe9b4e78706c6f96",
+      "2320000000/10000/B": "db1ca976a5575eea8855e75e55384902cb18ffae34ea033711945f696aec6970",
+      "2320000000/25000/U": "ac736f5d83a469c79b79a3b0be087bf0fde4b68906b8abb7e891030c9e2a93a4",
+      "2320000000/25000/B": "3aaeaa63c87fa20ed3f834c9db143850a9d3afb1fcb6240a2715a250521befaf",
+      "2330000000/10000/U": "0654f10316b6f287805d56210a721dd3215c03c6e09e2647dc9a210185af47e4",
+      "2330000000/10000/B": "a24344662928984687650a8a526042d9046f744d167793bf048f81af1bc78876",
+      "2330000000/25000/U": "dd733c96c54b20cc029ed1e90f41ba705e179b3a6feaf48825de769324cceaf8",
+      "2330000000/25000/B": "30fdb0187ae4d91e806edcdbcf558c26c4616c8f58fce9fab93ea9bed4c01988",
+      "2340000000/10000/U": "0b05a56a02570d5ac20a20adfeaf389d60fc65c4ecae0e9fd91d6e53fb325219",
+      "2340000000/10000/B": "89674446a0c9b2de0f67f31561d0f9d5b2235b6d10a5a91be17f39dfe3875b86",
+      "2340000000/25000/U": "7b3391298bfe84f585af70b8dd15814a90f89fe6d4f3b7eee4a4c41c168c9c68",
+      "2340000000/25000/B": "2e25158205a67cd1b218122a46f30c40b7d43371819fd816042eaaaa5565e68b",
+      "2350000000/10000/U": "466b2f5693a59cd0b8cd5bccc1104d53c9437c55b17f11ebd5a35d0717361fa4",
+      "2350000000/10000/B": "0cc1a3d843f7212ff79488587041e9b08a917779b23505809da70590156acdba",
+      "2350000000/25000/U": "55337670f245452123bab2cb907da64fbd33b948c1e0d5f764ee7bcfd2a7918b",
+      "2350000000/25000/B": "2dc373c36afdd6f0e43f7b81a7d972d89fedc9eb683eeefb41d3b615cee1d0e4",
+      "2360000000/10000/U": "14d14077fccd804e736709852e818c316da058c74644b67c92a3a1f6cf032530",
+      "2360000000/10000/B": "41d27cbcac11816c3e782b816331d2e2b595737559ab3a999cbde9103e44770f",
+      "2360000000/25000/U": "a26967208358332f1a5617b4d3c69166c00a7b8e927095756c5955fdbe804f43",
+      "2360000000/25000/B": "a852d831f85d85434426937a9b192da4911704923930b1272ed4b9c26ddc5028",
+      "2370000000/10000/U": "a5651724b113c05a47241719705577dc35389008307f5c060554a60db09718df",
+      "2370000000/10000/B": "9eee6eb7bfd62d27fb83bf0f7cf6a1137cc80b284898983afd0dd17fc290d66c",
+      "2370000000/25000/U": "df687754d3479fe9380572db3b7ea1b34268a1f34e30df5607f7ead5677c0c8e",
+      "2370000000/25000/B": "36bb2a3c8077bd078461ed01a3b457bd47ff6e44628e1204b2f09b663a1af63f",
+      "2380000000/10000/U": "79a8d0eecea64510f5717ea0282eb773fec2523c985573deaa974bb2d073efbe",
+      "2380000000/10000/B": "795a2e3b6689d39c2c1d5e2537ba99b7ee8194bdd41a7c36edeb3d45a616c2d2",
+      "2380000000/25000/U": "0c81a33f21f12b79173d79bfa1cbbaaff6f86944d6993265c5ce3f3ea7f03c96",
+      "2380000000/25000/B": "19cd8feff96c1f78f0b939e2a0a87a4ced2626a624fb8e61b649e3c850f5cbc6",
+      "2390000000/10000/U": "336c83cc1b9271381cd2376a3be06674c3811173edffa2fff2e315118484031a",
+      "2390000000/10000/B": "4f27f2ec0f270836b05380054f203d359eec39c824300ed05d3bcfac5c48e595",
+      "2390000000/25000/U": "7da6fedb496b645974e8b06eadf997f3ddb56c301b5848321c58b080cc53cc48",
+      "2390000000/25000/B": "4a0cda0c8b792842f6d21b051dfab4183f2e7c8d4230c6a681efcca806c00664"
+    },
+    "technical_replay_shared_games": 120,
+    "old_model_files_unchanged": 20,
+    "legacy_file_attributes_verified": 1390,
+    "permitted_legacy_sha_verified": 743,
+    "protected_old_tracked_paths": 256,
+    "paired_shared_research_games": 500000,
+    "all_per_game_input_chains_identical": true,
+    "statistics_identical": true,
+    "final_sets_used": false,
+    "browser_default_changed": false
+  }
+}
