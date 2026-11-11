@@ -94,7 +94,7 @@
   async function command(data) {
     try { render(await api('/api/command', data)); } catch (error) { showError(error.message); }
   }
-  function tileClass(n) { return `tile-${Math.min(n, 2048)}`; }
+  function tileClass(n) { return `tile-${Math.min(n, 8192)}`; }
   function makeCards(count) {
     $('boards').replaceChildren();
     state.cards = [];
@@ -146,7 +146,7 @@
   function focusLive(game) {
     $('focus-kicker').textContent = 'SELECTED GAME';
     $('focus-title').textContent = `BOARD ${String(game.index + 1).padStart(2, '0')}`;
-    $('focus-status').textContent = ({ playing: 'PLAYING', won: '2048!', over: 'GAME OVER', limit: 'LIMIT' })[game.status];
+    $('focus-status').textContent = ({ playing: 'PLAYING', won: `${state.current.goal}!`, over: 'GAME OVER', limit: 'LIMIT' })[game.status];
     $('focus-status').className = `status-pill ${game.status}`;
     $('focus-family').textContent = game.label;
     $('focus-seed').textContent = `SEED ${game.seed}`;
@@ -164,7 +164,7 @@
     const frame = replay.frames[index];
     $('focus-kicker').textContent = 'SAVED REPLAY';
     $('focus-title').textContent = 'REPLAY';
-    $('focus-status').textContent = ({ won: '2048!', over: 'GAME OVER', limit: 'LIMIT', playing: 'SAVED' })[replay.status];
+    $('focus-status').textContent = ({ won: `${replay.goal || 2048}!`, over: 'GAME OVER', limit: 'LIMIT', playing: 'SAVED' })[replay.status];
     $('focus-status').className = `status-pill ${replay.status}`;
     $('focus-family').textContent = replay.label;
     $('focus-seed').textContent = `SEED ${replay.seed}`;
@@ -254,6 +254,9 @@
     $('board-count').textContent = `${snapshot.games.length} GAMES`;
     $('playing-count').textContent = snapshot.counts.playing;
     $('won-count').textContent = snapshot.counts.won;
+    $('goal-label').textContent = snapshot.goal ? String(snapshot.goal) : 'ENDLESS';
+    $('legend-goal').textContent = snapshot.goal ? String(snapshot.goal) : 'GOAL';
+    $('milestones').textContent = `${snapshot.total_2048} / ${snapshot.total_4096} / ${snapshot.total_8192}`;
     $('over-count').textContent = snapshot.counts.over;
     $('limit-count').textContent = snapshot.counts.limit;
     $('rounds').textContent = snapshot.rounds;
@@ -266,7 +269,11 @@
     $('step').title = snapshot.waiting_round ? '周回終了後は全体再生で次周回を開始します' : '全盤面をそれぞれ1手進めます';
     $('speed').value = String(snapshot.speed); $('record').checked = snapshot.record;
     $('endless').checked = snapshot.endless; if (!state.highlightTogglePending) $('highlights').checked = snapshot.highlights_enabled;
-    if (!state.configured) { $('mode').value = snapshot.mode; $('family').value = snapshot.family; state.configured = true; }
+    const research = $('family').querySelector('[value="R"]');
+    research.disabled = !snapshot.available_models.includes('R');
+    research.textContent = research.disabled ? '研究 C（未準備）' : '研究 C';
+    document.querySelector('.info-dot').title = snapshot.goal === 2048 ? '合体得点 + 合体後価値 + 初回2048ボーナス。2048達成時は既存仕様で価値0。' : '合体得点 + 継続時の合体後価値 + 初回2048ボーナス。価値表では2048以上を同じ特徴値として扱います。';
+    if (!state.configured) { $('mode').value = snapshot.mode; $('family').value = snapshot.family; $('goal').value = String(snapshot.goal); $('max-steps').value = String(snapshot.max_steps); state.configured = true; }
     if (snapshot.message) { $('message').textContent = snapshot.message; $('message').hidden = false; }
     syncHighlight(snapshot);
     if (state.replay) focusReplay(); else if (state.highlight) focusHighlight(); else focusLive(snapshot.detail);
@@ -298,7 +305,7 @@
       list.forEach(item => {
         const row = document.createElement('div'); row.className = 'history-item';
         const text = document.createElement('div');
-        const label = ({ won: '🏆 2048達成', over: 'ゲームオーバー', limit: '上限到達', playing: '途中保存' })[item.status];
+        const label = ({ won: `🏆 ${item.goal || 2048}達成`, over: 'ゲームオーバー', limit: '上限到達', playing: '途中保存' })[item.status];
         text.textContent = `${label} · ${item.label}`;
         const small = document.createElement('small');
         small.textContent = `${item.score.toLocaleString('ja-JP')} 点 · ${item.moves} 手 · SEED ${item.seed}`;
@@ -341,7 +348,7 @@
   $('highlight-speed').addEventListener('change', scheduleHighlight);
   $('highlight-pause').addEventListener('click', () => { state.highlightPaused = !state.highlightPaused; $('highlight-pause').textContent = state.highlightPaused ? '▶ 再生' : 'Ⅱ 停止'; scheduleHighlight(); });
   $('highlight-skip').addEventListener('click', finishHighlight);
-  $('restart').addEventListener('click', () => { finishHighlight(); pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
+  $('restart').addEventListener('click', () => { finishHighlight(); pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value, goal: Number($('goal').value), max_steps: Number($('max-steps').value) }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
   $('stop').addEventListener('click', () => command({ action: 'stop' }));
   $('history-open').addEventListener('click', () => { finishHighlight(); openHistory(); });
   $('save-selected').addEventListener('click', async () => { await command({ action: 'save_selected' }); $('history-dialog').close(); await openHistory(); });

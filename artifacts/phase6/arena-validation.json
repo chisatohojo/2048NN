@@ -1,0 +1,17 @@
+{
+  "boards": 99,
+  "goal": 4096,
+  "model": "R",
+  "seed": 1000068168192127,
+  "model_sha256": "99a87b1e816131c38e611fb077829fda548216c8102151bc566ec8208318cc4f",
+  "selected": 19,
+  "moves": 1897,
+  "score": 44516,
+  "max_tile": 4096,
+  "rounds": 1897,
+  "steps": 111621,
+  "simulation_seconds": 7.444702494889498,
+  "elapsed_seconds": 14.350098700029776,
+  "errors": [],
+  "note": "New spectator seed; accelerated batches, not an independent final evaluation."
+}

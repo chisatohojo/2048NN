@@ -26,3 +26,6 @@
 :root[data-theme="light"] .board-card.over,:root[data-theme="light"] .board-card.limit{opacity:1;filter:none;background:#ccdadd;border-color:#829aa0;border-style:dashed}
 :root[data-theme="light"] .board-card.over .mini-board,:root[data-theme="light"] .board-card.limit .mini-board{background:#b7c9cb}
 @media(max-width:1200px){.session-stats{padding-left:7px;font-size:9px}}@media(max-width:760px){.session-stats{width:100%;flex-direction:row;gap:15px}.highlight-controls small{margin-left:0}}
+
+/* Phase 6: continuing games retain their literal high tile labels. */
+.goal select{min-width:70px}.tile-4096{background:#f0a13c;color:#2e230e}.tile-8192{background:#de745b;color:#fff}

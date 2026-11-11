@@ -1361,3 +1361,25 @@ $env:PLAYWRIGHT_BROWSERS_PATH = "$PWD\.tools\playwright"
 一時ハイライトは最大16件、各16盤面で、満杯時は優先度の低い候補を省略します。省略件数は画面に表示します。既存の永続履歴198件上限はそのままで、満杯でも古い履歴は削除しません。seed台帳は重複回避のため観戦ゲームごとに小さな記録を追加します。長期間の運用ではディスク上の台帳が増えるため、既存台帳を消去せず容量を管理してください。
 
 [Phase 5.2報告](docs/phase52-report.md)、[ライト画面](artifacts/phase52/endless-light.png)、[ダーク画面](artifacts/phase52/endless-dark.png)を参照してください。動作・性能確認を新しい観戦seedで再実行するには `.\.venv\Scripts\python.exe -m scripts.verify_phase52` を使用します。
+
+## Phase 6：2048以降の継続と開発実験
+
+99面観戦の「目標タイル」で2048／4096／8192／Endlessを選び、操作上限を選んで「一斉スタート」を押します。既定は従来どおり2048・2000手です。継続モードでも2048到達は記録し、目標達成・ゲームオーバー・操作上限を区別します。4096到達をハイライトし、2048／4096／8192の到達数を表示します。Endlessも選択した操作上限で打ち切ります。
+
+「研究 C」は `runs/phase6-main/model-0/C/checkpoint-002000.npz` が存在し、識別情報が一致する場合に限り選択可能です。元の自律Bが既定です。研究モデルはGitに含まれず、別環境ではチェックポイントがなければ選択できません。モデル番号0を固定しており、最終評価結果による選択はしていません。
+
+継続版は既存の17パターン・重みを利用するため、価値表の入力では2048以上を同じ値に写します。盤面、合体、得点、終了条件では4096以上を正確に区別します。この特徴の情報欠落は高タイル学習の重要な制約です。2048停止では従来の推論と同じ行動を再現し、継続時は到達後も価値を計算します。新しい開発・報告seedによる結果は正式な最終評価ではありません。
+
+学習条件は [実験計画](configs/phase6-plan.json) に固定し、結果は [Phase 6報告](docs/phase6-report.md)、[集計](artifacts/phase6/summary.json)、[比較と学習記録](artifacts/phase6/analysis.json) に保存しました。[4096ハイライト実画面](artifacts/phase6/arena-4096-final.png)も参照できます。保存済み途中checkpointからの再開・完了済み検証は、プロジェクトルートで次を実行します。既存モデル・ログを上書きしません。
+
+```powershell
+$env:NUMBA_NUM_THREADS = "1"
+$env:OMP_NUM_THREADS = "1"
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:MKL_NUM_THREADS = "1"
+.\.venv\Scripts\python.exe -m scripts.experiment_phase6
+```
+
+途中でエラーが起きた場合はログと部分出力を残して停止します。再開時は計画・元モデルのハッシュ、チェックポイントの設定・重み・次seedを検査します。チェックポイントはゲーム終了時点なので、ゲーム途中の中断分は次回に同じseedから再実行し、その重複実行も資源上限に計上します。
+
+保存済み結果の照合には `python -m scripts.analyze_phase6` と `python -m scripts.analyze_phase6_game_seeds` を使います。前者はPhase 6報告用seedの基準モデルを診断目的で再生し、記録済みの結果と照合します。Phase 4最終評価seedは使用しません。

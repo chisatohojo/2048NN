@@ -1,0 +1,164 @@
+{
+  "continue/2048/B-A": {
+    "mean": -0.008000000000000002,
+    "interval_95": [
+      -0.07302969514475424,
+      0.057029695144754235
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/2048/C-A": {
+    "mean": -0.04200000000000001,
+    "interval_95": [
+      -0.10638436649905454,
+      0.022384366499054523
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/2048/C-B": {
+    "mean": -0.034,
+    "interval_95": [
+      -0.09502552669909732,
+      0.027025526699097316
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/4096/B-A": {
+    "mean": 0.030000000000000006,
+    "interval_95": [
+      0.013676662520224866,
+      0.04632333747977514
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/4096/C-A": {
+    "mean": 0.014000000000000002,
+    "interval_95": [
+      0.0010698693857749218,
+      0.026930130614225084
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/4096/C-B": {
+    "mean": -0.016,
+    "interval_95": [
+      -0.03686217578506345,
+      0.004862175785063448
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/8192/B-A": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/8192/C-A": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "continue/8192/C-B": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/2048/B-A": {
+    "mean": -0.046000000000000006,
+    "interval_95": [
+      -0.11101379292134966,
+      0.019013792921349644
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/2048/C-A": {
+    "mean": -0.066,
+    "interval_95": [
+      -0.1295788154212491,
+      -0.002421184578750915
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/2048/C-B": {
+    "mean": -0.02,
+    "interval_95": [
+      -0.08589961501423862,
+      0.045899615014238615
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/4096/B-A": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/4096/C-A": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/4096/C-B": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/8192/B-A": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/8192/C-A": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  },
+  "2048/8192/C-B": {
+    "mean": 0.0,
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "shared evaluation game seed, conditional on five models",
+    "n": 100
+  }
+}

@@ -58,6 +58,8 @@ class ArenaServer:
                         )
                     else:
                         self.json(404, {"error": "not found"})
+                except ConnectionError:
+                    return
                 except (ValueError, OSError, KeyError) as exc:
                     self.json(400, {"error": str(exc)})
 
@@ -77,6 +79,8 @@ class ArenaServer:
                         owner.command(cmd)
                         state = owner.arena.snapshot()
                     self.json(200, state)
+                except ConnectionError:
+                    return
                 except (ValueError, KeyError, TypeError, json.JSONDecodeError) as exc:
                     self.json(400, {"error": str(exc)})
                 except Exception as exc:
@@ -151,7 +155,9 @@ class ArenaServer:
             else:
                 a.message = "選択したゲームを保存しました。"
         elif action == "new":
-            a.restart(data["mode"], data["family"])
+            a.restart(
+                data["mode"], data["family"], goal=data.get("goal"), max_steps=data.get("max_steps")
+            )
         elif action == "stop":
             a.running = False
             self.stop_event.set()
