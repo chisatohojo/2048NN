@@ -1,0 +1,2005 @@
+{
+  "preregistration_commit": "0149d9464df1e7f396621ae8e9df21f6903e186b",
+  "models": {
+    "A/0": {
+      "path": "runs/phase3a/seed-1300000000/game-050000.npz",
+      "file_sha256": "0b2be494bb6cc820d4c00dd749b324aa7dbd2fc6180e89ab3f6c7968288a0ef6",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "698f0669d33aea3646c81851fb072f19f7e2712820e37662c53267ab6569c346",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1300000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 51080449,
+          "updates": 51080449
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1300000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/1": {
+      "path": "runs/phase3a/seed-1400000000/game-050000.npz",
+      "file_sha256": "3d284cc65f795c7bd23caff554e3fe4aeda0ccc4577b43a904e5efd1b7efee5f",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "63fe16109db48d952b68593fcc071a33b4c6f3164aae4a3b1f70012ffc636731",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1400000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 51133270,
+          "updates": 51133270
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1400000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/2": {
+      "path": "runs/phase3a/seed-1500000000/game-050000.npz",
+      "file_sha256": "719c80d1214afed0b52912a42554fde70a5f5e3e192761203b5424f2b517413f",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "9d5443adbadf531b6ded8fb01f2098ed379d16094f506a9f1e0039c7a533e75d",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1500000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 50836825,
+          "updates": 50836825
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1500000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/3": {
+      "path": "runs/phase3a/seed-1600000000/game-050000.npz",
+      "file_sha256": "8e18558ca97faeb3fac387282497bcbdce862ddf6755c2f6da9d925e5b20e329",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "eba6a9c459e212e4ecc6c328b549cc8338c4e9a8f1ebb9d8ee6012e585210675",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1600000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 50844127,
+          "updates": 50844127
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1600000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/4": {
+      "path": "runs/phase3a/seed-1700000000/game-050000.npz",
+      "file_sha256": "ce19bb60dc95e7aebe851a5717d92625118376d7b4feb1dd64d179dfdfc75042",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "e21179aba082ad987c677c7ccaebda6ef0569142326e012ecfa9ae192dc2a7c3",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1700000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 51831149,
+          "updates": 51831149
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1700000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/5": {
+      "path": "runs/phase3b/seed-1310000000/game-050000.npz",
+      "file_sha256": "1fce13f3d458b1152245928a873d693bb1d9a0358b02df083b687cba90046944",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "1c910e8cfc170444d2edb8622d0f906cd50190ef5aa78244452f5d010305565b",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1310000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 51554734,
+          "updates": 51554734
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1310000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/6": {
+      "path": "runs/phase3b/seed-1410000000/game-050000.npz",
+      "file_sha256": "1f20d7c74546aef58bc9e93c2cbb7eb31a4cd5fe6788dee43b655813ba019f40",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "1edce2f7a53b0e0054ce9bea8e3567c56220e265797c5b69897948d54b77c274",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1410000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 51102996,
+          "updates": 51102996
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1410000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/7": {
+      "path": "runs/phase3b/seed-1510000000/game-050000.npz",
+      "file_sha256": "046462944de4208e8a6fc1666d8a6bd5cb95a7cc4e6968eec66fc06ffb630e92",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "443db1f33259e71c7b48c091795e01e87d520168e748376d62d00f2e75f528dd",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1510000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 50964057,
+          "updates": 50964057
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1510000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/8": {
+      "path": "runs/phase3b/seed-1610000000/game-050000.npz",
+      "file_sha256": "236edfd2f50157fdda3c7d5a1955cd910ae69773daaf208387ea11b8f9aef49d",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "bc6ab53f1da9c3aa9ead183c37157ef8e628b9b24a73e33af2eb9be38caee3af",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1610000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 51265016,
+          "updates": 51265016
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1610000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "A/9": {
+      "path": "runs/phase3b/seed-1710000000/game-050000.npz",
+      "file_sha256": "5261b56c21b5d789e6fe615128c7d75930f65f0f48aca02fa3c8cc658b9470af",
+      "policy": {
+        "source_class": "NTuple",
+        "source_weight_sha256": "ca760b460c2b0addac1ad83c85e50737bc87c4eba4249e8070a2f934b7c5504a",
+        "training_config": {
+          "alpha": 0.1,
+          "max_steps": 2000,
+          "seed": 1710000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "games": 50000,
+          "steps": 50621974,
+          "updates": 50621974
+        },
+        "inference_bonus": 0,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1710000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "B/0": {
+      "path": "runs/phase3d-main/seed-1300000000/game-050000.npz",
+      "file_sha256": "9f19b65165380fedfbda49249881b8c9ca39c2685cf41605fc78c357c8714e5e",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "ffa829b99d8cbb1cb9f4ee295a0530e2d12cac7a37e8175b372415fbe677fa68",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1300000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 21856,
+          "bonus_sum": 89522176,
+          "game_score_sum": 889647040,
+          "games": 50000,
+          "learning_reward_sum": 979169216,
+          "steps": 48076228,
+          "updates": 48076228
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1300000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/1": {
+      "path": "runs/phase3d-main/seed-1400000000/game-050000.npz",
+      "file_sha256": "e3e1188f5b2dc482bd6b14cf4725aaf4c2a3cc5246c7db561c98d2628fe22555",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "078b18bef9bbf2d4d014b643e70f66d6b04c322795fc3683fbd83ceef6c05435",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1400000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23601,
+          "bonus_sum": 96669696,
+          "game_score_sum": 885138592,
+          "games": 50000,
+          "learning_reward_sum": 981808288,
+          "steps": 47293256,
+          "updates": 47293256
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1400000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/2": {
+      "path": "runs/phase3d-main/seed-1500000000/game-050000.npz",
+      "file_sha256": "99c67d0f8797d79896d3ae0fac4f12244ae7db5e18b538fcb540102f00462a01",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "db3f0629db6814fccd9b7f5b536c4e43be379870d75a30f37c9040df23b1f780",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1500000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22465,
+          "bonus_sum": 92016640,
+          "game_score_sum": 882310380,
+          "games": 50000,
+          "learning_reward_sum": 974327020,
+          "steps": 47487147,
+          "updates": 47487147
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1500000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/3": {
+      "path": "runs/phase3d-main/seed-1600000000/game-050000.npz",
+      "file_sha256": "bd7fc79d495d8ce8973fd4d2205e9b8da4035615dfbc46d937a4797ed36ed292",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "b3e213879f643426589f44a8b159074b092504e9d461c85fc630c52f1444d48f",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1600000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22245,
+          "bonus_sum": 91115520,
+          "game_score_sum": 883342052,
+          "games": 50000,
+          "learning_reward_sum": 974457572,
+          "steps": 47607059,
+          "updates": 47607059
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1600000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/4": {
+      "path": "runs/phase3d-main/seed-1700000000/game-050000.npz",
+      "file_sha256": "316b742d8b576d92c54d59e8713a77a2ea2d54038cf18b80042411b097340451",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "db14f560a4703f506259a7307f928635b721871ecbbeec7e8901b943b1e3e8e7",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1700000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 20873,
+          "bonus_sum": 85495808,
+          "game_score_sum": 920893960,
+          "games": 50000,
+          "learning_reward_sum": 1006389768,
+          "steps": 49892758,
+          "updates": 49892758
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1700000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/5": {
+      "path": "runs/phase3d-main/seed-1310000000/game-050000.npz",
+      "file_sha256": "f03faef71a2c71a747c3805cf17f40e642b120f5d706b5030019964f56246721",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "be9d7d46a87efb90b2eb9637bb30fc37f7ba71db4f76da2088e71be182989b11",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1310000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 21400,
+          "bonus_sum": 87654400,
+          "game_score_sum": 893700556,
+          "games": 50000,
+          "learning_reward_sum": 981354956,
+          "steps": 48404339,
+          "updates": 48404339
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1310000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/6": {
+      "path": "runs/phase3d-main/seed-1410000000/game-050000.npz",
+      "file_sha256": "8e11120971b6683ce3260dafbb8d6e06592bd3dc237d75f9ff28ea9c7f52cd58",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "9f54b50f5a677ad8dc1d9a7752377700afc91f7f1b68ed78c09777778d5e07d4",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1410000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23984,
+          "bonus_sum": 98238464,
+          "game_score_sum": 885216964,
+          "games": 50000,
+          "learning_reward_sum": 983455428,
+          "steps": 47243361,
+          "updates": 47243361
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1410000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/7": {
+      "path": "runs/phase3d-main/seed-1510000000/game-050000.npz",
+      "file_sha256": "0955cdecf583b8cef4332a5889b3c0b2af0d35b14926683dbd596e39855b039b",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "0c5827f89abeb15c4bbf701d0e1a9b875368b11967cd5792c2e4dd30f9636b79",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1510000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22831,
+          "bonus_sum": 93515776,
+          "game_score_sum": 890953876,
+          "games": 50000,
+          "learning_reward_sum": 984469652,
+          "steps": 47863713,
+          "updates": 47863713
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1510000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/8": {
+      "path": "runs/phase3d-main/seed-1610000000/game-050000.npz",
+      "file_sha256": "0fbb5a66683f21193f5300a7eb63b7e998ca70ca1f5bce47940b9a0d85475bb6",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "f2a9d168e1b7488bcea5c8ef7e6872b63c428ae23d54d501d57b83f8cf660b95",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1610000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 20785,
+          "bonus_sum": 85135360,
+          "game_score_sum": 912651500,
+          "games": 50000,
+          "learning_reward_sum": 997786860,
+          "steps": 49431866,
+          "updates": 49431866
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1610000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "B/9": {
+      "path": "runs/phase3d-main/seed-1710000000/game-050000.npz",
+      "file_sha256": "109f86019d3c3274cc81a27301cca4107bd854694015c04c105edd1da427f34e",
+      "policy": {
+        "source_class": "BonusTuple",
+        "source_weight_sha256": "3c0261e68067b314a6b5421e0eba08b9002005ff8114186b584075aeb06b3f26",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 1710000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22217,
+          "bonus_sum": 91000832,
+          "game_score_sum": 888952908,
+          "games": 50000,
+          "learning_reward_sum": 979953740,
+          "steps": 47889104,
+          "updates": 47889104
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 1710000000,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false,
+        "bonus": 4096
+      }
+    },
+    "C/0": {
+      "path": "runs/phase3f-main/seed-2300000000/B-game-050000.npz",
+      "file_sha256": "f9a49ad6e73b7e17f635ecd91b94fc3e7cf8e27ee6bf8be7bf2ff563fe480f3b",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "78bdd8faa855b3a1a73aa27c0cbd6fbb454a88cb82823ce23a9e15c2342e921a",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2300000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23039,
+          "bonus_sum": 94367744,
+          "game_score_sum": 986802512,
+          "games": 50000,
+          "input_chain": "e4fe134e1258f34f8cf836c92ba15dc9143e0ef287758cd48ccc55c82296b005",
+          "learning_reward_sum": 1081170256,
+          "steps": 52655428,
+          "updates": 52655428
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2300000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/1": {
+      "path": "runs/phase3f-main/seed-2310000000/B-game-050000.npz",
+      "file_sha256": "66ef902bd4fa624cb536d21578a7e2cc2f6db899452ea39bfb0ebe313e461caf",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "f8aa0f0ddd5b4c0c455e5693f9736342bb41bcd09b12432afc5c55f370f077bb",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2310000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 21907,
+          "bonus_sum": 89731072,
+          "game_score_sum": 980649496,
+          "games": 50000,
+          "input_chain": "fca9124c88b254956192dd8e0228831f69758af369add45e9e42e23c4a4f3274",
+          "learning_reward_sum": 1070380568,
+          "steps": 52515246,
+          "updates": 52515246
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2310000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/2": {
+      "path": "runs/phase3f-main/seed-2320000000/B-game-050000.npz",
+      "file_sha256": "355a53483e1fb3999947550cc9334e0cbeae022f87929eaea38563d70b0eed10",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "dbf9a4f1ea6c7db0012ba7e3090bfb690d165696f480317c0acb8243d810492e",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2320000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23025,
+          "bonus_sum": 94310400,
+          "game_score_sum": 975499596,
+          "games": 50000,
+          "input_chain": "aacb11637745e52a71ac621c9236138934cdb91faa8c1c3a593a7d0890d97f2c",
+          "learning_reward_sum": 1069809996,
+          "steps": 51978859,
+          "updates": 51978859
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2320000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/3": {
+      "path": "runs/phase3f-main/seed-2330000000/B-game-050000.npz",
+      "file_sha256": "5b84eb153fc6860f229d49f372128b04cf165946ec76000ecfa88b92b7be242c",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "ecf324612db95e2305b046b18d70b3ae7b36b6372a2bfa7484640a25f20fadf2",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2330000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23610,
+          "bonus_sum": 96706560,
+          "game_score_sum": 978664624,
+          "games": 50000,
+          "input_chain": "dbf1ac9ef6d84fbc2271e9d105f2e0599789aa7c2629cd983dea08dcb9d47c82",
+          "learning_reward_sum": 1075371184,
+          "steps": 52021721,
+          "updates": 52021721
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2330000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/4": {
+      "path": "runs/phase3f-main/seed-2340000000/B-game-050000.npz",
+      "file_sha256": "541cd71097a179734e8773b4d30d3a6e2fb1adf92b1b5bd9bc9f2e5dd9e67f4f",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "79ded027fae38976b3074dc9d080b66b64407a0025295e31adbb7fa8454e6ef4",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2340000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22232,
+          "bonus_sum": 91062272,
+          "game_score_sum": 1016907916,
+          "games": 50000,
+          "input_chain": "092ff1b91fdc8e6c2ba5b724865f932c2b23c5a126a44e5e944a7dca5d49b5ec",
+          "learning_reward_sum": 1107970188,
+          "steps": 54378698,
+          "updates": 54378698
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2340000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/5": {
+      "path": "runs/phase3f-main/seed-2350000000/B-game-050000.npz",
+      "file_sha256": "b429ad2ecdc68e11d3a985d61adf456e8700fe68b93df93cb2f8690db402659b",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "ebaa18bbed7436d631b755fa1b89530dabdd84a2134314e50968377bbe99123c",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2350000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22174,
+          "bonus_sum": 90824704,
+          "game_score_sum": 986261256,
+          "games": 50000,
+          "input_chain": "6fc963935d14a583b41775771d89cc46b2bf379c5bd333ae826dab802b45e04a",
+          "learning_reward_sum": 1077085960,
+          "steps": 52839037,
+          "updates": 52839037
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2350000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/6": {
+      "path": "runs/phase3f-main/seed-2360000000/B-game-050000.npz",
+      "file_sha256": "99027a7adc27de1e89dd885951055772554ebd9689f53f38b49090e26ad7fe77",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "39ba1310ce5462793c5aa5190ffa280e0295cb461e4d5765bb5ed36f008a53e2",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2360000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 22456,
+          "bonus_sum": 91979776,
+          "game_score_sum": 974933344,
+          "games": 50000,
+          "input_chain": "c3f720a3440e4f58641112983be1acb002edd9a547067e43d2e2944d2186cb32",
+          "learning_reward_sum": 1066913120,
+          "steps": 52058434,
+          "updates": 52058434
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2360000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/7": {
+      "path": "runs/phase3f-main/seed-2370000000/B-game-050000.npz",
+      "file_sha256": "809473a7ec0c833cc5c557f67bfc40614605a1042f4e358a2a93b4bf70732f3b",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "94e6a0ce4708ad76d3b8706f683875224a50ebf68926d71e25aaf17e11e8f81e",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2370000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23036,
+          "bonus_sum": 94355456,
+          "game_score_sum": 980515256,
+          "games": 50000,
+          "input_chain": "6100eeb8668ca3e4fff997164d5ce3213a695086045011539941ac9932b6aef7",
+          "learning_reward_sum": 1074870712,
+          "steps": 52158393,
+          "updates": 52158393
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2370000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/8": {
+      "path": "runs/phase3f-main/seed-2380000000/B-game-050000.npz",
+      "file_sha256": "2aeb19ea1d8584613828a9a1f0402196a5442bc26d4a7a324b759d6fda6135fb",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "9ef03836fde5e86349bb49d00c6728c3b40f97a0d5c8bcf47e61795b7131125f",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2380000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 20871,
+          "bonus_sum": 85487616,
+          "game_score_sum": 1007105044,
+          "games": 50000,
+          "input_chain": "4d275aededd8b38c4c2b357782df9c8ce3fde7e420b6f4013908d63315940d0c",
+          "learning_reward_sum": 1092592660,
+          "steps": 54152165,
+          "updates": 54152165
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2380000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    },
+    "C/9": {
+      "path": "runs/phase3f-main/seed-2390000000/B-game-050000.npz",
+      "file_sha256": "2343643f057636ddf51e7aa8c02f6e36cc192a13bce405b4076465cade0cfad9",
+      "policy": {
+        "source_class": "FixedTuple",
+        "source_weight_sha256": "82687542349821f6ab0a99dec2dc90a2ad7997b4c6ba33cdc7966c3db4aa614b",
+        "training_config": {
+          "alpha": 0.1,
+          "bonus": 4096,
+          "max_steps": 2000,
+          "seed": 2390000000,
+          "symmetry": false
+        },
+        "training_state": {
+          "bonus_events": 23010,
+          "bonus_sum": 94248960,
+          "game_score_sum": 986599096,
+          "games": 50000,
+          "input_chain": "b9613e2453cfbe3edf518899ef4e8a957b425ad91e10f795a5082f977be4aa4a",
+          "learning_reward_sum": 1080848056,
+          "steps": 52566986,
+          "updates": 52566986
+        },
+        "inference_bonus": 4096,
+        "weights_writeable": false
+      },
+      "training_config": {
+        "seed": 2390000000,
+        "bonus": 4096,
+        "alpha": 0.1,
+        "max_steps": 2000,
+        "symmetry": false
+      }
+    }
+  },
+  "summaries": {
+    "A": {
+      "games": 10000,
+      "mean_score": 19940.1248,
+      "median_score": 20976.0,
+      "score_std": 5353.272089388999,
+      "score_quantiles": {
+        "p05": 8015.8,
+        "p25": 17812.0,
+        "p50": 20976.0,
+        "p75": 23129.0,
+        "p95": 26600.0
+      },
+      "max_tile": 2048,
+      "reach_rates": {
+        "512": 0.9851,
+        "1024": 0.9109,
+        "2048": 0.3195
+      },
+      "mean_length": 1085.9053,
+      "median_length": 1111.0,
+      "truncation_rate": 0.0
+    },
+    "B": {
+      "games": 10000,
+      "mean_score": 19473.4868,
+      "median_score": 20632.0,
+      "score_std": 5052.430938475514,
+      "score_quantiles": {
+        "p05": 7883.8,
+        "p25": 17294.0,
+        "p50": 20632.0,
+        "p75": 22292.0,
+        "p95": 25044.199999999997
+      },
+      "max_tile": 2048,
+      "reach_rates": {
+        "512": 0.983,
+        "1024": 0.914,
+        "2048": 0.583
+      },
+      "mean_length": 1018.9462,
+      "median_length": 1030.0,
+      "truncation_rate": 0.0
+    },
+    "C": {
+      "games": 10000,
+      "mean_score": 19354.7604,
+      "median_score": 20580.0,
+      "score_std": 5200.589507788006,
+      "score_quantiles": {
+        "p05": 7792.0,
+        "p25": 16839.0,
+        "p50": 20580.0,
+        "p75": 22084.0,
+        "p95": 25512.199999999997
+      },
+      "max_tile": 2048,
+      "reach_rates": {
+        "512": 0.9817,
+        "1024": 0.9111,
+        "2048": 0.5373
+      },
+      "mean_length": 1020.3222,
+      "median_length": 1024.0,
+      "truncation_rate": 0.0
+    }
+  },
+  "per_model": {
+    "0": {
+      "A": {
+        "games": 1000,
+        "mean_score": 19639.612,
+        "median_score": 21056.0,
+        "score_std": 5812.5989061262,
+        "score_quantiles": {
+          "p05": 7508.6,
+          "p25": 17076.0,
+          "p50": 21056.0,
+          "p75": 23381.0,
+          "p95": 25992.2
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.983,
+          "1024": 0.875,
+          "2048": 0.311
+        },
+        "mean_length": 1072.866,
+        "median_length": 1118.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19138.348,
+        "median_score": 20580.0,
+        "score_std": 5003.217259108167,
+        "score_quantiles": {
+          "p05": 8009.400000000001,
+          "p25": 16912.0,
+          "p50": 20580.0,
+          "p75": 21962.0,
+          "p95": 24932.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.984,
+          "1024": 0.901,
+          "2048": 0.575
+        },
+        "mean_length": 1004.758,
+        "median_length": 1016.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19098.156,
+        "median_score": 20536.0,
+        "score_std": 5669.406710769313,
+        "score_quantiles": {
+          "p05": 7415.0,
+          "p25": 16323.0,
+          "p50": 20536.0,
+          "p75": 22363.0,
+          "p95": 25486.399999999998
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.978,
+          "1024": 0.882,
+          "2048": 0.497
+        },
+        "mean_length": 1018.129,
+        "median_length": 1042.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "1": {
+      "A": {
+        "games": 1000,
+        "mean_score": 19795.196,
+        "median_score": 20836.0,
+        "score_std": 5158.03236238737,
+        "score_quantiles": {
+          "p05": 8060.6,
+          "p25": 17580.0,
+          "p50": 20836.0,
+          "p75": 22750.0,
+          "p95": 26578.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.982,
+          "1024": 0.92,
+          "2048": 0.308
+        },
+        "mean_length": 1079.485,
+        "median_length": 1089.5,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19293.716,
+        "median_score": 20596.0,
+        "score_std": 5029.774508559101,
+        "score_quantiles": {
+          "p05": 7981.400000000001,
+          "p25": 16845.0,
+          "p50": 20596.0,
+          "p75": 22417.0,
+          "p95": 24800.199999999997
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.983,
+          "1024": 0.91,
+          "2048": 0.576
+        },
+        "mean_length": 1012.603,
+        "median_length": 1028.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 18877.728,
+        "median_score": 20346.0,
+        "score_std": 4886.84565773245,
+        "score_quantiles": {
+          "p05": 8044.400000000001,
+          "p25": 16375.0,
+          "p50": 20346.0,
+          "p75": 21169.0,
+          "p95": 24972.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.984,
+          "1024": 0.921,
+          "2048": 0.482
+        },
+        "mean_length": 1004.069,
+        "median_length": 1006.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "2": {
+      "A": {
+        "games": 1000,
+        "mean_score": 19679.968,
+        "median_score": 20704.0,
+        "score_std": 5450.630965392621,
+        "score_quantiles": {
+          "p05": 7927.6,
+          "p25": 17538.0,
+          "p50": 20704.0,
+          "p75": 22870.0,
+          "p95": 26828.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.99,
+          "1024": 0.903,
+          "2048": 0.306
+        },
+        "mean_length": 1073.935,
+        "median_length": 1091.5,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19016.2,
+        "median_score": 20510.0,
+        "score_std": 4983.450633066632,
+        "score_quantiles": {
+          "p05": 7823.4,
+          "p25": 16771.0,
+          "p50": 20510.0,
+          "p75": 21308.0,
+          "p95": 24860.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.981,
+          "1024": 0.907,
+          "2048": 0.59
+        },
+        "mean_length": 991.275,
+        "median_length": 1003.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19295.124,
+        "median_score": 20584.0,
+        "score_std": 5161.53555077032,
+        "score_quantiles": {
+          "p05": 7841.400000000001,
+          "p25": 16713.0,
+          "p50": 20584.0,
+          "p75": 21956.0,
+          "p95": 25912.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.982,
+          "1024": 0.918,
+          "2048": 0.524
+        },
+        "mean_length": 1018.641,
+        "median_length": 1021.5,
+        "truncation_rate": 0.0
+      }
+    },
+    "3": {
+      "A": {
+        "games": 1000,
+        "mean_score": 19871.6,
+        "median_score": 20904.0,
+        "score_std": 5186.864577000265,
+        "score_quantiles": {
+          "p05": 8581.6,
+          "p25": 17743.0,
+          "p50": 20904.0,
+          "p75": 22826.0,
+          "p95": 26642.399999999998
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.987,
+          "1024": 0.921,
+          "2048": 0.316
+        },
+        "mean_length": 1083.76,
+        "median_length": 1096.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19218.744,
+        "median_score": 20620.0,
+        "score_std": 5130.616166964424,
+        "score_quantiles": {
+          "p05": 7379.4,
+          "p25": 17771.0,
+          "p50": 20620.0,
+          "p75": 21921.0,
+          "p95": 24581.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.973,
+          "1024": 0.902,
+          "2048": 0.641
+        },
+        "mean_length": 994.284,
+        "median_length": 1013.5,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19795.984,
+        "median_score": 20644.0,
+        "score_std": 4779.8732355463035,
+        "score_quantiles": {
+          "p05": 8901.800000000001,
+          "p25": 17952.0,
+          "p50": 20644.0,
+          "p75": 22085.0,
+          "p95": 25833.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.986,
+          "1024": 0.935,
+          "2048": 0.593
+        },
+        "mean_length": 1032.692,
+        "median_length": 1022.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "4": {
+      "A": {
+        "games": 1000,
+        "mean_score": 20370.192,
+        "median_score": 21644.0,
+        "score_std": 5519.791665558327,
+        "score_quantiles": {
+          "p05": 7758.400000000001,
+          "p25": 18759.0,
+          "p50": 21644.0,
+          "p75": 24129.0,
+          "p95": 26632.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.979,
+          "1024": 0.912,
+          "2048": 0.329
+        },
+        "mean_length": 1105.958,
+        "median_length": 1158.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 20224.232,
+        "median_score": 21544.0,
+        "score_std": 5065.180118002104,
+        "score_quantiles": {
+          "p05": 8867.6,
+          "p25": 17798.0,
+          "p50": 21544.0,
+          "p75": 24176.0,
+          "p95": 25860.2
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.986,
+          "1024": 0.943,
+          "2048": 0.546
+        },
+        "mean_length": 1065.013,
+        "median_length": 1086.5,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19884.32,
+        "median_score": 21004.0,
+        "score_std": 5512.976698089125,
+        "score_quantiles": {
+          "p05": 7251.2,
+          "p25": 18221.0,
+          "p50": 21004.0,
+          "p75": 24174.0,
+          "p95": 25537.79999999999
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.977,
+          "1024": 0.902,
+          "2048": 0.54
+        },
+        "mean_length": 1049.03,
+        "median_length": 1084.5,
+        "truncation_rate": 0.0
+      }
+    },
+    "5": {
+      "A": {
+        "games": 1000,
+        "mean_score": 20093.16,
+        "median_score": 21126.0,
+        "score_std": 5216.686877739585,
+        "score_quantiles": {
+          "p05": 8044.0,
+          "p25": 17896.0,
+          "p50": 21126.0,
+          "p75": 23289.0,
+          "p95": 26178.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.988,
+          "1024": 0.914,
+          "2048": 0.306
+        },
+        "mean_length": 1098.549,
+        "median_length": 1139.5,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19474.132,
+        "median_score": 20788.0,
+        "score_std": 5294.42911315377,
+        "score_quantiles": {
+          "p05": 7780.2,
+          "p25": 17142.0,
+          "p50": 20788.0,
+          "p75": 22816.0,
+          "p95": 25064.8
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.98,
+          "1024": 0.897,
+          "2048": 0.56
+        },
+        "mean_length": 1024.854,
+        "median_length": 1055.5,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19371.8,
+        "median_score": 20656.0,
+        "score_std": 5302.324656862004,
+        "score_quantiles": {
+          "p05": 7679.200000000001,
+          "p25": 17410.0,
+          "p50": 20656.0,
+          "p75": 22177.0,
+          "p95": 25188.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.981,
+          "1024": 0.9,
+          "2048": 0.578
+        },
+        "mean_length": 1013.791,
+        "median_length": 1027.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "6": {
+      "A": {
+        "games": 1000,
+        "mean_score": 20013.988,
+        "median_score": 21018.0,
+        "score_std": 5080.61498723378,
+        "score_quantiles": {
+          "p05": 8948.4,
+          "p25": 18042.0,
+          "p50": 21018.0,
+          "p75": 22882.0,
+          "p95": 26461.399999999994
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.987,
+          "1024": 0.924,
+          "2048": 0.328
+        },
+        "mean_length": 1088.743,
+        "median_length": 1107.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19348.952,
+        "median_score": 20580.0,
+        "score_std": 4869.593188708839,
+        "score_quantiles": {
+          "p05": 7819.4,
+          "p25": 18336.0,
+          "p50": 20580.0,
+          "p75": 21790.0,
+          "p95": 24900.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.986,
+          "1024": 0.909,
+          "2048": 0.61
+        },
+        "mean_length": 1005.762,
+        "median_length": 1014.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19475.636,
+        "median_score": 20538.0,
+        "score_std": 4862.558691937459,
+        "score_quantiles": {
+          "p05": 7904.0,
+          "p25": 17203.0,
+          "p50": 20538.0,
+          "p75": 21905.0,
+          "p95": 25324.599999999995
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.982,
+          "1024": 0.929,
+          "2048": 0.545
+        },
+        "mean_length": 1023.273,
+        "median_length": 1014.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "7": {
+      "A": {
+        "games": 1000,
+        "mean_score": 20096.296,
+        "median_score": 20842.0,
+        "score_std": 5145.582936085681,
+        "score_quantiles": {
+          "p05": 8311.2,
+          "p25": 18601.0,
+          "p50": 20842.0,
+          "p75": 22811.0,
+          "p95": 26601.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.984,
+          "1024": 0.931,
+          "2048": 0.316
+        },
+        "mean_length": 1091.276,
+        "median_length": 1112.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19382.652,
+        "median_score": 20604.0,
+        "score_std": 4657.543004818928,
+        "score_quantiles": {
+          "p05": 8129.8,
+          "p25": 18079.0,
+          "p50": 20604.0,
+          "p75": 21700.0,
+          "p95": 24556.6
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.987,
+          "1024": 0.924,
+          "2048": 0.613
+        },
+        "mean_length": 1005.538,
+        "median_length": 1014.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19200.264,
+        "median_score": 20500.0,
+        "score_std": 5193.535829154615,
+        "score_quantiles": {
+          "p05": 7818.6,
+          "p25": 16561.0,
+          "p50": 20500.0,
+          "p75": 21746.0,
+          "p95": 25896.2
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.985,
+          "1024": 0.909,
+          "2048": 0.526
+        },
+        "mean_length": 1012.877,
+        "median_length": 1013.0,
+        "truncation_rate": 0.0
+      }
+    },
+    "8": {
+      "A": {
+        "games": 1000,
+        "mean_score": 19755.664,
+        "median_score": 20840.0,
+        "score_std": 5634.643465392117,
+        "score_quantiles": {
+          "p05": 7494.2,
+          "p25": 17063.0,
+          "p50": 20840.0,
+          "p75": 23388.0,
+          "p95": 26562.599999999995
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.98,
+          "1024": 0.9,
+          "2048": 0.342
+        },
+        "mean_length": 1072.543,
+        "median_length": 1102.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 20366.196,
+        "median_score": 21954.0,
+        "score_std": 5437.410809373694,
+        "score_quantiles": {
+          "p05": 7724.0,
+          "p25": 17747.0,
+          "p50": 21954.0,
+          "p75": 24436.0,
+          "p95": 25936.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.987,
+          "1024": 0.929,
+          "2048": 0.547
+        },
+        "mean_length": 1075.729,
+        "median_length": 1164.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19165.612,
+        "median_score": 20564.0,
+        "score_std": 5343.590297049233,
+        "score_quantiles": {
+          "p05": 7185.6,
+          "p25": 16783.0,
+          "p50": 20564.0,
+          "p75": 22029.0,
+          "p95": 25848.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.975,
+          "1024": 0.909,
+          "2048": 0.532
+        },
+        "mean_length": 1011.465,
+        "median_length": 1025.5,
+        "truncation_rate": 0.0
+      }
+    },
+    "9": {
+      "A": {
+        "games": 1000,
+        "mean_score": 20085.572,
+        "median_score": 20954.0,
+        "score_std": 5256.470166892554,
+        "score_quantiles": {
+          "p05": 8262.2,
+          "p25": 17946.0,
+          "p50": 20954.0,
+          "p75": 23061.0,
+          "p95": 26740.0
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.991,
+          "1024": 0.909,
+          "2048": 0.333
+        },
+        "mean_length": 1091.938,
+        "median_length": 1123.0,
+        "truncation_rate": 0.0
+      },
+      "B": {
+        "games": 1000,
+        "mean_score": 19271.696,
+        "median_score": 20576.0,
+        "score_std": 4848.516892374372,
+        "score_quantiles": {
+          "p05": 8075.6,
+          "p25": 17206.0,
+          "p50": 20576.0,
+          "p75": 21960.0,
+          "p95": 24924.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.983,
+          "1024": 0.918,
+          "2048": 0.572
+        },
+        "mean_length": 1009.646,
+        "median_length": 1017.0,
+        "truncation_rate": 0.0
+      },
+      "C": {
+        "games": 1000,
+        "mean_score": 19382.98,
+        "median_score": 20574.0,
+        "score_std": 5163.896519767497,
+        "score_quantiles": {
+          "p05": 7903.8,
+          "p25": 16863.0,
+          "p50": 20574.0,
+          "p75": 22161.0,
+          "p95": 25788.4
+        },
+        "max_tile": 2048,
+        "reach_rates": {
+          "512": 0.987,
+          "1024": 0.906,
+          "2048": 0.556
+        },
+        "mean_length": 1019.255,
+        "median_length": 1019.0,
+        "truncation_rate": 0.0
+      }
+    }
+  },
+  "comparisons": {
+    "won": {
+      "B_minus_A": {
+        "mean_difference": 0.26349999999999996,
+        "learning_seed_means": [
+          0.264,
+          0.268,
+          0.284,
+          0.325,
+          0.217,
+          0.254,
+          0.282,
+          0.297,
+          0.205,
+          0.239
+        ],
+        "learning_seed_sample_std": 0.03645773809037893,
+        "positive_seeds": 10,
+        "negative_seeds": 0,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              0.23741970528097764,
+              0.28958029471902225
+            ],
+            "game_only_bootstrap": [
+              0.25029749999999995,
+              0.2769
+            ],
+            "crossed_bootstrap": [
+              0.235,
+              0.2923
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              0.23254464669372246,
+              0.2944553533062775
+            ],
+            "game_only_bootstrap": [
+              0.24839874999999997,
+              0.2788012500000001
+            ],
+            "crossed_bootstrap": [
+              0.2308,
+              0.2967
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261119,
+        "independent_learning_pairs": 10
+      },
+      "C_minus_B": {
+        "mean_difference": -0.0457,
+        "learning_seed_means": [
+          -0.078,
+          -0.094,
+          -0.066,
+          -0.048,
+          -0.006,
+          0.018,
+          -0.065,
+          -0.087,
+          -0.015,
+          -0.016
+        ],
+        "learning_seed_sample_std": 0.03848535074833309,
+        "positive_seeds": 1,
+        "negative_seeds": 9,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -0.07323076143652335,
+              -0.01816923856347664
+            ],
+            "game_only_bootstrap": [
+              -0.0593,
+              -0.031900000000000005
+            ],
+            "crossed_bootstrap": [
+              -0.07430250000000001,
+              -0.0161
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -0.07837694848696741,
+              -0.013023051513032582
+            ],
+            "game_only_bootstrap": [
+              -0.0614,
+              -0.030400000000000003
+            ],
+            "crossed_bootstrap": [
+              -0.0783,
+              -0.0115
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261119,
+        "independent_learning_pairs": 10
+      }
+    },
+    "score": {
+      "B_minus_A": {
+        "mean_difference": -466.63800000000003,
+        "learning_seed_means": [
+          -501.264,
+          -501.48,
+          -663.768,
+          -652.856,
+          -145.96,
+          -619.028,
+          -665.036,
+          -713.644,
+          610.532,
+          -813.876
+        ],
+        "learning_seed_sample_std": 419.42428333133023,
+        "positive_seeds": 1,
+        "negative_seeds": 9,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -766.6760576128638,
+              -166.59994238713625
+            ],
+            "game_only_bootstrap": [
+              -616.8572700000001,
+              -315.75859
+            ],
+            "crossed_bootstrap": [
+              -762.5383700000001,
+              -133.73838000000006
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -822.7606657443087,
+              -110.51533425569136
+            ],
+            "game_only_bootstrap": [
+              -636.5626,
+              -291.12288499999937
+            ],
+            "crossed_bootstrap": [
+              -808.508485,
+              -80.18841999999985
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261119,
+        "independent_learning_pairs": 10
+      },
+      "C_minus_B": {
+        "mean_difference": -118.72639999999998,
+        "learning_seed_means": [
+          -40.192,
+          -415.988,
+          278.924,
+          577.24,
+          -339.912,
+          -102.332,
+          126.684,
+          -182.388,
+          -1200.584,
+          111.284
+        ],
+        "learning_seed_sample_std": 480.02531668124897,
+        "positive_seeds": 4,
+        "negative_seeds": 6,
+        "intervals": {
+          "nominal95": {
+            "seed_t": [
+              -462.1158253286867,
+              224.6630253286867
+            ],
+            "game_only_bootstrap": [
+              -271.3424,
+              31.642849999999974
+            ],
+            "crossed_bootstrap": [
+              -476.74325999999996,
+              218.78590999999994
+            ]
+          },
+          "bonferroni97_5": {
+            "seed_t": [
+              -526.3038870341487,
+              288.8510870341487
+            ],
+            "game_only_bootstrap": [
+              -292.433055,
+              53.09430500000006
+            ],
+            "crossed_bootstrap": [
+              -533.650445,
+              264.159705000001
+            ]
+          }
+        },
+        "resamples": 10000,
+        "analysis_seed": 20261119,
+        "independent_learning_pairs": 10
+      }
+    }
+  },
+  "primary_verdict": {
+    "positive_supported": true,
+    "practical_5pp_supported": true,
+    "practical_5pp_excluded": false
+  },
+  "resources": {
+    "A": {
+      "seconds": 17.106026197317988,
+      "games": 10000,
+      "steps": 10859053,
+      "peak_rss_bytes": 121745408,
+      "milliseconds_per_game": 1.7106026197317987,
+      "microseconds_per_action": 1.5752778992162566
+    },
+    "B": {
+      "seconds": 15.723354189656675,
+      "games": 10000,
+      "steps": 10189462,
+      "peak_rss_bytes": 121810944,
+      "milliseconds_per_game": 1.5723354189656675,
+      "microseconds_per_action": 1.5430995463407857
+    },
+    "C": {
+      "seconds": 17.065657624742016,
+      "games": 10000,
+      "steps": 10203222,
+      "peak_rss_bytes": 121823232,
+      "milliseconds_per_game": 1.7065657624742017,
+      "microseconds_per_action": 1.6725753516626432
+    }
+  },
+  "games": 30000,
+  "invalid_actions": 0,
+  "exceptions": 0,
+  "final_replays": 0,
+  "raw_sha256": {
+    "runs/phase4-final/A-00.json": "1421736a75d68396489df9abcdb68a50e2fec5d50c8d31ec9a287947a7fabfa7",
+    "runs/phase4-final/A-00.jsonl": "c3f4d94703711ed1f414b3d4ac7b1f80b741690756ef8a36347570ed5d8946fc",
+    "runs/phase4-final/A-01.json": "dcf824b39c58f8ed18c7e4ea806104d210b8937903a5e8e407cd63c25ec14356",
+    "runs/phase4-final/A-01.jsonl": "165fefb4257a202f08059864c209432cedff4280852d398119bbf2d9d52beeef",
+    "runs/phase4-final/A-02.json": "59746ebb56d437502d6d5051d975571ffa0d40c70109a874d7aae9320f2e6cca",
+    "runs/phase4-final/A-02.jsonl": "f486a8b0ebfbb41fed278db53cc3fd497bd320568550437c7aadcc1ae1e4f653",
+    "runs/phase4-final/A-03.json": "800ef1f1d8aed92eb0e6d3c45270bd86b1e73c4e4f33bc101cda4623fc2a0566",
+    "runs/phase4-final/A-03.jsonl": "2578b9f1562c6fcd34097a17c592ecde8fa9a46b741b65771716e16552b347e2",
+    "runs/phase4-final/A-04.json": "8bffea1d13812d53aa688baa4857c71dbea250a5b36db875609d0b00f39b5848",
+    "runs/phase4-final/A-04.jsonl": "aefbd14350b27fc92b807943b09cc820fe7d2c9a21693774be99a2eeb3450c0d",
+    "runs/phase4-final/A-05.json": "a7f0947fc123b9ef2977998fe8cb760bfd4415637d671c8824afef3710a12018",
+    "runs/phase4-final/A-05.jsonl": "5ad364b9058d035200fcd711c06e599576faf71d16d326157591454fe0ec715c",
+    "runs/phase4-final/A-06.json": "f636a1efe0e1c06e6b76b58bb6535be4e32cf09d4b668be587c933ddef0f0450",
+    "runs/phase4-final/A-06.jsonl": "29d166f974438967a9e5dd3921713328deb7c8940c5921f7c011ba09b05499cb",
+    "runs/phase4-final/A-07.json": "09bf183b32a14d0ca0596cff93ae03122a0ba6b17354aba52512476dedf96ee0",
+    "runs/phase4-final/A-07.jsonl": "c7467ac2bd190511b3be9d5ca023b983980dc3eb70b1a4ae4769364f2a75592f",
+    "runs/phase4-final/A-08.json": "9302b88306f60d55ced37a8f72321c610a569f47a1a53297734668863f457075",
+    "runs/phase4-final/A-08.jsonl": "213f74619edeeacb9443e446b32a69b1ed0702d6fdc10662a04612dad9f64a19",
+    "runs/phase4-final/A-09.json": "977f3f771be53c21d359f01f1d0e2cbd968ee445a694a6625643e7b977efdef4",
+    "runs/phase4-final/A-09.jsonl": "2072bd4c453b7fa495a3cbd516f4f4e2eb1c854d9fa1011d8dbd86a7fc81394f",
+    "runs/phase4-final/B-00.json": "ffccfd2279fd3aed0f496a056fbcbbae0499b7f2b6bac2ebf5d67b58fe190563",
+    "runs/phase4-final/B-00.jsonl": "0aaa8c1df9b517152ecf82f3583fe10fabbfe3c5a26ea92b3aca32bb11d34de2",
+    "runs/phase4-final/B-01.json": "53514212c8e9c4159cdf0cd956b57a86cb13e4c2ad1f65529f5dba529046ca6b",
+    "runs/phase4-final/B-01.jsonl": "0af72e802cd3ea1e1aa0170c897843d042a6daafa559289d4732394cd2b5f4b7",
+    "runs/phase4-final/B-02.json": "291f11fb342c20d9f40553ad3d8e5a3531541f29a997b213438d58bab77d3894",
+    "runs/phase4-final/B-02.jsonl": "2b76e36064452a382886ed58479709f21219a217fe982c0eabfff3a849507659",
+    "runs/phase4-final/B-03.json": "0f233ec5023d66f4df16e6ee10424d4a7b73942df4894dd5f8c2f5142667ce04",
+    "runs/phase4-final/B-03.jsonl": "8412213cd98d46180b5c9ba738f10993b53b172bf60ce228e858956834ac513c",
+    "runs/phase4-final/B-04.json": "d18fc44a6de89d16ef16bbebc42c7df1936fd2e718a02ca131676286ac09a4c4",
+    "runs/phase4-final/B-04.jsonl": "d588ec04a9dbd75f28e7d1748c9ce91dc2d354f8a0c071903cd764a72222f378",
+    "runs/phase4-final/B-05.json": "d0dd62b62f6a4db4b07ac68bd7f214ea68489ed62dd6bb5d03319cd0a914899d",
+    "runs/phase4-final/B-05.jsonl": "66c58a21cedd6e3edb47ab9a088642ea832e48ba08fe8302add00a427097999a",
+    "runs/phase4-final/B-06.json": "563a1bb348d14d9a0bd73475f200fc39efc4d7898254f93bc0bd303f04c283c5",
+    "runs/phase4-final/B-06.jsonl": "4c4b934cd9764d27eeb4a81c2e38a7520b215d39b2104c535e557588c829af56",
+    "runs/phase4-final/B-07.json": "6d128e507c27bedfbb42ae65037cb73c1435960dd9639894d23452d85f9ee535",
+    "runs/phase4-final/B-07.jsonl": "9104a7c775e604e7d295f616e062207c52c41836dd032b4b723ebd3054c102c3",
+    "runs/phase4-final/B-08.json": "b9639a30f9a0fdc59dc6813c4d1121d57f945f526c60a0fc40685ba6e7569f08",
+    "runs/phase4-final/B-08.jsonl": "58eedb8863bfd5f84279887f152bc2888c22249023d4ebf43bac6da773777ace",
+    "runs/phase4-final/B-09.json": "403a9fae16595652ccdf046fe4b28057ba12d6f90ee44f848629ad57eb587dcb",
+    "runs/phase4-final/B-09.jsonl": "58bfa294c712f91bd853a5c4bec1c07efd669461066259c24403ce79204745a2",
+    "runs/phase4-final/C-00.json": "e62066b8d3a2c5d8ca589949f32ac6e85b420bf15d30b9a427809308eb7f1b85",
+    "runs/phase4-final/C-00.jsonl": "8eb1149997e7d049cc58c1b291a669541cb6b18f5981073f5d7adc8518e86742",
+    "runs/phase4-final/C-01.json": "ccce2cd47bb499c6327d224de965b2cd810ce56768c0f5699ce631510cf32652",
+    "runs/phase4-final/C-01.jsonl": "e50d50063db1fc13e324f68b43ad1d90b89a10ef11c5e7276d2a39f44a3ee5c1",
+    "runs/phase4-final/C-02.json": "22b761c1183b175d5256d89048b2a97034cece525478613d5da9cb2d82037de1",
+    "runs/phase4-final/C-02.jsonl": "7df582ce5f0058c9856f4ea04b550271b1d7d8ea5804b70172b55e6f4d6f298b",
+    "runs/phase4-final/C-03.json": "8bf4c02d2d79785b3c43da0da3582bb93503545eecfdb50cef77abd1c2f17593",
+    "runs/phase4-final/C-03.jsonl": "18b2572b6f3060553c64e527d6d33f7b305c0e701c5b63dc860eee41c77036b4",
+    "runs/phase4-final/C-04.json": "0f4d8aac436f901d89d4c25505151660ddeff3d707f46320db665ba346e75290",
+    "runs/phase4-final/C-04.jsonl": "58434d2eff040ea38d59f408c772cf2941dfe67416c35d0d5014dc6d774f0574",
+    "runs/phase4-final/C-05.json": "39224ac21a670bdb524d5121d2085348244a05566a4377ff290dfdaf09815169",
+    "runs/phase4-final/C-05.jsonl": "15622efdbc124d7edbe96ddbc294065f7c8f26c81e75a3de00782c066018f5af",
+    "runs/phase4-final/C-06.json": "582bd7e2f9f08e940a8914f87ae888415df5743f35af7e69a2e1f92e706999ba",
+    "runs/phase4-final/C-06.jsonl": "f32469ec68b0918c0d4c4372559ffec9145dfb48aeb785a76e1c69ff188f5a29",
+    "runs/phase4-final/C-07.json": "30b8da3bc45be6711f28b00e78d4535bc27133e0f07141c7a4dc4b26fc8ef2c7",
+    "runs/phase4-final/C-07.jsonl": "54bb2eb51acfd1817e453ddb6029ded3498b178eb35a2241baf0a79a4e33a27b",
+    "runs/phase4-final/C-08.json": "46886c3d13dd102a210c9aa4d98cd915f714cc94a38a9290350b020e7f8f1fa4",
+    "runs/phase4-final/C-08.jsonl": "8d2299285edfa1398fcff803b08c22fda897a722f01f2a7a4c0956dd960f0383",
+    "runs/phase4-final/C-09.json": "2d24c1ed131ccd5177e78e1271a8721996d53623f6a28c6691b6999f3dfd24a1",
+    "runs/phase4-final/C-09.jsonl": "80957a4910f41e24d30a9f657f09cbf8c293903b518ce67c7e71f771114368dd",
+    "runs/phase4-final/completed.json": "b71b3809ad0d4b19dc13e40f2ff56e2bc6707d2c05398a4bdf1f5dbc9ab69924",
+    "runs/phase4-final/started.json": "f30f33a391df5df60169e2895030971badae481735e904330816aa14574a700e"
+  },
+  "interpretation": "C uses B-trained teacher in its experience; C-B is a prespecified secondary paired cluster contrast, not independent training-seed equivalence."
+}

@@ -1,0 +1,38 @@
+{
+  "base_commit": "d9beec9",
+  "preregistration_commit": "0149d9464df1e7f396621ae8e9df21f6903e186b",
+  "preregistration_clean_before_run": true,
+  "final_games_before_registration": 0,
+  "baseline_pytest": {
+    "passed": 361,
+    "seconds": 46.15
+  },
+  "post_evaluation_pytest": {
+    "passed": 373,
+    "seconds": 50.2
+  },
+  "ruff_check": "passed",
+  "ruff_format": "passed",
+  "python_files": 143,
+  "wheel_build": "passed",
+  "phase4_wheel_modules": 4,
+  "wheel_current_readme_verified": true,
+  "original_MIT_license_bytes_identical": true,
+  "saved_case_integrity": {
+    "final_game_executions": 0,
+    "saved_final_games_verified": 30000,
+    "models_unchanged": 30,
+    "prior_files_attributes": 5401,
+    "prior_files_content_sha": 4939,
+    "statistics_identical": true,
+    "source_matches_preregistration": true
+  },
+  "final_cases": 30000,
+  "invalid_actions": 0,
+  "truncated_games": 0,
+  "exceptions": 0,
+  "final_runs": 1,
+  "verification_final_game_executions": 0,
+  "model_selection_after_final": false,
+  "remote_push": false
+}

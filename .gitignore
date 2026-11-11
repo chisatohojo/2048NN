@@ -14,6 +14,7 @@ models/
 checkpoints/
 logs/
 runs/
+artifacts/phase4/paired-differences.json
 data/
 *.pt
 *.pth
