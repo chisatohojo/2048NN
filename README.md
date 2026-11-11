@@ -1,4 +1,4 @@
-# 2048攻略学習AI — Phase 0〜3G
+# 2048攻略学習AI — Phase 0〜4
 
 Windows 11 / Python 3.12 / CPU向けの研究基盤です。原作2048に対応するゲーム環境、
 一様ランダムエージェント、固定シード評価に加え、Phase 1でDQNの学習・保存・再開・推論を
@@ -12,6 +12,7 @@ Phase 3DではTD(0)を固定し、初回2048ボーナス4096の効果を新し�
 Phase 3Eでは追加学習を行わず、学習条件と推論ボーナスを2×2で切り替えて寄与を分けます。
 Phase 3Fでは固定教師が生成する同一経験を2学習器へ渡し、TD更新報酬だけを変えて比較します。
 Phase 3Gでは教師B1の選択確率を0・0.5・1に固定して、報酬更新効果の経験分布への依存を検証します。
+Phase 4では事前登録した3条件を、独立した最終ゲームseedで一度だけ評価します。
 攻略パターンはハードコードしていません。
 
 ## セットアップ（PowerShell）
@@ -1276,3 +1277,27 @@ CPU単一スレッド、1,000ゲーム区間300秒・RSS768MiB、非有限値・
 [再現検証](artifacts/phase3g/verification.json)にあります。
 
 ![教師構成と更新報酬効果](artifacts/phase3g/teacher-mixtures.png)
+
+## Phase 4: 事前登録と最終評価
+
+[事前登録書](docs/phase4-preregistration.md)と[機械可読登録](configs/phase4-preregistration.json)を
+ローカルコミットし、作業ツリーがcleanであることを確認してから最終評価を実行します。
+Aは自律学習・更新／推論ボーナス0、Bは自律学習・更新／推論ボーナス4096、
+Cは固定教師p=0.5・更新／推論ボーナス4096です。各10保存モデルを再学習せずに使用します。
+
+最終ゲームseedは5000000〜5000999の1,000個で、3条件へ共通に適用します。
+主比較はB−A、副次比較はC−Bです。10組の学習seedを単位とした対応差、
+ゲームseedのみと学習seed・ゲームseedの両方を再抽出した不確実性を区別します。
+最終結果によるモデル再選択には別の独立検証が必要です。
+
+```powershell
+# 未実行状態で登録し、登録内容とコードをローカルコミットしてcleanを確認する。
+.\.venv\Scripts\python.exe scripts/prepare_phase4.py
+# コミット後に一度だけ実行。既存の出力がある場合は再実行を拒否する。
+.\.venv\Scripts\python.exe scripts/experiment_phase4.py
+.\.venv\Scripts\python.exe scripts/analyze_phase4.py
+.\.venv\Scripts\python.exe scripts/verify_phase4.py
+```
+
+最終ログはGit除外の`runs/phase4-final/`へ保存し、再集計・検証でゲームを再実行しません。
+欠損や例外があれば部分ログを残して停止し、同じ最終セットを勝手に再実行・再選定しません。
