@@ -16,9 +16,18 @@ from learning_2048_arena.server import ArenaServer
 from learning_2048_browser.server import REPOSITORY
 
 
-def run(*, count=99, mode="challenge", family="B", root=Path("runs/phase5"), headless=False):
+def run(
+    *,
+    count=99,
+    mode="challenge",
+    family="B",
+    root=Path("runs/phase5"),
+    headless=False,
+    port=18745,
+):
     os.environ.setdefault("PLAYWRIGHT_BROWSERS_PATH", str(REPOSITORY / ".tools" / "playwright"))
     process = psutil.Process()
+
     def descendants():
         found = set()
         for child in process.children(recursive=True):
@@ -33,28 +42,27 @@ def run(*, count=99, mode="challenge", family="B", root=Path("runs/phase5"), hea
     models = Models()
     arena = Arena(models, root, count=count, mode=mode, family=family)
     try:
-        with ArenaServer(arena) as server, sync_playwright() as playwright:
-            browser = playwright.chromium.launch(headless=headless)
+        with ArenaServer(arena, port=port) as server, sync_playwright() as playwright:
+            context = playwright.chromium.launch_persistent_context(
+                str(root / "browser-profile"),
+                headless=headless,
+                viewport={"width": 1920, "height": 1080},
+            )
             try:
                 owned.update(descendants())
-                context = browser.new_context(viewport={"width": 1920, "height": 1080})
-                page = context.new_page()
+                page = context.pages[0] if context.pages else context.new_page()
                 page.goto(server.url, wait_until="domcontentloaded")
                 owned.update(descendants())
                 print(f"観戦画面: {server.url}", flush=True)
-                while (
-                    not server.stop_event.is_set()
-                    and not page.is_closed()
-                    and browser.is_connected()
-                ):
+                while not server.stop_event.is_set() and not page.is_closed():
                     try:
                         owned.update(descendants())
                         page.wait_for_timeout(100)
                     except Error:
-                        if not page.is_closed() and browser.is_connected():
+                        if not page.is_closed():
                             raise
             finally:
-                browser.close()
+                context.close()
     finally:
         owned.update(descendants())
         remaining = []
@@ -85,6 +93,7 @@ def main():
     parser.add_argument("--family", choices=("A", "B", "C"), default="B")
     parser.add_argument("--root", type=Path, default=Path("runs/phase5"))
     parser.add_argument("--headless", action="store_true")
+    parser.add_argument("--port", type=int, default=18745)
     try:
         run(**vars(parser.parse_args()))
     except KeyboardInterrupt:

@@ -12,7 +12,7 @@ WEB = Path(__file__).parent / "web"
 
 
 class ArenaServer:
-    def __init__(self, arena):
+    def __init__(self, arena, *, port=0):
         self.arena = arena
         self.stop_event = threading.Event()
         owner = self
@@ -85,7 +85,7 @@ class ArenaServer:
                         owner.arena.message = f"操作を停止しました: {exc}"
                     self.json(500, {"error": str(exc)})
 
-        self.http = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        self.http = ThreadingHTTPServer(("127.0.0.1", port), Handler)
         self.http.daemon_threads = True
         self.url = f"http://127.0.0.1:{self.http.server_port}/"
         self.server_thread = threading.Thread(target=self.http.serve_forever, daemon=True)

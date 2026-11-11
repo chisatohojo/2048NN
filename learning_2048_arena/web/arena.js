@@ -2,8 +2,80 @@
 (() => {
   const $ = id => document.getElementById(id);
   const names = ['上', '右', '下', '左'];
-  const state = { current: null, cards: [], replay: null, replayTimer: null, fetching: false, configured: false };
+  const state = { current: null, cards: [], replay: null, replayLoading: false, replayTimer: null, fetching: false, configured: false };
   window.__arenaMetrics = { renders: 0, renderMsTotal: 0, renderMsMax: 0, lastPayloadBytes: 0, errors: 0, pollIntervalMs: 250 };
+  const pick = { enabled: false, interval: 5000, next: 0, holdUntil: 0, recent: [], shown: {}, events: {}, previous: {}, generation: 0, pending: 0, queue: Promise.resolve() };
+  const PICK_HOLD = 10000, EVENT_WINDOW = 8000;
+
+  // This function chooses only what the spectator sees; it never influences a game action.
+  function pickCandidate(games, selected, recent, shown, events, now) {
+    if (!games.some(game => game.status === 'playing')) return null;
+    const others = games.filter(game => game.index !== selected);
+    const urgent = others.filter(game => {
+      const event = events[game.index];
+      return event && now - event.at <= EVENT_WINDOW && (shown[game.index] ?? -Infinity) < event.at;
+    });
+    urgent.sort((a, b) => (events[a.index].status === 'won' ? 0 : 1) - (events[b.index].status === 'won' ? 0 : 1) || events[b.index].at - events[a.index].at || a.index - b.index);
+    if (urgent.length) return urgent[0].index;
+    const active = others.filter(game => game.status === 'playing');
+    if (!active.length) return null;
+    const avoid = new Set(recent.slice(-Math.min(5, games.length - 1)));
+    const fresh = active.filter(game => !avoid.has(game.index));
+    const candidates = fresh.length ? fresh : active;
+    const highest = Math.max(...active.map(game => game.score));
+    const tier = game => game.max_tile >= 1024 ? 2 : highest > 0 && game.score >= highest * 0.8 ? 1 : 0;
+    candidates.sort((a, b) => tier(b) - tier(a) || (shown[a.index] ?? -Infinity) - (shown[b.index] ?? -Infinity) || b.score - a.score || a.index - b.index);
+    return candidates[0].index;
+  }
+  window.__arenaPickCandidate = pickCandidate;
+
+  function remember(index, now) {
+    pick.shown[index] = now; pick.recent.push(index);
+    if (pick.recent.length > 20) pick.recent.shift();
+  }
+  function observe(snapshot, now) {
+    if (pick.previous[0] && pick.previous[0].seed !== snapshot.games[0].seed) {
+      pick.events = {}; pick.shown = {}; pick.recent = []; pick.previous = {};
+      remember(snapshot.selected, now); pick.next = now + pick.interval;
+    }
+    snapshot.games.forEach(game => {
+      const previous = pick.previous[game.index];
+      if (previous && previous.seed === game.seed && previous.status === 'playing' && (game.status === 'won' || game.status === 'over')) pick.events[game.index] = { status: game.status, at: now };
+      pick.previous[game.index] = { seed: game.seed, status: game.status };
+    });
+  }
+  function pickStatus(now) {
+    if (!pick.enabled) return '自動選択OFF';
+    if (state.replay || state.replayLoading) return 'リプレイ中は停止';
+    if (state.current && !state.current.games.some(game => game.status === 'playing')) return '全盤面終了';
+    if (now < pick.holdUntil) return `手動優先 ${Math.ceil((pick.holdUntil - now) / 1000)}秒`;
+    return '自動選択中';
+  }
+  function selectGame(index, manual) {
+    const now = performance.now(), generation = ++pick.generation;
+    if (manual) pick.holdUntil = now + PICK_HOLD;
+    pick.next = Math.max(now + pick.interval, pick.holdUntil);
+    remember(index, now); pick.pending += 1;
+    pick.queue = pick.queue.then(async () => {
+      if (generation !== pick.generation) return;
+      const snapshot = await api('/api/command', { action: 'select', index });
+      if (generation === pick.generation) render(snapshot);
+    }).catch(error => showError(error.message)).finally(() => { pick.pending -= 1; });
+  }
+  function tickPickup() {
+    const now = performance.now();
+    $('pick-status').textContent = pickStatus(now);
+    if (!pick.enabled || state.replay || state.replayLoading || !state.current || pick.pending || now < pick.holdUntil || now < pick.next) return;
+    pick.next = now + pick.interval;
+    const index = pickCandidate(state.current.games, state.current.selected, pick.recent, pick.shown, pick.events, now);
+    if (index !== null) selectGame(index, false);
+  }
+
+  function setTheme(value) {
+    const theme = value === 'light' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = theme; $('theme').value = theme;
+    try { localStorage.setItem('arena-theme', theme); } catch (_) { /* Storage is optional. */ }
+  }
 
   async function api(path, data) {
     const options = data ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) } : {};
@@ -107,6 +179,7 @@
   }
   function render(snapshot) {
     const start = performance.now();
+    observe(snapshot, start);
     state.current = snapshot;
     if (state.cards.length !== snapshot.games.length) makeCards(snapshot.games.length);
     snapshot.games.forEach((game, i) => {
@@ -151,7 +224,8 @@
   async function poll() {
     if (state.fetching) return;
     state.fetching = true;
-    try { render(await api('/api/state')); } catch (error) { showError(error.message); }
+    const generation = pick.generation;
+    try { const snapshot = await api('/api/state'); if (!pick.pending && generation === pick.generation) render(snapshot); } catch (error) { showError(error.message); }
     finally { state.fetching = false; }
   }
   async function openHistory() {
@@ -170,23 +244,29 @@
         button.addEventListener('click', async () => {
           try {
             clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生';
-            state.replay = await api(`/api/replay?id=${encodeURIComponent(item.id)}`);
+            const generation = ++pick.generation; state.replayLoading = true;
+            const replay = await api(`/api/replay?id=${encodeURIComponent(item.id)}`);
+            if (generation !== pick.generation) return;
+            state.replay = replay;
             $('replay-range').max = state.replay.frames.length - 1; $('replay-range').value = 0;
             $('replay-controls').hidden = false; $('history-dialog').close(); focusReplay();
-          } catch (error) { showError(error.message); }
+          } catch (error) { showError(error.message); } finally { state.replayLoading = false; }
         });
         row.append(text, button); $('history-list').append(row);
       });
       $('history-dialog').showModal();
     } catch (error) { showError(error.message); }
   }
-  $('boards').addEventListener('click', event => { const card = event.target.closest('[data-index]'); if (card) { clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; command({ action: 'select', index: Number(card.dataset.index) }); } });
+  $('boards').addEventListener('click', event => { const card = event.target.closest('[data-index]'); if (card) { clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; selectGame(Number(card.dataset.index), true); } });
+  $('auto-pick').addEventListener('change', () => { pick.enabled = $('auto-pick').value === 'on'; pick.generation += 1; pick.next = Math.max(performance.now() + pick.interval, pick.holdUntil); tickPickup(); });
+  $('pick-interval').addEventListener('change', () => { pick.interval = Number($('pick-interval').value) * 1000; pick.next = Math.max(performance.now() + pick.interval, pick.holdUntil); });
+  $('theme').addEventListener('change', () => setTheme($('theme').value));
   $('play').addEventListener('click', () => command({ action: 'play' }));
   $('pause').addEventListener('click', () => command({ action: 'pause' }));
   $('step').addEventListener('click', () => command({ action: 'step' }));
   $('speed').addEventListener('change', () => command({ action: 'speed', value: Number($('speed').value) }));
   $('record').addEventListener('change', () => command({ action: 'record', value: $('record').checked }));
-  $('restart').addEventListener('click', () => { clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; command({ action: 'new', mode: $('mode').value, family: $('family').value }); });
+  $('restart').addEventListener('click', () => { pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
   $('stop').addEventListener('click', () => command({ action: 'stop' }));
   $('history-open').addEventListener('click', openHistory);
   $('save-selected').addEventListener('click', async () => { await command({ action: 'save_selected' }); $('history-dialog').close(); await openHistory(); });
@@ -202,5 +282,5 @@
       range.value = Number(range.value) + 1; focusReplay();
     }, 150);
   });
-  poll(); setInterval(poll, 250);
+  setTheme(document.documentElement.dataset.theme); poll(); setInterval(poll, 250); setInterval(tickPickup, 250);
 })();

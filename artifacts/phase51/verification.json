@@ -1,0 +1,26 @@
+{
+  "games": 99,
+  "rounds": 960,
+  "steps": 88463,
+  "statuses": {
+    "playing": 77,
+    "won": 2,
+    "over": 20,
+    "limit": 0
+  },
+  "auto_before": "BOARD 53",
+  "auto_after": "BOARD 55",
+  "sim_seconds": 9.497823799727485,
+  "light_render": {
+    "renders": 54,
+    "renderMsTotal": 105.89999914169312,
+    "renderMsMax": 12.399999856948853,
+    "lastPayloadBytes": 25055,
+    "errors": 0,
+    "pollIntervalMs": 250
+  },
+  "elapsed_seconds": 13.851273600012064,
+  "errors": [],
+  "python_rss_bytes": 144990208,
+  "models_unchanged": true
+}

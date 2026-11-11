@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2048 Arena — AI観戦</title>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('arena-theme') === 'light' ? 'light' : 'dark'; } catch (_) { document.documentElement.dataset.theme = 'dark'; }</script>
   <link rel="stylesheet" href="/arena.css">
 </head>
 <body>
@@ -11,7 +12,7 @@
     <header class="topbar">
       <div class="brand"><span class="mark">2<span>4</span></span><div><strong>2048 <em>ARENA</em></strong><small>AI SPECTATOR</small></div></div>
       <div class="topcopy"><span class="eyebrow">MULTI-GAME VIEW</span><h1>99の盤面、それぞれの一手。</h1></div>
-      <div class="live-pill"><span></span> LOCAL LIVE <b> / CPU</b></div>
+      <div class="header-actions"><label class="theme-control" for="theme">THEME <select id="theme"><option value="dark">Dark</option><option value="light">Light</option></select></label><div class="live-pill"><span></span> LOCAL LIVE <b> / CPU</b></div></div>
     </header>
 
     <section class="toolbar" aria-label="観戦操作">
@@ -46,6 +47,7 @@
 
       <aside class="focus-panel">
         <div class="focus-head"><div><span class="eyebrow" id="focus-kicker">SELECTED GAME</span><h2 id="focus-title">BOARD 01</h2></div><span id="focus-status" class="status-pill">PLAYING</span></div>
+        <div class="pickup-controls"><label for="auto-pick">AUTO PICK</label><select id="auto-pick"><option value="off">OFF</option><option value="on">ON</option></select><label for="pick-interval">間隔</label><select id="pick-interval"><option value="3">3秒</option><option value="5" selected>5秒</option><option value="10">10秒</option></select><span id="pick-status" aria-live="polite">自動選択OFF</span></div>
         <div class="focus-meta"><span id="focus-family">自律 B</span><span id="focus-seed">SEED —</span></div>
         <div id="focus-board" class="focus-board" aria-label="拡大盤面"></div>
         <div class="focus-stats"><div><small>SCORE</small><strong id="focus-score">0</strong></div><div><small>MAX TILE</small><strong id="focus-max">2</strong></div><div><small>MOVES</small><strong id="focus-moves">0</strong></div></div>
