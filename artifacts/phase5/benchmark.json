@@ -1,0 +1,54 @@
+{
+  "models": {
+    "A": "0b2be494bb6cc820d4c00dd749b324aa7dbd2fc6180e89ab3f6c7968288a0ef6",
+    "B": "9f19b65165380fedfbda49249881b8c9ca39c2685cf41605fc78c357c8714e5e",
+    "C": "f9a49ad6e73b7e17f635ecd91b94fc3e7cf8e27ee6bf8be7bf2ff563fe480f3b"
+  },
+  "counts": {
+    "1": {
+      "actions": 100,
+      "seconds": 0.010034400038421154,
+      "actions_per_second": 9965.717892161527,
+      "all_actions_match_existing_policy": true
+    },
+    "10": {
+      "actions": 1000,
+      "seconds": 0.09701519994996488,
+      "actions_per_second": 10307.663134392807,
+      "all_actions_match_existing_policy": true
+    },
+    "33": {
+      "actions": 3300,
+      "seconds": 0.3365815000142902,
+      "actions_per_second": 9804.460434872066,
+      "all_actions_match_existing_policy": true
+    },
+    "99": {
+      "rounds": 960,
+      "actions": 91835,
+      "simulation_seconds": 9.394352900329977,
+      "actions_per_simulation_second": 9775.553566523384,
+      "elapsed_seconds": 12.825683700153604,
+      "statuses": {
+        "playing": 83,
+        "won": 1,
+        "over": 15,
+        "limit": 0
+      },
+      "all_actions_match_existing_policy": true,
+      "python_peak_rss_bytes": 143441920,
+      "browser_and_driver_peak_sum_rss_bytes": 469131264,
+      "renderer": {
+        "renders": 48,
+        "renderMsTotal": 105.79999852180481,
+        "renderMsMax": 11.200000047683716,
+        "lastPayloadBytes": 25558,
+        "errors": 0,
+        "pollIntervalMs": 250
+      },
+      "browser_pages": 1,
+      "replay_won_and_over": true
+    }
+  },
+  "model_files_and_weights_unchanged": true
+}

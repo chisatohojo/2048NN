@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2048 Arena — AI観戦</title>
+  <link rel="stylesheet" href="/arena.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="mark">2<span>4</span></span><div><strong>2048 <em>ARENA</em></strong><small>AI SPECTATOR</small></div></div>
+      <div class="topcopy"><span class="eyebrow">MULTI-GAME VIEW</span><h1>99の盤面、それぞれの一手。</h1></div>
+      <div class="live-pill"><span></span> LOCAL LIVE <b> / CPU</b></div>
+    </header>
+
+    <section class="toolbar" aria-label="観戦操作">
+      <div class="field"><label for="mode">モード</label><select id="mode"><option value="challenge">99面チャレンジ</option><option value="versus">新旧AI対抗戦</option><option value="paired">対応seed対抗戦</option></select></div>
+      <div class="field"><label for="family">チャレンジモデル</label><select id="family"><option value="B">自律 B</option><option value="A">自律 A</option><option value="C">固定教師 C</option></select></div>
+      <div class="divider"></div>
+      <button id="play" class="primary">▶ <span>再生</span></button>
+      <button id="pause">Ⅱ <span>一時停止</span></button>
+      <button id="step">▸│ <span>1手進める</span></button>
+      <div class="field speed"><label for="speed">速度 / 秒</label><select id="speed"><option value="1">1</option><option value="4" selected>4</option><option value="12">12</option><option value="30">30</option></select></div>
+      <button id="restart">↻ <span>一斉スタート</span></button>
+      <label class="record"><input type="checkbox" id="record" checked> 終了盤面を記録</label>
+      <button id="stop" class="quiet">終了</button>
+    </section>
+
+    <section class="overview">
+      <div class="overview-title"><span class="eyebrow">ARENA STATUS</span><strong id="mode-label">99面チャレンジ</strong><small>観戦用シード / 研究評価とは別</small></div>
+      <div class="stat"><span>PLAYING</span><strong id="playing-count">—</strong><i>進行中</i></div>
+      <div class="stat gold"><span>2048</span><strong id="won-count">—</strong><i>達成</i></div>
+      <div class="stat muted"><span>GAME OVER</span><strong id="over-count">—</strong><i>終了</i></div>
+      <div class="stat muted"><span>LIMIT</span><strong id="limit-count">—</strong><i>上限</i></div>
+      <div class="stat"><span>ROUNDS</span><strong id="rounds">0</strong><i>全体の手数</i></div>
+      <button id="history-open" class="history-button"><span>↺</span><span>リプレイ<br><small>保存したゲーム</small></span><b>↗</b></button>
+    </section>
+
+    <main class="layout">
+      <section class="arena-panel">
+        <div class="section-head"><div><span class="eyebrow">LIVE BOARDS</span><h2>全盤面 <small id="board-count">99 GAMES</small></h2></div><div class="legend"><span class="dot-active"></span> PLAYING <span class="dot-won"></span> 2048 <span class="dot-over"></span> OVER</div></div>
+        <div id="boards" class="boards" aria-label="ゲーム一覧"></div>
+        <div class="arena-foot"><span>盤面を選択すると、右側でAIの次の判断を確認できます。</span><span id="sim-status">一時停止中</span></div>
+      </section>
+
+      <aside class="focus-panel">
+        <div class="focus-head"><div><span class="eyebrow" id="focus-kicker">SELECTED GAME</span><h2 id="focus-title">BOARD 01</h2></div><span id="focus-status" class="status-pill">PLAYING</span></div>
+        <div class="focus-meta"><span id="focus-family">自律 B</span><span id="focus-seed">SEED —</span></div>
+        <div id="focus-board" class="focus-board" aria-label="拡大盤面"></div>
+        <div class="focus-stats"><div><small>SCORE</small><strong id="focus-score">0</strong></div><div><small>MAX TILE</small><strong id="focus-max">2</strong></div><div><small>MOVES</small><strong id="focus-moves">0</strong></div></div>
+        <div id="replay-controls" class="replay-controls" hidden><div><button id="replay-play">▶ 再生</button><button id="replay-close">ライブへ戻る</button><span id="replay-position"></span></div><input id="replay-range" type="range" min="0" value="0"></div>
+        <div class="decision-head"><div><span class="eyebrow">AI DECISION</span><h3>次の一手 <small id="chosen">—</small></h3></div><span class="info-dot" title="合体得点 + 合体後価値 + 初回2048ボーナス。達成時の価値は既存推論の終了仕様に従い0。">i</span></div>
+        <div class="decision-labels"><span>方向</span><span>合体</span><span>価値</span><span>ボーナス</span><span>合計</span></div>
+        <div id="choices" class="choices"></div>
+        <div class="model-head"><span class="eyebrow">MODEL PERFORMANCE</span><small>達成率 = 達成 / 終了</small></div>
+        <div id="families" class="families"></div>
+        <div class="focus-foot"><span id="last-action">直前の方向 —</span><span id="model-id">MODEL —</span></div>
+      </aside>
+    </main>
+    <div id="message" class="message" hidden></div>
+    <footer>2048 ARENA <span>観戦用の実行結果です。独立した最終評価ではありません。</span></footer>
+  </div>
+  <dialog id="history-dialog"><div class="dialog-head"><div><span class="eyebrow">SAVED GAMES</span><h2>リプレイ</h2></div><button id="history-close" aria-label="閉じる">✕</button></div><p>達成・ゲームオーバーの履歴を最大198件保存します。上限時は既存履歴を保持します。</p><button id="save-selected">選択中のゲームを保存</button><div id="history-list" class="history-list"></div></dialog>
+  <script src="/arena.js"></script>
+</body>
+</html>

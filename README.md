@@ -1318,3 +1318,28 @@ Bの平均ゲーム得点はAより466.64点低く、達成率の改善と得点
 生ログとゲーム単位の対応差はGit除外です。各モデル、区間、過去の検証との比較と制約は
 [Phase 4報告](docs/phase4-report.md)、[集約統計](artifacts/phase4/study-summary.json)、
 [再集計検証](artifacts/phase4/verification.json)にあります。
+
+## Phase 5：99面同時観戦
+
+Phase 4のモデルを更新せず、Python環境で最大99ゲームを独立に進め、1つのChromium画面で観戦できます。Phase 2の `watch-2048` は従来どおり使えます。プロジェクトルートから次を実行してください。
+
+```powershell
+.\.venv\Scripts\python.exe -m learning_2048_arena.cli
+# 比較モードで起動する場合
+.\.venv\Scripts\python.exe -m learning_2048_arena.cli --mode versus
+```
+
+Chromiumが未導入の場合は、Phase 2と同じプロジェクト専用のブラウザを準備します。
+
+```powershell
+$env:PLAYWRIGHT_BROWSERS_PATH = "$PWD\.tools\playwright"
+.\.venv\Scripts\python.exe -m playwright install chromium
+```
+
+`チャレンジ` は同一モデル99面、`新旧AI対抗戦` はA/B/C各33面、`対応seed対抗戦` は各組のA/B/Cに共通seedを使います。画面でモードやモデルを変更した後、**一斉スタート**を押して盤面を作り直し、**再生**を押します。1手進めるは一時停止中の全プレイ中盤面をそれぞれ1手進めます。盤面クリックで拡大し、合法手ごとの合体得点・Afterstate価値・初回達成ボーナス・合計値を確認できます。合計値と選択は既存の推論カーネルによります。2048達成時の価値は既存の終了仕様に従って0です。2000手上限の打ち切りは敗北と区別して表示します。各モデルの達成率は、終了・打ち切り済みの盤面を分母とした途中経過です。
+
+各ファミリーは最終評価結果によらず、Phase 4登録順の先頭の学習シードを固定採用します。ゲームseedは既存実験と離れた範囲から生成し、通常モードでは盤面ごとに独立です。対応seedモードでは同一組の3ファミリーだけが共有します。観戦結果は独立した最終評価ではありません。学習やモデル更新は行いません。
+
+終了盤面の履歴は既定で `runs/phase5/history/` に保存され、リプレイ画面から再生できます。途中の選択盤面も手動保存できます。履歴は最大198件、1ゲーム2001フレームに制限し、上限時は旧履歴を削除せず新規保存を停止します。seed台帳と履歴はGit対象外です。停止ボタン、ブラウザを閉じる操作、またはCtrl+Cでサーバーとブラウザを終了します。`--count 1` などで1〜99面に減らせます。性能検証を新規seedで再実行する場合は `.\.venv\Scripts\python.exe -m scripts.verify_phase5` を使用します。結果は別名の `runs/phase5-verification/` 内に作成し、掲載済みの結果を上書きしません。
+
+[Phase 5報告](docs/phase5-report.md)・[99面の実画面](artifacts/phase5/arena-99.png)・[性能計測](artifacts/phase5/benchmark.json)も参照してください。
