@@ -2,7 +2,7 @@
 (() => {
   const $ = id => document.getElementById(id);
   const names = ['上', '右', '下', '左'];
-  const state = { current: null, cards: [], replay: null, replayLoading: false, replayTimer: null, fetching: false, configured: false };
+  const state = { current: null, cards: [], replay: null, replayLoading: false, replayTimer: null, highlight: null, highlightTimer: null, highlightPaused: false, highlightClaiming: false, highlightTogglePending: false, ignoredHighlight: null, fetching: false, configured: false };
   window.__arenaMetrics = { renders: 0, renderMsTotal: 0, renderMsMax: 0, lastPayloadBytes: 0, errors: 0, pollIntervalMs: 250 };
   const pick = { enabled: false, interval: 5000, next: 0, holdUntil: 0, recent: [], shown: {}, events: {}, previous: {}, generation: 0, pending: 0, queue: Promise.resolve() };
   const PICK_HOLD = 10000, EVENT_WINDOW = 8000;
@@ -46,7 +46,7 @@
   }
   function pickStatus(now) {
     if (!pick.enabled) return '自動選択OFF';
-    if (state.replay || state.replayLoading) return 'リプレイ中は停止';
+    if (state.replay || state.replayLoading || state.highlight) return 'リプレイ中は停止';
     if (state.current && !state.current.games.some(game => game.status === 'playing')) return '全盤面終了';
     if (now < pick.holdUntil) return `手動優先 ${Math.ceil((pick.holdUntil - now) / 1000)}秒`;
     return '自動選択中';
@@ -65,7 +65,7 @@
   function tickPickup() {
     const now = performance.now();
     $('pick-status').textContent = pickStatus(now);
-    if (!pick.enabled || state.replay || state.replayLoading || !state.current || pick.pending || now < pick.holdUntil || now < pick.next) return;
+    if (!pick.enabled || state.replay || state.replayLoading || state.highlight || $('history-dialog').open || !state.current || (state.current.highlights_enabled && (state.current.highlight || state.current.highlight_queued)) || pick.pending || now < pick.holdUntil || now < pick.next) return;
     pick.next = now + pick.interval;
     const index = pickCandidate(state.current.games, state.current.selected, pick.recent, pick.shown, pick.events, now);
     if (index !== null) selectGame(index, false);
@@ -177,6 +177,60 @@
     drawBoard($('focus-board'), frame.board, 'focus');
     renderChoices(null);
   }
+  function focusHighlight() {
+    const { item, index } = state.highlight, frame = item.frames[index];
+    $('focus-kicker').textContent = `HIGHLIGHT · ${item.event}`;
+    $('focus-title').textContent = `BOARD ${String(item.index + 1).padStart(2, '0')}`;
+    $('focus-status').textContent = item.event;
+    $('focus-status').className = `status-pill ${item.status}`;
+    $('focus-family').textContent = item.label;
+    $('focus-seed').textContent = `SEED ${item.seed}`;
+    $('focus-score').textContent = frame.score.toLocaleString('ja-JP');
+    $('focus-max').textContent = Math.max(...frame.board).toLocaleString('ja-JP');
+    $('focus-moves').textContent = (item.moves - item.frames.length + 1 + index).toLocaleString('ja-JP');
+    $('last-action').textContent = `操作 ${frame.action < 0 ? '—' : names[frame.action]}`;
+    $('model-id').textContent = `MODEL ${item.model_sha256.slice(0, 10)} · ${item.training_seed}`;
+    const queued = state.current?.highlight_queued ?? 0, dropped = state.current?.highlight_dropped ?? 0;
+    $('highlight-status').textContent = `${item.event} ${index + 1}/${item.frames.length} · 待${queued} · 省略${dropped}`;
+    drawBoard($('focus-board'), frame.board, 'focus'); renderChoices(null);
+  }
+  function scheduleHighlight() {
+    clearTimeout(state.highlightTimer); state.highlightTimer = null;
+    if (!state.highlight || state.highlightPaused) return;
+    state.highlightTimer = setTimeout(() => {
+      if (!state.highlight) return;
+      if (state.highlight.index + 1 >= state.highlight.item.frames.length) { finishHighlight(); return; }
+      state.highlight.index += 1; focusHighlight(); scheduleHighlight();
+    }, 500 / Number($('highlight-speed').value));
+  }
+  function clearHighlight() {
+    clearTimeout(state.highlightTimer); state.highlightTimer = null;
+    state.highlight = null; state.highlightPaused = false;
+    $('highlight-pause').hidden = true; $('highlight-skip').hidden = true;
+    $('highlight-pause').textContent = 'Ⅱ 停止'; $('highlight-status').textContent = '待機中';
+  }
+  function finishHighlight() {
+    if (!state.highlight) return;
+    const id = state.highlight.item.id; state.ignoredHighlight = id; clearHighlight();
+    command({ action: 'highlight_finish', id });
+  }
+  function syncHighlight(snapshot) {
+    const item = snapshot.highlight;
+    if (!item) { state.ignoredHighlight = null; if (state.highlight) clearHighlight(); return; }
+    if (!$('highlights').checked || state.highlightTogglePending || state.highlight || state.ignoredHighlight === item.id || state.replay || state.replayLoading || $('history-dialog').open || pick.pending || performance.now() < pick.holdUntil) return;
+    state.highlight = { item, index: 0 }; state.highlightPaused = false;
+    $('highlight-pause').hidden = false; $('highlight-skip').hidden = false;
+    focusHighlight(); scheduleHighlight();
+  }
+  async function tickHighlight() {
+    if (!state.current || !state.current.highlights_enabled || !$('highlights').checked || state.highlightTogglePending || state.highlight || state.replay || state.replayLoading || $('history-dialog').open || state.highlightClaiming || pick.pending || performance.now() < pick.holdUntil) return;
+    if (state.current.highlight) { syncHighlight(state.current); return; }
+    if (!state.current.highlight_queued) return;
+    state.highlightClaiming = true;
+    try { render(await api('/api/command', { action: 'highlight_take' })); }
+    catch (error) { showError(error.message); }
+    finally { state.highlightClaiming = false; }
+  }
   function render(snapshot) {
     const start = performance.now();
     observe(snapshot, start);
@@ -184,7 +238,8 @@
     if (state.cards.length !== snapshot.games.length) makeCards(snapshot.games.length);
     snapshot.games.forEach((game, i) => {
       const item = state.cards[i];
-      item.card.className = `board-card ${game.status}${i === snapshot.selected ? ' selected' : ''}`;
+      const selected = state.highlight ? state.highlight.item.index : snapshot.selected;
+      item.card.className = `board-card ${game.status}${i === selected ? ' selected' : ''}`;
       item.family.textContent = game.family;
       item.meta.textContent = `${game.score} / ${game.moves}`;
       item.card.title = `${game.label} · ${game.score}点 · 最大 ${game.max_tile} · ${game.moves}手`;
@@ -202,13 +257,20 @@
     $('over-count').textContent = snapshot.counts.over;
     $('limit-count').textContent = snapshot.counts.limit;
     $('rounds').textContent = snapshot.rounds;
-    $('sim-status').textContent = snapshot.playing ? '● 再生中' : 'Ⅱ 一時停止中';
+    $('cycle').textContent = snapshot.cycle; $('total-games').textContent = snapshot.total_games;
+    $('total-wins').textContent = snapshot.total_wins;
+    $('total-rate').textContent = snapshot.total_games ? `${(100 * snapshot.total_wins / snapshot.total_games).toFixed(1)}%` : '—';
+    $('sim-status').textContent = snapshot.playing ? (snapshot.waiting_round ? '● 周回終了・ハイライト待ち' : '● 再生中') : 'Ⅱ 一時停止中';
     $('mode-label').textContent = ({ challenge: '99面チャレンジ', versus: '新旧AI対抗戦', paired: '対応seed対抗戦' })[snapshot.mode];
-    $('play').disabled = snapshot.playing; $('pause').disabled = !snapshot.playing; $('step').disabled = snapshot.playing;
+    $('play').disabled = snapshot.playing || (snapshot.waiting_round && !snapshot.endless); $('pause').disabled = !snapshot.playing; $('step').disabled = snapshot.playing || snapshot.waiting_round;
+    $('step').title = snapshot.waiting_round ? '周回終了後は全体再生で次周回を開始します' : '全盤面をそれぞれ1手進めます';
     $('speed').value = String(snapshot.speed); $('record').checked = snapshot.record;
+    $('endless').checked = snapshot.endless; if (!state.highlightTogglePending) $('highlights').checked = snapshot.highlights_enabled;
     if (!state.configured) { $('mode').value = snapshot.mode; $('family').value = snapshot.family; state.configured = true; }
     if (snapshot.message) { $('message').textContent = snapshot.message; $('message').hidden = false; }
-    if (state.replay) focusReplay(); else focusLive(snapshot.detail);
+    syncHighlight(snapshot);
+    if (state.replay) focusReplay(); else if (state.highlight) focusHighlight(); else focusLive(snapshot.detail);
+    if (!state.highlight) $('highlight-status').textContent = `待${snapshot.highlight_queued} · 省略${snapshot.highlight_dropped}`;
     $('families').replaceChildren();
     Object.values(snapshot.families).filter(v => v.games).forEach(item => {
       const row = document.createElement('div'); row.className = 'family-row';
@@ -229,6 +291,7 @@
     finally { state.fetching = false; }
   }
   async function openHistory() {
+    state.replayLoading = true;
     try {
       const list = await api('/api/history'); $('history-list').replaceChildren();
       if (!list.length) $('history-list').textContent = '保存済みのゲームはまだありません。';
@@ -256,8 +319,9 @@
       });
       $('history-dialog').showModal();
     } catch (error) { showError(error.message); }
+    finally { state.replayLoading = false; }
   }
-  $('boards').addEventListener('click', event => { const card = event.target.closest('[data-index]'); if (card) { clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; selectGame(Number(card.dataset.index), true); } });
+  $('boards').addEventListener('click', event => { const card = event.target.closest('[data-index]'); if (card) { finishHighlight(); clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; selectGame(Number(card.dataset.index), true); } });
   $('auto-pick').addEventListener('change', () => { pick.enabled = $('auto-pick').value === 'on'; pick.generation += 1; pick.next = Math.max(performance.now() + pick.interval, pick.holdUntil); tickPickup(); });
   $('pick-interval').addEventListener('change', () => { pick.interval = Number($('pick-interval').value) * 1000; pick.next = Math.max(performance.now() + pick.interval, pick.holdUntil); });
   $('theme').addEventListener('change', () => setTheme($('theme').value));
@@ -266,9 +330,20 @@
   $('step').addEventListener('click', () => command({ action: 'step' }));
   $('speed').addEventListener('change', () => command({ action: 'speed', value: Number($('speed').value) }));
   $('record').addEventListener('change', () => command({ action: 'record', value: $('record').checked }));
-  $('restart').addEventListener('click', () => { pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
+  $('endless').addEventListener('change', () => command({ action: 'endless', value: $('endless').checked }));
+  $('highlights').addEventListener('change', async () => {
+    const enabled = $('highlights').checked; state.highlightTogglePending = true; $('highlights').disabled = true;
+    if (!enabled) { if (state.highlight) state.ignoredHighlight = state.highlight.item.id; clearHighlight(); }
+    try { render(await api('/api/command', { action: 'highlights', value: enabled })); }
+    catch (error) { showError(error.message); }
+    finally { state.highlightTogglePending = false; $('highlights').disabled = false; }
+  });
+  $('highlight-speed').addEventListener('change', scheduleHighlight);
+  $('highlight-pause').addEventListener('click', () => { state.highlightPaused = !state.highlightPaused; $('highlight-pause').textContent = state.highlightPaused ? '▶ 再生' : 'Ⅱ 停止'; scheduleHighlight(); });
+  $('highlight-skip').addEventListener('click', finishHighlight);
+  $('restart').addEventListener('click', () => { finishHighlight(); pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
   $('stop').addEventListener('click', () => command({ action: 'stop' }));
-  $('history-open').addEventListener('click', openHistory);
+  $('history-open').addEventListener('click', () => { finishHighlight(); openHistory(); });
   $('save-selected').addEventListener('click', async () => { await command({ action: 'save_selected' }); $('history-dialog').close(); await openHistory(); });
   $('history-close').addEventListener('click', () => $('history-dialog').close());
   $('replay-range').addEventListener('input', focusReplay);
@@ -282,5 +357,5 @@
       range.value = Number(range.value) + 1; focusReplay();
     }, 150);
   });
-  setTheme(document.documentElement.dataset.theme); poll(); setInterval(poll, 250); setInterval(tickPickup, 250);
+  setTheme(document.documentElement.dataset.theme); poll(); setInterval(poll, 250); setInterval(tickHighlight, 250); setInterval(tickPickup, 250);
 })();

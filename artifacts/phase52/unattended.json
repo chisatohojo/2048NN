@@ -1,0 +1,11 @@
+{
+  "games": 99,
+  "cycle_after_unattended_drain": 2,
+  "queued_at_finish": 16,
+  "active_at_finish": true,
+  "dropped": 71,
+  "drain_seconds": 72.18420289992355,
+  "errors": [],
+  "models_unchanged": true,
+  "note": "Game stepping was accelerated; highlight playback and cycle transition ran unattended at 2x."
+}

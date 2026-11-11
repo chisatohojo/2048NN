@@ -95,12 +95,18 @@ class ArenaServer:
         action = data["action"]
         a = self.arena
         if action == "play":
+            if a.waiting_round and not a.endless:
+                raise ValueError(
+                    "全盤面が終了しています。一斉スタートかエンドレスを選択してください"
+                )
             a.running = True
         elif action == "pause":
             a.running = False
         elif action == "step":
             if a.running:
                 raise ValueError("1手進める前に一時停止してください")
+            if a.waiting_round:
+                raise ValueError("周回終了後は再生して次の周回を開始してください")
             a.step()
         elif action == "select":
             value = data["index"]
@@ -117,6 +123,28 @@ class ArenaServer:
             if type(value) is not bool:
                 raise ValueError("記録設定が不正です")
             a.record = value
+        elif action == "endless":
+            value = data["value"]
+            if type(value) is not bool:
+                raise ValueError("エンドレス設定が不正です")
+            a.endless = value
+            if not value and a.waiting_round:
+                a.running = False
+        elif action == "highlights":
+            value = data["value"]
+            if type(value) is not bool:
+                raise ValueError("ハイライト設定が不正です")
+            a.highlights_enabled = value
+            if not value:
+                a.highlight_queue.clear()
+                a.active_highlight = None
+        elif action == "highlight_take":
+            a.take_highlight()
+        elif action == "highlight_finish":
+            item_id = data["id"]
+            if not isinstance(item_id, str):
+                raise ValueError("不正なハイライトIDです")
+            a.complete_highlight(item_id)
         elif action == "save_selected":
             if not a.archives.save(a.games[a.selected]):
                 a.message = "履歴が上限に達したため保存できません。"
@@ -140,7 +168,10 @@ class ArenaServer:
                 if time.monotonic() < due:
                     continue
                 try:
-                    self.arena.step()
+                    if self.arena.waiting_round:
+                        self.arena.advance_cycle()
+                    else:
+                        self.arena.step()
                 except Exception as exc:
                     self.arena.running = False
                     self.arena.message = f"シミュレーションを停止しました: {exc}"

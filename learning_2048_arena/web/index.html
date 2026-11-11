@@ -19,12 +19,14 @@
       <div class="field"><label for="mode">モード</label><select id="mode"><option value="challenge">99面チャレンジ</option><option value="versus">新旧AI対抗戦</option><option value="paired">対応seed対抗戦</option></select></div>
       <div class="field"><label for="family">チャレンジモデル</label><select id="family"><option value="B">自律 B</option><option value="A">自律 A</option><option value="C">固定教師 C</option></select></div>
       <div class="divider"></div>
-      <button id="play" class="primary">▶ <span>再生</span></button>
-      <button id="pause">Ⅱ <span>一時停止</span></button>
-      <button id="step">▸│ <span>1手進める</span></button>
-      <div class="field speed"><label for="speed">速度 / 秒</label><select id="speed"><option value="1">1</option><option value="4" selected>4</option><option value="12">12</option><option value="30">30</option></select></div>
+      <button id="play" class="primary">▶ <span>全体再生</span></button>
+      <button id="pause">Ⅱ <span>全体一時停止</span></button>
+      <button id="step">▸│ <span>全体1手</span></button>
+      <div class="field speed"><label for="speed">全体速度 / 秒</label><select id="speed"><option value="1">1</option><option value="4" selected>4</option><option value="12">12</option><option value="30">30</option></select></div>
       <button id="restart">↻ <span>一斉スタート</span></button>
       <label class="record"><input type="checkbox" id="record" checked> 終了盤面を記録</label>
+      <label class="record"><input type="checkbox" id="endless"> ENDLESS</label>
+      <label class="record"><input type="checkbox" id="highlights" checked> ハイライト</label>
       <button id="stop" class="quiet">終了</button>
     </section>
 
@@ -35,6 +37,7 @@
       <div class="stat muted"><span>GAME OVER</span><strong id="over-count">—</strong><i>終了</i></div>
       <div class="stat muted"><span>LIMIT</span><strong id="limit-count">—</strong><i>上限</i></div>
       <div class="stat"><span>ROUNDS</span><strong id="rounds">0</strong><i>全体の手数</i></div>
+      <div class="session-stats"><span>周回 <b id="cycle">1</b> · 累計 <b id="total-games">0</b>試合</span><span>2048 <b id="total-wins">0</b> · 達成率 <b id="total-rate">—</b></span></div>
       <button id="history-open" class="history-button"><span>↺</span><span>リプレイ<br><small>保存したゲーム</small></span><b>↗</b></button>
     </section>
 
@@ -48,6 +51,7 @@
       <aside class="focus-panel">
         <div class="focus-head"><div><span class="eyebrow" id="focus-kicker">SELECTED GAME</span><h2 id="focus-title">BOARD 01</h2></div><span id="focus-status" class="status-pill">PLAYING</span></div>
         <div class="pickup-controls"><label for="auto-pick">AUTO PICK</label><select id="auto-pick"><option value="off">OFF</option><option value="on">ON</option></select><label for="pick-interval">間隔</label><select id="pick-interval"><option value="3">3秒</option><option value="5" selected>5秒</option><option value="10">10秒</option></select><span id="pick-status" aria-live="polite">自動選択OFF</span></div>
+        <div class="highlight-controls"><span>HIGHLIGHT</span><label for="highlight-speed">再生速度</label><select id="highlight-speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select><button id="highlight-pause" hidden>Ⅱ 停止</button><button id="highlight-skip" hidden>スキップ</button><small id="highlight-status">待機中</small></div>
         <div class="focus-meta"><span id="focus-family">自律 B</span><span id="focus-seed">SEED —</span></div>
         <div id="focus-board" class="focus-board" aria-label="拡大盤面"></div>
         <div class="focus-stats"><div><small>SCORE</small><strong id="focus-score">0</strong></div><div><small>MAX TILE</small><strong id="focus-max">2</strong></div><div><small>MOVES</small><strong id="focus-moves">0</strong></div></div>

@@ -24,6 +24,8 @@ LABELS = {"A": "自律 A", "B": "自律 B", "C": "固定教師 C"}
 FRAME = struct.Struct("<16BIb")
 MAX_STEPS = 2000
 MAX_ARCHIVES = 198
+MAX_HIGHLIGHTS = 16
+HIGHLIGHT_FRAMES = 16
 SEED_BASE = 10**15
 SEED_RANGE = 10**12
 
@@ -261,9 +263,18 @@ class Arena:
         self.message = ""
         self.mode, self.family = mode, family
         self.games = []
+        self.endless = False
+        self.highlights_enabled = True
+        self.highlight_queue = []
+        self.active_highlight = None
+        self.last_highlight_index = None
+        self.dropped_highlights = 0
+        self.cycle = 1
+        self.completed_cycles = self.total_games = self.total_wins = 0
+        self.waiting_round = False
         self.restart(mode, family)
 
-    def restart(self, mode, family):
+    def restart(self, mode, family, *, automatic=False):
         if mode not in ("challenge", "versus", "paired") or family not in LABELS:
             raise ValueError("不明なモードまたはモデルです")
         self.models.verify()
@@ -276,12 +287,89 @@ class Arena:
             model_name = family if mode == "challenge" else ("A", "B", "C")[i % 3]
             seed = shared[i // 3] if mode == "paired" else self.seeds.reserve()
             games.append(Game(i, model_name, seed, self.models.items[model_name]))
-        self.mode, self.family, self.running = mode, family, False
+        self.mode, self.family, self.running = mode, family, automatic
         self.rounds = self.steps = 0
         self.step_seconds = 0.0
         self.selected = 0
         self.message = ""
         self.games = games
+        self.waiting_round = False
+        if automatic:
+            self.cycle += 1
+        else:
+            self.cycle = 1
+            self.completed_cycles = self.total_games = self.total_wins = 0
+            self.highlight_queue.clear()
+            self.active_highlight = None
+            self.last_highlight_index = None
+            self.dropped_highlights = 0
+
+    def enqueue_highlight(self, game):
+        if not self.highlights_enabled:
+            return
+        if game.status == "won":
+            event, priority = "2048達成", 2
+        elif game.status == "over" and max(game.board) >= 1024:
+            event, priority = "1024到達後の敗北", 1
+        else:
+            return
+        item = {
+            "id": uuid.uuid4().hex,
+            "index": game.index,
+            "family": game.family,
+            "label": LABELS[game.family],
+            "seed": game.seed,
+            "model_sha256": game.model["model_sha256"],
+            "training_seed": game.model["training_seed"],
+            "event": event,
+            "priority": priority,
+            "status": game.status,
+            "score": game.env.score,
+            "moves": game.moves,
+            "frames": list(game.frames[-HIGHLIGHT_FRAMES:]),
+        }
+        if len(self.highlight_queue) >= MAX_HIGHLIGHTS:
+            lowest = min(x["priority"] for x in self.highlight_queue)
+            if priority <= lowest:
+                self.dropped_highlights += 1
+                return
+            self.highlight_queue.pop(
+                next(i for i, x in enumerate(self.highlight_queue) if x["priority"] == lowest)
+            )
+            self.dropped_highlights += 1
+        self.highlight_queue.append(item)
+
+    def take_highlight(self):
+        if not self.highlights_enabled or self.active_highlight or not self.highlight_queue:
+            return
+        priority = max(x["priority"] for x in self.highlight_queue)
+        indices = [i for i, x in enumerate(self.highlight_queue) if x["priority"] == priority]
+        index = next(
+            (i for i in indices if self.highlight_queue[i]["index"] != self.last_highlight_index),
+            indices[0],
+        )
+        self.active_highlight = self.highlight_queue.pop(index)
+        self.last_highlight_index = self.active_highlight["index"]
+
+    def complete_highlight(self, item_id):
+        if self.active_highlight and self.active_highlight["id"] == item_id:
+            self.active_highlight = None
+
+    def public_highlight(self):
+        if self.active_highlight is None:
+            return None
+        return {
+            **self.active_highlight,
+            "frames": [unpack_frame(f) for f in self.active_highlight["frames"]],
+        }
+
+    def advance_cycle(self):
+        if self.waiting_round and self.running and self.endless:
+            if self.highlights_enabled and (self.active_highlight or self.highlight_queue):
+                return False
+            self.restart(self.mode, self.family, automatic=True)
+            return True
+        return False
 
     def step(self):
         started = time.perf_counter()
@@ -289,14 +377,20 @@ class Arena:
         for game in self.games:
             if game.step():
                 advanced += 1
-                if game.status != "playing" and self.record:
-                    if not self.archives.save(game):
+                if game.status != "playing":
+                    self.total_games += 1
+                    self.total_wins += game.status == "won"
+                    self.enqueue_highlight(game)
+                    if self.record and not self.archives.save(game):
                         self.message = "履歴が上限に達したため、新しい履歴の保存を停止しました。"
         self.rounds += 1
         self.steps += advanced
         self.step_seconds += time.perf_counter() - started
-        if not any(g.status == "playing" for g in self.games):
-            self.running = False
+        if not self.waiting_round and not any(g.status == "playing" for g in self.games):
+            self.waiting_round = True
+            self.completed_cycles += 1
+            if not self.endless:
+                self.running = False
         return advanced
 
     def snapshot(self):
@@ -332,4 +426,14 @@ class Arena:
             "step_seconds": self.step_seconds,
             "message": self.message,
             "archive_limit": MAX_ARCHIVES,
+            "endless": self.endless,
+            "cycle": self.cycle,
+            "completed_cycles": self.completed_cycles,
+            "total_games": self.total_games,
+            "total_wins": self.total_wins,
+            "waiting_round": self.waiting_round,
+            "highlights_enabled": self.highlights_enabled,
+            "highlight_queued": len(self.highlight_queue),
+            "highlight_dropped": self.dropped_highlights,
+            "highlight": self.public_highlight(),
         }

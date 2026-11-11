@@ -1,0 +1,65 @@
+{
+  "99_game_cycles": [
+    {
+      "games": 99,
+      "wins": 42,
+      "steps": 102560,
+      "simulation_seconds": 10.94564779731445,
+      "queue": 16,
+      "dropped": 71
+    },
+    {
+      "games": 198,
+      "wins": 88,
+      "steps": 103446,
+      "simulation_seconds": 11.21985510061495,
+      "completed_cycles": 2
+    }
+  ],
+  "unique_99_seeds": 198,
+  "all_actions_match_existing_inference": true,
+  "highlight_blocked_round_transition": true,
+  "manual_release_then_automatic_transition": true,
+  "errors": [],
+  "elapsed_seconds_99": 29.62979289982468,
+  "python_peak_rss_bytes_99": 146534400,
+  "browser_and_driver_peak_sum_rss_bytes": 522665984,
+  "browser_render": {
+    "renders": 115,
+    "renderMsTotal": 252.0000011920929,
+    "renderMsMax": 15.700000047683716,
+    "lastPayloadBytes": 24981,
+    "errors": 0,
+    "pollIntervalMs": 250
+  },
+  "long_run": {
+    "cycles": 20,
+    "games": 200,
+    "rss_bytes_by_cycle": [
+      147402752,
+      147398656,
+      148176896,
+      148189184,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148197376,
+      148201472,
+      148201472,
+      148201472
+    ],
+    "seconds": 20.9754421999678,
+    "queue_max": 0
+  },
+  "model_files_and_weights_unchanged": true,
+  "note": "Simulation was accelerated by directly stepping in batches; server advances cycles."
+}
