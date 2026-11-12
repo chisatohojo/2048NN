@@ -104,6 +104,7 @@ class ArenaServer:
                     "全盤面が終了しています。一斉スタートかエンドレスを選択してください"
                 )
             a.running = True
+            a.manual_pending = None
         elif action == "pause":
             a.running = False
         elif action == "step":
@@ -111,7 +112,12 @@ class ArenaServer:
                 raise ValueError("1手進める前に一時停止してください")
             if a.waiting_round:
                 raise ValueError("周回終了後は再生して次の周回を開始してください")
-            a.step()
+            if a.search_depth == 2:
+                if a.manual_pending:
+                    raise ValueError("先読みの1手進行中です")
+                a.manual_pending = {g.index for g in a.games if g.status == "playing"}
+            else:
+                a.step()
         elif action == "select":
             value = data["index"]
             if type(value) is not int or not 0 <= value < a.count:
@@ -156,7 +162,11 @@ class ArenaServer:
                 a.message = "選択したゲームを保存しました。"
         elif action == "new":
             a.restart(
-                data["mode"], data["family"], goal=data.get("goal"), max_steps=data.get("max_steps")
+                data["mode"],
+                data["family"],
+                goal=data.get("goal"),
+                max_steps=data.get("max_steps"),
+                search_depth=data.get("search_depth"),
             )
         elif action == "stop":
             a.running = False
@@ -169,6 +179,12 @@ class ArenaServer:
         while not self.stop_event.wait(0.005):
             with self.arena.lock:
                 if not self.arena.running:
+                    if self.arena.manual_pending:
+                        try:
+                            self.arena.step(pending=self.arena.manual_pending)
+                        except Exception as exc:
+                            self.arena.manual_pending = None
+                            self.arena.message = f"先読みを停止しました: {exc}"
                     due = time.monotonic()
                     continue
                 if time.monotonic() < due:
@@ -194,5 +210,7 @@ class ArenaServer:
         self.http.server_close()
         self.server_thread.join(timeout=5)
         self.sim_thread.join(timeout=5)
+        if self.arena.search_pool is not None:
+            self.arena.search_pool.close()
         if self.server_thread.is_alive() or self.sim_thread.is_alive():
             raise RuntimeError("観戦サーバーの終了を確認できません")

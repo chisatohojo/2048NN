@@ -1,0 +1,140 @@
+{
+  "metrics": {
+    "A/continue": {
+      "games": 500,
+      "rate2048": 0.67,
+      "rate4096": 0.066,
+      "rate8192": 0.0,
+      "mean_score": 28500.92,
+      "median_score": 27826.0,
+      "mean_steps": 1499.248,
+      "survival_after4096_mean": 822.0,
+      "survival_after4096_median": 824.0,
+      "truncated": 0,
+      "game_over": 500,
+      "seconds": 5.254000098910183,
+      "ms_per_move": 0.007008847233960202,
+      "nodes_per_move": 1.0,
+      "rss_peak_observed": 152014848,
+      "per_model_4096": [
+        0.04,
+        0.07,
+        0.08,
+        0.06,
+        0.08
+      ]
+    },
+    "B/continue": {
+      "games": 500,
+      "rate2048": 0.938,
+      "rate4096": 0.452,
+      "rate8192": 0.006,
+      "mean_score": 48348.52,
+      "median_score": 40572.0,
+      "mean_steps": 2346.682,
+      "survival_after4096_mean": 1116.7300884955753,
+      "survival_after4096_median": 1137.0,
+      "truncated": 3,
+      "game_over": 497,
+      "seconds": 85.2446481003426,
+      "ms_per_move": 0.07265121401224589,
+      "nodes_per_move": 37.01056640823086,
+      "rss_peak_observed": 152014848,
+      "per_model_4096": [
+        0.39,
+        0.49,
+        0.4,
+        0.47,
+        0.51
+      ]
+    },
+    "A/2048": {
+      "games": 500,
+      "rate2048": 0.558,
+      "rate4096": 0.0,
+      "rate8192": 0.0,
+      "mean_score": 20348.984,
+      "median_score": 21448.0,
+      "mean_steps": 1075.732,
+      "survival_after4096_mean": null,
+      "survival_after4096_median": null,
+      "truncated": 0,
+      "game_over": 222,
+      "seconds": 2.4800435956567526,
+      "ms_per_move": 0.004610894898834938,
+      "nodes_per_move": 1.0,
+      "rss_peak_observed": 152014848,
+      "per_model_4096": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B/2048": {
+      "games": 500,
+      "rate2048": 0.78,
+      "rate4096": 0.0,
+      "rate8192": 0.0,
+      "mean_score": 24299.608,
+      "median_score": 24234.0,
+      "mean_steps": 1251.588,
+      "survival_after4096_mean": null,
+      "survival_after4096_median": null,
+      "truncated": 0,
+      "game_over": 119,
+      "seconds": 48.20448059728369,
+      "ms_per_move": 0.07702931091906233,
+      "nodes_per_move": 39.104989820931486,
+      "rss_peak_observed": 152014848,
+      "per_model_4096": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "primary": {
+    "B_minus_A_4096_model_seed": {
+      "mean": 0.386,
+      "sd": 0.04827007354458867,
+      "n": 5,
+      "ci95": [
+        0.3260647874890363,
+        0.44593521251096374
+      ]
+    },
+    "B_minus_A_4096_game_seed": {
+      "mean": 0.38600000000000007,
+      "sd": 0.2562432556392578,
+      "n": 100,
+      "ci95": [
+        0.33515577884508124,
+        0.4368442211549189
+      ]
+    },
+    "per_model_difference": [
+      0.35000000000000003,
+      0.42,
+      0.32,
+      0.41,
+      0.43
+    ]
+  },
+  "upper8192": {
+    "A": {
+      "successful_game_seed_clusters": 0,
+      "total_clusters": 100,
+      "upper95_bonferroni_two_conditions": 0.03621669264517646
+    },
+    "B": {
+      "successful_game_seed_clusters": 3,
+      "total_clusters": 100,
+      "upper95_bonferroni_two_conditions": null
+    }
+  },
+  "interpretation": "model and game seed intervals are conditional, not a joint interval"
+}

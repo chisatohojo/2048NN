@@ -1,0 +1,16 @@
+{
+  "states": 100,
+  "legal_afterstates": 360,
+  "value": {
+    "min": -1233.59046292305,
+    "max": 23977.992179870605,
+    "mean": 12973.801944061699,
+    "median": 13168.104239940643
+  },
+  "merge_gain": {
+    "min": 0,
+    "max": 72,
+    "mean": 5.444444444444445
+  },
+  "source": "saved real Phase62 high states and five Phase63 A model weights; no final seeds"
+}

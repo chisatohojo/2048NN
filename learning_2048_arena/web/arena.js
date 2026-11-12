@@ -132,7 +132,7 @@
   }
   function renderChoices(decision) {
     $('choices').replaceChildren();
-    $('chosen').textContent = decision ? `→ ${decision.direction}` : '—';
+    $('chosen').textContent = decision ? `${decision.last_played ? '前の一手 ' : '→ '}${decision.direction}${decision.depth === 2 ? ` · 2手 ${(decision.seconds * 1000).toFixed(1)}ms` : ''}` : '—';
     for (let i = 0; i < 4; i += 1) {
       const item = decision?.choices[i];
       const row = document.createElement('div');
@@ -274,7 +274,8 @@
     research.textContent = research.disabled ? '研究 C（未準備）' : '研究 C';
     for (const [id, name] of [['P', '研究 V1'], ['V', '研究 V2']]) { const option = $('family').querySelector(`[value="${id}"]`); option.disabled = !snapshot.available_models.includes(id); option.textContent = option.disabled ? `${name}（未準備）` : name; }
     document.querySelector('.info-dot').title = snapshot.goal === 2048 ? '合体得点 + 合体後価値 + 初回2048ボーナス。2048達成時は価値0。' : `合体得点 + 合体後価値 + 初回2048ボーナス。特徴表現 ${(snapshot.detail.representation || 'v1').toUpperCase()}。`;
-    if (!state.configured) { $('mode').value = snapshot.mode; $('family').value = snapshot.family; $('goal').value = String(snapshot.goal); $('max-steps').value = String(snapshot.max_steps); state.configured = true; }
+    if (snapshot.search_depth === 2) document.querySelector('.info-dot').title = '合体得点 + 初回2048ボーナス + 次の出現と2手目を考慮した期待値。';
+    if (!state.configured) { $('mode').value = snapshot.mode; $('family').value = snapshot.family; $('goal').value = String(snapshot.goal); $('max-steps').value = String(snapshot.max_steps); $('search-depth').value = String(snapshot.search_depth || 1); state.configured = true; }
     if (snapshot.message) { $('message').textContent = snapshot.message; $('message').hidden = false; }
     syncHighlight(snapshot);
     if (state.replay) focusReplay(); else if (state.highlight) focusHighlight(); else focusLive(snapshot.detail);
@@ -349,7 +350,7 @@
   $('highlight-speed').addEventListener('change', scheduleHighlight);
   $('highlight-pause').addEventListener('click', () => { state.highlightPaused = !state.highlightPaused; $('highlight-pause').textContent = state.highlightPaused ? '▶ 再生' : 'Ⅱ 停止'; scheduleHighlight(); });
   $('highlight-skip').addEventListener('click', finishHighlight);
-  $('restart').addEventListener('click', () => { finishHighlight(); pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value, goal: Number($('goal').value), max_steps: Number($('max-steps').value) }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
+  $('restart').addEventListener('click', () => { finishHighlight(); pick.generation += 1; pick.holdUntil = 0; pick.next = performance.now() + pick.interval; clearInterval(state.replayTimer); state.replayTimer = null; $('replay-play').textContent = '▶ 再生'; state.replay = null; $('replay-controls').hidden = true; const data = { action: 'new', mode: $('mode').value, family: $('family').value, goal: Number($('goal').value), max_steps: Number($('max-steps').value), search_depth: Number($('search-depth').value) }; pick.pending += 1; pick.queue = pick.queue.then(() => command(data)).finally(() => { pick.pending -= 1; }); });
   $('stop').addEventListener('click', () => command({ action: 'stop' }));
   $('history-open').addEventListener('click', () => { finishHighlight(); openHistory(); });
   $('save-selected').addEventListener('click', async () => { await command({ action: 'save_selected' }); $('history-dialog').close(); await openHistory(); });

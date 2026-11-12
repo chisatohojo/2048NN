@@ -23,6 +23,7 @@ from learning_2048_phase14 import kernel
 from learning_2048_phase14.mechanics import line_tables, ranks
 from learning_2048_phase61 import interactive as interactive_v2
 from learning_2048_phase61.model import load_checkpoint as load_v2_checkpoint
+from learning_2048_phase64.spectate import SearchPool
 
 NAMES = ("上", "右", "下", "左")
 LABELS = {
@@ -240,7 +241,18 @@ def unpack_frame(frame):
 
 
 class Game:
-    def __init__(self, index, family, seed, model, *, goal=2048, max_steps=MAX_STEPS):
+    def __init__(
+        self,
+        index,
+        family,
+        seed,
+        model,
+        *,
+        goal=2048,
+        max_steps=MAX_STEPS,
+        search_depth=1,
+        search_pool=None,
+    ):
         self.index, self.family, self.seed, self.model = index, family, seed, model
         self.goal, self.max_steps = goal, max_steps
         self.env = Game2048Env(terminate_on_win=goal == 2048)
@@ -251,7 +263,10 @@ class Game:
         self.status = "playing"
         self.last_direction = None
         self.frames = [pack_frame(self.board, 0, -1)]
-        self.next = self.decide()
+        self.search_depth, self.search_pool = search_depth, search_pool
+        self.search_future = None
+        self.last_decision = None
+        self.next = self.decide() if search_depth == 1 else None
 
     def decide(self):
         if self.model.get("representation") == "v2":
@@ -267,7 +282,23 @@ class Game:
     def step(self):
         if self.status != "playing":
             return False
+        if self.search_depth == 2 and self.next is None:
+            if self.search_future is None:
+                self.search_future = self.search_pool.submit(
+                    self.model["policy"].weights,
+                    self.board,
+                    self.ties[self.moves],
+                    self.goal,
+                    self.env.won,
+                )
+                return False
+            if not self.search_future.done():
+                return False
+            self.next = self.search_future.result()
+            self.search_future = None
         chosen = self.next
+        if self.search_depth == 2:
+            self.last_decision = {**chosen, "last_played": True}
         board, _, terminated, truncated, info = self.env.step(chosen["action"])
         if not info["moved"]:
             raise RuntimeError("不正操作を検出しました")
@@ -282,10 +313,21 @@ class Game:
             self.status = "over"
         elif truncated or self.moves >= self.max_steps:
             self.status = "limit"
-        self.next = self.decide() if self.status == "playing" else None
+        self.next = self.decide() if self.status == "playing" and self.search_depth == 1 else None
+        if self.status == "playing" and self.search_depth == 2:
+            self.search_future = self.search_pool.submit(
+                self.model["policy"].weights,
+                self.board,
+                self.ties[self.moves],
+                self.goal,
+                self.env.won,
+            )
         return True
 
     def public(self, *, detail=False):
+        if self.search_future is not None and self.search_future.done():
+            self.next = self.search_future.result()
+            self.search_future = None
         out = {
             "index": self.index,
             "family": self.family,
@@ -302,10 +344,11 @@ class Game:
         if detail:
             out.update(
                 {
-                    "decision": self.next,
+                    "decision": self.next or self.last_decision,
                     "model_sha256": self.model["model_sha256"],
                     "training_seed": self.model["training_seed"],
                     "representation": self.model.get("representation", "v1"),
+                    "search_depth": self.search_depth,
                 }
             )
         return out
@@ -403,14 +446,29 @@ class Arena:
         self.completed_cycles = self.total_games = self.total_wins = 0
         self.total_2048 = self.total_4096 = self.total_8192 = self.total_16384 = 0
         self.goal, self.max_steps = 2048, MAX_STEPS
+        self.search_depth, self.search_pool = 1, None
+        self.manual_pending = None
         self.waiting_round = False
         self.restart(mode, family)
 
-    def restart(self, mode, family, *, automatic=False, goal=None, max_steps=None):
+    def restart(
+        self, mode, family, *, automatic=False, goal=None, max_steps=None, search_depth=None
+    ):
         if mode not in ("challenge", "versus", "paired") or family not in self.models.items:
             raise ValueError("不明なモードまたはモデルです")
         goal = self.goal if goal is None else goal
         max_steps = self.max_steps if max_steps is None else max_steps
+        search_depth = self.search_depth if search_depth is None else search_depth
+        if (
+            type(search_depth) is not int
+            or search_depth not in (1, 2)
+            or (search_depth == 2 and (mode != "challenge" or family != "V"))
+        ):
+            raise ValueError("先読みは研究V2のチャレンジモードで利用できます")
+        if search_depth == 2 and self.models.items[family]["policy"].inference_bonus != 4096:
+            raise ValueError("先読みは2048ボーナス4096のモデルを必要とします")
+        if search_depth == 2 and self.search_pool is None:
+            self.search_pool = SearchPool()
         if type(goal) is not int or (
             goal != 0 and (goal < 2048 or goal > 32768 or goal & (goal - 1))
         ):
@@ -418,6 +476,9 @@ class Arena:
         if type(max_steps) is not int or not 1 <= max_steps <= 4000:
             raise ValueError("操作上限が不正です")
         self.models.verify()
+        for game in self.games:
+            if getattr(game, "search_future", None) is not None:
+                game.search_future.cancel()
         # Paired mode intentionally shares one game seed across the three families.
         shared = (
             [self.seeds.reserve() for _ in range((self.count + 2) // 3)] if mode == "paired" else []
@@ -434,10 +495,13 @@ class Arena:
                     self.models.items[model_name],
                     goal=goal,
                     max_steps=max_steps,
+                    search_depth=search_depth,
+                    search_pool=self.search_pool,
                 )
             )
         self.mode, self.family, self.running = mode, family, automatic
         self.goal, self.max_steps = goal, max_steps
+        self.search_depth, self.manual_pending = search_depth, None
         self.rounds = self.steps = 0
         self.step_seconds = 0.0
         self.selected = 0
@@ -526,12 +590,17 @@ class Arena:
             return True
         return False
 
-    def step(self):
+    def step(self, *, pending=None):
         started = time.perf_counter()
         advanced = 0
-        for game in self.games:
+        offset = self.rounds % len(self.games) if self.search_depth == 2 else 0
+        for game in self.games[offset:] + self.games[:offset]:
+            if pending is not None and game.index not in pending:
+                continue
             before = max(game.board)
             if game.step():
+                if pending is not None:
+                    pending.discard(game.index)
                 advanced += 1
                 after = max(game.board)
                 self.total_2048 += before < 2048 <= after
@@ -602,6 +671,7 @@ class Arena:
             "highlight_dropped": self.dropped_highlights,
             "highlight": self.public_highlight(),
             "goal": self.goal,
+            "search_depth": self.search_depth,
             "max_steps": self.max_steps,
             "total_2048": self.total_2048,
             "total_4096": self.total_4096,

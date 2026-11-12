@@ -1,0 +1,61 @@
+{
+  "source": "saved phase63 A continuing evaluation and saved phase62 authentic states, prior to implementation",
+  "games": 1000,
+  "reached4096": 72,
+  "remaining_steps_mean": 766.6527777777778,
+  "remaining_steps_median": 717.5,
+  "remaining_steps_distribution": {
+    "1100": 7,
+    "700": 3,
+    "600": 5,
+    "0": 4,
+    "900": 9,
+    "2000": 1,
+    "300": 5,
+    "1500": 2,
+    "400": 8,
+    "800": 5,
+    "500": 7,
+    "1000": 3,
+    "100": 3,
+    "200": 3,
+    "1900": 1,
+    "1300": 1,
+    "1400": 4,
+    "1200": 1
+  },
+  "empty_at_4096_distribution": {
+    "8": 23,
+    "7": 17,
+    "3": 2,
+    "10": 5,
+    "5": 3,
+    "9": 10,
+    "4": 5,
+    "6": 5,
+    "1": 1,
+    "2": 1
+  },
+  "max_tile_distribution": {
+    "2048": 601,
+    "1024": 243,
+    "512": 70,
+    "4096": 72,
+    "256": 12,
+    "128": 2
+  },
+  "after4096_reached8192": 0,
+  "after4096_game_over": 72,
+  "q_4096_states": {
+    "n": 360,
+    "min": -1229.59046292305,
+    "max": 23977.992179870605,
+    "mean": 12979.246388506144
+  },
+  "limitations": [
+    "Saved logs record 4096 transition and final outcome but not intermediate boards or final empty-cell counts; exact failure mechanisms are unknown.",
+    "High-state Q summary is computed from saved real phase62 4096 states and phase63 A weights, not from evaluation trajectories.",
+    "One-step Q = merge gain + first-2048 bonus 4096 + afterstate V; goal-reaching afterstates set V=0. 4096 bonus is zero.",
+    "Phase63 plan prose specifies three comparisons but t critical constants correspond to four; both analyses were preserved, conservative four-comparison result reported."
+  ]
+}

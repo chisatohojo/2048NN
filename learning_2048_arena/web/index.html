@@ -18,6 +18,7 @@
     <section class="toolbar" aria-label="観戦操作">
       <div class="field"><label for="mode">モード</label><select id="mode"><option value="challenge">99面チャレンジ</option><option value="versus">新旧AI対抗戦</option><option value="paired">対応seed対抗戦</option></select></div>
       <div class="field"><label for="family">チャレンジモデル</label><select id="family"><option value="B">自律 B</option><option value="A">自律 A</option><option value="C">固定教師 C</option><option value="R" disabled>研究 C（準備後）</option><option value="P" disabled>研究 V1（未準備）</option><option value="V" disabled>研究 V2（未準備）</option></select></div>
+      <div class="field"><label for="search-depth">先読み（研究V2）</label><select id="search-depth"><option value="1">従来 1手</option><option value="2">Expectimax 2手</option></select></div>
       <div class="field goal"><label for="goal">目標タイル</label><select id="goal"><option value="2048">2048</option><option value="4096">4096</option><option value="8192">8192</option><option value="16384">16384</option><option value="0">Endless</option></select></div>
       <div class="field goal"><label for="max-steps">上限 / 手</label><select id="max-steps"><option value="2000">2000</option><option value="4000">4000</option></select></div>
       <div class="divider"></div>
