@@ -1,0 +1,26 @@
+{
+  "feature_changes_model0": {
+    "12": 6420,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "v1_weight_bytes": 1410048,
+  "v2_weight_bytes": 4456448,
+  "v1": {
+    "games": 200,
+    "steps": 292874,
+    "seconds": 1.0920130999293178,
+    "games_per_second": 183.14798605707688,
+    "steps_per_second": 268196.41634240164,
+    "rss_bytes_after": 114475008
+  },
+  "v2": {
+    "games": 200,
+    "steps": 274312,
+    "seconds": 1.125747699989006,
+    "games_per_second": 177.659701194107,
+    "steps_per_second": 243670.9397697894,
+    "rss_bytes_after": 115785728
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "boards": 99,
+  "goal": 4096,
+  "model": "V",
+  "seed": 1000450510706970,
+  "model_sha256": "cd4e5026c52c6da4dfb94cf1ab2dfaaf1e7e6e5a51d03a25f02c6b1856a30514",
+  "selected": 48,
+  "moves": 2218,
+  "score": 49136,
+  "max_tile": 4096,
+  "rounds": 2218,
+  "steps": 132223,
+  "simulation_seconds": 9.016838700510561,
+  "elapsed_seconds": 16.584374699974433,
+  "errors": [],
+  "note": "New spectator seed; accelerated batches; not a final evaluation."
+}

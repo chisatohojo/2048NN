@@ -29,3 +29,5 @@
 
 /* Phase 6: continuing games retain their literal high tile labels. */
 .goal select{min-width:70px}.tile-4096{background:#f0a13c;color:#2e230e}.tile-8192{background:#de745b;color:#fff}
+.tile-16384{background:#b65a76;color:#fff}
+@media(max-width:760px){.session-stats{flex-wrap:wrap}}

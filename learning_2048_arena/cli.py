@@ -39,7 +39,7 @@ def run(
 
     before = descendants()
     owned = set()
-    models = Models()
+    models = Models(enable_phase61=True)
     arena = Arena(models, root, count=count, mode=mode, family=family)
     try:
         with ArenaServer(arena, port=port) as server, sync_playwright() as playwright:

@@ -94,7 +94,7 @@
   async function command(data) {
     try { render(await api('/api/command', data)); } catch (error) { showError(error.message); }
   }
-  function tileClass(n) { return `tile-${Math.min(n, 8192)}`; }
+  function tileClass(n) { return `tile-${Math.min(n, 16384)}`; }
   function makeCards(count) {
     $('boards').replaceChildren();
     state.cards = [];
@@ -154,7 +154,7 @@
     $('focus-max').textContent = game.max_tile.toLocaleString('ja-JP');
     $('focus-moves').textContent = game.moves.toLocaleString('ja-JP');
     $('last-action').textContent = `直前の方向 ${game.last_direction || '—'}`;
-    $('model-id').textContent = `MODEL ${game.model_sha256.slice(0, 10)} · ${game.training_seed}`;
+    $('model-id').textContent = `MODEL ${(game.representation || 'v1').toUpperCase()} ${game.model_sha256.slice(0, 10)} · ${game.training_seed}`;
     drawBoard($('focus-board'), game.board, 'focus');
     renderChoices(game.decision);
   }
@@ -172,7 +172,7 @@
     $('focus-max').textContent = Math.max(...frame.board).toLocaleString('ja-JP');
     $('focus-moves').textContent = index.toLocaleString('ja-JP');
     $('last-action').textContent = `直前の方向 ${frame.action < 0 ? '—' : names[frame.action]}`;
-    $('model-id').textContent = `MODEL ${replay.model_sha256.slice(0, 10)} · ${replay.training_seed}`;
+    $('model-id').textContent = `MODEL ${(replay.representation || 'v1').toUpperCase()} ${replay.model_sha256.slice(0, 10)} · ${replay.training_seed}`;
     $('replay-position').textContent = `${index} / ${replay.frames.length - 1}`;
     drawBoard($('focus-board'), frame.board, 'focus');
     renderChoices(null);
@@ -189,7 +189,7 @@
     $('focus-max').textContent = Math.max(...frame.board).toLocaleString('ja-JP');
     $('focus-moves').textContent = (item.moves - item.frames.length + 1 + index).toLocaleString('ja-JP');
     $('last-action').textContent = `操作 ${frame.action < 0 ? '—' : names[frame.action]}`;
-    $('model-id').textContent = `MODEL ${item.model_sha256.slice(0, 10)} · ${item.training_seed}`;
+    $('model-id').textContent = `MODEL ${(item.representation || 'v1').toUpperCase()} ${item.model_sha256.slice(0, 10)} · ${item.training_seed}`;
     const queued = state.current?.highlight_queued ?? 0, dropped = state.current?.highlight_dropped ?? 0;
     $('highlight-status').textContent = `${item.event} ${index + 1}/${item.frames.length} · 待${queued} · 省略${dropped}`;
     drawBoard($('focus-board'), frame.board, 'focus'); renderChoices(null);
@@ -256,7 +256,7 @@
     $('won-count').textContent = snapshot.counts.won;
     $('goal-label').textContent = snapshot.goal ? String(snapshot.goal) : 'ENDLESS';
     $('legend-goal').textContent = snapshot.goal ? String(snapshot.goal) : 'GOAL';
-    $('milestones').textContent = `${snapshot.total_2048} / ${snapshot.total_4096} / ${snapshot.total_8192}`;
+    $('milestones').textContent = `${snapshot.total_2048} / ${snapshot.total_4096} / ${snapshot.total_8192} / ${snapshot.total_16384}`;
     $('over-count').textContent = snapshot.counts.over;
     $('limit-count').textContent = snapshot.counts.limit;
     $('rounds').textContent = snapshot.rounds;
@@ -272,7 +272,8 @@
     const research = $('family').querySelector('[value="R"]');
     research.disabled = !snapshot.available_models.includes('R');
     research.textContent = research.disabled ? '研究 C（未準備）' : '研究 C';
-    document.querySelector('.info-dot').title = snapshot.goal === 2048 ? '合体得点 + 合体後価値 + 初回2048ボーナス。2048達成時は既存仕様で価値0。' : '合体得点 + 継続時の合体後価値 + 初回2048ボーナス。価値表では2048以上を同じ特徴値として扱います。';
+    for (const [id, name] of [['P', '研究 V1'], ['V', '研究 V2']]) { const option = $('family').querySelector(`[value="${id}"]`); option.disabled = !snapshot.available_models.includes(id); option.textContent = option.disabled ? `${name}（未準備）` : name; }
+    document.querySelector('.info-dot').title = snapshot.goal === 2048 ? '合体得点 + 合体後価値 + 初回2048ボーナス。2048達成時は価値0。' : `合体得点 + 合体後価値 + 初回2048ボーナス。特徴表現 ${(snapshot.detail.representation || 'v1').toUpperCase()}。`;
     if (!state.configured) { $('mode').value = snapshot.mode; $('family').value = snapshot.family; $('goal').value = String(snapshot.goal); $('max-steps').value = String(snapshot.max_steps); state.configured = true; }
     if (snapshot.message) { $('message').textContent = snapshot.message; $('message').hidden = false; }
     syncHighlight(snapshot);

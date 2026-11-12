@@ -21,9 +21,18 @@ from learning_2048_phase6 import interactive
 from learning_2048_phase6.model import load_checkpoint
 from learning_2048_phase14 import kernel
 from learning_2048_phase14.mechanics import line_tables, ranks
+from learning_2048_phase61 import interactive as interactive_v2
+from learning_2048_phase61.model import load_checkpoint as load_v2_checkpoint
 
 NAMES = ("上", "右", "下", "左")
-LABELS = {"A": "自律 A", "B": "自律 B", "C": "固定教師 C", "R": "研究 C"}
+LABELS = {
+    "A": "自律 A",
+    "B": "自律 B",
+    "C": "固定教師 C",
+    "R": "研究 C",
+    "P": "研究 V1",
+    "V": "研究 V2",
+}
 FRAME = struct.Struct("<16BIb")
 MAX_STEPS = 2000
 MAX_ARCHIVES = 198
@@ -40,7 +49,7 @@ def digest(path):
 class Models:
     """Index zero is a fixed rule; final-evaluation outcomes are never read."""
 
-    def __init__(self):
+    def __init__(self, *, enable_phase61=False):
         self.items = {}
         for family, bonus in BONUSES.items():
             path = path_for(family, 0)
@@ -82,6 +91,78 @@ class Models:
                 "weight_sha256": weight_hash,
                 "training_seed": info["next_seed"] - info["games"],
             }
+        if enable_phase61:
+            self.load_phase61()
+
+    def load_phase61(self):
+        source = Path("runs/phase6-main/model-0/B/checkpoint-002000.npz")
+        if not source.exists():
+            return
+        original_weights, original_info = load_checkpoint(source)
+        if (
+            original_info.get("condition") != "B"
+            or original_info.get("model_index") != 0
+            or original_info.get("games") != 2000
+            or original_info.get("bonus4096") != 0
+            or original_info.get("source_sha256") != self.items["B"]["model_sha256"]
+        ):
+            raise ValueError("V1移行元の識別情報が不正です")
+        trained_old = Path("runs/phase61-main/model-0/A/checkpoint-003000.npz")
+        if trained_old.exists():
+            old_weights, old_info = load_checkpoint(trained_old)
+            if (
+                old_info.get("condition") != "A"
+                or old_info.get("model_index") != 0
+                or old_info.get("games") != 3000
+                or old_info.get("source_sha256") != digest(source)
+                or old_info.get("plan_sha256") != digest("configs/phase61-plan.json")
+                or old_info.get("migration") != "identity"
+                or old_info.get("goal") != 8192
+                or old_info.get("alpha") != 0.1
+                or old_info.get("bonus2048") != 4096
+                or old_info.get("bonus4096") != 0
+                or old_info.get("max_steps") != 4000
+                or old_info.get("next_seed") != 10_600_000_003_000
+            ):
+                raise ValueError("V1モデルの識別情報が不正です")
+            self._add_phase61("P", trained_old, old_weights, old_info, "v1")
+        else:
+            self._add_phase61("P", source, original_weights, original_info, "v1")
+        candidate = Path("runs/phase61-main/model-0/B/checkpoint-003000.npz")
+        if not candidate.exists():
+            return
+        weights, info = load_v2_checkpoint(candidate)
+        if (
+            info.get("condition") != "B"
+            or info.get("model_index") != 0
+            or info.get("games") != 3000
+            or info.get("source_sha256") != digest(source)
+            or info.get("plan_sha256") != digest("configs/phase61-plan.json")
+            or info.get("migration") != "radix16_each_digit_min11_v1"
+            or info.get("goal") != 8192
+            or info.get("alpha") != 0.1
+            or info.get("bonus2048") != 4096
+            or info.get("bonus4096") != 0
+            or info.get("max_steps") != 4000
+            or info.get("next_seed") != 10_600_000_003_000
+        ):
+            raise ValueError("V2モデルの識別情報が不正です")
+        self._add_phase61("V", candidate, weights, info, "v2")
+
+    def _add_phase61(self, label, path, weights, info, representation):
+        weights.flags.writeable = False
+        weight_hash = hashlib.sha256(weights.tobytes()).hexdigest()
+        policy = replace(
+            self.items["B"]["policy"], weights=weights, source_weight_sha256=weight_hash
+        )
+        self.items[label] = {
+            "policy": policy,
+            "file": path,
+            "model_sha256": digest(path),
+            "weight_sha256": weight_hash,
+            "training_seed": info["next_seed"] - info["games"],
+            "representation": representation,
+        }
 
     def verify(self):
         for item in self.items.values():
@@ -173,6 +254,10 @@ class Game:
         self.next = self.decide()
 
     def decide(self):
+        if self.model.get("representation") == "v2":
+            return interactive_v2.decision(
+                self.model["policy"], self.board, self.ties[self.moves], self.goal, self.env.won
+            )
         if self.goal == 2048:
             return decision(self.model["policy"], self.board, self.ties[self.moves])
         return interactive.decision(
@@ -220,6 +305,7 @@ class Game:
                     "decision": self.next,
                     "model_sha256": self.model["model_sha256"],
                     "training_seed": self.model["training_seed"],
+                    "representation": self.model.get("representation", "v1"),
                 }
             )
         return out
@@ -240,6 +326,7 @@ class Game:
             "model_sha256": self.model["model_sha256"],
             "weight_sha256": self.model["weight_sha256"],
             "training_seed": self.model["training_seed"],
+            "representation": self.model.get("representation", "v1"),
             "frames": [unpack_frame(f) for f in self.frames],
         }
 
@@ -314,7 +401,7 @@ class Arena:
         self.dropped_highlights = 0
         self.cycle = 1
         self.completed_cycles = self.total_games = self.total_wins = 0
-        self.total_2048 = self.total_4096 = self.total_8192 = 0
+        self.total_2048 = self.total_4096 = self.total_8192 = self.total_16384 = 0
         self.goal, self.max_steps = 2048, MAX_STEPS
         self.waiting_round = False
         self.restart(mode, family)
@@ -362,17 +449,17 @@ class Arena:
         else:
             self.cycle = 1
             self.completed_cycles = self.total_games = self.total_wins = 0
-            self.total_2048 = self.total_4096 = self.total_8192 = 0
+            self.total_2048 = self.total_4096 = self.total_8192 = self.total_16384 = 0
             self.highlight_queue.clear()
             self.active_highlight = None
             self.last_highlight_index = None
             self.dropped_highlights = 0
 
-    def enqueue_highlight(self, game, milestone=False):
+    def enqueue_highlight(self, game, milestone=0):
         if not self.highlights_enabled:
             return
         if milestone:
-            event, priority = "4096到達", 2
+            event, priority = f"{milestone}到達", 2
         elif game.status == "won":
             event, priority = f"{getattr(game, 'goal', 2048)}達成", 2
         elif game.status == "over" and max(game.board) >= 1024:
@@ -387,6 +474,7 @@ class Arena:
             "seed": game.seed,
             "model_sha256": game.model["model_sha256"],
             "training_seed": game.model["training_seed"],
+            "representation": game.model.get("representation", "v1"),
             "goal": getattr(game, "goal", 2048),
             "event": event,
             "priority": priority,
@@ -449,8 +537,11 @@ class Arena:
                 self.total_2048 += before < 2048 <= after
                 self.total_4096 += before < 4096 <= after
                 self.total_8192 += before < 8192 <= after
+                self.total_16384 += before < 16384 <= after
                 if before < 4096 <= after and game.status == "playing":
-                    self.enqueue_highlight(game, milestone=True)
+                    self.enqueue_highlight(game, milestone=4096)
+                if before < 8192 <= after and game.status == "playing":
+                    self.enqueue_highlight(game, milestone=8192)
                 if game.status != "playing":
                     self.total_games += 1
                     self.total_wins += game.status == "won"
@@ -515,5 +606,6 @@ class Arena:
             "total_2048": self.total_2048,
             "total_4096": self.total_4096,
             "total_8192": self.total_8192,
+            "total_16384": self.total_16384,
             "available_models": list(self.models.items),
         }

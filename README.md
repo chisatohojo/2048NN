@@ -1383,3 +1383,17 @@ $env:MKL_NUM_THREADS = "1"
 途中でエラーが起きた場合はログと部分出力を残して停止します。再開時は計画・元モデルのハッシュ、チェックポイントの設定・重み・次seedを検査します。チェックポイントはゲーム終了時点なので、ゲーム途中の中断分は次回に同じseedから再実行し、その重複実行も資源上限に計上します。
 
 保存済み結果の照合には `python -m scripts.analyze_phase6` と `python -m scripts.analyze_phase6_game_seeds` を使います。前者はPhase 6報告用seedの基準モデルを診断目的で再生し、記録済みの結果と照合します。Phase 4最終評価seedは使用しません。
+
+## Phase 6.1：高タイル特徴V2
+
+V2は従来の17パターンを維持し、各特徴を基数16に拡張します。1024・2048・4096・8192・16384を区別し、32768以上は同じ値に飽和します。移行時はV2の各インデックスの桁を旧表現の上限11へ写し、対応する旧重みをコピーするため、移行直後は高タイルを含む盤面でも旧表現と同じ価値・行動になります。保存形式は `phase61-feature-v2` として区別し、旧形式へ誤って読み込めません。
+
+99面観戦では、checkpointが存在するとモデル「研究 V1」「研究 V2」を選べます。モデル番号0を固定し、自律Bは既定のままです。研究モデルはGit対象外で、未保存の環境ではV2を選べません。目標16384、8192／16384の到達数と高タイル表示にも対応しています。
+
+実験条件と上限は [計画](configs/phase61-plan.json) に固定し、結果は [Phase 6.1報告](docs/phase61-report.md)、[集計](artifacts/phase61/summary.json)、[比較分析](artifacts/phase61/analysis-v2.json) に保存しました。[V2での4096ハイライト](artifacts/phase61/arena-v2-4096.png)は観戦seedによる例で、正式な最終評価ではありません。
+
+保存済みcheckpointからの再開、または完了済み実験の検証は、プロジェクトルートで次を実行します。既存のログ・モデル・結果は上書きしません。学習結果の再集計には `python -m scripts.analyze_phase61` を使います。
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.experiment_phase61
+```
