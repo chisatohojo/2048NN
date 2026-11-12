@@ -1,0 +1,13 @@
+{
+  "total_events": 16005,
+  "teacher_traces": 500,
+  "trace_label_steps": 1224974,
+  "replayed_teacher_games": 10,
+  "student_numeric_checks": 4717,
+  "student_argmax_mismatches": 0,
+  "teacher_models_unchanged": 5,
+  "evaluation_games": 15000,
+  "diagnostic_games": 500,
+  "plan_sha256": "74d90f299c1f2b86bbfc0c4bb9493f9f38510d2b12fff1ca854fc9ee9d275083",
+  "journal_sha256": "363e987687a6118462d347bfced9e6f18910bf6a99c014ce57dffb3689fd5107"
+}

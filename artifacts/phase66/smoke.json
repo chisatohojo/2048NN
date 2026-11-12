@@ -1,0 +1,22 @@
+{
+  "teacher_trace_games": 2,
+  "train_steps": 250,
+  "validation_steps": 250,
+  "teacher_agreement": 0.28205128205128205,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.2932935953140259,
+      "validation_accuracy": 0.408
+    }
+  ],
+  "seconds": 5.828999999910593,
+  "rss_bytes": 421638144,
+  "teacher_and_trace_unchanged": true,
+  "student_resume_test": "unit-tested",
+  "seeds": [
+    74000000000000,
+    74000000000001,
+    74000000000002
+  ]
+}

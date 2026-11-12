@@ -1,0 +1,10 @@
+{
+  "configs/phase66-plan.json": "74d90f299c1f2b86bbfc0c4bb9493f9f38510d2b12fff1ca854fc9ee9d275083",
+  "scripts/experiment_phase66.py": "16dcd3d74c35c72aee78c08a6c7d7d2e076065fc5d930e2c6ff1a0eb528181d2",
+  "learning_2048_phase66/kernel.py": "0692b83d8fa86b5ed48aa9aade427312073b6c737c219c95051a980d4736c3a1",
+  "learning_2048_phase66/student.py": "87c3985e348b732d6f1edddee3ad08fe85bdac81227d64192b70ee7ae2677354",
+  "learning_2048_phase64/expectimax.py": "c62d07e200abf6582a12654103e48763baf3d0522b60e06594e8d346be15245f",
+  "learning_2048_phase61/kernel.py": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391",
+  "learning_2048_phase6/kernel.py": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+  "src/learning_2048_phase14/kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6"
+}

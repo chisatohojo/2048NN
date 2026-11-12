@@ -1,0 +1,82 @@
+{
+  "phase": "6.6-expectimax-distillation-v1",
+  "baseline": "28ee9aa252bb1b6bbe0f5bc5d375fd1598e09b84",
+  "teachers": {
+    "0": {
+      "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+      "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6"
+    },
+    "1": {
+      "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+      "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895"
+    },
+    "2": {
+      "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+      "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638"
+    },
+    "3": {
+      "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+      "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1"
+    },
+    "4": {
+      "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+      "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+    }
+  },
+  "teacher_depth": 2,
+  "data": {
+    "train_start": 70000000000000,
+    "train_games_per_model": 80,
+    "validation_start": 71000000000000,
+    "validation_games_per_model": 20,
+    "model_seed_stride": 1000000
+  },
+  "student": {
+    "input": "16 clipped log2 ranks /15, paid2048 flag, 4 legal mask bits",
+    "structure": [
+      21,
+      64,
+      32,
+      4
+    ],
+    "activation": "ReLU",
+    "loss": "cross entropy masked to legal actions; stored teacher Q not used in loss",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "epochs": 4,
+    "batch_size": 1024,
+    "model_seed_start": 660001,
+    "teacher_weights_used_in_student_inference": false,
+    "model_selection": "fixed final epoch; validation for diagnostics only"
+  },
+  "evaluation": {
+    "seed_start": 72000000000000,
+    "games_per_model": 1000,
+    "max_steps": 4000,
+    "conditions": {
+      "A": "one-move",
+      "B": "two-move teacher",
+      "C": "student"
+    },
+    "student_agreement": "replay each C trajectory and query teacher at each visited state; identical action stream verified"
+  },
+  "diagnostic": {
+    "seed_start": 73000000000000,
+    "games_per_model": 100,
+    "max_steps": 8000,
+    "policy": "B teacher; separate from main comparison"
+  },
+  "smoke_seed": 74000000000000,
+  "resource_limits": {
+    "cpu_threads": 1,
+    "rss_bytes": 1073741824,
+    "wall_seconds": 7000,
+    "output_bytes": 2147483648
+  },
+  "statistics": {
+    "model_seed": "paired 95% t interval df4",
+    "game_seed": "paired cluster percentile bootstrap, 3000 resamples, seed 76000000000000",
+    "comparisons": "B-A, C-A, C-B; exploratory, distinguish model and game seed uncertainty"
+  },
+  "safety": "reserve before each game, save each trace and each epoch checkpoint; fail closed on nonfinite weights, loss, RSS/time/disk or unexpected existing files; no adaptive model selection or budget increases"
+}

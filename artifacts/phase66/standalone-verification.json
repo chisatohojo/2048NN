@@ -1,0 +1,37 @@
+[
+  {
+    "model": 0,
+    "model_sha256": "50da4d53565512b5b7eaeb8b9d364aadc3afdcd17a32736c70f128973c8fd2b3",
+    "seed": 77000000000100,
+    "steps": 157,
+    "exact_action_match": true
+  },
+  {
+    "model": 1,
+    "model_sha256": "f4526ee0c86cb2a80a9ef8b3ec489f5c06ac94fbe7a4f6c274e36ea0f8b0dbce",
+    "seed": 77000000000101,
+    "steps": 200,
+    "exact_action_match": true
+  },
+  {
+    "model": 2,
+    "model_sha256": "6b3128cbf357935bb554bc597a742ebd58c467fff648760254548aec539c05c4",
+    "seed": 77000000000102,
+    "steps": 200,
+    "exact_action_match": true
+  },
+  {
+    "model": 3,
+    "model_sha256": "46e2f59972c2d25bf1658a2f348fbbe2a3c128d998c7e4cf252458830a642c86",
+    "seed": 77000000000103,
+    "steps": 200,
+    "exact_action_match": true
+  },
+  {
+    "model": 4,
+    "model_sha256": "cda4b7e438b942b479e9d988d553ba23e02603aab8ac12eab9ac88f70693acf9",
+    "seed": 77000000000104,
+    "steps": 165,
+    "exact_action_match": true
+  }
+]

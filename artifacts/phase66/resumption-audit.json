@@ -1,0 +1,103 @@
+{
+  "audit": "resumption no restart; all completed events preserved",
+  "base_commit": "28ee9aa252bb1b6bbe0f5bc5d375fd1598e09b84",
+  "run_manifest_created_local": "2026-11-12T15:59:28.528520",
+  "source_snapshot": {
+    "path": "artifacts/phase66/source-hashes.json",
+    "sha256": "b4c9edafb2799c62fe5f290c84c8c71a6e2d855d09a62dd79cb961e4cef7adde",
+    "created_local": "2026-11-12T16:06:53.994232",
+    "modified_local": "2026-11-12T16:06:53.994232"
+  },
+  "core_source_hashes_match": true,
+  "core_sources": [
+    {
+      "path": "configs/phase66-plan.json",
+      "sha256": "74d90f299c1f2b86bbfc0c4bb9493f9f38510d2b12fff1ca854fc9ee9d275083",
+      "created_local": "2026-11-12T15:55:10.617990",
+      "modified_local": "2026-11-12T15:55:10.617990"
+    },
+    {
+      "path": "scripts/experiment_phase66.py",
+      "sha256": "16dcd3d74c35c72aee78c08a6c7d7d2e076065fc5d930e2c6ff1a0eb528181d2",
+      "created_local": "2026-11-12T15:58:38.086490",
+      "modified_local": "2026-11-12T15:59:06.456993"
+    },
+    {
+      "path": "learning_2048_phase66/kernel.py",
+      "sha256": "0692b83d8fa86b5ed48aa9aade427312073b6c737c219c95051a980d4736c3a1",
+      "created_local": "2026-11-12T15:54:11.719051",
+      "modified_local": "2026-11-12T15:56:32.571459"
+    },
+    {
+      "path": "learning_2048_phase66/student.py",
+      "sha256": "87c3985e348b732d6f1edddee3ad08fe85bdac81227d64192b70ee7ae2677354",
+      "created_local": "2026-11-12T15:54:50.545502",
+      "modified_local": "2026-11-12T15:54:50.631988"
+    },
+    {
+      "path": "learning_2048_phase64/expectimax.py",
+      "sha256": "c62d07e200abf6582a12654103e48763baf3d0522b60e06594e8d346be15245f",
+      "created_local": "2026-11-12T14:14:36.488828",
+      "modified_local": "2026-11-12T14:21:14.554550"
+    },
+    {
+      "path": "learning_2048_phase61/kernel.py",
+      "sha256": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391",
+      "created_local": "2026-11-12T11:23:33.583721",
+      "modified_local": "2026-11-12T11:23:33.583721"
+    },
+    {
+      "path": "learning_2048_phase6/kernel.py",
+      "sha256": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+      "created_local": "2026-11-12T08:01:09.101218",
+      "modified_local": "2026-11-12T08:01:34.848611"
+    },
+    {
+      "path": "src/learning_2048_phase14/kernel.py",
+      "sha256": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+      "created_local": "2026-11-08T12:18:42.271686",
+      "modified_local": "2026-11-08T12:19:57.985747"
+    }
+  ],
+  "offline_only_files": [
+    {
+      "path": "learning_2048_phase66/inference.py",
+      "sha256": "e89c1bac8f797efbed74adabbcfb0f912283913e706d07fdd254543aff928cf9",
+      "created_local": "2026-11-12T16:15:08.053978",
+      "modified_local": "2026-11-12T16:17:54.515970"
+    },
+    {
+      "path": "scripts/analyze_phase66.py",
+      "sha256": "87bac4c796a92f64d1c0034f224fe1a2621eccd7c005a34eca72ae09fe339b43",
+      "created_local": "2026-11-12T16:00:35.414299",
+      "modified_local": "2026-11-12T16:12:14.910005"
+    },
+    {
+      "path": "scripts/verify_phase66.py",
+      "sha256": "ef42e10f984b36dec8b51a685cf1f816bd15d80c9c861da035ff4929e1cb542c",
+      "created_local": "2026-11-12T16:04:17.444931",
+      "modified_local": "2026-11-12T16:04:17.616777"
+    }
+  ],
+  "import_audit": "experiment_phase66 imports collect_teacher and student_game from kernel and load_model/train from student; it does not import inference.py, analyze_phase66.py or verify_phase66.py; no dynamic code loading in runner",
+  "history_evidence": "kernel and runner edits were completed before launching the experiment; the source snapshot was taken during the run; inference and analysis edits were made afterward and only used outside the running process",
+  "limitation": "Source snapshot was captured after launch, not cryptographically committed before launch. File modification times, recorded work history, fixed plan hash and later source hash consistency support continuity but are not a pre-launch cryptographic attestation.",
+  "events": 16005,
+  "unique_event_ids": 16005,
+  "phase_counts": {
+    "data": 500,
+    "student": 5,
+    "evaluation": 15000,
+    "diagnostic": 500
+  },
+  "teacher_trace_hashes_verified": 500,
+  "student_final_hashes_verified": 5,
+  "training_epoch_checkpoints_verified": 20,
+  "teacher_trace_games_replayed": 10,
+  "completed_evaluation_games_reexecuted": 0,
+  "completed_diagnostic_games_reexecuted": 0,
+  "seed_grid_verified": true,
+  "unfinished_reservation": false,
+  "active_lock": false,
+  "journal_sha256": "363e987687a6118462d347bfced9e6f18910bf6a99c014ce57dffb3689fd5107"
+}

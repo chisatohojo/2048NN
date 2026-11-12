@@ -1,0 +1,8 @@
+{
+  "model_sha256": "50da4d53565512b5b7eaeb8b9d364aadc3afdcd17a32736c70f128973c8fd2b3",
+  "seed": 77000000000001,
+  "steps": 170,
+  "rss_bytes": 103370752,
+  "torch_imported": false,
+  "seconds_including_jit": 0.13286869996227324
+}
