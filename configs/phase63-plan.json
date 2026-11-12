@@ -1,0 +1,53 @@
+{
+  "phase": "6.3-mixed-curriculum-v1",
+  "starting_models": "phase61 A 3000-game V1 checkpoints 0..4; V2 deterministic migration",
+  "states": "phase62 selected: ordinal modulo 5 == 0 diagnostic; remaining 16 per model training",
+  "conditions": {
+    "A": "V2 normal 100%",
+    "B": "V2 normal 90% + branch 10%",
+    "C": "V2 normal 75% + branch 25%"
+  },
+  "model_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "updates_per_cell": 1000000,
+  "checkpoint_updates": [
+    250000,
+    500000,
+    750000,
+    1000000
+  ],
+  "train_seed_start": 40000000000000,
+  "train_seed_stride": 10000000,
+  "validation_seed_start": 41000000000000,
+  "report_seed_start": 42000000000000,
+  "report_games_per_model": 200,
+  "goal_training": 8192,
+  "goal_report_continue": null,
+  "max_steps_episode": 4000,
+  "alpha": 0.1,
+  "bonus2048": 4096,
+  "bonus4096": 0,
+  "high_start_rng": "independent SeedSequence per episode; new game and tie RNG streams",
+  "checkpoint_boundary": "truncate at exact update boundary and bootstrap next state",
+  "comparison": [
+    "B-A",
+    "C-A",
+    "C-B"
+  ],
+  "multiple_comparisons": "Bonferroni three comparisons, separate seed-unit t intervals",
+  "t_df4_95": 2.776445105197794,
+  "t_df4_bonferroni": 4.314656048886738,
+  "t_df199_95": 1.971956544251754,
+  "t_df199_bonferroni": 2.520615386193568,
+  "max_wall_seconds": 6800,
+  "max_rss_bytes": 1073741824,
+  "max_output_bytes": 2147483648,
+  "max_training_episodes": 100000,
+  "max_total_updates": 15000000,
+  "cpu_threads": 1
+}

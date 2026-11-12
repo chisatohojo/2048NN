@@ -1,0 +1,145 @@
+{
+  "source": "saved phase62 logs; before phase63 learning",
+  "groups": {
+    "A": {
+      "games": 3416,
+      "steps": 5000000,
+      "td_updates": 5000000,
+      "max_tiles": {
+        "1024": 927,
+        "2048": 2014,
+        "512": 199,
+        "256": 42,
+        "4096": 223,
+        "64": 4,
+        "128": 5,
+        "8192": 1,
+        "8": 1
+      },
+      "board_visits": [
+        167094,
+        1,
+        0
+      ],
+      "tuple_updates": [
+        602565,
+        4,
+        0
+      ],
+      "mean_game_steps": 1463.7002341920374,
+      "distinct_states_reused": 0,
+      "max_reuses": 0
+    },
+    "B": {
+      "games": 6952,
+      "steps": 5000000,
+      "td_updates": 5000000,
+      "max_tiles": {
+        "4096": 6951,
+        "8192": 1
+      },
+      "board_visits": [
+        5000000,
+        1,
+        0
+      ],
+      "tuple_updates": [
+        18214660,
+        4,
+        0
+      ],
+      "mean_game_steps": 719.2174913693901,
+      "distinct_states_reused": 100,
+      "max_reuses": 101
+    },
+    "C": {
+      "games": 3359,
+      "steps": 5000000,
+      "td_updates": 5000000,
+      "max_tiles": {
+        "1024": 877,
+        "2048": 2004,
+        "512": 206,
+        "256": 36,
+        "4096": 233,
+        "128": 2,
+        "32": 1
+      },
+      "board_visits": [
+        173017,
+        0,
+        0
+      ],
+      "tuple_updates": [
+        619317,
+        0,
+        0
+      ],
+      "mean_game_steps": 1488.5382554331645,
+      "distinct_states_reused": 0,
+      "max_reuses": 0
+    },
+    "D": {
+      "games": 6974,
+      "steps": 5000000,
+      "td_updates": 5000000,
+      "max_tiles": {
+        "4096": 6971,
+        "8192": 3
+      },
+      "board_visits": [
+        5000000,
+        3,
+        0
+      ],
+      "tuple_updates": [
+        18193738,
+        11,
+        0
+      ],
+      "mean_game_steps": 716.9486664754803,
+      "distinct_states_reused": 100,
+      "max_reuses": 101
+    }
+  },
+  "selected_states": 100,
+  "exact_unique_boards": 100,
+  "unique_saved_environment_rng_states": 100,
+  "pairwise_hamming_distance_counts": {
+    "3": 1,
+    "4": 7,
+    "5": 17,
+    "6": 47,
+    "7": 80,
+    "8": 226,
+    "9": 353,
+    "10": 568,
+    "11": 754,
+    "12": 850,
+    "13": 865,
+    "14": 668,
+    "15": 400,
+    "16": 114
+  },
+  "empty_cell_counts": {
+    "0": 1,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 8,
+    "5": 15,
+    "6": 22,
+    "7": 23,
+    "8": 17,
+    "9": 5,
+    "10": 2
+  },
+  "count4096": {
+    "1": 100
+  },
+  "limitations": [
+    "Phase 6.2 logs do not record 2048-specific per-step visits or exact lower tile feature update distribution; end-of-episode max tile does not establish per-step frequency.",
+    "Same saved state restores the identical environment and tie RNG states; state reuse repeats the same random stream until policy divergence.",
+    "Hamming distance compares aligned boards and is not a semantic or symmetry-invariant diversity measure."
+  ]
+}
