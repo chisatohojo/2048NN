@@ -1,0 +1,631 @@
+{
+  "planned_game_seed_count": 1000,
+  "complete_paired_seed_count": 1000,
+  "complete_games": 10000,
+  "partial": false,
+  "excluded_incomplete_rows": 0,
+  "conditions": {
+    "A": {
+      "games": 5000,
+      "mean_score": 28834.7408,
+      "median_score": 28324.0,
+      "mean_steps": 1508.8076,
+      "max_tile_counts": {
+        "32": 1,
+        "128": 3,
+        "256": 55,
+        "512": 302,
+        "1024": 1303,
+        "2048": 2906,
+        "4096": 430
+      },
+      "truncated": 0,
+      "seconds": 35.511870404239744,
+      "ms_per_move": 0.00470727618342322,
+      "nodes_per_move": 1.0,
+      "peak_rss_bytes": 124968960,
+      "rate2048": 0.6672,
+      "count2048": 3336,
+      "per_model2048": [
+        {
+          "successes": 591,
+          "games": 1000,
+          "rate": 0.591,
+          "wilson95": [
+            0.560235954911328,
+            0.6210675750443009
+          ]
+        },
+        {
+          "successes": 668,
+          "games": 1000,
+          "rate": 0.668,
+          "wilson95": [
+            0.6382178440412442,
+            0.6964963651076094
+          ]
+        },
+        {
+          "successes": 684,
+          "games": 1000,
+          "rate": 0.684,
+          "wilson95": [
+            0.6545273749814833,
+            0.7120643778958327
+          ]
+        },
+        {
+          "successes": 697,
+          "games": 1000,
+          "rate": 0.697,
+          "wilson95": [
+            0.6678076814786311,
+            0.72468457567806
+          ]
+        },
+        {
+          "successes": 696,
+          "games": 1000,
+          "rate": 0.696,
+          "wilson95": [
+            0.6667851800100445,
+            0.7237147306636179
+          ]
+        }
+      ],
+      "model_interval2048": {
+        "mean": 0.6672,
+        "sd": 0.044178048847815815,
+        "ci95_t_df4": [
+          0.6123457072347799,
+          0.7220542927652202
+        ]
+      },
+      "game_seed_interval2048": {
+        "mean": 0.6672,
+        "ci95_percentile": [
+          0.6544000000000001,
+          0.68
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      },
+      "rate4096": 0.086,
+      "count4096": 430,
+      "per_model4096": [
+        {
+          "successes": 47,
+          "games": 1000,
+          "rate": 0.047,
+          "wilson95": [
+            0.0355271051063845,
+            0.06193993808152845
+          ]
+        },
+        {
+          "successes": 98,
+          "games": 1000,
+          "rate": 0.098,
+          "wilson95": [
+            0.08108201152335034,
+            0.11799470229903597
+          ]
+        },
+        {
+          "successes": 80,
+          "games": 1000,
+          "rate": 0.08,
+          "wilson95": [
+            0.06474803809836388,
+            0.09846643902950242
+          ]
+        },
+        {
+          "successes": 118,
+          "games": 1000,
+          "rate": 0.118,
+          "wilson95": [
+            0.09945155840122327,
+            0.13947208508174083
+          ]
+        },
+        {
+          "successes": 87,
+          "games": 1000,
+          "rate": 0.087,
+          "wilson95": [
+            0.071074421452375,
+            0.10608648105669352
+          ]
+        }
+      ],
+      "model_interval4096": {
+        "mean": 0.08600000000000001,
+        "sd": 0.026105554964413222,
+        "ci95_t_df4": [
+          0.05358567224755856,
+          0.11841432775244146
+        ]
+      },
+      "game_seed_interval4096": {
+        "mean": 0.086,
+        "ci95_percentile": [
+          0.0784,
+          0.094
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      },
+      "rate8192": 0.0,
+      "count8192": 0,
+      "per_model8192": [
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        }
+      ],
+      "model_interval8192": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_t_df4": [
+          0.0,
+          0.0
+        ]
+      },
+      "game_seed_interval8192": {
+        "mean": 0.0,
+        "zero_success_upper95_any_model": 0.0029912495450953314,
+        "n_seed_clusters": 1000
+      },
+      "rate16384": 0.0,
+      "count16384": 0,
+      "per_model16384": [
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        }
+      ],
+      "model_interval16384": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_t_df4": [
+          0.0,
+          0.0
+        ]
+      },
+      "game_seed_interval16384": {
+        "mean": 0.0,
+        "zero_success_upper95_any_model": 0.0029912495450953314,
+        "n_seed_clusters": 1000
+      }
+    },
+    "B": {
+      "games": 5000,
+      "mean_score": 49663.7656,
+      "median_score": 43848.0,
+      "mean_steps": 2400.6602,
+      "max_tile_counts": {
+        "256": 2,
+        "512": 27,
+        "1024": 240,
+        "2048": 2327,
+        "4096": 2369,
+        "8192": 35
+      },
+      "truncated": 41,
+      "seconds": 876.1168273126241,
+      "ms_per_move": 0.07298965737113683,
+      "nodes_per_move": 36.95747103234352,
+      "peak_rss_bytes": 124968960,
+      "rate2048": 0.9462,
+      "count2048": 4731,
+      "per_model2048": [
+        {
+          "successes": 933,
+          "games": 1000,
+          "rate": 0.933,
+          "wilson95": [
+            0.9157879467581331,
+            0.9468980803933762
+          ]
+        },
+        {
+          "successes": 941,
+          "games": 1000,
+          "rate": 0.941,
+          "wilson95": [
+            0.9246390972285408,
+            0.9539857017871995
+          ]
+        },
+        {
+          "successes": 950,
+          "games": 1000,
+          "rate": 0.95,
+          "wilson95": [
+            0.9346861797557492,
+            0.9618697376072513
+          ]
+        },
+        {
+          "successes": 950,
+          "games": 1000,
+          "rate": 0.95,
+          "wilson95": [
+            0.9346861797557492,
+            0.9618697376072513
+          ]
+        },
+        {
+          "successes": 957,
+          "games": 1000,
+          "rate": 0.957,
+          "wilson95": [
+            0.942580996155916,
+            0.9679213465882865
+          ]
+        }
+      ],
+      "model_interval2048": {
+        "mean": 0.9461999999999999,
+        "sd": 0.009311283477587792,
+        "ci95_t_df4": [
+          0.9346385145288096,
+          0.9577614854711902
+        ]
+      },
+      "game_seed_interval2048": {
+        "mean": 0.9462,
+        "ci95_percentile": [
+          0.9396,
+          0.9526
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      },
+      "rate4096": 0.4808,
+      "count4096": 2404,
+      "per_model4096": [
+        {
+          "successes": 399,
+          "games": 1000,
+          "rate": 0.399,
+          "wilson95": [
+            0.3690912514553691,
+            0.42968175375871304
+          ]
+        },
+        {
+          "successes": 484,
+          "games": 1000,
+          "rate": 0.484,
+          "wilson95": [
+            0.4531466082917357,
+            0.514975847979802
+          ]
+        },
+        {
+          "successes": 483,
+          "games": 1000,
+          "rate": 0.483,
+          "wilson95": [
+            0.45215246974959655,
+            0.5139776400389123
+          ]
+        },
+        {
+          "successes": 498,
+          "games": 1000,
+          "rate": 0.498,
+          "wilson95": [
+            0.46707750038234924,
+            0.5289378066515931
+          ]
+        },
+        {
+          "successes": 540,
+          "games": 1000,
+          "rate": 0.54,
+          "wilson95": [
+            0.5090152862022621,
+            0.5706785731188935
+          ]
+        }
+      ],
+      "model_interval4096": {
+        "mean": 0.4808,
+        "sd": 0.05125134144585876,
+        "ci95_t_df4": [
+          0.4171630544670287,
+          0.5444369455329713
+        ]
+      },
+      "game_seed_interval4096": {
+        "mean": 0.4808,
+        "ci95_percentile": [
+          0.46720000000000006,
+          0.4948
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      },
+      "rate8192": 0.007,
+      "count8192": 35,
+      "per_model8192": [
+        {
+          "successes": 5,
+          "games": 1000,
+          "rate": 0.005,
+          "wilson95": [
+            0.0021375355273244596,
+            0.011650955373375113
+          ]
+        },
+        {
+          "successes": 8,
+          "games": 1000,
+          "rate": 0.008,
+          "wilson95": [
+            0.004059195818806103,
+            0.015706334530980144
+          ]
+        },
+        {
+          "successes": 3,
+          "games": 1000,
+          "rate": 0.003,
+          "wilson95": [
+            0.0010207838811386186,
+            0.008783014053503173
+          ]
+        },
+        {
+          "successes": 6,
+          "games": 1000,
+          "rate": 0.006,
+          "wilson95": [
+            0.0027526691418763745,
+            0.01302816824185209
+          ]
+        },
+        {
+          "successes": 13,
+          "games": 1000,
+          "rate": 0.013,
+          "wilson95": [
+            0.0076128203893510256,
+            0.022114442375579666
+          ]
+        }
+      ],
+      "model_interval8192": {
+        "mean": 0.006999999999999999,
+        "sd": 0.0038078865529319536,
+        "ci95_t_df4": [
+          0.0022718843579801595,
+          0.011728115642019839
+        ]
+      },
+      "game_seed_interval8192": {
+        "mean": 0.007,
+        "ci95_percentile": [
+          0.0047950000000000015,
+          0.009404999999999929
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      },
+      "rate16384": 0.0,
+      "count16384": 0,
+      "per_model16384": [
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        },
+        {
+          "successes": 0,
+          "games": 1000,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.0038267584855551234
+          ]
+        }
+      ],
+      "model_interval16384": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95_t_df4": [
+          0.0,
+          0.0
+        ]
+      },
+      "game_seed_interval16384": {
+        "mean": 0.0,
+        "zero_success_upper95_any_model": 0.0029912495450953314,
+        "n_seed_clusters": 1000
+      }
+    }
+  },
+  "comparisons": {
+    "B-A-4096": {
+      "model_seed": {
+        "mean": 0.3948,
+        "sd": 0.03735906851087164,
+        "ci95_t_df4": [
+          0.34841258962362276,
+          0.4411874103763772
+        ]
+      },
+      "per_model_difference": [
+        0.352,
+        0.386,
+        0.403,
+        0.38,
+        0.453
+      ],
+      "game_seed": {
+        "mean": 0.3948,
+        "ci95_percentile": [
+          0.379,
+          0.41040000000000004
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      }
+    },
+    "B-A-8192": {
+      "model_seed": {
+        "mean": 0.006999999999999999,
+        "sd": 0.0038078865529319536,
+        "ci95_t_df4": [
+          0.0022718843579801595,
+          0.011728115642019839
+        ]
+      },
+      "per_model_difference": [
+        0.005,
+        0.008,
+        0.003,
+        0.006,
+        0.013
+      ],
+      "game_seed": {
+        "mean": 0.007,
+        "ci95_percentile": [
+          0.0048000000000000004,
+          0.0096
+        ],
+        "n_seed_clusters": 1000,
+        "resamples": 5000
+      }
+    }
+  },
+  "raw_sha256": {
+    "runs\\phase65-independent\\A-0.jsonl": "74380c49ec874c03cf2e050e3f3e745df19d8580ebf15947013b8b2be584323a",
+    "runs\\phase65-independent\\A-1.jsonl": "d1c1f2686d18249198a429e8a9598e0f2af40d8f1fc45fec402e850ce900e337",
+    "runs\\phase65-independent\\A-2.jsonl": "c0a6e282b46b94cc2a9e35c618a9c8b9ea39ca926e33fc3f4f09790f17e5208f",
+    "runs\\phase65-independent\\A-3.jsonl": "181b9a0de9b72f21e7d019b26eb51c3c70aead4aa4f69a98e093d1eaae0829b5",
+    "runs\\phase65-independent\\A-4.jsonl": "9da9687806861e49ddcebd3c3122828bd5090b2bfd6427a4df9fc66f9bfeebf1",
+    "runs\\phase65-independent\\B-0.jsonl": "ab1c2334908dd1c6379fefe09556b0061c24eac8c4585cd6e99ec6b77d60570c",
+    "runs\\phase65-independent\\B-1.jsonl": "dbb4f5792038d64154fb4a1dbf337aaf4c0d58c31f831c5e7c299c1222b99776",
+    "runs\\phase65-independent\\B-2.jsonl": "0761da0fb5a352bc2790bb8cb39698a4135145ffa3326f669728ff5a12b6ff4b",
+    "runs\\phase65-independent\\B-3.jsonl": "8b9a8dc65c06fbdeb1f19529aab8de3a82a2523536575e1c27a2755ab5664f62",
+    "runs\\phase65-independent\\B-4.jsonl": "b21c17f5ac3c906f6bd3223697f5225566e8d4a63769d020b7305ed85decb8e5"
+  },
+  "interpretation": "Model and game seed intervals are conditional and not joint."
+}
