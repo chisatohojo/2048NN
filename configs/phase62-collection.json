@@ -1,0 +1,19 @@
+﻿{
+  "phase": "6.2-collection-v1",
+  "source": "phase61 A 3000-game V1 checkpoints, indices 0..4",
+  "seed_start": 13000000000000,
+  "seed_stride": 1000000,
+  "max_candidates_per_model": 2500,
+  "collected_per_model": 25,
+  "selected_per_model": 20,
+  "minimum_distinct_empty_counts": 3,
+  "max_steps_per_game": 4000,
+  "minimum_tile": 4096,
+  "collection_goal": null,
+  "max_wall_seconds": 6900,
+  "max_rss_bytes": 1073741824,
+  "max_output_bytes": 2147483648,
+  "cpu_threads": 1,
+  "selection": "unique literal boards, balanced round-robin by empty-cell count",
+  "resume": "original environment RNG, original tie RNG and policy; verify every remaining action"
+}

@@ -1,0 +1,86 @@
+{
+  "A": {
+    "version": 1,
+    "high_start": false,
+    "games": 9,
+    "updates": 10000,
+    "effective_updates": 10000,
+    "board_visits": [
+      0,
+      0,
+      0
+    ],
+    "tuple_effective_updates": [
+      0,
+      0,
+      0
+    ],
+    "seconds": 0.1880000000819564,
+    "rss_bytes": 107188224,
+    "checkpoint_sha256": "165fd791672dbb68a724d22a0dde4ec46491879b005eb650fe081d45ebb0fa0c",
+    "checkpoint_path": "runs\\phase62-smoke\\29eaab51495a42d0b093861827b18579\\A.npz"
+  },
+  "B": {
+    "version": 1,
+    "high_start": true,
+    "games": 18,
+    "updates": 10000,
+    "effective_updates": 10000,
+    "board_visits": [
+      10000,
+      0,
+      0
+    ],
+    "tuple_effective_updates": [
+      36651,
+      0,
+      0
+    ],
+    "seconds": 0.03100000019185245,
+    "rss_bytes": 107249664,
+    "checkpoint_sha256": "c2c97689bd2ab9badc5f6d1753270fe5456715eb61ad974b6a9bb8dea67347bb",
+    "checkpoint_path": "runs\\phase62-smoke\\29eaab51495a42d0b093861827b18579\\B.npz"
+  },
+  "C": {
+    "version": 2,
+    "high_start": false,
+    "games": 9,
+    "updates": 10000,
+    "effective_updates": 10000,
+    "board_visits": [
+      0,
+      0,
+      0
+    ],
+    "tuple_effective_updates": [
+      0,
+      0,
+      0
+    ],
+    "seconds": 0.0470000000204891,
+    "rss_bytes": 110419968,
+    "checkpoint_sha256": "4ff5f39480196eed78c7f1f08a56b943ac6ee83d75267c6fe8ea075c7b88828c",
+    "checkpoint_path": "runs\\phase62-smoke\\29eaab51495a42d0b093861827b18579\\C.npz"
+  },
+  "D": {
+    "version": 2,
+    "high_start": true,
+    "games": 23,
+    "updates": 10000,
+    "effective_updates": 10000,
+    "board_visits": [
+      10000,
+      0,
+      0
+    ],
+    "tuple_effective_updates": [
+      38255,
+      0,
+      0
+    ],
+    "seconds": 0.0470000000204891,
+    "rss_bytes": 111706112,
+    "checkpoint_sha256": "19066732297aa7f741dfd03151aa038a545b2890889b6d7a2d46131767e48fc5",
+    "checkpoint_path": "runs\\phase62-smoke\\29eaab51495a42d0b093861827b18579\\D.npz"
+  }
+}

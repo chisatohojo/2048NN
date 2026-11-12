@@ -1,0 +1,42 @@
+{
+  "A": {
+    "games": 200,
+    "steps": 290706,
+    "seconds": 1.08907280000858,
+    "games_per_second": 183.64245255085274,
+    "steps_per_second": 266929.81405624095,
+    "rss_bytes_after": 103706624,
+    "weight_bytes": 1410048,
+    "checkpoint_bytes": 737263
+  },
+  "B": {
+    "games": 200,
+    "steps": 268675,
+    "seconds": 0.9927682001143694,
+    "games_per_second": 201.45689595714236,
+    "steps_per_second": 270632.1576064261,
+    "rss_bytes_after": 104075264,
+    "weight_bytes": 1410048,
+    "checkpoint_bytes": 751754
+  },
+  "C": {
+    "games": 200,
+    "steps": 276562,
+    "seconds": 1.131199800176546,
+    "games_per_second": 176.80342585702903,
+    "steps_per_second": 244485.5453093583,
+    "rss_bytes_after": 108146688,
+    "weight_bytes": 4456448,
+    "checkpoint_bytes": 847806
+  },
+  "D": {
+    "games": 200,
+    "steps": 261529,
+    "seconds": 1.0680241999216378,
+    "games_per_second": 187.2616744214918,
+    "steps_per_second": 244871.79224889164,
+    "rss_bytes_after": 108912640,
+    "weight_bytes": 4456448,
+    "checkpoint_bytes": 928608
+  }
+}
