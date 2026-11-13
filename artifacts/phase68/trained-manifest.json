@@ -1,0 +1,685 @@
+{
+  "models": {
+    "0/A": {
+      "path": "runs\\phase68-main\\models\\0\\A\\student.npz",
+      "sha256": "c1e26cfb50f70fafde955da70cb3538adf3f326dc7b597d295e05e2ad3cae32b",
+      "metadata": {
+        "model": 0,
+        "condition": "A",
+        "data_sha256": "b97f524b7908de8e533ab0699f63a055ddbce5e112097e9b982525b4a4865fdf",
+        "median_positive_gap": 144.12276854514857,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7781236045837402,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7722388236045837,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7706914222717285,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7694071594238281,
+          "updates": 40
+        }
+      ]
+    },
+    "0/B": {
+      "path": "runs\\phase68-main\\models\\0\\B\\student.npz",
+      "sha256": "a907137a5119d6ece3d6e6c6f9304fa2c764449eb2d8fef597628cdb170b1f1b",
+      "metadata": {
+        "model": 0,
+        "condition": "B",
+        "data_sha256": "8d145e21087393e13aa394a1535f2c3173d7265aca7e3e3bf4bfca6132bffcef",
+        "median_positive_gap": 144.66785965533563,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7913113857269287,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7847831154823304,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7835270411491394,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7824730512619018,
+          "updates": 40
+        }
+      ]
+    },
+    "0/C": {
+      "path": "runs\\phase68-main\\models\\0\\C\\student.npz",
+      "sha256": "9efd8cf0cf1938eead7388b8e1aa5a44a6c042f3cb0b5545e9f838931f889e63",
+      "metadata": {
+        "model": 0,
+        "condition": "C",
+        "data_sha256": "b97f524b7908de8e533ab0699f63a055ddbce5e112097e9b982525b4a4865fdf",
+        "median_positive_gap": 144.12276854514857,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.6021518733024597,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.592877347946167,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5911165423870086,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5887417319297791,
+          "updates": 40
+        }
+      ]
+    },
+    "0/D": {
+      "path": "runs\\phase68-main\\models\\0\\D\\student.npz",
+      "sha256": "e01be7beca27f2a558b85723becfa5cc0df277af6ef79a3ae01c95fabdfa5f3c",
+      "metadata": {
+        "model": 0,
+        "condition": "D",
+        "data_sha256": "8d145e21087393e13aa394a1535f2c3173d7265aca7e3e3bf4bfca6132bffcef",
+        "median_positive_gap": 144.66785965533563,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.6262165533065795,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.6143948749542236,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.6127731078147888,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.6111643622398376,
+          "updates": 40
+        }
+      ]
+    },
+    "1/A": {
+      "path": "runs\\phase68-main\\models\\1\\A\\student.npz",
+      "sha256": "e54c0cd1f8278d7a87ca6eb5f3e9d8294ff8a018aacd7d56a7aa13e018bcef0c",
+      "metadata": {
+        "model": 1,
+        "condition": "A",
+        "data_sha256": "156908e6445336d9b3eca87c2b2fd2c70d8ef7529f393dba55f1bb0ff00a7064",
+        "median_positive_gap": 151.5150222941793,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7670112005233765,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7592097796440125,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7583959064483643,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.757076143360138,
+          "updates": 40
+        }
+      ]
+    },
+    "1/B": {
+      "path": "runs\\phase68-main\\models\\1\\B\\student.npz",
+      "sha256": "9e1f74d11d79e6f49fea36857edd27627eccc2b7dd5cca59ae273ef4a84b1cc4",
+      "metadata": {
+        "model": 1,
+        "condition": "B",
+        "data_sha256": "5d73eaa76d7e0f23a9eadba789ce70202a4b4999782cf38f7b3fd9b2ed76ffcb",
+        "median_positive_gap": 151.16271311442324,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7791804543495178,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.770627626991272,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7700217942237854,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7694507285118103,
+          "updates": 40
+        }
+      ]
+    },
+    "1/C": {
+      "path": "runs\\phase68-main\\models\\1\\C\\student.npz",
+      "sha256": "936276ff7b35528129e1380a4516747a99cc5fbdfdcb21c7281a14b192e22765",
+      "metadata": {
+        "model": 1,
+        "condition": "C",
+        "data_sha256": "156908e6445336d9b3eca87c2b2fd2c70d8ef7529f393dba55f1bb0ff00a7064",
+        "median_positive_gap": 151.5150222941793,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.5959202061653137,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5823616408348083,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5809888778686524,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5795761977672577,
+          "updates": 40
+        }
+      ]
+    },
+    "1/D": {
+      "path": "runs\\phase68-main\\models\\1\\D\\student.npz",
+      "sha256": "4b114896ad7996fd2d8b1f04ef1560d8f36cbfa40b7c9c85a714da944ad59c5b",
+      "metadata": {
+        "model": 1,
+        "condition": "D",
+        "data_sha256": "5d73eaa76d7e0f23a9eadba789ce70202a4b4999782cf38f7b3fd9b2ed76ffcb",
+        "median_positive_gap": 151.16271311442324,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.6109146487236023,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5963513907432556,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5951629217624664,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5944703546524048,
+          "updates": 40
+        }
+      ]
+    },
+    "2/A": {
+      "path": "runs\\phase68-main\\models\\2\\A\\student.npz",
+      "sha256": "8b12adab42b62182e2c923a64fe1ae3cfdd975d0282537bfa1f63712a1b91791",
+      "metadata": {
+        "model": 2,
+        "condition": "A",
+        "data_sha256": "5352f3447b62cd52979a3f56a2a593c09e9e7dd98e76e809483fdf30199f4dd6",
+        "median_positive_gap": 152.48703128496618,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7794336072921753,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7730438221931457,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7719119113922119,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7698969612121582,
+          "updates": 40
+        }
+      ]
+    },
+    "2/B": {
+      "path": "runs\\phase68-main\\models\\2\\B\\student.npz",
+      "sha256": "b2483a54b0203223c432f0a3d2692166d04f0fa780ee96991c59fff024e390c6",
+      "metadata": {
+        "model": 2,
+        "condition": "B",
+        "data_sha256": "5dbf55bf65243102c473212cc353b0bcc620ca168dd710a1b7fb90b463b5d4e0",
+        "median_positive_gap": 152.6814131438723,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7793811120986939,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7722279012680053,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7717283913612366,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7706504872322083,
+          "updates": 40
+        }
+      ]
+    },
+    "2/C": {
+      "path": "runs\\phase68-main\\models\\2\\C\\student.npz",
+      "sha256": "3b22ba403e02f2c5a19c874a21fcc5f5d0748484faf1db30a829fcdbcd0faf76",
+      "metadata": {
+        "model": 2,
+        "condition": "C",
+        "data_sha256": "5352f3447b62cd52979a3f56a2a593c09e9e7dd98e76e809483fdf30199f4dd6",
+        "median_positive_gap": 152.48703128496618,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.6052087438583375,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5929972591400147,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5914311702728271,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5895626831054688,
+          "updates": 40
+        }
+      ]
+    },
+    "2/D": {
+      "path": "runs\\phase68-main\\models\\2\\D\\student.npz",
+      "sha256": "c1830f05b983b349fc48593712b49984eb62431aafd02f0e370b39c02139968e",
+      "metadata": {
+        "model": 2,
+        "condition": "D",
+        "data_sha256": "5dbf55bf65243102c473212cc353b0bcc620ca168dd710a1b7fb90b463b5d4e0",
+        "median_positive_gap": 152.6814131438723,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.6055824042320251,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5924749215126037,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5914069239616394,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5902546176433563,
+          "updates": 40
+        }
+      ]
+    },
+    "3/A": {
+      "path": "runs\\phase68-main\\models\\3\\A\\student.npz",
+      "sha256": "f9af207a2b6ea8e7f76846dd0fe778a03759a58732304703e5d8271f7e2e8534",
+      "metadata": {
+        "model": 3,
+        "condition": "A",
+        "data_sha256": "7875e164080081eca7fd86bfbd15d8ac527ec87139589c878ea26eb6d274e53a",
+        "median_positive_gap": 157.13096256256085,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7811111960411071,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7776054155349732,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7762613857269287,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7736829216003418,
+          "updates": 40
+        }
+      ]
+    },
+    "3/B": {
+      "path": "runs\\phase68-main\\models\\3\\B\\student.npz",
+      "sha256": "e1b580bcea59f640cd12993d6cca659de5b5c6fc89f99d21122d2aed721bcb19",
+      "metadata": {
+        "model": 3,
+        "condition": "B",
+        "data_sha256": "4d98d1123cd83955068994dbadd9d380693654014e3a658a8fed69035d59b00b",
+        "median_positive_gap": 151.93269688287546,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7852047576904296,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7793227282524109,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7782231638908387,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7773124436378479,
+          "updates": 40
+        }
+      ]
+    },
+    "3/C": {
+      "path": "runs\\phase68-main\\models\\3\\C\\student.npz",
+      "sha256": "b856be1beaf5e321242cbcea8221c1ef9bb1c6b80d10868003fa80445a8d4f3d",
+      "metadata": {
+        "model": 3,
+        "condition": "C",
+        "data_sha256": "7875e164080081eca7fd86bfbd15d8ac527ec87139589c878ea26eb6d274e53a",
+        "median_positive_gap": 157.13096256256085,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.5978199611186982,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5891934167385101,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5877079594612121,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5854974045753479,
+          "updates": 40
+        }
+      ]
+    },
+    "3/D": {
+      "path": "runs\\phase68-main\\models\\3\\D\\student.npz",
+      "sha256": "c4e5901a2e23e8ca2c2b0840bb230dc4626b53766a735797d4a59cee7a6e10c4",
+      "metadata": {
+        "model": 3,
+        "condition": "D",
+        "data_sha256": "4d98d1123cd83955068994dbadd9d380693654014e3a658a8fed69035d59b00b",
+        "median_positive_gap": 151.93269688287546,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.6124447974205017,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.6005739352226257,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5992683553218842,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.598192737865448,
+          "updates": 40
+        }
+      ]
+    },
+    "4/A": {
+      "path": "runs\\phase68-main\\models\\4\\A\\student.npz",
+      "sha256": "026d87593a3be868a29a0b2de7ff8e700381ca30433e47d597435f37bcb68dcc",
+      "metadata": {
+        "model": 4,
+        "condition": "A",
+        "data_sha256": "62a4263d0cba77d415758144779e8bbd37d115e179a31dc0ad16402ed7ab5d32",
+        "median_positive_gap": 157.2560553193107,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7675994398117065,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7596941142082214,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7577067394256591,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7556162443161011,
+          "updates": 40
+        }
+      ]
+    },
+    "4/B": {
+      "path": "runs\\phase68-main\\models\\4\\B\\student.npz",
+      "sha256": "0487f1f71ce9f536ab94af7bebc400424ff0614d746d9ab0b8d9010f3b9d98b9",
+      "metadata": {
+        "model": 4,
+        "condition": "B",
+        "data_sha256": "605c5482c0ed4b3353f629fab05e868ceb66805e1385a1591ba52d08ae76bfde",
+        "median_positive_gap": 162.26902135213095,
+        "gap_weighted": false,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7674919872283935,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7598087899208069,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7578555084228515,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7565753450393676,
+          "updates": 40
+        }
+      ]
+    },
+    "4/C": {
+      "path": "runs\\phase68-main\\models\\4\\C\\student.npz",
+      "sha256": "c8fc85a82a0ffde3f3e7132928e533837ce6a0a041c99658f82386d52bf86915",
+      "metadata": {
+        "model": 4,
+        "condition": "C",
+        "data_sha256": "62a4263d0cba77d415758144779e8bbd37d115e179a31dc0ad16402ed7ab5d32",
+        "median_positive_gap": 157.2560553193107,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.5916361328125,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5800544414520263,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.577427952003479,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.574716712474823,
+          "updates": 40
+        }
+      ]
+    },
+    "4/D": {
+      "path": "runs\\phase68-main\\models\\4\\D\\student.npz",
+      "sha256": "843c084eb1fea57c050228bdf25998556a8d6e359b05df5f97c7bfdfbf96dda2",
+      "metadata": {
+        "model": 4,
+        "condition": "D",
+        "data_sha256": "605c5482c0ed4b3353f629fab05e868ceb66805e1385a1591ba52d08ae76bfde",
+        "median_positive_gap": 162.26902135213095,
+        "gap_weighted": true,
+        "alpha": 0.001
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.5819887643337249,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5692787195205689,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.5677483015537262,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.5664760857582092,
+          "updates": 40
+        }
+      ]
+    }
+  },
+  "elapsed": 24.09400000000005
+}
