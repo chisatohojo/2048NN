@@ -1,0 +1,58 @@
+{
+  "A": {
+    "positions": 10000,
+    "regret_change_quantiles_50_90_95_99_100": [
+      0.0,
+      97.87873505937593,
+      213.96386749269038,
+      595.3616303089212,
+      2417.9446249280663
+    ],
+    "worsened_count": 1659,
+    "top_one_percent_all_positions_share_of_total_positive_regret": 0.28054558835496224,
+    "positive_regret_sum": 331650.91581153456,
+    "improvement_sum": 131594.3263398653
+  },
+  "B": {
+    "positions": 10000,
+    "regret_change_quantiles_50_90_95_99_100": [
+      0.0,
+      89.94438066577864,
+      207.1970762793194,
+      592.3667588113532,
+      2417.9446249280663
+    ],
+    "worsened_count": 1607,
+    "top_one_percent_all_positions_share_of_total_positive_regret": 0.28342691908467477,
+    "positive_regret_sum": 319621.56396188075,
+    "improvement_sum": 130538.00844201079
+  },
+  "C": {
+    "positions": 10000,
+    "regret_change_quantiles_50_90_95_99_100": [
+      0.0,
+      128.98062003938486,
+      262.0110374255977,
+      666.0259554460022,
+      2417.9446249280663
+    ],
+    "worsened_count": 1890,
+    "top_one_percent_all_positions_share_of_total_positive_regret": 0.24046365445968565,
+    "positive_regret_sum": 408271.77659946476,
+    "improvement_sum": 144727.49130192294
+  },
+  "D": {
+    "positions": 10000,
+    "regret_change_quantiles_50_90_95_99_100": [
+      0.0,
+      128.98062003938486,
+      264.6527440175964,
+      674.2521293527657,
+      2417.9446249280663
+    ],
+    "worsened_count": 1882,
+    "top_one_percent_all_positions_share_of_total_positive_regret": 0.23894458212169542,
+    "positive_regret_sum": 409931.57156142325,
+    "improvement_sum": 143374.96255718963
+  }
+}

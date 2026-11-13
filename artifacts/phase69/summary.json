@@ -1,0 +1,1474 @@
+{
+  "conditions": {
+    "A": {
+      "training": {
+        "positions": 100000,
+        "per_model_positions": [
+          20000,
+          20000,
+          20000,
+          20000,
+          20000
+        ],
+        "teacher_agreement": 0.64964,
+        "base_agreement": 0.70477,
+        "mean_regret": 68.9571535203821,
+        "base_mean_regret": 53.447226581887065,
+        "changed": 24682,
+        "changed_rate": 0.24682,
+        "A_correct_to_wrong": 13766,
+        "A_correct_to_wrong_rate": 0.13766,
+        "B_wrong_to_correct": 8253,
+        "B_wrong_to_correct_rate": 0.08253,
+        "C_both_wrong": 21270,
+        "C_both_wrong_rate": 0.2127,
+        "D_both_correct": 56711,
+        "D_both_correct_rate": 0.56711,
+        "regret_better": 9155,
+        "regret_better_rate": 0.09155,
+        "regret_worse": 15527,
+        "regret_worse_rate": 0.15527,
+        "regret_same": 75318,
+        "regret_same_rate": 0.75318,
+        "mean_improvement_when_better": 149.40234091304114,
+        "mean_deterioration_when_worse": 187.98036484242903,
+        "cross_entropy_base": 0.7850932619327171,
+        "cross_entropy_residual": 0.7636674466474807,
+        "regularization_residual": 4.449497484711919e-05,
+        "abs_residual_quantiles": [
+          192.92427825927734,
+          318.0119323730469,
+          350.0494201660155,
+          421.2496621704102
+        ],
+        "residual_action_spread_quantiles": [
+          463.7241897583008,
+          679.472137451172,
+          732.3308151245117,
+          860.4923556518552
+        ],
+        "base_action_margin_quantiles": [
+          278.93060302734375,
+          1697.924741649628,
+          3458.9015477716907,
+          11937.877547707567
+        ],
+        "per_model_mean_regret": [
+          68.07714360892227,
+          70.34895871345239,
+          68.54062774642533,
+          68.4235284029851,
+          69.39550913012542
+        ]
+      },
+      "heldout": {
+        "positions": 230637,
+        "per_model_positions": [
+          42212,
+          44723,
+          48148,
+          50630,
+          44924
+        ],
+        "teacher_agreement": 0.6488854780455868,
+        "base_agreement": 0.7049952956377338,
+        "mean_regret": 68.64920554842566,
+        "base_mean_regret": 53.295754824019376,
+        "changed": 56558,
+        "changed_rate": 0.24522518069520502,
+        "A_correct_to_wrong": 31696,
+        "A_correct_to_wrong_rate": 0.13742807962295728,
+        "B_wrong_to_correct": 18755,
+        "B_wrong_to_correct_rate": 0.08131826203081031,
+        "C_both_wrong": 49284,
+        "C_both_wrong_rate": 0.21368644233145592,
+        "D_both_correct": 130902,
+        "D_both_correct_rate": 0.5675672160147764,
+        "regret_better": 20827,
+        "regret_better_rate": 0.09030207642312378,
+        "regret_worse": 35730,
+        "regret_worse_rate": 0.15491876845432434,
+        "regret_same": 174080,
+        "regret_same_rate": 0.7547791551225519,
+        "mean_improvement_when_better": 148.13516835953186,
+        "mean_deterioration_when_worse": 185.45437912535297,
+        "cross_entropy_base": 0.7884321820567028,
+        "cross_entropy_residual": 0.7670187132393285,
+        "regularization_residual": 4.397239141701268e-05,
+        "abs_residual_quantiles": [
+          192.5487823486328,
+          315.96458435058594,
+          347.77789306640625,
+          419.60205383300814
+        ],
+        "residual_action_spread_quantiles": [
+          464.0791931152344,
+          675.6720703125,
+          727.6147033691406,
+          854.4736779785156
+        ],
+        "base_action_margin_quantiles": [
+          277.6838836669922,
+          1747.4089267015468,
+          3511.517481873923,
+          12012.760550794588
+        ],
+        "per_model_mean_regret": [
+          67.64072614877988,
+          70.40758221912228,
+          70.30985396670619,
+          68.09019284134908,
+          66.69648463956177
+        ]
+      },
+      "fixed": {
+        "positions": 10000,
+        "per_model_positions": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "teacher_agreement": 0.6434,
+        "base_agreement": 0.7056,
+        "mean_regret": 73.18629198113887,
+        "base_mean_regret": 53.18063303397193,
+        "changed": 2608,
+        "changed_rate": 0.2608,
+        "A_correct_to_wrong": 1476,
+        "A_correct_to_wrong_rate": 0.1476,
+        "B_wrong_to_correct": 854,
+        "B_wrong_to_correct_rate": 0.0854,
+        "C_both_wrong": 2090,
+        "C_both_wrong_rate": 0.209,
+        "D_both_correct": 5580,
+        "D_both_correct_rate": 0.558,
+        "regret_better": 949,
+        "regret_better_rate": 0.0949,
+        "regret_worse": 1659,
+        "regret_worse_rate": 0.1659,
+        "regret_same": 7392,
+        "regret_same_rate": 0.7392,
+        "mean_improvement_when_better": 138.66630805043764,
+        "mean_deterioration_when_worse": 199.91013611304072,
+        "cross_entropy_base": 0.7980549071453621,
+        "cross_entropy_residual": 0.77542225384584,
+        "regularization_residual": 4.668037492313036e-05,
+        "abs_residual_quantiles": [
+          199.48023986816406,
+          324.03331298828124,
+          353.91099548339844,
+          426.5933642578123
+        ],
+        "residual_action_spread_quantiles": [
+          479.3912582397461,
+          691.1962585449219,
+          739.4342041015624,
+          871.5539865112305
+        ],
+        "base_action_margin_quantiles": [
+          249.66320419311523,
+          1597.4173725128169,
+          3408.4922151565547,
+          12446.32568556309
+        ],
+        "per_model_mean_regret": [
+          82.56960219133184,
+          78.71533748987821,
+          64.36905862443919,
+          66.40586116984379,
+          73.8716004302013
+        ],
+        "alpha": {
+          "0.0": {
+            "mean_regret": 53.18063303397193,
+            "teacher_agreement": 0.7056,
+            "changed": 0,
+            "A_correct_to_wrong": 0,
+            "B_wrong_to_correct": 0,
+            "per_model_mean_regret": [
+              57.58644552757011,
+              58.78396960373912,
+              44.77600322779641,
+              50.441567913786685,
+              54.31517889696735
+            ]
+          },
+          "0.1": {
+            "mean_regret": 52.804103839695316,
+            "teacher_agreement": 0.708,
+            "changed": 446,
+            "A_correct_to_wrong": 190,
+            "B_wrong_to_correct": 214,
+            "per_model_mean_regret": [
+              57.959241637180476,
+              57.66208074039313,
+              44.06149178107326,
+              49.62790745305829,
+              54.70979758677143
+            ]
+          },
+          "0.25": {
+            "mean_regret": 55.757351932835,
+            "teacher_agreement": 0.6976,
+            "changed": 1104,
+            "A_correct_to_wrong": 534,
+            "B_wrong_to_correct": 454,
+            "per_model_mean_regret": [
+              61.69163084045807,
+              59.6384435641724,
+              48.783822477260536,
+              51.04974116729667,
+              57.623121614987305
+            ]
+          },
+          "0.5": {
+            "mean_regret": 62.36952519950162,
+            "teacher_agreement": 0.6744,
+            "changed": 1858,
+            "A_correct_to_wrong": 985,
+            "B_wrong_to_correct": 673,
+            "per_model_mean_regret": [
+              68.18145236526195,
+              66.97549328512079,
+              53.52848764499894,
+              58.30537919652754,
+              64.85681350559892
+            ]
+          },
+          "1.0": {
+            "mean_regret": 73.18629198113887,
+            "teacher_agreement": 0.6434,
+            "changed": 2608,
+            "A_correct_to_wrong": 1476,
+            "B_wrong_to_correct": 854,
+            "per_model_mean_regret": [
+              82.56960219133184,
+              78.71533748987821,
+              64.36905862443919,
+              66.40586116984379,
+              73.8716004302013
+            ]
+          }
+        }
+      },
+      "checkpoint_parameter_change_l2": [
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 0.9296324536241627,
+            "logged_loss": 0.7781236045837402
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6738046252744793,
+            "logged_loss": 0.7722388236045837
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6745714913247103,
+            "logged_loss": 0.7706914222717285
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.6506968707906167,
+            "logged_loss": 0.7694071594238281
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.0457104156308223,
+            "logged_loss": 0.7670112005233765
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.5458584649429875,
+            "logged_loss": 0.7592097796440125
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5547064178233903,
+            "logged_loss": 0.7583959064483643
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.6049813624330969,
+            "logged_loss": 0.757076143360138
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 0.9571135019355849,
+            "logged_loss": 0.7794336072921753
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.545176858544891,
+            "logged_loss": 0.7730438221931457
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6302400495321673,
+            "logged_loss": 0.7719119113922119
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.8017898931476686,
+            "logged_loss": 0.7698969612121582
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 0.9637012656880373,
+            "logged_loss": 0.7811111960411071
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6099818973851489,
+            "logged_loss": 0.7776054155349732
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6584330662374839,
+            "logged_loss": 0.7762613857269287
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.8094993234712407,
+            "logged_loss": 0.7736829216003418
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.0185829814430851,
+            "logged_loss": 0.7675994398117065
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6921622838566609,
+            "logged_loss": 0.7596941142082214
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6141381132048387,
+            "logged_loss": 0.7577067394256591
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.6680402237982884,
+            "logged_loss": 0.7556162443161011
+          }
+        ]
+      ]
+    },
+    "B": {
+      "training": {
+        "positions": 100000,
+        "per_model_positions": [
+          20000,
+          20000,
+          20000,
+          20000,
+          20000
+        ],
+        "teacher_agreement": 0.64524,
+        "base_agreement": 0.7044,
+        "mean_regret": 72.04720053819685,
+        "base_mean_regret": 55.54521553052895,
+        "changed": 24990,
+        "changed_rate": 0.2499,
+        "A_correct_to_wrong": 14047,
+        "A_correct_to_wrong_rate": 0.14047,
+        "B_wrong_to_correct": 8131,
+        "B_wrong_to_correct_rate": 0.08131,
+        "C_both_wrong": 21429,
+        "C_both_wrong_rate": 0.21429,
+        "D_both_correct": 56393,
+        "D_both_correct_rate": 0.56393,
+        "regret_better": 9054,
+        "regret_better_rate": 0.09054,
+        "regret_worse": 15936,
+        "regret_worse_rate": 0.15936,
+        "regret_same": 75010,
+        "regret_same_rate": 0.7501,
+        "mean_improvement_when_better": 151.98563559375228,
+        "mean_deterioration_when_worse": 189.90188538106318,
+        "cross_entropy_base": 0.7921584493159483,
+        "cross_entropy_residual": 0.7705548406078065,
+        "regularization_residual": 5.657606951643642e-05,
+        "abs_residual_quantiles": [
+          218.81222534179688,
+          353.8987670898438,
+          393.9299072265625,
+          455.1052209472652
+        ],
+        "residual_action_spread_quantiles": [
+          543.9231262207031,
+          724.7223052978517,
+          765.6023849487301,
+          859.8393249511718
+        ],
+        "base_action_margin_quantiles": [
+          250.9114227294922,
+          1619.1193524360667,
+          3593.2966515541048,
+          12645.53348232269
+        ],
+        "per_model_mean_regret": [
+          71.64101955359973,
+          73.12663612286678,
+          75.77574053403512,
+          71.81170469914925,
+          67.88090178133334
+        ]
+      },
+      "heldout": {
+        "positions": 230637,
+        "per_model_positions": [
+          42212,
+          44723,
+          48148,
+          50630,
+          44924
+        ],
+        "teacher_agreement": 0.6521416771810248,
+        "base_agreement": 0.7049952956377338,
+        "mean_regret": 67.97005914333099,
+        "base_mean_regret": 53.295754824019376,
+        "changed": 54760,
+        "changed_rate": 0.23742938036828437,
+        "A_correct_to_wrong": 30502,
+        "A_correct_to_wrong_rate": 0.13225111322120908,
+        "B_wrong_to_correct": 18312,
+        "B_wrong_to_correct_rate": 0.07939749476450006,
+        "C_both_wrong": 49727,
+        "C_both_wrong_rate": 0.2156072095977662,
+        "D_both_correct": 132096,
+        "D_both_correct_rate": 0.5727441824165247,
+        "regret_better": 20343,
+        "regret_better_rate": 0.08820354062878029,
+        "regret_worse": 34417,
+        "regret_worse_rate": 0.14922583973950407,
+        "regret_same": 175877,
+        "regret_same_rate": 0.7625706196317157,
+        "mean_improvement_when_better": 145.95634060650312,
+        "mean_deterioration_when_worse": 184.6072395110313,
+        "cross_entropy_base": 0.7884321820567028,
+        "cross_entropy_residual": 0.7682542333744729,
+        "regularization_residual": 5.344228284734387e-05,
+        "abs_residual_quantiles": [
+          208.99081420898438,
+          346.2106628417969,
+          386.95264434814453,
+          450.1970397949219
+        ],
+        "residual_action_spread_quantiles": [
+          523.5882263183594,
+          716.8252624511719,
+          759.8000610351562,
+          850.3758337402339
+        ],
+        "base_action_margin_quantiles": [
+          277.6838836669922,
+          1747.4089267015468,
+          3511.517481873923,
+          12012.760550794588
+        ],
+        "per_model_mean_regret": [
+          68.15237483892545,
+          70.33778485123051,
+          72.88225275986746,
+          65.94374575066591,
+          62.460581844889425
+        ]
+      },
+      "fixed": {
+        "positions": 10000,
+        "per_model_positions": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "teacher_agreement": 0.6459,
+        "base_agreement": 0.7056,
+        "mean_regret": 72.08898858595893,
+        "base_mean_regret": 53.18063303397193,
+        "changed": 2538,
+        "changed_rate": 0.2538,
+        "A_correct_to_wrong": 1433,
+        "A_correct_to_wrong_rate": 0.1433,
+        "B_wrong_to_correct": 836,
+        "B_wrong_to_correct_rate": 0.0836,
+        "C_both_wrong": 2108,
+        "C_both_wrong_rate": 0.2108,
+        "D_both_correct": 5623,
+        "D_both_correct_rate": 0.5623,
+        "regret_better": 931,
+        "regret_better_rate": 0.0931,
+        "regret_worse": 1607,
+        "regret_worse_rate": 0.1607,
+        "regret_same": 7462,
+        "regret_same_rate": 0.7462,
+        "mean_improvement_when_better": 140.2126836111824,
+        "mean_deterioration_when_worse": 198.8933192046551,
+        "cross_entropy_base": 0.7980549071453621,
+        "cross_entropy_residual": 0.7752976998951575,
+        "regularization_residual": 5.713886008337441e-05,
+        "abs_residual_quantiles": [
+          220.6058349609375,
+          355.0432373046875,
+          394.1816314697264,
+          455.88064270019504
+        ],
+        "residual_action_spread_quantiles": [
+          547.7446899414062,
+          726.8307342529297,
+          769.4503692626953,
+          860.2959017944337
+        ],
+        "base_action_margin_quantiles": [
+          249.66320419311523,
+          1597.4173725128169,
+          3408.4922151565547,
+          12446.32568556309
+        ],
+        "per_model_mean_regret": [
+          81.79999642903948,
+          77.39986120184786,
+          64.25491422049926,
+          66.2063474522749,
+          70.78382362613317
+        ],
+        "alpha": {
+          "0.0": {
+            "mean_regret": 53.18063303397193,
+            "teacher_agreement": 0.7056,
+            "changed": 0,
+            "A_correct_to_wrong": 0,
+            "B_wrong_to_correct": 0,
+            "per_model_mean_regret": [
+              57.58644552757011,
+              58.78396960373912,
+              44.77600322779641,
+              50.441567913786685,
+              54.31517889696735
+            ]
+          },
+          "0.1": {
+            "mean_regret": 53.1382895389709,
+            "teacher_agreement": 0.7065,
+            "changed": 455,
+            "A_correct_to_wrong": 200,
+            "B_wrong_to_correct": 209,
+            "per_model_mean_regret": [
+              58.188544298251934,
+              57.66351388625185,
+              45.071476701669184,
+              50.13632997936079,
+              54.63158282932074
+            ]
+          },
+          "0.25": {
+            "mean_regret": 55.4882976693614,
+            "teacher_agreement": 0.698,
+            "changed": 1069,
+            "A_correct_to_wrong": 515,
+            "B_wrong_to_correct": 439,
+            "per_model_mean_regret": [
+              61.84818940577555,
+              59.96596385823765,
+              49.00148255480207,
+              50.517702258982126,
+              56.10815026900963
+            ]
+          },
+          "0.5": {
+            "mean_regret": 61.130233105570255,
+            "teacher_agreement": 0.6764,
+            "changed": 1794,
+            "A_correct_to_wrong": 947,
+            "B_wrong_to_correct": 655,
+            "per_model_mean_regret": [
+              67.49713800256296,
+              66.88964200984705,
+              53.583575890155046,
+              56.152973047324615,
+              61.52783657796157
+            ]
+          },
+          "1.0": {
+            "mean_regret": 72.08898858595893,
+            "teacher_agreement": 0.6459,
+            "changed": 2538,
+            "A_correct_to_wrong": 1433,
+            "B_wrong_to_correct": 836,
+            "per_model_mean_regret": [
+              81.79999642903948,
+              77.39986120184786,
+              64.25491422049926,
+              66.2063474522749,
+              70.78382362613317
+            ]
+          }
+        }
+      },
+      "checkpoint_parameter_change_l2": [
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 0.9063398922559766,
+            "logged_loss": 0.7913113857269287
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.5790534417439944,
+            "logged_loss": 0.7847831154823304
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6092838284606898,
+            "logged_loss": 0.7835270411491394
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5794512524514988,
+            "logged_loss": 0.7824730512619018
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.0316931773395683,
+            "logged_loss": 0.7791804543495178
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.44768766966481993,
+            "logged_loss": 0.770627626991272
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.525939465025299,
+            "logged_loss": 0.7700217942237854
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.48892833227445665,
+            "logged_loss": 0.7694507285118103
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 0.9498844286318721,
+            "logged_loss": 0.7793811120986939
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.4575092111901666,
+            "logged_loss": 0.7722279012680053
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5002313508170788,
+            "logged_loss": 0.7717283913612366
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5986247114098188,
+            "logged_loss": 0.7706504872322083
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 0.9229804500700711,
+            "logged_loss": 0.7852047576904296
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6668780266081135,
+            "logged_loss": 0.7793227282524109
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5959422884141691,
+            "logged_loss": 0.7782231638908387
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5330051375549978,
+            "logged_loss": 0.7773124436378479
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.1335814809910065,
+            "logged_loss": 0.7674919872283935
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.7013728725379287,
+            "logged_loss": 0.7598087899208069
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.597441778249148,
+            "logged_loss": 0.7578555084228515
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5734381183489442,
+            "logged_loss": 0.7565753450393676
+          }
+        ]
+      ]
+    },
+    "C": {
+      "training": {
+        "positions": 100000,
+        "per_model_positions": [
+          20000,
+          20000,
+          20000,
+          20000,
+          20000
+        ],
+        "teacher_agreement": 0.63196,
+        "base_agreement": 0.70477,
+        "mean_regret": 77.04246849204655,
+        "base_mean_regret": 53.447226581887065,
+        "changed": 28232,
+        "changed_rate": 0.28232,
+        "A_correct_to_wrong": 16211,
+        "A_correct_to_wrong_rate": 0.16211,
+        "B_wrong_to_correct": 8930,
+        "B_wrong_to_correct_rate": 0.0893,
+        "C_both_wrong": 20593,
+        "C_both_wrong_rate": 0.20593,
+        "D_both_correct": 54266,
+        "D_both_correct_rate": 0.54266,
+        "regret_better": 9912,
+        "regret_better_rate": 0.09912,
+        "regret_worse": 18320,
+        "regret_worse_rate": 0.1832,
+        "regret_same": 71768,
+        "regret_same_rate": 0.71768,
+        "mean_improvement_when_better": 153.99964944543044,
+        "mean_deterioration_when_worse": 212.11619630562527,
+        "cross_entropy_base": 0.7850932619327171,
+        "cross_entropy_residual": 0.7679589952156479,
+        "regularization_residual": 7.64776897076467e-05,
+        "abs_residual_quantiles": [
+          250.45750427246094,
+          414.8538452148438,
+          450.1936553955077,
+          531.8755419921876
+        ],
+        "residual_action_spread_quantiles": [
+          656.2617874145508,
+          853.3023529052734,
+          921.1268478393554,
+          1112.9970520019529
+        ],
+        "base_action_margin_quantiles": [
+          278.93060302734375,
+          1697.924741649628,
+          3458.9015477716907,
+          11937.877547707567
+        ],
+        "per_model_mean_regret": [
+          74.5596663288534,
+          77.5439220067028,
+          76.46178355048978,
+          80.28204512902167,
+          76.36492544516511
+        ]
+      },
+      "heldout": {
+        "positions": 230637,
+        "per_model_positions": [
+          42212,
+          44723,
+          48148,
+          50630,
+          44924
+        ],
+        "teacher_agreement": 0.6314164683030042,
+        "base_agreement": 0.7049952956377338,
+        "mean_regret": 75.97753062749284,
+        "base_mean_regret": 53.295754824019376,
+        "changed": 64810,
+        "changed_rate": 0.2810043488252102,
+        "A_correct_to_wrong": 37364,
+        "A_correct_to_wrong_rate": 0.16200349466911207,
+        "B_wrong_to_correct": 20394,
+        "B_wrong_to_correct_rate": 0.0884246673343826,
+        "C_both_wrong": 47645,
+        "C_both_wrong_rate": 0.20658003702788363,
+        "D_both_correct": 125234,
+        "D_both_correct_rate": 0.5429918009686217,
+        "regret_better": 22672,
+        "regret_better_rate": 0.09830166018461912,
+        "regret_worse": 42138,
+        "regret_worse_rate": 0.18270268864059105,
+        "regret_same": 165827,
+        "regret_same_rate": 0.7189956511747898,
+        "mean_improvement_when_better": 154.28393046241058,
+        "mean_deterioration_when_worse": 207.15700786533492,
+        "cross_entropy_base": 0.7884321820567028,
+        "cross_entropy_residual": 0.7712275701260496,
+        "regularization_residual": 7.645679446551188e-05,
+        "abs_residual_quantiles": [
+          250.30642700195312,
+          415.17735290527344,
+          448.9776306152344,
+          529.8927673339847
+        ],
+        "residual_action_spread_quantiles": [
+          662.8615417480469,
+          851.7191711425781,
+          915.8486877441404,
+          1097.6933203124986
+        ],
+        "base_action_margin_quantiles": [
+          277.6838836669922,
+          1747.4089267015468,
+          3511.517481873923,
+          12012.760550794588
+        ],
+        "per_model_mean_regret": [
+          73.10329574209307,
+          76.50722027014612,
+          76.937275545804,
+          79.1018432733295,
+          73.60116488776704
+        ]
+      },
+      "fixed": {
+        "positions": 10000,
+        "per_model_positions": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "teacher_agreement": 0.6288,
+        "base_agreement": 0.7056,
+        "mean_regret": 79.53506156372612,
+        "base_mean_regret": 53.18063303397193,
+        "changed": 2909,
+        "changed_rate": 0.2909,
+        "A_correct_to_wrong": 1681,
+        "A_correct_to_wrong_rate": 0.1681,
+        "B_wrong_to_correct": 913,
+        "B_wrong_to_correct_rate": 0.0913,
+        "C_both_wrong": 2031,
+        "C_both_wrong_rate": 0.2031,
+        "D_both_correct": 5375,
+        "D_both_correct_rate": 0.5375,
+        "regret_better": 1019,
+        "regret_better_rate": 0.1019,
+        "regret_worse": 1890,
+        "regret_worse_rate": 0.189,
+        "regret_same": 7091,
+        "regret_same_rate": 0.7091,
+        "mean_improvement_when_better": 142.02894141503725,
+        "mean_deterioration_when_worse": 216.0168130155898,
+        "cross_entropy_base": 0.7980549071453621,
+        "cross_entropy_residual": 0.7789234273774045,
+        "regularization_residual": 7.946451880663442e-05,
+        "abs_residual_quantiles": [
+          255.7020263671875,
+          419.1595092773438,
+          454.06908569335934,
+          538.3812158203125
+        ],
+        "residual_action_spread_quantiles": [
+          681.4786682128906,
+          861.2024658203125,
+          925.3896575927733,
+          1134.351124267579
+        ],
+        "base_action_margin_quantiles": [
+          249.66320419311523,
+          1597.4173725128169,
+          3408.4922151565547,
+          12446.32568556309
+        ],
+        "per_model_mean_regret": [
+          84.96964223621055,
+          84.65947066933045,
+          70.67389630459229,
+          75.67700190722238,
+          81.6952967012749
+        ],
+        "alpha": {
+          "0.0": {
+            "mean_regret": 53.18063303397193,
+            "teacher_agreement": 0.7056,
+            "changed": 0,
+            "A_correct_to_wrong": 0,
+            "B_wrong_to_correct": 0,
+            "per_model_mean_regret": [
+              57.58644552757011,
+              58.78396960373912,
+              44.77600322779641,
+              50.441567913786685,
+              54.31517889696735
+            ]
+          },
+          "0.1": {
+            "mean_regret": 53.47233498715643,
+            "teacher_agreement": 0.7068,
+            "changed": 646,
+            "A_correct_to_wrong": 284,
+            "B_wrong_to_correct": 296,
+            "per_model_mean_regret": [
+              59.42795310137763,
+              56.94960977789067,
+              46.21359972309628,
+              50.087052776185345,
+              54.68345955723225
+            ]
+          },
+          "0.25": {
+            "mean_regret": 57.756824599026096,
+            "teacher_agreement": 0.6909,
+            "changed": 1446,
+            "A_correct_to_wrong": 714,
+            "B_wrong_to_correct": 567,
+            "per_model_mean_regret": [
+              63.81670890131206,
+              62.15914405612012,
+              48.590450535424274,
+              54.7566261938875,
+              59.46119330838656
+            ]
+          },
+          "0.5": {
+            "mean_regret": 66.12436056801685,
+            "teacher_agreement": 0.6606,
+            "changed": 2243,
+            "A_correct_to_wrong": 1228,
+            "B_wrong_to_correct": 778,
+            "per_model_mean_regret": [
+              72.79870752696138,
+              71.8950438931775,
+              55.65119694929641,
+              62.73730897708393,
+              67.53954549356506
+            ]
+          },
+          "1.0": {
+            "mean_regret": 79.53506156372612,
+            "teacher_agreement": 0.6288,
+            "changed": 2909,
+            "A_correct_to_wrong": 1681,
+            "B_wrong_to_correct": 913,
+            "per_model_mean_regret": [
+              84.96964223621055,
+              84.65947066933045,
+              70.67389630459229,
+              75.67700190722238,
+              81.6952967012749
+            ]
+          }
+        }
+      },
+      "checkpoint_parameter_change_l2": [
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.082069844641698,
+            "logged_loss": 0.6021518733024597
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.7467895288962152,
+            "logged_loss": 0.592877347946167
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6956169603524376,
+            "logged_loss": 0.5911165423870086
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.6596066692403341,
+            "logged_loss": 0.5887417319297791
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.1736126382094982,
+            "logged_loss": 0.5959202061653137
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.5725982037388652,
+            "logged_loss": 0.5823616408348083
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5304048849028191,
+            "logged_loss": 0.5809888778686524
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5797330132323315,
+            "logged_loss": 0.5795761977672577
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.1449701165923747,
+            "logged_loss": 0.6052087438583375
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.5169547104178009,
+            "logged_loss": 0.5929972591400147
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.547364083319828,
+            "logged_loss": 0.5914311702728271
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.677806333240936,
+            "logged_loss": 0.5895626831054688
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.1284906762123323,
+            "logged_loss": 0.5978199611186982
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6471762947602916,
+            "logged_loss": 0.5891934167385101
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5998298531105763,
+            "logged_loss": 0.5877079594612121
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.6097424229218446,
+            "logged_loss": 0.5854974045753479
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.1294508755343584,
+            "logged_loss": 0.5916361328125
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6752372069571947,
+            "logged_loss": 0.5800544414520263
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.6281854782152916,
+            "logged_loss": 0.577427952003479
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.6729523019631337,
+            "logged_loss": 0.574716712474823
+          }
+        ]
+      ]
+    },
+    "D": {
+      "training": {
+        "positions": 100000,
+        "per_model_positions": [
+          20000,
+          20000,
+          20000,
+          20000,
+          20000
+        ],
+        "teacher_agreement": 0.62849,
+        "base_agreement": 0.7044,
+        "mean_regret": 79.83688134100024,
+        "base_mean_regret": 55.54521553052895,
+        "changed": 28460,
+        "changed_rate": 0.2846,
+        "A_correct_to_wrong": 16416,
+        "A_correct_to_wrong_rate": 0.16416,
+        "B_wrong_to_correct": 8825,
+        "B_wrong_to_correct_rate": 0.08825,
+        "C_both_wrong": 20735,
+        "C_both_wrong_rate": 0.20735,
+        "D_both_correct": 54024,
+        "D_both_correct_rate": 0.54024,
+        "regret_better": 9833,
+        "regret_better_rate": 0.09833,
+        "regret_worse": 18626,
+        "regret_worse_rate": 0.18626,
+        "regret_same": 71541,
+        "regret_same_rate": 0.71541,
+        "mean_improvement_when_better": 158.7172709319817,
+        "mean_deterioration_when_worse": 214.20774756369082,
+        "cross_entropy_base": 0.7921584493159483,
+        "cross_entropy_residual": 0.774625498839026,
+        "regularization_residual": 0.00012184926881820362,
+        "abs_residual_quantiles": [
+          328.6205749511719,
+          508.1835449218751,
+          571.5223999023438,
+          636.1986547851561
+        ],
+        "residual_action_spread_quantiles": [
+          804.0309295654297,
+          1040.5495208740235,
+          1084.2575653076171,
+          1156.6263403320308
+        ],
+        "base_action_margin_quantiles": [
+          250.9114227294922,
+          1619.1193524360667,
+          3593.2966515541048,
+          12645.53348232269
+        ],
+        "per_model_mean_regret": [
+          75.82249421432361,
+          81.95431897212956,
+          82.60140153938355,
+          79.2506984566067,
+          79.55549352255778
+        ]
+      },
+      "heldout": {
+        "positions": 230637,
+        "per_model_positions": [
+          42212,
+          44723,
+          48148,
+          50630,
+          44924
+        ],
+        "teacher_agreement": 0.6330467357796017,
+        "base_agreement": 0.7049952956377338,
+        "mean_regret": 76.04721321896952,
+        "base_mean_regret": 53.295754824019376,
+        "changed": 63602,
+        "changed_rate": 0.2757666809748653,
+        "A_correct_to_wrong": 36583,
+        "A_correct_to_wrong_rate": 0.1586172210009669,
+        "B_wrong_to_correct": 19989,
+        "B_wrong_to_correct_rate": 0.08666866114283485,
+        "C_both_wrong": 48050,
+        "C_both_wrong_rate": 0.2083360432194314,
+        "D_both_correct": 126015,
+        "D_both_correct_rate": 0.5463780746367669,
+        "regret_better": 22262,
+        "regret_better_rate": 0.09652397490428682,
+        "regret_worse": 41340,
+        "regret_worse_rate": 0.17924270607057843,
+        "regret_same": 167035,
+        "regret_same_rate": 0.7242333190251348,
+        "mean_improvement_when_better": 152.56812594696945,
+        "mean_deterioration_when_worse": 209.09046273990202,
+        "cross_entropy_base": 0.7884321820567028,
+        "cross_entropy_residual": 0.7723314963690695,
+        "regularization_residual": 0.00011578914157813245,
+        "abs_residual_quantiles": [
+          317.33880615234375,
+          500.40489196777344,
+          561.4641265869141,
+          632.1287506103516
+        ],
+        "residual_action_spread_quantiles": [
+          773.6495056152344,
+          1027.629132080078,
+          1077.116162109375,
+          1154.1954638671873
+        ],
+        "base_action_margin_quantiles": [
+          277.6838836669922,
+          1747.4089267015468,
+          3511.517481873923,
+          12012.760550794588
+        ],
+        "per_model_mean_regret": [
+          71.9914542139357,
+          79.91153301107228,
+          79.25453912807214,
+          74.263937639446,
+          74.58337740243668
+        ]
+      },
+      "fixed": {
+        "positions": 10000,
+        "per_model_positions": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "teacher_agreement": 0.6285,
+        "base_agreement": 0.7056,
+        "mean_regret": 79.83629393439529,
+        "base_mean_regret": 53.18063303397193,
+        "changed": 2889,
+        "changed_rate": 0.2889,
+        "A_correct_to_wrong": 1672,
+        "A_correct_to_wrong_rate": 0.1672,
+        "B_wrong_to_correct": 901,
+        "B_wrong_to_correct_rate": 0.0901,
+        "C_both_wrong": 2043,
+        "C_both_wrong_rate": 0.2043,
+        "D_both_correct": 5384,
+        "D_both_correct_rate": 0.5384,
+        "regret_better": 1007,
+        "regret_better_rate": 0.1007,
+        "regret_worse": 1882,
+        "regret_worse_rate": 0.1882,
+        "regret_same": 7111,
+        "regret_same_rate": 0.7111,
+        "mean_improvement_when_better": 142.3783143566928,
+        "mean_deterioration_when_worse": 217.8169880772706,
+        "cross_entropy_base": 0.7980549071453621,
+        "cross_entropy_residual": 0.7785663674434604,
+        "regularization_residual": 0.00012277680374901583,
+        "abs_residual_quantiles": [
+          330.0511169433594,
+          508.5468750000001,
+          572.1772705078124,
+          640.6186669921874
+        ],
+        "residual_action_spread_quantiles": [
+          811.3562469482422,
+          1043.720492553711,
+          1089.948341369629,
+          1161.348240966797
+        ],
+        "base_action_margin_quantiles": [
+          249.66320419311523,
+          1597.4173725128169,
+          3408.4922151565547,
+          12446.32568556309
+        ],
+        "per_model_mean_regret": [
+          84.61025485938193,
+          86.99946019314069,
+          71.68175280132363,
+          73.38554624446627,
+          82.50445557366396
+        ],
+        "alpha": {
+          "0.0": {
+            "mean_regret": 53.18063303397193,
+            "teacher_agreement": 0.7056,
+            "changed": 0,
+            "A_correct_to_wrong": 0,
+            "B_wrong_to_correct": 0,
+            "per_model_mean_regret": [
+              57.58644552757011,
+              58.78396960373912,
+              44.77600322779641,
+              50.441567913786685,
+              54.31517889696735
+            ]
+          },
+          "0.1": {
+            "mean_regret": 53.38475687858043,
+            "teacher_agreement": 0.7068,
+            "changed": 652,
+            "A_correct_to_wrong": 287,
+            "B_wrong_to_correct": 299,
+            "per_model_mean_regret": [
+              58.462120239711396,
+              57.08681000373715,
+              46.83606093793879,
+              50.05228808740895,
+              54.486505124105854
+            ]
+          },
+          "0.25": {
+            "mean_regret": 57.87953453461797,
+            "teacher_agreement": 0.6894,
+            "changed": 1452,
+            "A_correct_to_wrong": 727,
+            "B_wrong_to_correct": 565,
+            "per_model_mean_regret": [
+              63.494672099255695,
+              64.84028956504588,
+              49.91008754259967,
+              51.82905055790965,
+              59.32357290827892
+            ]
+          },
+          "0.5": {
+            "mean_regret": 66.77852841148895,
+            "teacher_agreement": 0.6582,
+            "changed": 2231,
+            "A_correct_to_wrong": 1230,
+            "B_wrong_to_correct": 756,
+            "per_model_mean_regret": [
+              71.08711599751938,
+              73.99446513444435,
+              57.47100990923025,
+              61.859915659757014,
+              69.48013535649376
+            ]
+          },
+          "1.0": {
+            "mean_regret": 79.83629393439529,
+            "teacher_agreement": 0.6285,
+            "changed": 2889,
+            "A_correct_to_wrong": 1672,
+            "B_wrong_to_correct": 901,
+            "per_model_mean_regret": [
+              84.61025485938193,
+              86.99946019314069,
+              71.68175280132363,
+              73.38554624446627,
+              82.50445557366396
+            ]
+          }
+        }
+      },
+      "checkpoint_parameter_change_l2": [
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.0717983798739386,
+            "logged_loss": 0.6262165533065795
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6020198743832831,
+            "logged_loss": 0.6143948749542236
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5437314800542009,
+            "logged_loss": 0.6127731078147888
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5800458747518787,
+            "logged_loss": 0.6111643622398376
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.2701052890141626,
+            "logged_loss": 0.6109146487236023
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.5077039570279852,
+            "logged_loss": 0.5963513907432556
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.5121080029725906,
+            "logged_loss": 0.5951629217624664
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.4474644884594389,
+            "logged_loss": 0.5944703546524048
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.1762065477060653,
+            "logged_loss": 0.6055824042320251
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.5884442491587688,
+            "logged_loss": 0.5924749215126037
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.4996092357453216,
+            "logged_loss": 0.5914069239616394
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.4335166629697898,
+            "logged_loss": 0.5902546176433563
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.122671203399356,
+            "logged_loss": 0.6124447974205017
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6993581938796418,
+            "logged_loss": 0.6005739352226257
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.4744412457840124,
+            "logged_loss": 0.5992683553218842
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.43374127803980356,
+            "logged_loss": 0.598192737865448
+          }
+        ],
+        [
+          {
+            "epoch": 1,
+            "parameter_change_l2": 1.2102787642829946,
+            "logged_loss": 0.5819887643337249
+          },
+          {
+            "epoch": 2,
+            "parameter_change_l2": 0.6410479569640749,
+            "logged_loss": 0.5692787195205689
+          },
+          {
+            "epoch": 3,
+            "parameter_change_l2": 0.4893008885164541,
+            "logged_loss": 0.5677483015537262
+          },
+          {
+            "epoch": 4,
+            "parameter_change_l2": 0.5621587457218247,
+            "logged_loss": 0.5664760857582092
+          }
+        ]
+      ]
+    }
+  },
+  "fixed_phase68_reproduced": true,
+  "limitations": [
+    "Heldout positions are disjoint from Phase 6.8 fixed samples but come from the same Phase 6.6 validation games, which were used in prior phases.",
+    "Position-level rows share games and models; counts are not independent experiments.",
+    "Gradients were not logged; checkpoint parameter differences are not gradient norms."
+  ]
+}

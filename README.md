@@ -1489,3 +1489,14 @@ Verify artifacts and reproduce saved analysis without replaying games:
 .\.venv\Scripts\python.exe -m scripts.verify_phase68
 .\.venv\Scripts\python.exe -m scripts.analyze_phase68_portable
 ```
+
+## Phase 6.9: residual failure diagnosis
+
+Frozen-model analysis reproduced the earlier fixed-position Q regret and found
+that residual corrections frequently reverse correct one-step choices. CE
+decreased even where teacher regret increased. Shrinking frozen residuals
+reduced the observed fixed-position harm, but does not establish game
+performance or select an alpha. No new training or game evaluation was run.
+See the [Phase 6.9 report](docs/phase69-report.md),
+[summary](artifacts/phase69/summary.json), and
+[representative positions](artifacts/phase69/examples.json).

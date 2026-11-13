@@ -1,0 +1,7802 @@
+{
+  "0/A/training": {
+    "improved": {
+      "board_values": [
+        128,
+        1024,
+        4096,
+        64,
+        4,
+        8,
+        64,
+        32,
+        2,
+        4,
+        16,
+        16,
+        2,
+        0,
+        0,
+        4
+      ],
+      "paid2048": true,
+      "step": 2463,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        13351.001258865992,
+        13271.599092229208,
+        8021.769878482818,
+        12306.385034179686
+      ],
+      "base_q": [
+        13246.817924499512,
+        13407.476112365723,
+        1276.1789821386337,
+        11427.26708984375
+      ],
+      "residual": [
+        155.10882568359375,
+        -93.53816986083984,
+        -98.38887023925781,
+        -175.0422821044922
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 79.40216663678439,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        128,
+        1024,
+        512,
+        128,
+        2,
+        16,
+        8,
+        4,
+        8,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 839,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16142.46080766678,
+        16259.988730468749,
+        12237.368448925017,
+        16208.903771667481
+      ],
+      "base_q": [
+        15801.46549987793,
+        16414.53151702881,
+        7329.076455354691,
+        15940.512413024902
+      ],
+      "residual": [
+        345.25946044921875,
+        -371.7242736816406,
+        -185.03211975097656,
+        -150.38291931152344
+      ],
+      "rank_before": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 117.52792280196991,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/A/heldout": {
+    "improved": {
+      "board_values": [
+        16,
+        32,
+        128,
+        64,
+        4,
+        16,
+        8,
+        4,
+        0,
+        2,
+        8,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 130,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24455.476038106284,
+        24375.419099807743,
+        18878.246183123192,
+        24341.675308227535
+      ],
+      "base_q": [
+        24350.743125915527,
+        24407.14990234375,
+        14359.643655776978,
+        24248.935546875
+      ],
+      "residual": [
+        277.6532287597656,
+        -284.2835388183594,
+        -148.27053833007812,
+        -140.86155700683594
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 80.05693829854135,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        128,
+        256,
+        1024,
+        256,
+        8,
+        64,
+        8,
+        2,
+        4,
+        4,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 801,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17542.79295478821,
+        17569.380009231565,
+        13602.592300271988,
+        17660.14906414032
+      ],
+      "base_q": [
+        17561.5815076828,
+        17576.331436157227,
+        10297.925260066986,
+        17632.941619873047
+      ],
+      "residual": [
+        349.39447021484375,
+        -377.35888671875,
+        -188.015869140625,
+        -148.52745056152344
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 117.35610935211298,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/A/fixed": {
+    "improved": {
+      "board_values": [
+        2,
+        128,
+        1024,
+        256,
+        0,
+        128,
+        4096,
+        128,
+        2,
+        8,
+        16,
+        16,
+        0,
+        0,
+        4,
+        4
+      ],
+      "paid2048": true,
+      "step": 2627,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        12467.322149038315,
+        12395.99197951317,
+        11977.448014068603,
+        12346.82972965002
+      ],
+      "base_q": [
+        12710.453750610352,
+        12814.752822875977,
+        3894.83922290802,
+        10066.519020080566
+      ],
+      "residual": [
+        141.08718872070312,
+        -81.31678009033203,
+        -92.63934326171875,
+        -163.75718688964844
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 71.33016952514481,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        128,
+        256,
+        512,
+        256,
+        0,
+        8,
+        16,
+        2,
+        0,
+        2,
+        8,
+        8,
+        2,
+        0,
+        4,
+        0
+      ],
+      "paid2048": false,
+      "step": 547,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        20726.756375741963,
+        20605.429598731993,
+        16440.144437456132,
+        20864.275820159914
+      ],
+      "base_q": [
+        20866.864616394043,
+        20308.383186340332,
+        7262.196604371071,
+        20913.47131729126
+      ],
+      "residual": [
+        301.6252136230469,
+        -301.9109802246094,
+        -165.03009033203125,
+        -162.05453491210938
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 137.51944441795058,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/B/training": {
+    "improved": {
+      "board_values": [
+        32,
+        2048,
+        1024,
+        64,
+        8,
+        128,
+        4,
+        2,
+        2,
+        8,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1509,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        13343.827802524565,
+        13238.815898704532,
+        11277.482873964309,
+        13265.075876998902
+      ],
+      "base_q": [
+        13350.105213165283,
+        13248.351741790771,
+        4911.421903014183,
+        13499.284717559814
+      ],
+      "residual": [
+        185.42620849609375,
+        -213.24549865722656,
+        211.43658447265625,
+        -146.89866638183594
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 78.75192552566295,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        16,
+        256,
+        1024,
+        256,
+        2,
+        32,
+        16,
+        4,
+        0,
+        8,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 732,
+      "legal": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        null,
+        17766.781282024385,
+        15161.443692314626,
+        17653.634913139344
+      ],
+      "base_q": [
+        null,
+        17825.55989742279,
+        8161.025487422943,
+        17697.19402217865
+      ],
+      "residual": [
+        null,
+        -290.14068603515625,
+        212.31150817871094,
+        -125.00965118408203
+      ],
+      "rank_before": [
+        null,
+        1,
+        3,
+        2
+      ],
+      "rank_after": [
+        null,
+        2,
+        3,
+        1
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 113.14636888504174,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/B/heldout": {
+    "improved": {
+      "board_values": [
+        16,
+        64,
+        128,
+        64,
+        8,
+        16,
+        8,
+        2,
+        8,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 137,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24509.098973301487,
+        24444.43571838379,
+        19115.133105012883,
+        24429.605874633788
+      ],
+      "base_q": [
+        24442.626724243164,
+        24418.424560546875,
+        8294.990371704102,
+        24503.168701171875
+      ],
+      "residual": [
+        294.8847961425781,
+        -407.4364318847656,
+        221.91815185546875,
+        -112.22168731689453
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 79.49309866769909,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        128,
+        256,
+        64,
+        16,
+        64,
+        8,
+        4,
+        2,
+        8,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 281,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23035.107316894533,
+        23152.060961914067,
+        15875.86414264679,
+        22916.959457015993
+      ],
+      "base_q": [
+        22605.657836914062,
+        23127.569061279297,
+        7786.642852783203,
+        22791.151626586914
+      ],
+      "residual": [
+        293.1158752441406,
+        -400.3690185546875,
+        223.78184509277344,
+        -117.82891845703125
+      ],
+      "rank_before": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 116.95364501953372,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/B/fixed": {
+    "improved": {
+      "board_values": [
+        2,
+        128,
+        1024,
+        256,
+        0,
+        128,
+        4096,
+        128,
+        2,
+        8,
+        16,
+        16,
+        0,
+        0,
+        4,
+        4
+      ],
+      "paid2048": true,
+      "step": 2627,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        12467.322149038315,
+        12395.99197951317,
+        11977.448014068603,
+        12346.82972965002
+      ],
+      "base_q": [
+        12710.453750610352,
+        12814.752822875977,
+        3894.83922290802,
+        10066.519020080566
+      ],
+      "residual": [
+        132.88848876953125,
+        -111.98633575439453,
+        209.4408416748047,
+        -179.0856475830078
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 71.33016952514481,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        32,
+        128,
+        256,
+        64,
+        16,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 232,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23739.53233118057,
+        23875.47724075317,
+        17898.532841825483,
+        23756.942045497894
+      ],
+      "base_q": [
+        23750.96580505371,
+        23855.620681762695,
+        14493.129488945007,
+        20678.83667755127
+      ],
+      "residual": [
+        277.41510009765625,
+        -379.0389709472656,
+        214.01133728027344,
+        -111.70714569091797
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 135.94490957260132,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/C/training": {
+    "improved": {
+      "board_values": [
+        32,
+        64,
+        256,
+        64,
+        8,
+        16,
+        8,
+        2,
+        8,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 212,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24134.52770560129,
+        23954.318530527747,
+        19229.412104688377,
+        24053.840176900227
+      ],
+      "base_q": [
+        24028.794998168945,
+        23881.4853515625,
+        8997.960150301456,
+        24054.995178222656
+      ],
+      "residual": [
+        437.3556823730469,
+        -440.997802734375,
+        -171.3957977294922,
+        -193.49078369140625
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 80.68752870106255,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        128,
+        512,
+        128,
+        8,
+        32,
+        64,
+        16,
+        8,
+        4,
+        2,
+        2,
+        0,
+        0,
+        0,
+        4
+      ],
+      "paid2048": false,
+      "step": 438,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        21719.566093444828,
+        21821.2494682312,
+        14925.974697494506,
+        21848.65718460083
+      ],
+      "base_q": [
+        21732.970306396484,
+        21759.615646362305,
+        4904.5266289711,
+        21776.949478149414
+      ],
+      "residual": [
+        430.40020751953125,
+        -424.67376708984375,
+        -169.7686309814453,
+        -204.2938690185547
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 129.09109115600222,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/C/heldout": {
+    "improved": {
+      "board_values": [
+        8,
+        32,
+        2048,
+        256,
+        2,
+        8,
+        64,
+        16,
+        2,
+        8,
+        2,
+        0,
+        4,
+        0,
+        2,
+        0
+      ],
+      "paid2048": true,
+      "step": 1117,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        14856.37306505839,
+        14770.70748125712,
+        13524.835493165254,
+        14773.369196955364
+      ],
+      "base_q": [
+        14855.468715667725,
+        14805.058696746826,
+        1133.252487897873,
+        14902.614364624023
+      ],
+      "residual": [
+        247.8743896484375,
+        -204.6733856201172,
+        -91.79393768310547,
+        -189.9855194091797
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 83.00386810302552,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        128,
+        512,
+        128,
+        2,
+        32,
+        64,
+        16,
+        2,
+        4,
+        8,
+        2,
+        0,
+        0,
+        0,
+        4
+      ],
+      "paid2048": false,
+      "step": 441,
+      "legal": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "teacher_q": [
+        21425.04582996369,
+        null,
+        14434.580544137956,
+        21553.726880900063
+      ],
+      "base_q": [
+        21189.771484375,
+        null,
+        5798.860506534576,
+        21403.56280517578
+      ],
+      "residual": [
+        396.33795166015625,
+        null,
+        -149.6888427734375,
+        -252.38230895996094
+      ],
+      "rank_before": [
+        2,
+        null,
+        3,
+        1
+      ],
+      "rank_after": [
+        1,
+        null,
+        3,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 128.68105093637496,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/C/fixed": {
+    "improved": {
+      "board_values": [
+        4096,
+        32,
+        64,
+        32,
+        2,
+        4,
+        16,
+        4,
+        0,
+        2,
+        4,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1926,
+      "legal": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        null,
+        20210.091480609626,
+        17615.127402661743,
+        20137.397687764613
+      ],
+      "base_q": [
+        null,
+        20198.513896621764,
+        5999.083067581058,
+        20208.98556867987
+      ],
+      "residual": [
+        null,
+        -175.048095703125,
+        -89.30866241455078,
+        -199.7164306640625
+      ],
+      "rank_before": [
+        null,
+        2,
+        3,
+        1
+      ],
+      "rank_after": [
+        null,
+        1,
+        3,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 1,
+      "base_regret": 72.69379284501338,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        256,
+        512,
+        2048,
+        1024,
+        2,
+        4,
+        64,
+        8,
+        2,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": true,
+      "step": 1774,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        12114.106389863155,
+        12254.118034858704,
+        9770.824206992558,
+        12233.086476173401
+      ],
+      "base_q": [
+        12078.365383148193,
+        12362.877193450928,
+        5907.769344329834,
+        12150.747091293335
+      ],
+      "residual": [
+        303.0269775390625,
+        -255.32247924804688,
+        -113.30113220214844,
+        -219.8760223388672
+      ],
+      "rank_before": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 140.01164499554943,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/D/training": {
+    "improved": {
+      "board_values": [
+        64,
+        128,
+        512,
+        256,
+        16,
+        64,
+        16,
+        8,
+        16,
+        4,
+        2,
+        0,
+        2,
+        4,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 490,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        20858.269051361087,
+        20504.388637256627,
+        15721.243674039843,
+        20777.799620056154
+      ],
+      "base_q": [
+        20787.237434387207,
+        20676.899208068848,
+        15248.172571182251,
+        21157.404541015625
+      ],
+      "residual": [
+        364.74029541015625,
+        -484.4905090332031,
+        448.71478271484375,
+        -241.2422332763672
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 80.4694313049331,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        8,
+        32,
+        64,
+        32,
+        0,
+        4,
+        4,
+        4,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 68,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24920.752159627275,
+        24950.249915122986,
+        21613.67411117951,
+        25040.90199713707
+      ],
+      "base_q": [
+        24659.09747314453,
+        24728.901290893555,
+        16904.01594734192,
+        24956.352416992188
+      ],
+      "residual": [
+        315.5201416015625,
+        -415.4179992675781,
+        396.98681640625,
+        -217.87245178222656
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 120.14983750979445,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/D/heldout": {
+    "improved": {
+      "board_values": [
+        2048,
+        512,
+        256,
+        64,
+        8,
+        16,
+        32,
+        0,
+        2,
+        4,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1336,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16887.454627100626,
+        16805.695746536254,
+        13493.846242580812,
+        16726.554327964783
+      ],
+      "base_q": [
+        16802.929880142212,
+        16961.426750183105,
+        10872.566488146782,
+        16628.59104347229
+      ],
+      "residual": [
+        228.47268676757812,
+        -279.9837951660156,
+        346.06964111328125,
+        -210.765380859375
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 81.7588805643718,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        16,
+        32,
+        64,
+        16,
+        4,
+        8,
+        16,
+        8,
+        0,
+        0,
+        4,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      "paid2048": false,
+      "step": 74,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24872.023903910318,
+        24998.23886871338,
+        20791.048124599456,
+        24287.510535176592
+      ],
+      "base_q": [
+        24865.218872070312,
+        24908.32403564453,
+        12809.436307907104,
+        24288.691467285156
+      ],
+      "residual": [
+        285.13677978515625,
+        -370.0719909667969,
+        366.8603820800781,
+        -207.41073608398438
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 126.21496480306087,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "0/D/fixed": {
+    "improved": {
+      "board_values": [
+        128,
+        512,
+        128,
+        32,
+        4,
+        16,
+        4,
+        8,
+        2,
+        2,
+        2,
+        2,
+        4,
+        0,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 387,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18169.770219802856,
+        18298.65524330139,
+        12917.78550783793,
+        18091.002400207522
+      ],
+      "base_q": [
+        17839.827922821045,
+        17896.0556640625,
+        9638.792857140303,
+        17928.496963500977
+      ],
+      "residual": [
+        324.7176513671875,
+        -424.36920166015625,
+        408.13946533203125,
+        -227.53115844726562
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 207.65284309386698,
+      "residual_regret": 128.88502349853297,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        8,
+        16,
+        1024,
+        128,
+        0,
+        4,
+        4,
+        2,
+        2,
+        0,
+        4,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 548,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        20081.277575383872,
+        20224.64204363142,
+        17785.86977039065,
+        20107.062276956018
+      ],
+      "base_q": [
+        20102.49649810791,
+        20181.800505638123,
+        12563.933584213257,
+        19346.239936828613
+      ],
+      "residual": [
+        326.586669921875,
+        -432.5660095214844,
+        408.86419677734375,
+        -221.49053955078125
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 143.36446824754603,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/A/training": {
+    "improved": {
+      "board_values": [
+        0,
+        2,
+        8,
+        64,
+        0,
+        8,
+        128,
+        2048,
+        0,
+        2,
+        64,
+        512,
+        2,
+        0,
+        32,
+        32
+      ],
+      "paid2048": true,
+      "step": 1303,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        13258.915279376508,
+        12340.204762430189,
+        13181.565282559397,
+        11878.287886886597
+      ],
+      "base_q": [
+        13357.50255203247,
+        12361.347633361816,
+        13365.148002147675,
+        8076.294849872589
+      ],
+      "residual": [
+        -158.23822021484375,
+        255.60264587402344,
+        -218.46087646484375,
+        -261.533203125
+      ],
+      "rank_before": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "rank_after": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 2,
+      "residual_action": 0,
+      "base_regret": 77.34999681711088,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        8,
+        1024,
+        0,
+        8,
+        16,
+        128,
+        0,
+        2,
+        2,
+        64,
+        0,
+        0,
+        2,
+        32
+      ],
+      "paid2048": false,
+      "step": 586,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        20936.54988931929,
+        20663.88731242589,
+        20787.042358398445,
+        17688.984590530396
+      ],
+      "base_q": [
+        20829.084259033203,
+        20669.843475341797,
+        20895.970611572266,
+        9167.748532295227
+      ],
+      "residual": [
+        -205.70457458496094,
+        346.5763244628906,
+        -289.8967590332031,
+        -339.4017639160156
+      ],
+      "rank_before": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 149.50753092084415,
+      "residual_regret": 272.6625768933991,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/A/heldout": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        2,
+        32,
+        4,
+        8,
+        8,
+        16,
+        0,
+        2,
+        2,
+        8
+      ],
+      "paid2048": false,
+      "step": 41,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25743.590597534174,
+        26058.20981063843,
+        25976.539018758132,
+        22721.00029259175
+      ],
+      "base_q": [
+        25469.45831298828,
+        25891.1416015625,
+        25895.02182006836,
+        14474.72189950943
+      ],
+      "residual": [
+        -196.23179626464844,
+        261.77435302734375,
+        -201.70895385742188,
+        -252.9379425048828
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 81.67079188029675,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        2,
+        2,
+        32,
+        0,
+        0,
+        8,
+        64,
+        0,
+        0,
+        16,
+        128,
+        2,
+        8,
+        2,
+        32
+      ],
+      "paid2048": false,
+      "step": 133,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23150.57485412598,
+        23024.864138539633,
+        23001.443190460202,
+        17191.059717337288
+      ],
+      "base_q": [
+        23141.039386749268,
+        22983.300678253174,
+        22801.110187530518,
+        9356.88972043991
+      ],
+      "residual": [
+        -202.38034057617188,
+        304.8572998046875,
+        -244.63998413085938,
+        -293.07623291015625
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 125.71071558634867,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/A/fixed": {
+    "improved": {
+      "board_values": [
+        2,
+        0,
+        64,
+        128,
+        0,
+        0,
+        32,
+        512,
+        0,
+        16,
+        16,
+        128,
+        2,
+        2,
+        2,
+        32
+      ],
+      "paid2048": false,
+      "step": 428,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23336.652593383787,
+        23607.27548675537,
+        23509.907584075925,
+        15317.678973410524
+      ],
+      "base_q": [
+        22789.97332382202,
+        23454.275436401367,
+        23587.627227783203,
+        7268.368480324745
+      ],
+      "residual": [
+        -212.31307983398438,
+        318.3794860839844,
+        -257.54949951171875,
+        -314.7523193359375
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 97.36790267944525,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        2,
+        256,
+        128,
+        2,
+        4,
+        64,
+        1024,
+        4,
+        16,
+        32,
+        4096,
+        2,
+        2,
+        4,
+        128
+      ],
+      "paid2048": true,
+      "step": 2638,
+      "legal": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "teacher_q": [
+        10984.255020904542,
+        10864.156793189048,
+        null,
+        9479.453956222535
+      ],
+      "base_q": [
+        10872.606412410736,
+        10839.909992218018,
+        null,
+        4950.683582305908
+      ],
+      "residual": [
+        -199.5589141845703,
+        293.9981994628906,
+        null,
+        -295.63116455078125
+      ],
+      "rank_before": [
+        1,
+        2,
+        null,
+        3
+      ],
+      "rank_after": [
+        2,
+        1,
+        null,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 120.09822771549443,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/B/training": {
+    "improved": {
+      "board_values": [
+        0,
+        4,
+        8,
+        32,
+        0,
+        0,
+        8,
+        128,
+        0,
+        2,
+        4,
+        64,
+        2,
+        0,
+        0,
+        32
+      ],
+      "paid2048": false,
+      "step": 123,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25196.865867560253,
+        25370.505647786453,
+        25285.837035260887,
+        19832.08447070122
+      ],
+      "base_q": [
+        25072.272159576416,
+        25183.01919555664,
+        25326.449310302734,
+        7864.180490016937
+      ],
+      "residual": [
+        -258.0732727050781,
+        278.2385559082031,
+        -259.56768798828125,
+        359.87579345703125
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 84.66861252556555,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        0,
+        64,
+        0,
+        2,
+        0,
+        1024,
+        0,
+        8,
+        128,
+        512,
+        4,
+        8,
+        256,
+        2
+      ],
+      "paid2048": false,
+      "step": 917,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        13507.473373208726,
+        13723.962802755832,
+        13850.55830701079,
+        11046.100874916712
+      ],
+      "base_q": [
+        13127.32340335846,
+        13894.439903259277,
+        14085.306240081787,
+        5587.323409855366
+      ],
+      "residual": [
+        -272.1076354980469,
+        258.9510192871094,
+        -209.48207092285156,
+        319.7257995605469
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 2,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 126.59550425495763,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/B/heldout": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        2,
+        32,
+        4,
+        8,
+        8,
+        16,
+        0,
+        2,
+        2,
+        8
+      ],
+      "paid2048": false,
+      "step": 41,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25743.590597534174,
+        26058.20981063843,
+        25976.539018758132,
+        22721.00029259175
+      ],
+      "base_q": [
+        25469.45831298828,
+        25891.1416015625,
+        25895.02182006836,
+        14474.72189950943
+      ],
+      "residual": [
+        -242.45254516601562,
+        236.26922607421875,
+        -198.44357299804688,
+        296.6851501464844
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 81.67079188029675,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        2,
+        2,
+        32,
+        0,
+        0,
+        8,
+        64,
+        0,
+        0,
+        16,
+        128,
+        2,
+        8,
+        2,
+        32
+      ],
+      "paid2048": false,
+      "step": 133,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23150.57485412598,
+        23024.864138539633,
+        23001.443190460202,
+        17191.059717337288
+      ],
+      "base_q": [
+        23141.039386749268,
+        22983.300678253174,
+        22801.110187530518,
+        9356.88972043991
+      ],
+      "residual": [
+        -267.50079345703125,
+        275.5916442871094,
+        -244.91311645507812,
+        349.05517578125
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 125.71071558634867,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/B/fixed": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        64,
+        128,
+        0,
+        2,
+        16,
+        512,
+        2,
+        8,
+        4,
+        64,
+        2,
+        2,
+        4,
+        16
+      ],
+      "paid2048": false,
+      "step": 367,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23625.84542434692,
+        23724.12296104431,
+        23583.241756286625,
+        17298.886221742632
+      ],
+      "base_q": [
+        23836.710861206055,
+        23681.95735168457,
+        22665.72270965576,
+        5410.6195457316935
+      ],
+      "residual": [
+        -271.4215393066406,
+        284.0292663574219,
+        -257.8193359375,
+        368.1985778808594
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 98.27753669739104,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        4,
+        4,
+        128,
+        2,
+        16,
+        32,
+        2048,
+        0,
+        4,
+        128,
+        1024,
+        0,
+        2,
+        8,
+        32
+      ],
+      "paid2048": true,
+      "step": 1571,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        11715.450210062663,
+        11656.19956188202,
+        11778.387798627218,
+        9458.16434301138
+      ],
+      "base_q": [
+        11791.50040435791,
+        11758.47920036316,
+        11914.100318908691,
+        -694.2240018844604
+      ],
+      "residual": [
+        -200.85986328125,
+        217.01954650878906,
+        -213.44424438476562,
+        311.1984558105469
+      ],
+      "rank_before": [
+        2,
+        3,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 2,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 122.18823674519808,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/C/training": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        2048,
+        0,
+        2,
+        2,
+        1024,
+        0,
+        2,
+        4,
+        128,
+        4,
+        4,
+        16,
+        32
+      ],
+      "paid2048": true,
+      "step": 1486,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16346.497743682066,
+        16694.76566047328,
+        16611.82277233203,
+        13992.816304016113
+      ],
+      "base_q": [
+        16106.33755493164,
+        16628.839151144028,
+        16920.1953125,
+        8627.767016410828
+      ],
+      "residual": [
+        -252.397216796875,
+        310.6766052246094,
+        -240.11790466308594,
+        -197.11489868164062
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 82.94288814124957,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        2,
+        256,
+        2,
+        0,
+        2,
+        512,
+        0,
+        4,
+        32,
+        256,
+        0,
+        2,
+        4,
+        64
+      ],
+      "paid2048": false,
+      "step": 524,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        21781.210956192015,
+        21640.525417582197,
+        21669.206556193032,
+        16197.371093527478
+      ],
+      "base_q": [
+        21773.346450805664,
+        21621.867919921875,
+        21663.40104675293,
+        10461.0401866436
+      ],
+      "residual": [
+        -332.656005859375,
+        437.912841796875,
+        -341.2633972167969,
+        -267.2739562988281
+      ],
+      "rank_before": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 140.68553860981774,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/C/heldout": {
+    "improved": {
+      "board_values": [
+        2,
+        2,
+        16,
+        64,
+        0,
+        8,
+        32,
+        256,
+        2,
+        4,
+        4,
+        1024,
+        0,
+        0,
+        2,
+        2048
+      ],
+      "paid2048": true,
+      "step": 1580,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17315.84571723938,
+        17400.815848522187,
+        17349.226417922975,
+        14117.384466313122
+      ],
+      "base_q": [
+        17485.1881980896,
+        17384.95388031006,
+        17418.07679748535,
+        11438.021305561066
+      ],
+      "residual": [
+        -276.5901794433594,
+        360.40008544921875,
+        -282.8807373046875,
+        -227.14187622070312
+      ],
+      "rank_before": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 84.97013128280742,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        2,
+        16,
+        2,
+        0,
+        2,
+        64,
+        0,
+        0,
+        0,
+        32,
+        0,
+        2,
+        4,
+        16
+      ],
+      "paid2048": false,
+      "step": 61,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25996.089682769776,
+        25855.368003082272,
+        26002.481437873834,
+        21420.82283957005
+      ],
+      "base_q": [
+        26055.952606201172,
+        25832.642486572266,
+        25964.20718383789,
+        12296.50853919983
+      ],
+      "residual": [
+        -305.5944519042969,
+        396.13311767578125,
+        -309.46649169921875,
+        -241.52761840820312
+      ],
+      "rank_before": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 2,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 6.3917551040576654,
+      "residual_regret": 147.1134347915613,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/C/fixed": {
+    "improved": {
+      "board_values": [
+        2,
+        0,
+        64,
+        128,
+        0,
+        0,
+        32,
+        512,
+        0,
+        16,
+        16,
+        128,
+        2,
+        2,
+        2,
+        32
+      ],
+      "paid2048": false,
+      "step": 428,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23336.652593383787,
+        23607.27548675537,
+        23509.907584075925,
+        15317.678973410524
+      ],
+      "base_q": [
+        22789.97332382202,
+        23454.275436401367,
+        23587.627227783203,
+        7268.368480324745
+      ],
+      "residual": [
+        -326.41888427734375,
+        421.3296813964844,
+        -328.4830627441406,
+        -260.38037109375
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 97.36790267944525,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        4,
+        32,
+        64,
+        0,
+        2,
+        32,
+        512,
+        2,
+        2,
+        8,
+        64,
+        0,
+        0,
+        4,
+        16
+      ],
+      "paid2048": false,
+      "step": 339,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23909.440270551044,
+        23779.02686981201,
+        23666.33357512156,
+        20037.506317529682
+      ],
+      "base_q": [
+        23763.307373046875,
+        23561.127380371094,
+        22461.274459838867,
+        16001.218769073486
+      ],
+      "residual": [
+        -330.3433532714844,
+        437.8687744140625,
+        -344.2969970703125,
+        -269.0790710449219
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 130.41340073903484,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/D/training": {
+    "improved": {
+      "board_values": [
+        4,
+        8,
+        4,
+        128,
+        2,
+        2,
+        8,
+        1024,
+        0,
+        0,
+        64,
+        512,
+        0,
+        0,
+        128,
+        256
+      ],
+      "paid2048": false,
+      "step": 981,
+      "legal": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        null,
+        19016.334192152022,
+        18927.72143316269,
+        9216.27696093157
+      ],
+      "base_q": [
+        null,
+        18601.80857849121,
+        19172.054641723633,
+        4356.885112524033
+      ],
+      "residual": [
+        null,
+        461.3768615722656,
+        -468.04962158203125,
+        620.6472778320312
+      ],
+      "rank_before": [
+        null,
+        2,
+        1,
+        3
+      ],
+      "rank_after": [
+        null,
+        1,
+        2,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 88.61275898933309,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        64,
+        2048,
+        2,
+        0,
+        16,
+        128,
+        0,
+        0,
+        8,
+        16,
+        0,
+        2,
+        4,
+        4
+      ],
+      "paid2048": true,
+      "step": 1029,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19112.91893672943,
+        18966.05348597936,
+        19116.902581342063,
+        16932.158131905966
+      ],
+      "base_q": [
+        19228.06904220581,
+        19006.01958847046,
+        19124.12678527832,
+        11845.724587321281
+      ],
+      "residual": [
+        -319.3592529296875,
+        355.24163818359375,
+        -360.5142517089844,
+        519.562255859375
+      ],
+      "rank_before": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 2,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 3.983644612631906,
+      "residual_regret": 150.84909536270425,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/D/heldout": {
+    "improved": {
+      "board_values": [
+        2,
+        4,
+        64,
+        4096,
+        0,
+        2,
+        64,
+        1024,
+        2,
+        0,
+        4,
+        512,
+        0,
+        0,
+        0,
+        16
+      ],
+      "paid2048": true,
+      "step": 2640,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        14930.657643158098,
+        15015.806840863226,
+        14076.08626226698,
+        12628.024641418455
+      ],
+      "base_q": [
+        15026.25800704956,
+        14994.49074935913,
+        13597.156066894531,
+        3924.827659368515
+      ],
+      "residual": [
+        -352.49005126953125,
+        395.8693542480469,
+        -403.8726806640625,
+        581.3087768554688
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 85.14919770512824,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2,
+        2,
+        16,
+        128,
+        0,
+        4,
+        32,
+        256,
+        0,
+        16,
+        64,
+        4096,
+        2,
+        4,
+        8,
+        128
+      ],
+      "paid2048": true,
+      "step": 2181,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        13992.791650899251,
+        14316.036523818968,
+        14460.83692410787,
+        8087.016497294108
+      ],
+      "base_q": [
+        13869.020496368408,
+        14303.713289260864,
+        14373.361925125122,
+        4435.947326660156
+      ],
+      "residual": [
+        -315.7604064941406,
+        346.9227600097656,
+        -357.8871765136719,
+        531.3088989257812
+      ],
+      "rank_before": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "rank_after": [
+        3,
+        1,
+        2,
+        4
+      ],
+      "teacher_action": 2,
+      "base_action": 2,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 144.8004002889029,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "1/D/fixed": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        64,
+        128,
+        0,
+        2,
+        16,
+        512,
+        2,
+        8,
+        4,
+        64,
+        2,
+        2,
+        4,
+        16
+      ],
+      "paid2048": false,
+      "step": 367,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23625.84542434692,
+        23724.12296104431,
+        23583.241756286625,
+        17298.886221742632
+      ],
+      "base_q": [
+        23836.710861206055,
+        23681.95735168457,
+        22665.72270965576,
+        5410.6195457316935
+      ],
+      "residual": [
+        -378.10491943359375,
+        417.144775390625,
+        -413.3839416503906,
+        588.86865234375
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 1,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 98.27753669739104,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2,
+        2,
+        2,
+        256,
+        0,
+        8,
+        16,
+        1024,
+        2,
+        0,
+        32,
+        256,
+        0,
+        0,
+        4096,
+        4
+      ],
+      "paid2048": true,
+      "step": 2595,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        14763.995634822844,
+        14630.08262478709,
+        14527.13646109581,
+        11723.333789763448
+      ],
+      "base_q": [
+        14800.249361038208,
+        14709.160490989685,
+        14554.844996929169,
+        8627.495552062988
+      ],
+      "residual": [
+        -295.1690673828125,
+        327.1980285644531,
+        -335.705322265625,
+        489.9100341796875
+      ],
+      "rank_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rank_after": [
+        2,
+        1,
+        3,
+        4
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 1,
+      "base_regret": 0.0,
+      "residual_regret": 133.91301003575427,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/A/training": {
+    "improved": {
+      "board_values": [
+        64,
+        4,
+        2,
+        0,
+        256,
+        4,
+        2,
+        0,
+        64,
+        16,
+        0,
+        0,
+        32,
+        16,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 207,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24507.458642387388,
+        18822.482165875437,
+        24600.99210777283,
+        24591.034204406744
+      ],
+      "base_q": [
+        24631.89517211914,
+        10723.210947036743,
+        23984.19305419922,
+        24401.930351257324
+      ],
+      "residual": [
+        -218.96461486816406,
+        83.3280258178711,
+        -224.53147888183594,
+        252.32810974121094
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 93.53346538544065,
+      "residual_regret": 9.957903366084793,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        8,
+        0,
+        2,
+        1024,
+        16,
+        4,
+        0,
+        256,
+        64,
+        8,
+        0,
+        128,
+        16,
+        2,
+        2
+      ],
+      "paid2048": true,
+      "step": 1631,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15209.077141970398,
+        11176.955432474613,
+        14395.928937757015,
+        15088.383726882936
+      ],
+      "base_q": [
+        15269.84317445755,
+        11475.133625030518,
+        14609.623046875,
+        15056.615097045898
+      ],
+      "residual": [
+        -184.19358825683594,
+        90.20867919921875,
+        -233.31689453125,
+        229.97161865234375
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 120.6934150874622,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/A/heldout": {
+    "improved": {
+      "board_values": [
+        1024,
+        2,
+        4,
+        0,
+        512,
+        8,
+        4,
+        0,
+        128,
+        32,
+        8,
+        2,
+        64,
+        4,
+        4,
+        0
+      ],
+      "paid2048": false,
+      "step": 800,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18266.025020313267,
+        15681.067545974254,
+        18666.65012588501,
+        18750.201815414428
+      ],
+      "base_q": [
+        18316.36347579956,
+        4186.141767501831,
+        18974.063049316406,
+        18648.00828552246
+      ],
+      "residual": [
+        -283.4749755859375,
+        83.6890869140625,
+        -218.46559143066406,
+        292.704345703125
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 83.55168952941676,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        64,
+        2,
+        2,
+        256,
+        32,
+        0,
+        0,
+        64,
+        16,
+        0,
+        0,
+        32,
+        2,
+        8,
+        4
+      ],
+      "paid2048": true,
+      "step": 1146,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17902.137801742552,
+        11315.181924796105,
+        17800.468445396422,
+        17777.55183555603
+      ],
+      "base_q": [
+        17945.98241996765,
+        3083.718915462494,
+        17784.796659469604,
+        17780.93109703064
+      ],
+      "residual": [
+        -175.73353576660156,
+        86.25609588623047,
+        -228.63990783691406,
+        223.21041870117188
+      ],
+      "rank_before": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 124.58596618652155,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/A/fixed": {
+    "improved": {
+      "board_values": [
+        128,
+        16,
+        8,
+        2,
+        1024,
+        64,
+        0,
+        0,
+        512,
+        4,
+        4,
+        0,
+        256,
+        4,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 930,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17958.983851401008,
+        11294.803000211714,
+        17766.01573725144,
+        18030.567416413625
+      ],
+      "base_q": [
+        17977.515312194824,
+        4081.3134536743164,
+        17853.776004076004,
+        17898.009872436523
+      ],
+      "residual": [
+        -223.4929962158203,
+        97.86111450195312,
+        -277.912353515625,
+        282.42462158203125
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 71.58356501261733,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        256,
+        0,
+        2,
+        0,
+        1024,
+        8,
+        2,
+        0,
+        512,
+        64,
+        4,
+        0,
+        256,
+        8,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 967,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18834.418976104258,
+        12663.337838356496,
+        18811.53380990426,
+        18682.52654940605
+      ],
+      "base_q": [
+        18836.266426086426,
+        10936.845283031464,
+        18887.488039016724,
+        18756.261673927307
+      ],
+      "residual": [
+        -256.5091857910156,
+        84.15705871582031,
+        -227.0485076904297,
+        279.1121826171875
+      ],
+      "rank_before": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 22.88516619999791,
+      "residual_regret": 151.8924266982067,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/B/training": {
+    "improved": {
+      "board_values": [
+        128,
+        4,
+        2,
+        2,
+        256,
+        64,
+        4,
+        0,
+        1024,
+        8,
+        8,
+        0,
+        256,
+        2,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 795,
+      "legal": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        null,
+        12817.027639738717,
+        16070.959719467162,
+        16159.499863370258
+      ],
+      "base_q": [
+        null,
+        8105.0726137161255,
+        16081.044261932373,
+        16078.578357696533
+      ],
+      "residual": [
+        null,
+        443.6366882324219,
+        -337.1253662109375,
+        317.10845947265625
+      ],
+      "rank_before": [
+        null,
+        3,
+        1,
+        2
+      ],
+      "rank_after": [
+        null,
+        3,
+        2,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 88.54014390309567,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        4,
+        0,
+        0,
+        512,
+        32,
+        0,
+        0,
+        64,
+        8,
+        2,
+        0,
+        8,
+        4,
+        4,
+        2
+      ],
+      "paid2048": true,
+      "step": 1195,
+      "legal": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "teacher_q": [
+        18488.12624145508,
+        15274.60007988612,
+        null,
+        18355.9545879364
+      ],
+      "base_q": [
+        18463.98110961914,
+        9848.661987185478,
+        null,
+        18421.42959213257
+      ],
+      "residual": [
+        -214.0951690673828,
+        367.71630859375,
+        null,
+        264.7198181152344
+      ],
+      "rank_before": [
+        1,
+        3,
+        null,
+        2
+      ],
+      "rank_after": [
+        2,
+        3,
+        null,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 132.1716535186788,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/B/heldout": {
+    "improved": {
+      "board_values": [
+        2048,
+        2,
+        0,
+        2,
+        1024,
+        8,
+        0,
+        0,
+        32,
+        16,
+        2,
+        0,
+        8,
+        8,
+        8,
+        4
+      ],
+      "paid2048": true,
+      "step": 1420,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17560.727872133255,
+        13406.005371030169,
+        17655.488851118083,
+        17645.764386987685
+      ],
+      "base_q": [
+        17749.22938156128,
+        11657.103458404541,
+        17463.329402923584,
+        17614.1098985672
+      ],
+      "residual": [
+        -180.8759002685547,
+        327.7034912109375,
+        -249.74722290039062,
+        232.1494903564453
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 94.7609789848284,
+      "residual_regret": 9.724464130398701,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        128,
+        0,
+        0,
+        1024,
+        64,
+        0,
+        2,
+        512,
+        32,
+        0,
+        0,
+        32,
+        8,
+        4,
+        2
+      ],
+      "paid2048": true,
+      "step": 1735,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        14287.926421864828,
+        9241.149678530694,
+        14553.604372914631,
+        14422.136704177858
+      ],
+      "base_q": [
+        14274.253910064697,
+        2530.563168525696,
+        14512.702503204346,
+        14444.014236450195
+      ],
+      "residual": [
+        -176.51199340820312,
+        370.1091003417969,
+        -287.39892578125,
+        247.41159057617188
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 131.4676687367737,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/B/fixed": {
+    "improved": {
+      "board_values": [
+        1024,
+        16,
+        8,
+        4,
+        2048,
+        32,
+        16,
+        4,
+        512,
+        256,
+        4,
+        0,
+        2,
+        64,
+        2,
+        2
+      ],
+      "paid2048": true,
+      "step": 1814,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        8246.090221214294,
+        5851.186416208744,
+        6535.2476211547855,
+        8324.539589309692
+      ],
+      "base_q": [
+        8536.346092224121,
+        312.60451048612595,
+        7023.401641845703,
+        8200.733032226562
+      ],
+      "residual": [
+        -181.13873291015625,
+        425.29852294921875,
+        -332.2469482421875,
+        273.2595520019531
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 78.44936809539831,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        4,
+        2,
+        2,
+        256,
+        64,
+        8,
+        0,
+        128,
+        16,
+        2,
+        0,
+        32,
+        8,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 264,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23709.288436889652,
+        17908.001449577325,
+        23700.889517974858,
+        23564.35661773682
+      ],
+      "base_q": [
+        23553.229400634766,
+        16358.967956542969,
+        23743.0517578125,
+        23470.560180664062
+      ],
+      "residual": [
+        -249.3285369873047,
+        409.1006164550781,
+        -305.8158264160156,
+        300.0549011230469
+      ],
+      "rank_before": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 8.398918914794194,
+      "residual_regret": 144.93181915283276,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/C/training": {
+    "improved": {
+      "board_values": [
+        4096,
+        128,
+        4,
+        0,
+        1024,
+        32,
+        4,
+        0,
+        256,
+        16,
+        2,
+        2,
+        64,
+        8,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 2571,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15241.864210863114,
+        11660.302980976105,
+        15269.293871316906,
+        15354.96850950241
+      ],
+      "base_q": [
+        15199.993535518646,
+        7622.0914697647095,
+        15412.448903083801,
+        15336.618547439575
+      ],
+      "residual": [
+        -227.03500366210938,
+        166.4313507080078,
+        -444.09234619140625,
+        345.16943359375
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 85.67463818550459,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        64,
+        8,
+        0,
+        512,
+        32,
+        4,
+        0,
+        256,
+        8,
+        0,
+        2,
+        64,
+        2,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1378,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17594.143070373535,
+        13161.625215759275,
+        17704.262213134767,
+        17568.29524526596
+      ],
+      "base_q": [
+        17509.669075012207,
+        10557.136684417725,
+        17707.128623962402,
+        17617.53195953369
+      ],
+      "residual": [
+        -216.78070068359375,
+        165.78038024902344,
+        -448.5948181152344,
+        342.6589660644531
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 135.96696786880784,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/C/heldout": {
+    "improved": {
+      "board_values": [
+        32,
+        2,
+        8,
+        0,
+        128,
+        16,
+        4,
+        0,
+        32,
+        2,
+        2,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 102,
+      "legal": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        null,
+        21661.72389830181,
+        25167.422796122235,
+        25252.3257699149
+      ],
+      "base_q": [
+        null,
+        11833.886106491089,
+        25243.859832763672,
+        25181.805419921875
+      ],
+      "residual": [
+        null,
+        163.34066772460938,
+        -446.25054931640625,
+        353.77081298828125
+      ],
+      "rank_before": [
+        null,
+        3,
+        1,
+        2
+      ],
+      "rank_after": [
+        null,
+        3,
+        2,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 84.90297379266485,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        128,
+        0,
+        0,
+        512,
+        16,
+        16,
+        2,
+        256,
+        8,
+        4,
+        0,
+        64,
+        2,
+        2,
+        0
+      ],
+      "paid2048": true,
+      "step": 1383,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17388.330189514156,
+        13416.476376215614,
+        17421.142691373825,
+        17285.398848120374
+      ],
+      "base_q": [
+        17289.809661865234,
+        8477.616221666336,
+        17508.87319946289,
+        17281.194862365723
+      ],
+      "residual": [
+        -228.1339111328125,
+        164.5244903564453,
+        -432.14794921875,
+        339.2276611328125
+      ],
+      "rank_before": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 135.7438432534509,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/C/fixed": {
+    "improved": {
+      "board_values": [
+        128,
+        16,
+        8,
+        2,
+        1024,
+        64,
+        0,
+        0,
+        512,
+        4,
+        4,
+        0,
+        256,
+        4,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 930,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17958.983851401008,
+        11294.803000211714,
+        17766.01573725144,
+        18030.567416413625
+      ],
+      "base_q": [
+        17977.515312194824,
+        4081.3134536743164,
+        17853.776004076004,
+        17898.009872436523
+      ],
+      "residual": [
+        -288.5869445800781,
+        168.9772186279297,
+        -447.5882873535156,
+        384.17626953125
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 71.58356501261733,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        256,
+        8,
+        4,
+        2,
+        512,
+        64,
+        4,
+        2,
+        128,
+        8,
+        8,
+        0,
+        32,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 466,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        22260.084294319153,
+        18554.46880519867,
+        22043.124936930337,
+        21902.334410400388
+      ],
+      "base_q": [
+        21840.973236083984,
+        6907.948153495789,
+        21950.281463623047,
+        21407.446533203125
+      ],
+      "residual": [
+        -290.9504699707031,
+        167.28460693359375,
+        -435.7259521484375,
+        379.7264404296875
+      ],
+      "rank_before": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 216.959357388816,
+      "residual_regret": 357.7498839187647,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/D/training": {
+    "improved": {
+      "board_values": [
+        64,
+        8,
+        4,
+        0,
+        128,
+        32,
+        4,
+        0,
+        64,
+        8,
+        2,
+        0,
+        16,
+        4,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 150,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25009.42350753784,
+        19537.538441681863,
+        25086.590650024413,
+        25176.605461120605
+      ],
+      "base_q": [
+        24988.789947509766,
+        19810.51020050049,
+        25171.83514404297,
+        25075.210998535156
+      ],
+      "residual": [
+        -347.88177490234375,
+        590.7276000976562,
+        -435.0002136230469,
+        398.7489318847656
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 90.01481109619272,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        32,
+        8,
+        4,
+        0,
+        128,
+        8,
+        0,
+        0,
+        1024,
+        2,
+        0,
+        2,
+        2048,
+        0,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1470,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19083.62760837078,
+        16301.622332778572,
+        19108.37398777008,
+        18938.492975544934
+      ],
+      "base_q": [
+        19172.813344955444,
+        9608.023899555206,
+        18449.127634048462,
+        18832.509994506836
+      ],
+      "residual": [
+        -253.1591796875,
+        477.68951416015625,
+        -362.1575622558594,
+        311.1522216796875
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 24.74637939929744,
+      "residual_regret": 169.88101222514524,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/D/heldout": {
+    "improved": {
+      "board_values": [
+        128,
+        0,
+        0,
+        0,
+        1024,
+        4,
+        2,
+        0,
+        2048,
+        32,
+        4,
+        2,
+        8,
+        16,
+        2,
+        2
+      ],
+      "paid2048": true,
+      "step": 1491,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15163.522179698944,
+        12760.754691624641,
+        15282.575364370343,
+        15250.46782755852
+      ],
+      "base_q": [
+        15266.78977394104,
+        3283.694710612297,
+        15053.760986328125,
+        15247.147216796875
+      ],
+      "residual": [
+        -251.501708984375,
+        468.3341979980469,
+        -347.56707763671875,
+        300.39483642578125
+      ],
+      "rank_before": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 2,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 119.05318467139841,
+      "residual_regret": 32.10753681182359,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        256,
+        0,
+        2,
+        0,
+        512,
+        8,
+        2,
+        0,
+        128,
+        32,
+        0,
+        0,
+        32,
+        4,
+        4,
+        0
+      ],
+      "paid2048": false,
+      "step": 451,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        22575.79410683768,
+        17366.739608955384,
+        22516.94588775635,
+        22434.53306187221
+      ],
+      "base_q": [
+        22533.867584228516,
+        7866.179317235947,
+        22514.87973022461,
+        22447.341606140137
+      ],
+      "residual": [
+        -359.7940368652344,
+        605.5809936523438,
+        -446.2108459472656,
+        411.2930908203125
+      ],
+      "rank_before": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "rank_after": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 0,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 141.2610449654676,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "2/D/fixed": {
+    "improved": {
+      "board_values": [
+        64,
+        2,
+        0,
+        0,
+        256,
+        2,
+        0,
+        0,
+        32,
+        32,
+        0,
+        0,
+        8,
+        4,
+        4,
+        0
+      ],
+      "paid2048": false,
+      "step": 178,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24806.56544761658,
+        20188.593937317535,
+        24884.37644634246,
+        24954.241283501517
+      ],
+      "base_q": [
+        24606.3388671875,
+        11465.65320777893,
+        24987.313903808594,
+        24985.68537902832
+      ],
+      "residual": [
+        -336.19622802734375,
+        558.1429443359375,
+        -408.5108947753906,
+        379.7555847167969
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 3,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 69.86483715905706,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        8,
+        8,
+        0,
+        256,
+        16,
+        8,
+        2,
+        128,
+        8,
+        4,
+        2,
+        32,
+        4,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 246,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24030.897277832035,
+        21058.39467264811,
+        23932.71106414795,
+        23787.401259358725
+      ],
+      "base_q": [
+        22967.49853515625,
+        10597.084245204926,
+        23841.724975585938,
+        23659.131713867188
+      ],
+      "residual": [
+        -353.8130187988281,
+        606.0429077148438,
+        -448.1632995605469,
+        408.4635925292969
+      ],
+      "rank_before": [
+        3,
+        4,
+        1,
+        2
+      ],
+      "rank_after": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "teacher_action": 0,
+      "base_action": 2,
+      "residual_action": 3,
+      "base_regret": 98.1862136840864,
+      "residual_regret": 243.49601847330996,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/A/training": {
+    "improved": {
+      "board_values": [
+        32,
+        64,
+        1024,
+        2048,
+        16,
+        4,
+        4,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1459,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19661.893337031775,
+        19727.349102189804,
+        16605.84251679693,
+        19575.186068354713
+      ],
+      "base_q": [
+        19752.25019454956,
+        19202.406503677368,
+        11393.471696853638,
+        19804.787296295166
+      ],
+      "residual": [
+        170.67478942871094,
+        -238.82908630371094,
+        11.02220344543457,
+        -9.971023559570312
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 152.16303383509148,
+      "residual_regret": 65.45576515802895,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        256,
+        512,
+        256,
+        64,
+        8,
+        32,
+        16,
+        8,
+        4,
+        8,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 533,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        21839.057208633425,
+        21921.515165100096,
+        14557.613341617582,
+        21959.878370056154
+      ],
+      "base_q": [
+        21758.104583740234,
+        21723.938201904297,
+        7638.301601409912,
+        22031.56201171875
+      ],
+      "residual": [
+        257.5038146972656,
+        -229.980712890625,
+        8.430453300476074,
+        -131.24685668945312
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 120.82116142272935,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/A/heldout": {
+    "improved": {
+      "board_values": [
+        64,
+        512,
+        64,
+        4,
+        32,
+        32,
+        4,
+        0,
+        2,
+        4,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "paid2048": false,
+      "step": 327,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24287.015792147322,
+        24105.729981486005,
+        21507.04266858399,
+        24203.971063049634
+      ],
+      "base_q": [
+        24164.57844209671,
+        23874.552923202515,
+        14289.47721028328,
+        24349.943061828613
+      ],
+      "residual": [
+        246.41131591796875,
+        -161.77304077148438,
+        6.597743988037109,
+        -184.01966857910156
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 83.0447290976881,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        4096,
+        256,
+        32,
+        2,
+        8,
+        4,
+        4,
+        2,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 2005,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19204.353749465947,
+        19281.42240333557,
+        17504.068690526485,
+        19322.848243522643
+      ],
+      "base_q": [
+        19238.045623779297,
+        19273.772994995117,
+        11369.5020570755,
+        19448.483489990234
+      ],
+      "residual": [
+        163.6520233154297,
+        -164.8343505859375,
+        9.35666561126709,
+        -72.89364624023438
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 118.49449405669657,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/A/fixed": {
+    "improved": {
+      "board_values": [
+        64,
+        128,
+        512,
+        4096,
+        4,
+        8,
+        16,
+        8,
+        0,
+        0,
+        2,
+        8,
+        0,
+        2,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 2191,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18600.035762341813,
+        18670.51559196472,
+        15524.927628716825,
+        18519.590895767215
+      ],
+      "base_q": [
+        18650.88268661499,
+        18465.682377755642,
+        9916.588559150696,
+        18821.534296035767
+      ],
+      "residual": [
+        182.7306671142578,
+        -202.08502197265625,
+        11.030099868774414,
+        -65.5106201171875
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 150.9246961975041,
+      "residual_regret": 70.47982962290553,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        256,
+        32,
+        8,
+        2,
+        2,
+        16,
+        2,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 176,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25000.78702828544,
+        25086.490969412665,
+        19038.5187866824,
+        25122.314481026788
+      ],
+      "base_q": [
+        24900.775299072266,
+        25011.97396850586,
+        13248.94320011139,
+        25040.917419433594
+      ],
+      "residual": [
+        229.96971130371094,
+        -98.17526245117188,
+        4.6323347091674805,
+        -228.92823791503906
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 121.5274527413494,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/B/training": {
+    "improved": {
+      "board_values": [
+        4096,
+        1024,
+        512,
+        256,
+        8,
+        128,
+        32,
+        8,
+        2,
+        0,
+        4,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": true,
+      "step": 2768,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        12855.753032264709,
+        12770.634571552277,
+        8275.461938152313,
+        12652.18540825844
+      ],
+      "base_q": [
+        12808.149509429932,
+        12918.013929367065,
+        7315.2274169921875,
+        12803.214534759521
+      ],
+      "residual": [
+        148.5962677001953,
+        -138.20315551757812,
+        97.80677032470703,
+        -132.53419494628906
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 85.11846071243235,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        128,
+        256,
+        1024,
+        128,
+        2,
+        32,
+        8,
+        4,
+        0,
+        2,
+        8,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      "paid2048": false,
+      "step": 709,
+      "legal": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16457.485962375,
+        null,
+        13521.781294361752,
+        16570.878415870666
+      ],
+      "base_q": [
+        16462.043432235718,
+        null,
+        6531.906730234623,
+        16631.93804168701
+      ],
+      "residual": [
+        297.0589904785156,
+        null,
+        168.66555786132812,
+        -321.16015625
+      ],
+      "rank_before": [
+        2,
+        null,
+        3,
+        1
+      ],
+      "rank_after": [
+        1,
+        null,
+        3,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 113.39245349566409,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/B/heldout": {
+    "improved": {
+      "board_values": [
+        32,
+        128,
+        2,
+        2048,
+        16,
+        64,
+        256,
+        512,
+        8,
+        8,
+        2,
+        0,
+        4,
+        0,
+        2,
+        0
+      ],
+      "paid2048": true,
+      "step": 1404,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        14743.431574755909,
+        13960.588591587544,
+        10796.958041748407,
+        14662.327963584661
+      ],
+      "base_q": [
+        14715.250543355942,
+        13897.141269683838,
+        3122.669753551483,
+        14720.304330587387
+      ],
+      "residual": [
+        134.9775390625,
+        -173.0968017578125,
+        103.37996673583984,
+        -74.77376556396484
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 81.1036111712474,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        256,
+        512,
+        256,
+        64,
+        128,
+        32,
+        16,
+        2,
+        2,
+        0,
+        0,
+        8,
+        2,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 581,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        22160.15713551839,
+        22213.717868499756,
+        12232.854135419428,
+        22274.854892425537
+      ],
+      "base_q": [
+        21984.135864257812,
+        22203.425354003906,
+        6671.665978312492,
+        22356.45330429077
+      ],
+      "residual": [
+        245.83326721191406,
+        -170.42715454101562,
+        136.34603881835938,
+        -263.4123229980469
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 114.69775690714596,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/B/fixed": {
+    "improved": {
+      "board_values": [
+        256,
+        1024,
+        128,
+        32,
+        4,
+        8,
+        16,
+        2,
+        2,
+        2,
+        8,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      "paid2048": false,
+      "step": 669,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18994.5480682373,
+        18914.63518981934,
+        15089.937115859986,
+        18915.878052484986
+      ],
+      "base_q": [
+        18970.911350250244,
+        18699.649215698242,
+        16423.57694554329,
+        18979.923461914062
+      ],
+      "residual": [
+        248.44615173339844,
+        -159.11280822753906,
+        134.64425659179688,
+        -277.2768859863281
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 78.67001575231552,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        256,
+        32,
+        8,
+        2,
+        2,
+        16,
+        2,
+        2,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 176,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25000.78702828544,
+        25086.490969412665,
+        19038.5187866824,
+        25122.314481026788
+      ],
+      "base_q": [
+        24900.775299072266,
+        25011.97396850586,
+        13248.94320011139,
+        25040.917419433594
+      ],
+      "residual": [
+        222.05697631835938,
+        -129.9629364013672,
+        116.72119140625,
+        -262.740478515625
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 121.5274527413494,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/C/training": {
+    "improved": {
+      "board_values": [
+        64,
+        256,
+        2,
+        4096,
+        32,
+        64,
+        2048,
+        128,
+        8,
+        4,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "paid2048": true,
+      "step": 3073,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        13268.056389665604,
+        13178.543946084976,
+        9933.00396387577,
+        13224.842834777832
+      ],
+      "base_q": [
+        13211.43007850647,
+        13224.211990356445,
+        2656.9021498560905,
+        13210.204774856567
+      ],
+      "residual": [
+        344.2737731933594,
+        -416.8475646972656,
+        -97.15715026855469,
+        -91.96210479736328
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 89.51244358062831,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        128,
+        512,
+        2048,
+        0,
+        0,
+        4,
+        256,
+        0,
+        2,
+        4,
+        8,
+        0,
+        2,
+        0,
+        4
+      ],
+      "paid2048": true,
+      "step": 1372,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17582.866194915776,
+        17724.84087073028,
+        14469.578081803664,
+        16518.634703102114
+      ],
+      "base_q": [
+        17752.044288635254,
+        17860.605461120605,
+        3783.0825875401497,
+        15582.678274154663
+      ],
+      "residual": [
+        318.4628601074219,
+        -344.2158508300781,
+        -88.16291809082031,
+        -125.5528793334961
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 141.97467581450474,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/C/heldout": {
+    "improved": {
+      "board_values": [
+        4096,
+        256,
+        32,
+        2,
+        8,
+        8,
+        2,
+        0,
+        8,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 2006,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19412.72597732544,
+        19325.59113197327,
+        17200.210724788245,
+        19234.98515205383
+      ],
+      "base_q": [
+        19097.39500427246,
+        19394.958724975586,
+        14793.101556509733,
+        19127.128631591797
+      ],
+      "residual": [
+        290.4433288574219,
+        -298.1142578125,
+        -78.48967742919922,
+        -125.0394058227539
+      ],
+      "rank_before": [
+        3,
+        1,
+        4,
+        2
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 87.1348453521714,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        128,
+        512,
+        128,
+        32,
+        64,
+        32,
+        4,
+        4,
+        0,
+        2,
+        8,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 412,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23081.73387603759,
+        22974.092620506286,
+        16235.474934949876,
+        23221.587064476018
+      ],
+      "base_q": [
+        23201.530670166016,
+        22869.37530517578,
+        10356.625098228455,
+        23243.75016784668
+      ],
+      "residual": [
+        415.02545166015625,
+        -366.0816650390625,
+        -106.10786437988281,
+        -234.2404327392578
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 139.85318843842833,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/C/fixed": {
+    "improved": {
+      "board_values": [
+        4096,
+        1024,
+        256,
+        128,
+        0,
+        8,
+        64,
+        16,
+        2,
+        0,
+        2,
+        8,
+        0,
+        0,
+        0,
+        2
+      ],
+      "paid2048": true,
+      "step": 2536,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15951.27837535858,
+        15870.82163963318,
+        11104.756592330932,
+        15686.908542378742
+      ],
+      "base_q": [
+        15917.667179107666,
+        16035.81895828247,
+        5388.142377376556,
+        14363.739715576172
+      ],
+      "residual": [
+        338.1068420410156,
+        -332.8819580078125,
+        -91.53067016601562,
+        -158.740234375
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 80.4567357254,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        512,
+        64,
+        8,
+        8,
+        8,
+        8,
+        2,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 303,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        23731.863739013676,
+        23875.22744794573,
+        20025.18640814424,
+        23546.913936270994
+      ],
+      "base_q": [
+        23623.785552978516,
+        23831.892211914062,
+        17151.77837085724,
+        23448.087188720703
+      ],
+      "residual": [
+        374.1612548828125,
+        -344.7525329589844,
+        -96.35169219970703,
+        -198.53004455566406
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 143.36370893205458,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/D/training": {
+    "improved": {
+      "board_values": [
+        32,
+        64,
+        1024,
+        2048,
+        4,
+        32,
+        8,
+        4,
+        0,
+        0,
+        2,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 1482,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19502.516176486017,
+        19223.971542854306,
+        15512.643681275842,
+        19409.971020889283
+      ],
+      "base_q": [
+        19261.013830184937,
+        19117.871860027313,
+        6925.724461555481,
+        19440.247844696045
+      ],
+      "residual": [
+        213.14398193359375,
+        -214.79141235351562,
+        154.17469787597656,
+        -182.99850463867188
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 92.54515559673382,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2048,
+        512,
+        4,
+        16,
+        256,
+        4096,
+        128,
+        2,
+        0,
+        16,
+        8,
+        2,
+        0,
+        2,
+        4,
+        2
+      ],
+      "paid2048": true,
+      "step": 3230,
+      "legal": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "teacher_q": [
+        10387.565848318734,
+        null,
+        7780.694839453698,
+        10518.388468074798
+      ],
+      "base_q": [
+        10520.673295974731,
+        null,
+        2935.3561220169067,
+        10674.3715467453
+      ],
+      "residual": [
+        315.2968444824219,
+        null,
+        211.99778747558594,
+        -298.57073974609375
+      ],
+      "rank_before": [
+        2,
+        null,
+        3,
+        1
+      ],
+      "rank_after": [
+        1,
+        null,
+        3,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 130.82261975606343,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/D/heldout": {
+    "improved": {
+      "board_values": [
+        64,
+        128,
+        256,
+        2048,
+        16,
+        64,
+        32,
+        16,
+        8,
+        2,
+        0,
+        0,
+        2,
+        4,
+        0,
+        2
+      ],
+      "paid2048": true,
+      "step": 1199,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18171.358530426023,
+        18085.52944310506,
+        11392.450941777726,
+        17928.64435272217
+      ],
+      "base_q": [
+        17886.667446136475,
+        18131.922496795654,
+        5570.351499080658,
+        17664.53290939331
+      ],
+      "residual": [
+        211.94627380371094,
+        -225.43228149414062,
+        152.98483276367188,
+        -173.14520263671875
+      ],
+      "rank_before": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 0,
+      "base_action": 1,
+      "residual_action": 0,
+      "base_regret": 85.82908732096257,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        8,
+        32,
+        8,
+        4,
+        8,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid2048": false,
+      "step": 31,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        25866.770080566406,
+        25641.306775665285,
+        23628.657120656968,
+        26000.08461570741
+      ],
+      "base_q": [
+        25799.688262939453,
+        25305.60870361328,
+        21998.03778076172,
+        26104.06381225586
+      ],
+      "residual": [
+        286.54547119140625,
+        -242.50318908691406,
+        189.73985290527344,
+        -269.244384765625
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 0.0,
+      "residual_regret": 133.31453514100212,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "3/D/fixed": {
+    "improved": {
+      "board_values": [
+        64,
+        512,
+        1024,
+        4096,
+        8,
+        64,
+        32,
+        8,
+        0,
+        8,
+        4,
+        0,
+        4,
+        2,
+        0,
+        0
+      ],
+      "paid2048": true,
+      "step": 2645,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16334.55387248993,
+        16099.812869632244,
+        13596.21034166366,
+        16251.388490867615
+      ],
+      "base_q": [
+        16212.043581008911,
+        16187.66114616394,
+        6104.310325168073,
+        16315.132120132446
+      ],
+      "residual": [
+        227.45985412597656,
+        -236.76466369628906,
+        163.43539428710938,
+        -188.50088500976562
+      ],
+      "rank_before": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "teacher_action": 0,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 83.16538162231518,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        64,
+        128,
+        64,
+        16,
+        0,
+        8,
+        32,
+        8,
+        0,
+        4,
+        8,
+        4,
+        2,
+        0,
+        0,
+        2
+      ],
+      "paid2048": false,
+      "step": 150,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24919.31811447144,
+        25116.583286132813,
+        17491.33315730095,
+        25060.13843444824
+      ],
+      "base_q": [
+        24857.37530517578,
+        24982.63784790039,
+        11970.91764831543,
+        24990.88882446289
+      ],
+      "residual": [
+        340.4730224609375,
+        -280.07476806640625,
+        222.74288940429688,
+        -323.3087463378906
+      ],
+      "rank_before": [
+        3,
+        2,
+        4,
+        1
+      ],
+      "rank_after": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 0,
+      "base_regret": 56.44485168457322,
+      "residual_regret": 197.26517166137273,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/A/training": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        4,
+        4,
+        32,
+        256,
+        64,
+        32,
+        512,
+        2048,
+        1024,
+        512
+      ],
+      "paid2048": true,
+      "step": 2023,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        4849.374527740478,
+        7342.98653930664,
+        7427.130551280975,
+        7237.7237277030945
+      ],
+      "base_q": [
+        2128.238163948059,
+        7493.898564338684,
+        7484.881672859192,
+        7038.275631904602
+      ],
+      "residual": [
+        216.02276611328125,
+        -181.94424438476562,
+        200.5886993408203,
+        -134.31590270996094
+      ],
+      "rank_before": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rank_after": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "teacher_action": 2,
+      "base_action": 1,
+      "residual_action": 2,
+      "base_regret": 84.14401197433472,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        8,
+        16,
+        64,
+        8,
+        8,
+        128,
+        1024,
+        128
+      ],
+      "paid2048": false,
+      "step": 630,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17944.46741995613,
+        21788.213827006024,
+        21786.12074608803,
+        21909.1471282959
+      ],
+      "base_q": [
+        11050.584845542908,
+        21822.314529418945,
+        21800.416347026825,
+        21897.678756713867
+      ],
+      "residual": [
+        243.2152557373047,
+        -320.6965637207031,
+        264.781982421875,
+        -55.25786209106445
+      ],
+      "rank_before": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 123.02638220787048,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/A/heldout": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        4,
+        2,
+        0,
+        16,
+        4,
+        32,
+        64,
+        2048,
+        256,
+        64,
+        128,
+        1024,
+        512
+      ],
+      "paid2048": true,
+      "step": 1883,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        7199.623494892119,
+        13771.635160243513,
+        13453.440271093847,
+        13371.498118814829
+      ],
+      "base_q": [
+        4238.651683330536,
+        13390.80179977417,
+        13373.669271469116,
+        13639.490413546562
+      ],
+      "residual": [
+        198.2478790283203,
+        -156.92266845703125,
+        173.2623291015625,
+        -119.83917236328125
+      ],
+      "rank_before": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 400.1370414286848,
+      "residual_regret": 318.1948891496668,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        2,
+        0,
+        8,
+        16,
+        4096,
+        256,
+        8,
+        32,
+        64,
+        4
+      ],
+      "paid2048": true,
+      "step": 2040,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15817.281036881604,
+        19185.722075907386,
+        19189.166001272202,
+        19308.521864954626
+      ],
+      "base_q": [
+        11367.326536536217,
+        18950.593057632446,
+        19122.282002449036,
+        19302.56343269348
+      ],
+      "residual": [
+        171.85775756835938,
+        -126.92755889892578,
+        137.72193908691406,
+        -98.42247009277344
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 119.35586368242366,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/A/fixed": {
+    "improved": {
+      "board_values": [
+        2,
+        0,
+        0,
+        4,
+        0,
+        2,
+        4,
+        8,
+        32,
+        64,
+        32,
+        16,
+        64,
+        128,
+        256,
+        64
+      ],
+      "paid2048": false,
+      "step": 307,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        14059.740707906089,
+        25207.22049166361,
+        25471.64827365875,
+        25397.52977396647
+      ],
+      "base_q": [
+        10439.576435089111,
+        25186.422784805298,
+        25327.381072998047,
+        25398.77215576172
+      ],
+      "residual": [
+        257.0789489746094,
+        -320.08587646484375,
+        278.1657409667969,
+        -82.15895080566406
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 74.11849969227842,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        8,
+        128,
+        32,
+        32,
+        4,
+        2048,
+        512,
+        256,
+        64
+      ],
+      "paid2048": true,
+      "step": 1405,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        12626.686944570542,
+        19439.17476539612,
+        19876.80629360199,
+        19999.591108512876
+      ],
+      "base_q": [
+        5980.181303918362,
+        19374.681755065918,
+        19675.67271232605,
+        20001.237161636353
+      ],
+      "residual": [
+        212.15090942382812,
+        -176.8924102783203,
+        194.79974365234375,
+        -130.8142852783203
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 122.78481491088678,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/B/training": {
+    "improved": {
+      "board_values": [
+        4,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        64,
+        32,
+        4,
+        2,
+        2048,
+        512,
+        16,
+        4
+      ],
+      "paid2048": true,
+      "step": 1231,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17060.02170389175,
+        19442.4327129364,
+        19558.990925483704,
+        19476.960732803345
+      ],
+      "base_q": [
+        10035.900852680206,
+        19417.83638572693,
+        19302.42520713806,
+        19480.53901863098
+      ],
+      "residual": [
+        145.8822784423828,
+        -125.02216339111328,
+        123.30070495605469,
+        -68.18829345703125
+      ],
+      "rank_before": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 82.0301926803586,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        2,
+        4,
+        0,
+        8,
+        16,
+        32,
+        4
+      ],
+      "paid2048": false,
+      "step": 30,
+      "legal": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "teacher_q": [
+        25045.995634329312,
+        27267.53937959671,
+        null,
+        27151.244641685487
+      ],
+      "base_q": [
+        16091.171843528748,
+        27237.682693481445,
+        null,
+        27217.519897460938
+      ],
+      "residual": [
+        125.72526550292969,
+        -169.967041015625,
+        null,
+        -16.434030532836914
+      ],
+      "rank_before": [
+        3,
+        1,
+        null,
+        2
+      ],
+      "rank_after": [
+        3,
+        2,
+        null,
+        1
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 116.29473791122291,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/B/heldout": {
+    "improved": {
+      "board_values": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        4,
+        8,
+        2,
+        0,
+        64,
+        128,
+        512,
+        64
+      ],
+      "paid2048": false,
+      "step": 349,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        18917.55187920162,
+        25205.62674636841,
+        25285.334395490376,
+        25289.404917689735
+      ],
+      "base_q": [
+        10289.348542124033,
+        25234.727653503418,
+        25220.59796142578,
+        25218.11083984375
+      ],
+      "residual": [
+        173.87110900878906,
+        -359.6875,
+        254.92001342773438,
+        20.59716033935547
+      ],
+      "rank_before": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 1,
+      "residual_action": 2,
+      "base_regret": 83.77817132132623,
+      "residual_regret": 4.070522199359402,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        4,
+        2,
+        2,
+        0,
+        4,
+        4,
+        32,
+        512,
+        64,
+        8,
+        64,
+        4096,
+        1024,
+        512
+      ],
+      "paid2048": true,
+      "step": 2880,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        6559.419920277595,
+        10874.260368442536,
+        10767.130917167664,
+        10327.041246318817
+      ],
+      "base_q": [
+        2019.927232503891,
+        10913.441009521484,
+        10653.859874725342,
+        10460.437881469727
+      ],
+      "residual": [
+        161.8283233642578,
+        -170.1540069580078,
+        159.52957153320312,
+        -71.65937805175781
+      ],
+      "rank_before": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rank_after": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 107.12945127487183,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/B/fixed": {
+    "improved": {
+      "board_values": [
+        0,
+        2,
+        2,
+        0,
+        4,
+        4,
+        2,
+        0,
+        16,
+        64,
+        16,
+        2,
+        128,
+        256,
+        1024,
+        4096
+      ],
+      "paid2048": true,
+      "step": 2559,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15315.535121512414,
+        17625.37347492218,
+        17722.41217126846,
+        17643.568912906645
+      ],
+      "base_q": [
+        8399.711952209473,
+        17543.793034553528,
+        17550.827332496643,
+        17749.951592445374
+      ],
+      "residual": [
+        172.9786834716797,
+        -231.3339385986328,
+        195.31207275390625,
+        -49.85171127319336
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 78.84325836181597,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        4,
+        8,
+        16,
+        256,
+        128,
+        64,
+        32,
+        64,
+        512,
+        1024,
+        256
+      ],
+      "paid2048": false,
+      "step": 1059,
+      "legal": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "teacher_q": [
+        9236.173511767387,
+        19018.24611983299,
+        null,
+        18901.07207732201
+      ],
+      "base_q": [
+        1164.0803388357162,
+        19048.80788421631,
+        null,
+        18861.98632335663
+      ],
+      "residual": [
+        183.03668212890625,
+        -339.35052490234375,
+        null,
+        -21.17435073852539
+      ],
+      "rank_before": [
+        3,
+        1,
+        null,
+        2
+      ],
+      "rank_after": [
+        3,
+        2,
+        null,
+        1
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 117.17404251098196,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/C/training": {
+    "improved": {
+      "board_values": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        8,
+        32,
+        32,
+        8,
+        64,
+        128,
+        256,
+        64
+      ],
+      "paid2048": false,
+      "step": 278,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17885.929389009478,
+        25789.331146676202,
+        25896.68802001953,
+        25810.34514574324
+      ],
+      "base_q": [
+        9387.829037189484,
+        25493.462600708008,
+        25552.51505279541,
+        25861.098922729492
+      ],
+      "residual": [
+        211.00611877441406,
+        -372.455810546875,
+        336.1632080078125,
+        -140.4383087158203
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 86.3428742762917,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        8,
+        32,
+        8,
+        0,
+        8,
+        64,
+        1024,
+        256
+      ],
+      "paid2048": false,
+      "step": 628,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        19550.38001291752,
+        22325.48555712019,
+        22438.825676441193,
+        22576.51463797433
+      ],
+      "base_q": [
+        10906.14458656311,
+        22304.077865600586,
+        22166.015670776367,
+        22470.61735534668
+      ],
+      "residual": [
+        219.4894561767578,
+        -401.6390686035156,
+        356.5506591796875,
+        -136.31405639648438
+      ],
+      "rank_before": [
+        4,
+        2,
+        3,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 137.68896153313835,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/C/heldout": {
+    "improved": {
+      "board_values": [
+        2,
+        0,
+        2,
+        0,
+        8,
+        32,
+        2,
+        0,
+        128,
+        2048,
+        128,
+        4,
+        16,
+        512,
+        1024,
+        4
+      ],
+      "paid2048": true,
+      "step": 1772,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        5992.878498475552,
+        7985.177015900611,
+        8068.41570571184,
+        8254.02987370491
+      ],
+      "base_q": [
+        3838.2478981018066,
+        8363.296691417694,
+        8223.748374938965,
+        8143.007490634918
+      ],
+      "residual": [
+        188.6056365966797,
+        -263.2794189453125,
+        264.3248596191406,
+        -164.6802978515625
+      ],
+      "rank_before": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rank_after": [
+        4,
+        2,
+        1,
+        3
+      ],
+      "teacher_action": 3,
+      "base_action": 1,
+      "residual_action": 2,
+      "base_regret": 268.8528578042997,
+      "residual_regret": 185.61416799307062,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        4,
+        0,
+        0,
+        2,
+        16,
+        4,
+        0,
+        0,
+        32,
+        64,
+        32,
+        2,
+        64,
+        128,
+        256,
+        64
+      ],
+      "paid2048": false,
+      "step": 295,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16068.55645111084,
+        24941.215242767335,
+        24920.462553634643,
+        25052.374732208253
+      ],
+      "base_q": [
+        6736.8126745224,
+        24323.6735496521,
+        25101.312774658203,
+        25136.56365966797
+      ],
+      "residual": [
+        248.14073181152344,
+        -470.25555419921875,
+        417.502197265625,
+        -152.12257385253906
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 131.9121785736097,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/C/fixed": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        2,
+        16,
+        2,
+        4,
+        1024,
+        256
+      ],
+      "paid2048": false,
+      "step": 601,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        21035.681981084123,
+        22762.495070139565,
+        22692.260337567328,
+        22614.198375659522
+      ],
+      "base_q": [
+        15866.435317993164,
+        22224.708137512207,
+        22534.948912143707,
+        22815.234382629395
+      ],
+      "residual": [
+        182.81639099121094,
+        -316.0966491699219,
+        278.4288330078125,
+        -109.80467224121094
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 148.2966944800428,
+      "residual_regret": 70.23473257223668,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        4,
+        0,
+        0,
+        0,
+        16,
+        4,
+        2,
+        2,
+        128,
+        32,
+        8,
+        4,
+        256,
+        512,
+        1024,
+        128
+      ],
+      "paid2048": false,
+      "step": 973,
+      "legal": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "teacher_q": [
+        12449.98540567259,
+        22635.84996623993,
+        null,
+        22501.683239841463
+      ],
+      "base_q": [
+        9011.135052204132,
+        22560.844257354736,
+        null,
+        22452.878524780273
+      ],
+      "residual": [
+        271.766845703125,
+        -536.2128295898438,
+        null,
+        -172.8255615234375
+      ],
+      "rank_before": [
+        3,
+        1,
+        null,
+        2
+      ],
+      "rank_after": [
+        3,
+        2,
+        null,
+        1
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 3,
+      "base_regret": 0.0,
+      "residual_regret": 134.1667263984673,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/D/training": {
+    "improved": {
+      "board_values": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        2,
+        32,
+        2,
+        64,
+        128,
+        512,
+        64
+      ],
+      "paid2048": false,
+      "step": 367,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17597.42730234691,
+        24834.81092387608,
+        24976.531742749903,
+        24890.36900068011
+      ],
+      "base_q": [
+        11861.167206764221,
+        24782.343536376953,
+        24856.049591064453,
+        24905.747955322266
+      ],
+      "residual": [
+        274.58282470703125,
+        -480.4447326660156,
+        367.30426025390625,
+        -135.56454467773438
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 86.16274206979142,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        0,
+        0,
+        2,
+        4,
+        8,
+        0,
+        0,
+        16,
+        32,
+        8,
+        2,
+        128,
+        256,
+        512,
+        64
+      ],
+      "paid2048": false,
+      "step": 468,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        16927.493143081665,
+        24577.963407554627,
+        24407.720980725684,
+        24546.651297011373
+      ],
+      "base_q": [
+        11508.060545682907,
+        24154.959060668945,
+        24457.040557861328,
+        24529.67372518778
+      ],
+      "residual": [
+        313.44403076171875,
+        -566.5877685546875,
+        427.9012145996094,
+        -143.1409912109375
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 31.312110543254676,
+      "residual_regret": 170.24242682894328,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/D/heldout": {
+    "improved": {
+      "board_values": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        2,
+        2,
+        4,
+        16,
+        64,
+        32
+      ],
+      "paid2048": false,
+      "step": 50,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        24248.13879579438,
+        27098.379672919382,
+        27181.919958835188,
+        27178.01707399157
+      ],
+      "base_q": [
+        12328.052904129028,
+        27101.323348999023,
+        27036.88134765625,
+        26920.46842956543
+      ],
+      "residual": [
+        239.633056640625,
+        -417.7270812988281,
+        319.0149841308594,
+        -117.83261108398438
+      ],
+      "rank_before": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 1,
+      "residual_action": 2,
+      "base_regret": 83.54028591580573,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        2,
+        64,
+        16,
+        8,
+        4,
+        128,
+        512,
+        64
+      ],
+      "paid2048": false,
+      "step": 368,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        20242.472619419095,
+        24027.80849746704,
+        23894.935565719603,
+        23925.932974090578
+      ],
+      "base_q": [
+        19870.05931186676,
+        24080.353546142578,
+        24073.004486083984,
+        24000.53448486328
+      ],
+      "residual": [
+        278.03790283203125,
+        -488.4734802246094,
+        372.4309997558594,
+        -135.26683044433594
+      ],
+      "rank_before": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 1,
+      "base_action": 1,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 132.87293174743536,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  },
+  "4/D/fixed": {
+    "improved": {
+      "board_values": [
+        0,
+        2,
+        2,
+        0,
+        4,
+        4,
+        2,
+        0,
+        16,
+        64,
+        16,
+        2,
+        128,
+        256,
+        1024,
+        4096
+      ],
+      "paid2048": true,
+      "step": 2559,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        15315.535121512414,
+        17625.37347492218,
+        17722.41217126846,
+        17643.568912906645
+      ],
+      "base_q": [
+        8399.711952209473,
+        17543.793034553528,
+        17550.827332496643,
+        17749.951592445374
+      ],
+      "residual": [
+        239.26934814453125,
+        -379.5848693847656,
+        308.075439453125,
+        -152.15252685546875
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 2,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 78.84325836181597,
+      "residual_regret": 0.0,
+      "representative": "nearest to median absolute change within this subset"
+    },
+    "worsened": {
+      "board_values": [
+        2,
+        0,
+        0,
+        2,
+        4,
+        2,
+        0,
+        0,
+        8,
+        64,
+        16,
+        2,
+        64,
+        128,
+        256,
+        64
+      ],
+      "paid2048": false,
+      "step": 277,
+      "legal": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "teacher_q": [
+        17261.000095014573,
+        25630.680169067382,
+        25681.34119934082,
+        25815.07468322754
+      ],
+      "base_q": [
+        7769.089587181807,
+        25634.182678222656,
+        25648.450744628906,
+        25805.34048461914
+      ],
+      "residual": [
+        303.1598815917969,
+        -542.2952880859375,
+        411.1758728027344,
+        -142.49436950683594
+      ],
+      "rank_before": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "rank_after": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "teacher_action": 3,
+      "base_action": 3,
+      "residual_action": 2,
+      "base_regret": 0.0,
+      "residual_regret": 133.73348388672093,
+      "representative": "nearest to median absolute change within this subset"
+    }
+  }
+}
