@@ -1,0 +1,9 @@
+{
+  "boards": 10000,
+  "game_trajectories": 5,
+  "zero_model_sha256": "a7c1c51881b16b3caecabbfb3c2d489b53e63be6b3c3e4d8c040557eff11478e",
+  "overfit_states": 128,
+  "overfit_accuracy": 1.0,
+  "overfit_loss": 2.8788839699700475e-05,
+  "weights_unchanged": true
+}
