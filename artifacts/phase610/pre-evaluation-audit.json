@@ -1,0 +1,8 @@
+{
+  "model_count": 10,
+  "validation_board_checks": 2000,
+  "cpu_torch_action_mismatches": 0,
+  "max_abs_q_difference": 0.00018310546875,
+  "bound_and_200_margin_verified": true,
+  "updates_per_condition": 160
+}

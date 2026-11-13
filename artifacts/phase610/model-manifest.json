@@ -1,0 +1,325 @@
+{
+  "models": {
+    "0/A": {
+      "path": "runs\\phase610-main\\models\\0\\A\\student.npz",
+      "sha256": "3a977bdf3de59fc7680bb22902422234781b31ac0144e88fbf5e2932461d5bef",
+      "metadata": {
+        "model": 0,
+        "condition": "A",
+        "dataset_sha256": "c869088393f77c85c332bfd37eb15b031e91735ed90a57dba4664abc7a187ae3",
+        "bound": null
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.790509809589386,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.784602494430542,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7829361472129822,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7814026916503907,
+          "updates": 40
+        }
+      ]
+    },
+    "0/B": {
+      "path": "runs\\phase610-main\\models\\0\\B\\student.npz",
+      "sha256": "e07160050e473d89f7f2c2a912c73bf7f767428d9f47f593823235efe7b4e8dd",
+      "metadata": {
+        "model": 0,
+        "condition": "B",
+        "dataset_sha256": "c869088393f77c85c332bfd37eb15b031e91735ed90a57dba4664abc7a187ae3",
+        "bound": 100
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7927821522712708,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7895420955657959,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7895381643295288,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7895371067047119,
+          "updates": 40
+        }
+      ]
+    },
+    "1/A": {
+      "path": "runs\\phase610-main\\models\\1\\A\\student.npz",
+      "sha256": "cdb22980eac1c60131c00a5036907cfd4194976c9f131dcefab4e99809b40746",
+      "metadata": {
+        "model": 1,
+        "condition": "A",
+        "dataset_sha256": "9faa1b7c41ce20237d1ed12220cff740df82bd51a8e97a20dba1499f2636b4cc",
+        "bound": null
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7896576084136963,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.783558259677887,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7824308556556702,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7813463500022888,
+          "updates": 40
+        }
+      ]
+    },
+    "1/B": {
+      "path": "runs\\phase610-main\\models\\1\\B\\student.npz",
+      "sha256": "adda6ef88f1e70ac9d30a97b87165bfa584070b38e0a034844090af4b60207c4",
+      "metadata": {
+        "model": 1,
+        "condition": "B",
+        "dataset_sha256": "9faa1b7c41ce20237d1ed12220cff740df82bd51a8e97a20dba1499f2636b4cc",
+        "bound": 100
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7936273200035096,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7904396024703979,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7904381814956665,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7904379524230957,
+          "updates": 40
+        }
+      ]
+    },
+    "2/A": {
+      "path": "runs\\phase610-main\\models\\2\\A\\student.npz",
+      "sha256": "d19331697e51bf4cb01c6acfb5a6287517919cbf6d520ff8561df427d8a6a7fe",
+      "metadata": {
+        "model": 2,
+        "condition": "A",
+        "dataset_sha256": "b946092a67f9b04ed856fd428386c2018b1b92848876e182f47d0e711411097d",
+        "bound": null
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7814650218009949,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7736280466079712,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7728640453338623,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7718341061592102,
+          "updates": 40
+        }
+      ]
+    },
+    "2/B": {
+      "path": "runs\\phase610-main\\models\\2\\B\\student.npz",
+      "sha256": "11a078e169bab5139fb1a0a765073a0bc7aacfb51231833d8ad154137f395729",
+      "metadata": {
+        "model": 2,
+        "condition": "B",
+        "dataset_sha256": "b946092a67f9b04ed856fd428386c2018b1b92848876e182f47d0e711411097d",
+        "bound": 100
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7858290382385253,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.781948215675354,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7819461019515991,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7819456253051758,
+          "updates": 40
+        }
+      ]
+    },
+    "3/A": {
+      "path": "runs\\phase610-main\\models\\3\\A\\student.npz",
+      "sha256": "dbd62bbe7dca2f7af7097507605fb533432de809bf32cf373a3c3baa55c3b6e8",
+      "metadata": {
+        "model": 3,
+        "condition": "A",
+        "dataset_sha256": "87e72db41fa69497927199ea5a0a4ce36969f1eb47955ec30fd4944630e072a6",
+        "bound": null
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7956383162498474,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7902538391113281,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7887577093124389,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7874938033103943,
+          "updates": 40
+        }
+      ]
+    },
+    "3/B": {
+      "path": "runs\\phase610-main\\models\\3\\B\\student.npz",
+      "sha256": "06aced3a9b6c40bfea309edca21963052fc7e1c49eb16649d5acf98da260aa1f",
+      "metadata": {
+        "model": 3,
+        "condition": "B",
+        "dataset_sha256": "87e72db41fa69497927199ea5a0a4ce36969f1eb47955ec30fd4944630e072a6",
+        "bound": 100
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7983334101676941,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7951494614601136,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7951457948684693,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7951452345848083,
+          "updates": 40
+        }
+      ]
+    },
+    "4/A": {
+      "path": "runs\\phase610-main\\models\\4\\A\\student.npz",
+      "sha256": "6d4a2a1325685b07fe85e7035762cba767f5171ba6622cbe2f4928fae2aa96bc",
+      "metadata": {
+        "model": 4,
+        "condition": "A",
+        "dataset_sha256": "c2f402ada082639ff3b794c1c4b557cabae88d3930ac8da2ed3820c5e8762798",
+        "bound": null
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7643376230239868,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7540356723785401,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7521493403434754,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7508915632247924,
+          "updates": 40
+        }
+      ]
+    },
+    "4/B": {
+      "path": "runs\\phase610-main\\models\\4\\B\\student.npz",
+      "sha256": "29ab964af56ca01f05832363ff0ea023ce872fce294d7cee70879f241b0290b2",
+      "metadata": {
+        "model": 4,
+        "condition": "B",
+        "dataset_sha256": "c2f402ada082639ff3b794c1c4b557cabae88d3930ac8da2ed3820c5e8762798",
+        "bound": 100
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "loss": 0.7692697405815124,
+          "updates": 40
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7655232992172242,
+          "updates": 40
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7651964659690857,
+          "updates": 40
+        },
+        {
+          "epoch": 4,
+          "loss": 0.7646102676391602,
+          "updates": 40
+        }
+      ]
+    }
+  },
+  "elapsed": 40.249999999992724
+}
