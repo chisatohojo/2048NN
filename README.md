@@ -1473,3 +1473,19 @@ games:
 .\.venv\Scripts\python.exe -m scripts.verify_phase67
 .\.venv\Scripts\python.exe -m scripts.analyze_phase67
 ```
+
+## Phase 6.8: N-Tuple residual distillation
+
+The fixed-budget development experiment compared teacher and fixed-policy
+mixture data with ordinary and gap-weighted classification losses. All four
+residual conditions underperformed the original one-step model on 2048 and
+4096 reach. The default arena model remains unchanged. See the
+[Phase 6.8 report](docs/phase68-report.md) and
+[preregistration](docs/phase68-preregistration.md).
+
+Verify artifacts and reproduce saved analysis without replaying games:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.verify_phase68
+.\.venv\Scripts\python.exe -m scripts.analyze_phase68_portable
+```

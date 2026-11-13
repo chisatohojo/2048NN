@@ -1,0 +1,457 @@
+{
+  "paired_game_seeds": 200,
+  "partial": false,
+  "conditions": {
+    "A": {
+      "games": 1000,
+      "score": 22400.376,
+      "median_score": 20068.0,
+      "ms_per_move": 0.0055849364049790975,
+      "truncated": 0,
+      "visited_agreement": 0.6362218433450443,
+      "visited_regret": 88.2321026577092,
+      "2048": {
+        "rate": 0.463,
+        "count": 463,
+        "per_model": [
+          0.39,
+          0.47,
+          0.5,
+          0.43,
+          0.525
+        ]
+      },
+      "4096": {
+        "rate": 0.025,
+        "count": 25,
+        "per_model": [
+          0.005,
+          0.04,
+          0.02,
+          0.045,
+          0.015
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "B": {
+      "games": 1000,
+      "score": 22714.916,
+      "median_score": 21016.0,
+      "ms_per_move": 0.005571951673128772,
+      "truncated": 0,
+      "visited_agreement": 0.6367428420134461,
+      "visited_regret": 86.94041049353918,
+      "2048": {
+        "rate": 0.482,
+        "count": 482,
+        "per_model": [
+          0.385,
+          0.415,
+          0.54,
+          0.535,
+          0.535
+        ]
+      },
+      "4096": {
+        "rate": 0.025,
+        "count": 25,
+        "per_model": [
+          0.005,
+          0.02,
+          0.03,
+          0.03,
+          0.04
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "C": {
+      "games": 1000,
+      "score": 20523.776,
+      "median_score": 17780.0,
+      "ms_per_move": 0.00557798411136465,
+      "truncated": 0,
+      "visited_agreement": 0.6246989516538002,
+      "visited_regret": 98.19117006592818,
+      "2048": {
+        "rate": 0.399,
+        "count": 399,
+        "per_model": [
+          0.345,
+          0.395,
+          0.41,
+          0.405,
+          0.44
+        ]
+      },
+      "4096": {
+        "rate": 0.016,
+        "count": 16,
+        "per_model": [
+          0.01,
+          0.01,
+          0.01,
+          0.03,
+          0.02
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "D": {
+      "games": 1000,
+      "score": 20702.828,
+      "median_score": 18082.0,
+      "ms_per_move": 0.005576669755699988,
+      "truncated": 0,
+      "visited_agreement": 0.6245344416294631,
+      "visited_regret": 100.03661625003551,
+      "2048": {
+        "rate": 0.412,
+        "count": 412,
+        "per_model": [
+          0.37,
+          0.405,
+          0.37,
+          0.445,
+          0.47
+        ]
+      },
+      "4096": {
+        "rate": 0.02,
+        "count": 20,
+        "per_model": [
+          0.025,
+          0.02,
+          0.02,
+          0.025,
+          0.01
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "E": {
+      "games": 1000,
+      "score": 28216.036,
+      "median_score": 28066.0,
+      "ms_per_move": 0.004511004862713439,
+      "truncated": 0,
+      "visited_agreement": 0.7000330856308902,
+      "visited_regret": 57.941913486355645,
+      "2048": {
+        "rate": 0.657,
+        "count": 657,
+        "per_model": [
+          0.54,
+          0.65,
+          0.64,
+          0.72,
+          0.735
+        ]
+      },
+      "4096": {
+        "rate": 0.084,
+        "count": 84,
+        "per_model": [
+          0.03,
+          0.075,
+          0.085,
+          0.115,
+          0.115
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "F": {
+      "games": 1000,
+      "score": 49995.224,
+      "median_score": 44892.0,
+      "ms_per_move": 0.07069291121582978,
+      "truncated": 10,
+      "visited_agreement": 1.0,
+      "visited_regret": 0.0,
+      "2048": {
+        "rate": 0.951,
+        "count": 951,
+        "per_model": [
+          0.93,
+          0.955,
+          0.975,
+          0.955,
+          0.94
+        ]
+      },
+      "4096": {
+        "rate": 0.482,
+        "count": 482,
+        "per_model": [
+          0.4,
+          0.49,
+          0.485,
+          0.49,
+          0.545
+        ]
+      },
+      "8192": {
+        "rate": 0.008,
+        "count": 8,
+        "per_model": [
+          0.005,
+          0.02,
+          0.01,
+          0.005,
+          0.0
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "B-A/2048": {
+      "mean": 0.018999999999999996,
+      "per_model": [
+        -0.005,
+        -0.055,
+        0.04,
+        0.105,
+        0.01
+      ],
+      "model_bonferroni8_interval": [
+        -0.12004528282361063,
+        0.1580452828236106
+      ],
+      "game_bonferroni8_interval": [
+        -0.035628125000000004,
+        0.07500000000000001
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "D-C/2048": {
+      "mean": 0.013000000000000001,
+      "per_model": [
+        0.025,
+        0.01,
+        -0.04,
+        0.04,
+        0.03
+      ],
+      "model_bonferroni8_interval": [
+        -0.06121635018527456,
+        0.08721635018527456
+      ],
+      "game_bonferroni8_interval": [
+        -0.04800000000000001,
+        0.076
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "C-A/2048": {
+      "mean": -0.064,
+      "per_model": [
+        -0.045,
+        -0.075,
+        -0.09,
+        -0.025,
+        -0.085
+      ],
+      "model_bonferroni8_interval": [
+        -0.12971058805148938,
+        0.0017105880514893673
+      ],
+      "game_bonferroni8_interval": [
+        -0.12462812499999999,
+        -0.008000000000000002
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "D-B/2048": {
+      "mean": -0.07,
+      "per_model": [
+        -0.015,
+        -0.01,
+        -0.17,
+        -0.09,
+        -0.065
+      ],
+      "model_bonferroni8_interval": [
+        -0.22361026854984045,
+        0.08361026854984044
+      ],
+      "game_bonferroni8_interval": [
+        -0.12300000000000001,
+        -0.010999999999999998
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "B-A/4096": {
+      "mean": 0.0,
+      "per_model": [
+        0.0,
+        -0.02,
+        0.01,
+        -0.015,
+        0.025
+      ],
+      "model_bonferroni8_interval": [
+        -0.04322399865295456,
+        0.04322399865295456
+      ],
+      "game_bonferroni8_interval": [
+        -0.018000000000000002,
+        0.018000000000000002
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "D-C/4096": {
+      "mean": 0.004000000000000001,
+      "per_model": [
+        0.015,
+        0.01,
+        0.01,
+        -0.005,
+        -0.01
+      ],
+      "model_bonferroni8_interval": [
+        -0.0215039228353541,
+        0.0295039228353541
+      ],
+      "game_bonferroni8_interval": [
+        -0.011628125,
+        0.018000000000000002
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "C-A/4096": {
+      "mean": -0.009,
+      "per_model": [
+        0.005,
+        -0.03,
+        -0.01,
+        -0.015,
+        0.005
+      ],
+      "model_bonferroni8_interval": [
+        -0.0436990578568762,
+        0.0256990578568762
+      ],
+      "game_bonferroni8_interval": [
+        -0.026000000000000002,
+        0.008
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    },
+    "D-B/4096": {
+      "mean": -0.004999999999999999,
+      "per_model": [
+        0.02,
+        0.0,
+        -0.01,
+        -0.005,
+        -0.03
+      ],
+      "model_bonferroni8_interval": [
+        -0.04741600219881907,
+        0.037416002198819076
+      ],
+      "game_bonferroni8_interval": [
+        -0.022000000000000002,
+        0.011000000000000001
+      ],
+      "note": "zero observed differences yield uninformative degenerate intervals"
+    }
+  },
+  "fixed_diagnostic": {
+    "A": {
+      "positions": 10000,
+      "agreement": 0.6434,
+      "mean_q_regret": 73.18629198113887
+    },
+    "B": {
+      "positions": 10000,
+      "agreement": 0.6459,
+      "mean_q_regret": 72.08898858595893
+    },
+    "C": {
+      "positions": 10000,
+      "agreement": 0.6288,
+      "mean_q_regret": 79.53506156372612
+    },
+    "D": {
+      "positions": 10000,
+      "agreement": 0.6285,
+      "mean_q_regret": 79.83629393439529
+    },
+    "E": {
+      "positions": 10000,
+      "agreement": 0.7056,
+      "mean_q_regret": 53.18063303397193
+    },
+    "F": {
+      "positions": 10000,
+      "agreement": 1.0,
+      "mean_q_regret": 0.0
+    }
+  },
+  "events": 6000,
+  "peak_rss": 351916032,
+  "elapsed": 1040.3599999999997,
+  "notes": [
+    "fixed diagnostic positions identical across policies within each model",
+    "game and model uncertainty intervals are separate, not joint",
+    "game results are exploratory development evaluation, not independent final evaluation"
+  ]
+}
