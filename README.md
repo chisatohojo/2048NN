@@ -1514,3 +1514,19 @@ See the [Phase 6.10 report](docs/phase610-report.md),
 .\.venv\Scripts\python.exe -m scripts.analyze_phase610
 .\.venv\Scripts\python.exe -m scripts.verify_phase610
 ```
+
+## Phase 6.11: exact and selective Expectimax
+
+An optimized two-ply search matched the reference actions on 10,000 saved
+positions and all 1,000 paired development games, with lower measured per-move
+time. Selective three-ply showed an uncertain 4096 improvement at substantially
+higher cost; the 99-board UI and default model remain unchanged. The old Phase
+6.8 verifier now checks the frozen manifests and permits only the explicitly
+known later package addition. See the [Phase 6.11 report](docs/phase611-report.md)
+and [registration](docs/phase611-preregistration.md).
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.analyze_phase611
+.\.venv\Scripts\python.exe -m scripts.verify_phase611
+.\.venv\Scripts\python.exe -m scripts.verify_phase68
+```

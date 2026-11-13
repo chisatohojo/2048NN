@@ -16,6 +16,9 @@ def test_phase68_frozen_configuration_allows_only_known_addition():
         current.replace("requires-python", "requires-python-tampered"),
         current.replace(', "learning_2048_phase610"', ""),
         current.replace(', "learning_2048_phase610"', ', "learning_2048_phase610", "bad"'),
+        current.replace(', "learning_2048_phase610"', "").replace(
+            '"src/learning_2048"', '"src/learning_2048", "learning_2048_phase610"'
+        ),
     ):
         with pytest.raises(ValueError):
             verify_frozen_pyproject(digest, tampered)

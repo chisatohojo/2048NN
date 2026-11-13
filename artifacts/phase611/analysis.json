@@ -1,0 +1,247 @@
+{
+  "paired_game_seeds": 200,
+  "partial": false,
+  "event_count": 3000,
+  "conditions": {
+    "A": {
+      "games": 1000,
+      "mean_score": 48688.06,
+      "median_score": 40906.0,
+      "mean_steps": 2362.795,
+      "ms_per_move": 0.07438149691361783,
+      "nodes_per_move": 37.00984511986863,
+      "truncated": 5,
+      "triggers": 0,
+      "trigger_rate": 0.0,
+      "aborts": 0,
+      "max_nodes_per_move": 0,
+      "max_tile_distribution": {
+        "512": 9,
+        "1024": 50,
+        "2048": 486,
+        "4096": 451,
+        "8192": 4
+      },
+      "2048": {
+        "rate": 0.941,
+        "count": 941,
+        "per_model": [
+          0.925,
+          0.95,
+          0.935,
+          0.955,
+          0.94
+        ]
+      },
+      "4096": {
+        "rate": 0.455,
+        "count": 455,
+        "per_model": [
+          0.34,
+          0.495,
+          0.475,
+          0.44,
+          0.525
+        ]
+      },
+      "8192": {
+        "rate": 0.004,
+        "count": 4,
+        "per_model": [
+          0.005,
+          0.005,
+          0.0,
+          0.01,
+          0.0
+        ]
+      },
+      "16384": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "B": {
+      "games": 1000,
+      "mean_score": 48688.06,
+      "median_score": 40906.0,
+      "mean_steps": 2362.795,
+      "ms_per_move": 0.062004195412629914,
+      "nodes_per_move": 37.00984511986863,
+      "truncated": 5,
+      "triggers": 0,
+      "trigger_rate": 0.0,
+      "aborts": 0,
+      "max_nodes_per_move": 0,
+      "max_tile_distribution": {
+        "512": 9,
+        "1024": 50,
+        "2048": 486,
+        "4096": 451,
+        "8192": 4
+      },
+      "2048": {
+        "rate": 0.941,
+        "count": 941,
+        "per_model": [
+          0.925,
+          0.95,
+          0.935,
+          0.955,
+          0.94
+        ]
+      },
+      "4096": {
+        "rate": 0.455,
+        "count": 455,
+        "per_model": [
+          0.34,
+          0.495,
+          0.475,
+          0.44,
+          0.525
+        ]
+      },
+      "8192": {
+        "rate": 0.004,
+        "count": 4,
+        "per_model": [
+          0.005,
+          0.005,
+          0.0,
+          0.01,
+          0.0
+        ]
+      },
+      "16384": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "C": {
+      "games": 1000,
+      "mean_score": 50190.572,
+      "median_score": 44850.0,
+      "mean_steps": 2420.722,
+      "ms_per_move": 0.2120928121031531,
+      "nodes_per_move": 131.253636724911,
+      "truncated": 9,
+      "triggers": 126820,
+      "trigger_rate": 0.05238932847307539,
+      "aborts": 204,
+      "max_nodes_per_move": 10000,
+      "max_tile_distribution": {
+        "512": 7,
+        "1024": 39,
+        "2048": 462,
+        "4096": 484,
+        "8192": 8
+      },
+      "2048": {
+        "rate": 0.954,
+        "count": 954,
+        "per_model": [
+          0.955,
+          0.975,
+          0.94,
+          0.95,
+          0.95
+        ]
+      },
+      "4096": {
+        "rate": 0.492,
+        "count": 492,
+        "per_model": [
+          0.405,
+          0.475,
+          0.525,
+          0.49,
+          0.565
+        ]
+      },
+      "8192": {
+        "rate": 0.008,
+        "count": 8,
+        "per_model": [
+          0.0,
+          0.015,
+          0.01,
+          0.005,
+          0.01
+        ]
+      },
+      "16384": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    }
+  },
+  "comparisons": {
+    "C-B/4096": {
+      "mean": 0.037000000000000005,
+      "per_model": [
+        0.065,
+        -0.02,
+        0.05,
+        0.05,
+        0.04
+      ],
+      "model_bonferroni2_ci95": [
+        -0.01472728406404649,
+        0.08872728406404651
+      ],
+      "game_bonferroni2_ci95": [
+        -0.008000000000000002,
+        0.08100000000000002
+      ]
+    },
+    "C-B/ms_per_move": {
+      "mean": 0.1500259926668542,
+      "per_model": [
+        0.14188882116223486,
+        0.15777393870135573,
+        0.14633673206779502,
+        0.14934143216201567,
+        0.15478903924086967
+      ],
+      "model_bonferroni2_ci95": [
+        0.14004692682975411,
+        0.1600050585039543
+      ],
+      "game_bonferroni2_ci95": [
+        0.14799187575531508,
+        0.1520887719481713
+      ]
+    }
+  },
+  "elapsed": 914.8910000000033,
+  "peak_rss": 116699136,
+  "notes": [
+    "Model and game-seed intervals describe different uncertainty sources; they are not joint.",
+    "C-B 4096 and time are the two Bonferroni-adjusted primary comparisons; other outcomes exploratory.",
+    "Common game seeds do not imply identical trajectories when actions differ."
+  ]
+}

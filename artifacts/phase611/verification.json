@@ -1,0 +1,19 @@
+{
+  "evaluation_source_hashes_matched_before_poststudy_verifier_hardening": 20,
+  "poststudy_changes": [
+    "scripts/verify_phase68.py",
+    "tests/test_phase68_compatibility.py"
+  ],
+  "teachers_verified": 5,
+  "calibration_games_verified": 20,
+  "two_ply_gate_positions": 10000,
+  "two_ply_gate_max_abs_error": 0.0,
+  "paired_game_action_hashes_equal": 1000,
+  "evaluation_games": 3000,
+  "evaluation_sha256": "b05304ffe4ea0289a09127216a8da084f104c0bf4f20073d3ff22d6f669b4b61",
+  "selective_triggers": 126820,
+  "selective_fallbacks": 204,
+  "elapsed_seconds_including_60s_preflight": 914.8910000000033,
+  "peak_sampled_rss_bytes": 116699136,
+  "run_bytes": 1401368
+}

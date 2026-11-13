@@ -1,0 +1,12 @@
+{
+  "source_sha256": "c869088393f77c85c332bfd37eb15b031e91735ed90a57dba4664abc7a187ae3",
+  "positions": 1000,
+  "root_legal_actions": 3573,
+  "chance_child_states": 35126,
+  "legal_leaf_actions": 123186,
+  "baseline_tuple_index_array_allocations": 123186,
+  "optimized_tuple_index_array_allocations": 0,
+  "tuple_table_reads": 2094162,
+  "tuple_rank_reads": 8376648,
+  "note": "Structural counts at goal=0; native allocator bytes and hardware counters not measured."
+}

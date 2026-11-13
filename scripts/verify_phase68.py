@@ -36,7 +36,14 @@ def verify_frozen_pyproject(expected_digest, current):
     if hashlib.sha256(frozen.replace(b"\n", b"\r\n")).hexdigest() != expected_digest:
         raise ValueError("Phase 6.8 frozen pyproject hash differs")
     addition = ', "learning_2048_phase610"'
-    if current.count(addition) != 1 or current.replace(addition, "", 1) != frozen.decode("utf-8"):
+    frozen_anchor = '"learning_2048_phase67", "learning_2048_phase68"]'
+    current_anchor = '"learning_2048_phase67", "learning_2048_phase68", "learning_2048_phase610"]'
+    if (
+        frozen.decode("utf-8").count(frozen_anchor) != 1
+        or current.count(current_anchor) != 1
+        or current.count(addition) != 1
+        or current.replace(addition, "", 1) != frozen.decode("utf-8")
+    ):
         raise ValueError("Current pyproject differs beyond the registered package addition")
 
 

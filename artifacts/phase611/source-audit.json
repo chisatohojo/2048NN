@@ -1,0 +1,87 @@
+{
+  "execution_commit": "53123bcb5bb5ba6ee373182b9c3256d5fcc94296",
+  "all_sources_matched_immediately_after_evaluation": true,
+  "source_hashes": {
+    "learning_2048_phase610/expectimax_fast.py": {
+      "registered": "98d69f26fee8b861b091f77e8969eee5f5f2ccc79ef1131a3fb2e93a89c58110",
+      "post_evaluation": "98d69f26fee8b861b091f77e8969eee5f5f2ccc79ef1131a3fb2e93a89c58110"
+    },
+    "scripts/experiment_phase611.py": {
+      "registered": "191cb3e503e3057be068aed7a6b7cbf02f22ab023b868d4268612f007a7ee549",
+      "post_evaluation": "191cb3e503e3057be068aed7a6b7cbf02f22ab023b868d4268612f007a7ee549"
+    },
+    "scripts/analyze_phase611.py": {
+      "registered": "e66ced343220263e2ee44abebe33515973b875e5ce3894b6f22df021a8986498",
+      "post_evaluation": "e66ced343220263e2ee44abebe33515973b875e5ce3894b6f22df021a8986498"
+    },
+    "scripts/gate_phase611.py": {
+      "registered": "151dc9a9876b7e5ed8734df87dd09000765cb180081ca4a94362eeaa534f2dcf",
+      "post_evaluation": "151dc9a9876b7e5ed8734df87dd09000765cb180081ca4a94362eeaa534f2dcf"
+    },
+    "scripts/calibrate_phase611.py": {
+      "registered": "7e5e0c37cab8c6ce481a10c39404a7537df806cdc73066fe52221ace3f82a42a",
+      "post_evaluation": "7e5e0c37cab8c6ce481a10c39404a7537df806cdc73066fe52221ace3f82a42a"
+    },
+    "scripts/smoke_phase611.py": {
+      "registered": "1c44c15f2d7e9b45e158d3084e92e43a8bec2365c5dd86045a020bc913165184",
+      "post_evaluation": "1c44c15f2d7e9b45e158d3084e92e43a8bec2365c5dd86045a020bc913165184"
+    },
+    "tests/test_phase611.py": {
+      "registered": "e1788721d7a1a196af0d12cb64f442f32ee1f263344f73b08179d1e02226f5ba",
+      "post_evaluation": "e1788721d7a1a196af0d12cb64f442f32ee1f263344f73b08179d1e02226f5ba"
+    },
+    "scripts/verify_phase68.py": {
+      "registered": "e7c6b146df59ef1c435984b8c9cf4c964e540c7ae7003a6ccd1a4fb3ced0aaac",
+      "post_evaluation": "e7c6b146df59ef1c435984b8c9cf4c964e540c7ae7003a6ccd1a4fb3ced0aaac"
+    },
+    "tests/test_phase68_compatibility.py": {
+      "registered": "a7de8c1e8131fccf7baa278d1b62924ac6cae7e75493b2f85df7116ed1f7454b",
+      "post_evaluation": "a7de8c1e8131fccf7baa278d1b62924ac6cae7e75493b2f85df7116ed1f7454b"
+    },
+    "artifacts/phase611/gate.json": {
+      "registered": "852d4747d9411e7cb2e9e75cc97286420d077b47e5d0f3c10a4fb607098ce401",
+      "post_evaluation": "852d4747d9411e7cb2e9e75cc97286420d077b47e5d0f3c10a4fb607098ce401"
+    },
+    "artifacts/phase611/calibration.json": {
+      "registered": "dc594ac60ac57deaf23bd30a59c902f58dccebb4924db730248066e3829c9045",
+      "post_evaluation": "dc594ac60ac57deaf23bd30a59c902f58dccebb4924db730248066e3829c9045"
+    },
+    "artifacts/phase611/smoke.json": {
+      "registered": "90b8903e1e588a4169d734e067f58eec47e8289a70eed59d934e37364f5eae65",
+      "post_evaluation": "90b8903e1e588a4169d734e067f58eec47e8289a70eed59d934e37364f5eae65"
+    },
+    "pyproject.toml": {
+      "registered": "2b5edb0c241e3581fb730e178f93b19f83796e73cfeb1500a6d21ad71aace6d3",
+      "post_evaluation": "2b5edb0c241e3581fb730e178f93b19f83796e73cfeb1500a6d21ad71aace6d3"
+    },
+    "learning_2048_phase64/expectimax.py": {
+      "registered": "c62d07e200abf6582a12654103e48763baf3d0522b60e06594e8d346be15245f",
+      "post_evaluation": "c62d07e200abf6582a12654103e48763baf3d0522b60e06594e8d346be15245f"
+    },
+    "learning_2048_phase61/kernel.py": {
+      "registered": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391",
+      "post_evaluation": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391"
+    },
+    "learning_2048_phase61/model.py": {
+      "registered": "93525917213c4cd8dd17b69b0dc41f519a1e22fd057d6cee323cbd01682a81e8",
+      "post_evaluation": "93525917213c4cd8dd17b69b0dc41f519a1e22fd057d6cee323cbd01682a81e8"
+    },
+    "learning_2048_phase6/kernel.py": {
+      "registered": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+      "post_evaluation": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd"
+    },
+    "src/learning_2048_phase14/kernel.py": {
+      "registered": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+      "post_evaluation": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6"
+    },
+    "src/learning_2048_phase14/mechanics.py": {
+      "registered": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+      "post_evaluation": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193"
+    },
+    "scripts/analyze_phase68_portable.py": {
+      "registered": "63a1f8471be55c9caaa43ec783298c9a940ac57694a172aa6d58d82a2dccae57",
+      "post_evaluation": "63a1f8471be55c9caaa43ec783298c9a940ac57694a172aa6d58d82a2dccae57"
+    }
+  },
+  "evaluation_sha256": "b05304ffe4ea0289a09127216a8da084f104c0bf4f20073d3ff22d6f669b4b61"
+}
