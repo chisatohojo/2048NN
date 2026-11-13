@@ -1,0 +1,66 @@
+{
+  "games": [
+    {
+      "model": 0,
+      "seed": 122000000000000,
+      "score": 73216,
+      "max_tile": 4096,
+      "steps": 3392,
+      "max_nodes": 7724,
+      "triggers": 180,
+      "aborted": 0,
+      "seconds": 0.6443636000039987,
+      "rss": 168456192
+    },
+    {
+      "model": 1,
+      "seed": 122000000000001,
+      "score": 16744,
+      "max_tile": 1024,
+      "steps": 1009,
+      "max_nodes": 7104,
+      "triggers": 70,
+      "aborted": 0,
+      "seconds": 0.32655679999879794,
+      "rss": 169238528
+    },
+    {
+      "model": 2,
+      "seed": 122000000000002,
+      "score": 17128,
+      "max_tile": 1024,
+      "steps": 1029,
+      "max_nodes": 7970,
+      "triggers": 56,
+      "aborted": 0,
+      "seconds": 0.2737628000031691,
+      "rss": 169238528
+    },
+    {
+      "model": 3,
+      "seed": 122000000000003,
+      "score": 77560,
+      "max_tile": 4096,
+      "steps": 3574,
+      "max_nodes": 10000,
+      "triggers": 193,
+      "aborted": 1,
+      "seconds": 0.7398174000045401,
+      "rss": 169238528
+    },
+    {
+      "model": 4,
+      "seed": 122000000000004,
+      "score": 44728,
+      "max_tile": 2048,
+      "steps": 2312,
+      "max_nodes": 7230,
+      "triggers": 121,
+      "aborted": 0,
+      "seconds": 0.5045931999993627,
+      "rss": 169238528
+    }
+  ],
+  "threshold": 10.893623104348627,
+  "budget": 10000
+}

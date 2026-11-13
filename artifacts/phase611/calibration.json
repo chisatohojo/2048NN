@@ -1,0 +1,137 @@
+{
+  "positions": 49208,
+  "games": [
+    {
+      "path": "runs\\phase611-calibration\\model-0-game-0.npz",
+      "sha256": "eeac9d78003d892cbbed2c6ffb50fd20533cdd8b82435cd68d9011d9a3ce4fa7",
+      "seed": 121000000000000,
+      "steps": 2331
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-0-game-1.npz",
+      "sha256": "6c8eec2f37bd314a71482be96a2fc49c5bbf22dce8a0a535e4008ba8acc5b346",
+      "seed": 121000000000001,
+      "steps": 2909
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-0-game-2.npz",
+      "sha256": "304991c4910b6ed52f768bc3004dc53ecb541971222028ef7f1102c1ef5d0c82",
+      "seed": 121000000000002,
+      "steps": 2007
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-0-game-3.npz",
+      "sha256": "5be16b64dc300b1846a9965affaf2aa4f39e7da7ff9caa6ebe255a1613b6f110",
+      "seed": 121000000000003,
+      "steps": 2379
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-1-game-0.npz",
+      "sha256": "889a4fc36e9f610f9bf1756685d5fe5b2cbb82fb5f3a68ed99aa84066131e60d",
+      "seed": 121000000001000,
+      "steps": 1052
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-1-game-1.npz",
+      "sha256": "7a2f029985cb66ae12e474c358e405bfd1eda6bc825a48d213b93e12e4fc4dbb",
+      "seed": 121000000001001,
+      "steps": 3306
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-1-game-2.npz",
+      "sha256": "a44095ce7bd24911e333c4ab85cd8c1ddf884dc290500d2d449ec2eece461b18",
+      "seed": 121000000001002,
+      "steps": 2394
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-1-game-3.npz",
+      "sha256": "bc9faa303f28bd36700c4e101bc36310b0b2695a85d2caca2bc959949bd489f5",
+      "seed": 121000000001003,
+      "steps": 2894
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-2-game-0.npz",
+      "sha256": "18d52d516b35cd172502687e022fdc05650445af2f95f2ec798f3c4a4b23302b",
+      "seed": 121000000002000,
+      "steps": 2483
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-2-game-1.npz",
+      "sha256": "2890d95ee4b8cafbb29672985a00b4ecc1b68971372ad09620dcf3dad25a99e5",
+      "seed": 121000000002001,
+      "steps": 1868
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-2-game-2.npz",
+      "sha256": "2020204d3c0b50c9104b5437c33577f51df3dc9c376d4d557044dc7e89c9220a",
+      "seed": 121000000002002,
+      "steps": 3325
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-2-game-3.npz",
+      "sha256": "d7d1646296cd84163d28ddcc710af19d3ba6230909caf1fe5438623d3d9f3b88",
+      "seed": 121000000002003,
+      "steps": 3713
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-3-game-0.npz",
+      "sha256": "a9eeecf9830652333958a2ab8452124323c451ee05994c590f192c26bdf525f6",
+      "seed": 121000000003000,
+      "steps": 2863
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-3-game-1.npz",
+      "sha256": "c91564cb623c05955f9d9af370f5f73d0680ce98137007affa650cac509c4a7a",
+      "seed": 121000000003001,
+      "steps": 2082
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-3-game-2.npz",
+      "sha256": "6e603c82c9f95d9a7e79190ae0fcce9d2cf0d0d1e2a5f8e88254cbf6536c3c92",
+      "seed": 121000000003002,
+      "steps": 2969
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-3-game-3.npz",
+      "sha256": "7266ec2b9499a30ad2e3455b06fc9cdd01e7d057a5b36bbef5169e9fc67c90d9",
+      "seed": 121000000003003,
+      "steps": 2259
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-4-game-0.npz",
+      "sha256": "ca810977ae52dfe47b8dc2fda7610b853a13b0b931db2a59e204199718ecd148",
+      "seed": 121000000004000,
+      "steps": 1585
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-4-game-1.npz",
+      "sha256": "186b876eba7d375f6a43c7b12f331d4d19e5f0fc90483ec027eb0fd3c82e50ff",
+      "seed": 121000000004001,
+      "steps": 2800
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-4-game-2.npz",
+      "sha256": "c7cfd8f00afb5d358149b6e23c1566fb7bd5f4a18239359ac03deeeadb01c90d",
+      "seed": 121000000004002,
+      "steps": 425
+    },
+    {
+      "path": "runs\\phase611-calibration\\model-4-game-3.npz",
+      "sha256": "eeaeec899ccba09dd75aa1455fdc8f2667acf949ae9fa073f099adffcd74dfca",
+      "seed": 121000000004003,
+      "steps": 3587
+    }
+  ],
+  "threshold": 10.893623104348627,
+  "quantile": 0.05,
+  "rule": "gap <= threshold",
+  "calibration_trigger_rate": 0.050012193139326935,
+  "node_budget": 10000,
+  "smoke_selected_positions": 50,
+  "smoke_aborted": 0,
+  "smoke_max_nodes": 3706,
+  "smoke_full_reference_checks": 10,
+  "smoke_mean_ms": 2.55601,
+  "elapsed_seconds": 4.186999999998079,
+  "rss_bytes": 132796416
+}

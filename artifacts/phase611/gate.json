@@ -1,0 +1,83 @@
+{
+  "source_file": "runs\\phase610-main\\data-0-train.npz",
+  "source_sha256": "c869088393f77c85c332bfd37eb15b031e91735ed90a57dba4664abc7a187ae3",
+  "positions": 10000,
+  "synthetic_high_terminal_cases": 24,
+  "tolerance": {
+    "absolute": 1e-10,
+    "relative": 1e-12
+  },
+  "max_abs_error": 0.0,
+  "action_mismatches": 0,
+  "max_nodes": 117,
+  "full_games": [
+    {
+      "model": 0,
+      "seed": 119000000000000,
+      "score": 38536,
+      "steps": 2028
+    },
+    {
+      "model": 1,
+      "seed": 119000000000001,
+      "score": 71564,
+      "steps": 3278
+    },
+    {
+      "model": 2,
+      "seed": 119000000000002,
+      "score": 51360,
+      "steps": 2340
+    },
+    {
+      "model": 3,
+      "seed": 119000000000003,
+      "score": 51852,
+      "steps": 2386
+    },
+    {
+      "model": 4,
+      "seed": 119000000000004,
+      "score": 70788,
+      "steps": 3228
+    }
+  ],
+  "benchmark_positions": 1000,
+  "reference": {
+    "mean_ms": 0.07486459999999999,
+    "median_ms": 0.0723,
+    "p95_ms": 0.13112499999999996,
+    "p99_ms": 0.17233799999999996,
+    "moves_per_second": 13357.447979418846
+  },
+  "optimized": {
+    "mean_ms": 0.0636384,
+    "median_ms": 0.06125,
+    "p95_ms": 0.10851,
+    "p99_ms": 0.14405199999999993,
+    "moves_per_second": 15713.782873233771
+  },
+  "initial_reference_seconds": 0.11910630000056699,
+  "initial_optimized_seconds": 0.024260600002889987,
+  "compiled_batch_1000_seconds": {
+    "False": {
+      "mean_ms": 0.0686074,
+      "nodes": 36126
+    },
+    "True": {
+      "mean_ms": 0.0639718,
+      "nodes": 36126
+    }
+  },
+  "profile": {
+    "root_legal_actions": 3573,
+    "chance_child_nodes": 35126,
+    "baseline_chance_board_copies": 35126,
+    "optimized_chance_board_copies": 3573,
+    "duplicate_chance_states_within_roots": 54,
+    "cache": "not used",
+    "cache_hit_rate": null,
+    "allocation_note": "structural copy counts; native allocator bytes not instrumented"
+  },
+  "rss_bytes": 116707328
+}

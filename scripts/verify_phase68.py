@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import subprocess
 from pathlib import Path
 
 import numpy as np
@@ -16,14 +17,50 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def verify_frozen_manifest(path, commit, current):
+    frozen = json.loads(subprocess.check_output(["git", "show", f"{commit}:{path}"]))
+    if frozen != current:
+        raise ValueError(f"Frozen manifest changed: {path}")
+
+
+def verify_frozen_pyproject(expected_digest, current):
+    """Verify original bytes and allow only the known later package addition."""
+    commit = "38799c698f25019bf3e1e42624082610f2ff860c"
+    frozen_plan = json.loads(
+        subprocess.check_output(["git", "show", f"{commit}:configs/phase68-plan.json"])
+    )
+    if frozen_plan["source_sha256"]["pyproject.toml"] != expected_digest:
+        raise ValueError("Phase 6.8 frozen manifest differs")
+    frozen = subprocess.check_output(["git", "show", f"{commit}:pyproject.toml"])
+    # The preregistration was made on Windows; its worktree used CRLF.
+    if hashlib.sha256(frozen.replace(b"\n", b"\r\n")).hexdigest() != expected_digest:
+        raise ValueError("Phase 6.8 frozen pyproject hash differs")
+    addition = ', "learning_2048_phase610"'
+    if current.count(addition) != 1 or current.replace(addition, "", 1) != frozen.decode("utf-8"):
+        raise ValueError("Current pyproject differs beyond the registered package addition")
+
+
 def main():
     torch.set_num_threads(1)
     root = Path("runs/phase68-main")
     plan = json.loads(Path("configs/phase68-plan.json").read_text())
     data = json.loads(Path("artifacts/phase68/data-manifest.json").read_text())
     models = json.loads(Path("artifacts/phase68/trained-manifest.json").read_text())
+    verify_frozen_manifest(
+        "configs/phase68-plan.json", "38799c698f25019bf3e1e42624082610f2ff860c", plan
+    )
+    verify_frozen_manifest(
+        "artifacts/phase68/data-manifest.json", "18e5641b96ace5f8d53f8cce25d425152307cb68", data
+    )
+    verify_frozen_manifest(
+        "artifacts/phase68/trained-manifest.json",
+        "9a93f39f3cebffb65467b0220279b54b63a6e5e2",
+        models,
+    )
     for path, digest in plan["source_sha256"].items():
-        if sha(path) != digest:
+        if path == "pyproject.toml" and sha(path) != digest:
+            verify_frozen_pyproject(digest, Path(path).read_text(encoding="utf-8"))
+        elif sha(path) != digest:
             raise ValueError(f"Registered source changed: {path}")
     for path, digest in data["one_step_files"].items():
         if sha(path) != digest:
