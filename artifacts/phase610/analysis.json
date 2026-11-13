@@ -1,0 +1,328 @@
+{
+  "paired_seeds": 200,
+  "partial": false,
+  "conditions": {
+    "A": {
+      "games": 1000,
+      "mean_score": 21597.472,
+      "median_score": 19000.0,
+      "mean_steps": 1177.334,
+      "visited_agreement": 0.6327431298170273,
+      "visited_regret": 89.11262106637933,
+      "ms_per_move": 0.006035099130668057,
+      "truncated": 0,
+      "2048": {
+        "rate": 0.434,
+        "count": 434,
+        "per_model": [
+          0.46,
+          0.38,
+          0.405,
+          0.51,
+          0.415
+        ]
+      },
+      "4096": {
+        "rate": 0.027,
+        "count": 27,
+        "per_model": [
+          0.0,
+          0.035,
+          0.015,
+          0.06,
+          0.025
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "B": {
+      "games": 1000,
+      "mean_score": 25533.72,
+      "median_score": 25994.0,
+      "mean_steps": 1360.604,
+      "visited_agreement": 0.6704426857483882,
+      "visited_regret": 65.37906766204792,
+      "ms_per_move": 0.00607479266569656,
+      "truncated": 0,
+      "2048": {
+        "rate": 0.573,
+        "count": 573,
+        "per_model": [
+          0.53,
+          0.555,
+          0.54,
+          0.59,
+          0.65
+        ]
+      },
+      "4096": {
+        "rate": 0.044,
+        "count": 44,
+        "per_model": [
+          0.02,
+          0.06,
+          0.05,
+          0.06,
+          0.03
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "E": {
+      "games": 1000,
+      "mean_score": 28559.076,
+      "median_score": 27822.0,
+      "mean_steps": 1496.418,
+      "visited_agreement": 0.7004192678783602,
+      "visited_regret": 57.888462085317826,
+      "ms_per_move": 0.00487606377352839,
+      "truncated": 0,
+      "2048": {
+        "rate": 0.652,
+        "count": 652,
+        "per_model": [
+          0.625,
+          0.68,
+          0.615,
+          0.675,
+          0.665
+        ]
+      },
+      "4096": {
+        "rate": 0.083,
+        "count": 83,
+        "per_model": [
+          0.02,
+          0.11,
+          0.09,
+          0.095,
+          0.1
+        ]
+      },
+      "8192": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.014867039231272083
+      }
+    },
+    "F": {
+      "games": 1000,
+      "mean_score": 49510.448,
+      "median_score": 41892.0,
+      "mean_steps": 2389.602,
+      "visited_agreement": 1.0,
+      "visited_regret": 0.0,
+      "ms_per_move": 0.07617705027870308,
+      "truncated": 9,
+      "2048": {
+        "rate": 0.948,
+        "count": 948,
+        "per_model": [
+          0.935,
+          0.97,
+          0.945,
+          0.935,
+          0.955
+        ]
+      },
+      "4096": {
+        "rate": 0.477,
+        "count": 477,
+        "per_model": [
+          0.39,
+          0.495,
+          0.415,
+          0.51,
+          0.575
+        ]
+      },
+      "8192": {
+        "rate": 0.008,
+        "count": 8,
+        "per_model": [
+          0.01,
+          0.005,
+          0.015,
+          0.005,
+          0.005
+        ]
+      }
+    }
+  },
+  "comparisons": {
+    "B-A/2048": {
+      "mean": 0.139,
+      "per_model": [
+        0.07,
+        0.175,
+        0.135,
+        0.08,
+        0.235
+      ],
+      "model_bonferroni4_ci95": [
+        0.006820739048241792,
+        0.27117926095175826
+      ],
+      "game_seed_bonferroni4_ci95": [
+        0.083,
+        0.19125624999999993
+      ]
+    },
+    "B-E/2048": {
+      "mean": -0.079,
+      "per_model": [
+        -0.095,
+        -0.125,
+        -0.075,
+        -0.085,
+        -0.015
+      ],
+      "model_bonferroni4_ci95": [
+        -0.15690314321889437,
+        -0.0010968567811056318
+      ],
+      "game_seed_bonferroni4_ci95": [
+        -0.13,
+        -0.027000000000000003
+      ]
+    },
+    "B-A/4096": {
+      "mean": 0.017,
+      "per_model": [
+        0.02,
+        0.025,
+        0.035,
+        0.0,
+        0.005
+      ],
+      "model_bonferroni4_ci95": [
+        -0.010795227252859294,
+        0.044795227252859296
+      ],
+      "game_seed_bonferroni4_ci95": [
+        -0.0010000000000000009,
+        0.037000000000000005
+      ]
+    },
+    "B-E/4096": {
+      "mean": -0.039,
+      "per_model": [
+        0.0,
+        -0.05,
+        -0.04,
+        -0.035,
+        -0.07
+      ],
+      "model_bonferroni4_ci95": [
+        -0.08838349565842361,
+        0.010383495658423614
+      ],
+      "game_seed_bonferroni4_ci95": [
+        -0.066,
+        -0.011000000000000001
+      ]
+    }
+  },
+  "diagnostic": {
+    "train": {
+      "positions": 100000,
+      "prevented_A_vs_B": 9661,
+      "prevented_B_raw_vs_clipped": 14795,
+      "B_raw_changes": 31458,
+      "max_abs_B": 99.99991815399628,
+      "A": {
+        "ce": 0.7735886889910488,
+        "mean_regret": 71.59887689657235,
+        "agreement": 0.64381,
+        "mean_abs_residual": 274.561094744224,
+        "changes": 26255,
+        "regret_worsened": 16534,
+        "regret_improved": 9721
+      },
+      "B": {
+        "ce": 0.7842549725474818,
+        "mean_regret": 59.75098060467776,
+        "agreement": 0.67976,
+        "mean_abs_residual": 97.83260789766182,
+        "changes": 16663,
+        "regret_worsened": 9695,
+        "regret_improved": 6968
+      },
+      "E": {
+        "ce": 0.7967715737266415,
+        "mean_regret": 55.21642772299815,
+        "agreement": 0.70252,
+        "mean_abs_residual": 0.0,
+        "changes": 0,
+        "regret_worsened": 0,
+        "regret_improved": 0
+      }
+    },
+    "validation": {
+      "positions": 10000,
+      "prevented_A_vs_B": 977,
+      "prevented_B_raw_vs_clipped": 1540,
+      "B_raw_changes": 3171,
+      "max_abs_B": 99.99988477784858,
+      "A": {
+        "ce": 0.7860114961826528,
+        "mean_regret": 77.75904724470645,
+        "agreement": 0.6312,
+        "mean_abs_residual": 273.0436430082452,
+        "changes": 2603,
+        "regret_worsened": 1664,
+        "regret_improved": 938
+      },
+      "B": {
+        "ce": 0.794066660016831,
+        "mean_regret": 64.02797605989952,
+        "agreement": 0.6717,
+        "mean_abs_residual": 97.89795004157199,
+        "changes": 1631,
+        "regret_worsened": 952,
+        "regret_improved": 679
+      },
+      "E": {
+        "ce": 0.805746062638344,
+        "mean_regret": 58.9130446298552,
+        "agreement": 0.6946,
+        "mean_abs_residual": 0.0,
+        "changes": 0,
+        "regret_worsened": 0,
+        "regret_improved": 0
+      }
+    }
+  },
+  "events": 4000,
+  "peak_rss": 387137536,
+  "elapsed": 951.9539999999906
+}

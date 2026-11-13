@@ -1500,3 +1500,17 @@ performance or select an alpha. No new training or game evaluation was run.
 See the [Phase 6.9 report](docs/phase69-report.md),
 [summary](artifacts/phase69/summary.json), and
 [representative positions](artifacts/phase69/examples.json).
+
+## Phase 6.10: bounded residual policy
+
+With matched new training data, a smooth +/-100-point residual bound reduced
+decision degradation and improved 2048 reach over an unbounded residual, but
+remained below the original one-step policy. The arena default is unchanged.
+See the [Phase 6.10 report](docs/phase610-report.md),
+[preregistration](docs/phase610-preregistration.md), and
+[analysis](artifacts/phase610/analysis.json).
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.analyze_phase610
+.\.venv\Scripts\python.exe -m scripts.verify_phase610
+```

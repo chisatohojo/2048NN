@@ -1,0 +1,14 @@
+{
+  "teachers_verified": 5,
+  "collection_records": 260,
+  "model_files": 10,
+  "position_checks": 110000,
+  "base_margin_over_200_protected": 62501,
+  "max_abs_b": 99.99991815399628,
+  "evaluation_games": 4000,
+  "evaluation_sha256": "7e7917371c197f32b91ffae548c2d1f56410e7190c240fddfec75d35f76e18f3",
+  "legacy_source_exception": "pyproject.toml: added Phase 6.10 package only",
+  "elapsed_seconds": 951.9539999999906,
+  "peak_sampled_rss_bytes": 387137536,
+  "run_bytes": 27388763
+}
