@@ -1,0 +1,77 @@
+{
+  "events_sha256": "650cdfcfb5529f33d7a3acca434f20f6a9c73549c16052b4c2cbc9aa07ce7251",
+  "datasets": [
+    {
+      "id": "data/0/train",
+      "path": "runs\\phase610-main\\data-0-train.npz",
+      "sha256": "c869088393f77c85c332bfd37eb15b031e91735ed90a57dba4664abc7a187ae3",
+      "states": 20000,
+      "elapsed": 7.436999999998079
+    },
+    {
+      "id": "data/0/validation",
+      "path": "runs\\phase610-main\\data-0-validation.npz",
+      "sha256": "7196c9e84a931fda1d4289121049db8c02ed91092fa93f320cc7eb61d7f7f04b",
+      "states": 2000,
+      "elapsed": 7.60899999999674
+    },
+    {
+      "id": "data/1/train",
+      "path": "runs\\phase610-main\\data-1-train.npz",
+      "sha256": "9faa1b7c41ce20237d1ed12220cff740df82bd51a8e97a20dba1499f2636b4cc",
+      "states": 20000,
+      "elapsed": 14.56199999999808
+    },
+    {
+      "id": "data/1/validation",
+      "path": "runs\\phase610-main\\data-1-validation.npz",
+      "sha256": "80ecb7daa5f8c37cd190b6313d142c9c603875ddcb15890f3406a20043dc0d49",
+      "states": 2000,
+      "elapsed": 14.75
+    },
+    {
+      "id": "data/2/train",
+      "path": "runs\\phase610-main\\data-2-train.npz",
+      "sha256": "b946092a67f9b04ed856fd428386c2018b1b92848876e182f47d0e711411097d",
+      "states": 20000,
+      "elapsed": 21.968999999997322
+    },
+    {
+      "id": "data/2/validation",
+      "path": "runs\\phase610-main\\data-2-validation.npz",
+      "sha256": "09799115ef93b0e677e846bb5481e40823539e7bc0aaa5b0d49603ad80d3ca14",
+      "states": 2000,
+      "elapsed": 22.139999999999418
+    },
+    {
+      "id": "data/3/train",
+      "path": "runs\\phase610-main\\data-3-train.npz",
+      "sha256": "87e72db41fa69497927199ea5a0a4ce36969f1eb47955ec30fd4944630e072a6",
+      "states": 20000,
+      "elapsed": 29.73399999999674
+    },
+    {
+      "id": "data/3/validation",
+      "path": "runs\\phase610-main\\data-3-validation.npz",
+      "sha256": "f38952af90d8ac0d1b8fe83452457810de9048d601905c2a51df872d2fda4733",
+      "states": 2000,
+      "elapsed": 29.92199999999866
+    },
+    {
+      "id": "data/4/train",
+      "path": "runs\\phase610-main\\data-4-train.npz",
+      "sha256": "c2f402ada082639ff3b794c1c4b557cabae88d3930ac8da2ed3820c5e8762798",
+      "states": 20000,
+      "elapsed": 37.09399999999732
+    },
+    {
+      "id": "data/4/validation",
+      "path": "runs\\phase610-main\\data-4-validation.npz",
+      "sha256": "2f50a5e01017583f2731f7a18023ceab334e82d21b0fff9e3b125626495940b6",
+      "states": 2000,
+      "elapsed": 37.26499999999942
+    }
+  ],
+  "games": 250,
+  "elapsed": 37.2809999999954
+}
