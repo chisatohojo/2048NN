@@ -1,0 +1,46 @@
+{
+  "seed": 85000000000000,
+  "models": {
+    "0": {
+      "path": "runs\\phase67-setup\\untrained-0.npz",
+      "sha256": "f62741f8093a26d047e10caeae5a4543da75fc267cc021964dc26d76b243b94f"
+    },
+    "1": {
+      "path": "runs\\phase67-setup\\untrained-1.npz",
+      "sha256": "7cde2c5222d2f863d5768b151c065ebf8309c4f8f853fd13306229e4e7312329"
+    },
+    "2": {
+      "path": "runs\\phase67-setup\\untrained-2.npz",
+      "sha256": "e250dab455419f112a250f9bbd62e1864d0dcf0d95eaa6ae9f0006f6e9911a44"
+    },
+    "3": {
+      "path": "runs\\phase67-setup\\untrained-3.npz",
+      "sha256": "29d83c2e949616420533eb919ecb9f3bbb2666304b7ff5f3a35bb2ba58445120"
+    },
+    "4": {
+      "path": "runs\\phase67-setup\\untrained-4.npz",
+      "sha256": "0bfc476bb491d0a5a969ec3c74a1dbaa3c0a7ac6efaf7cc11e6a3b0f78c8c60b"
+    }
+  },
+  "results": [
+    {
+      "mode": 0,
+      "steps": 300,
+      "seconds": 0.19500649999827147,
+      "score": 4544
+    },
+    {
+      "mode": 1,
+      "steps": 300,
+      "seconds": 0.029159799916669726,
+      "score": 3756
+    },
+    {
+      "mode": 2,
+      "steps": 126,
+      "seconds": 0.00821270002052188,
+      "score": 1172
+    }
+  ],
+  "rss_bytes": 270487552
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "phase67-dagger-audit-v1",
+  "base_commit": "19634dc259a9521b4923756cb636cb7de65d3b4f",
+  "teachers": {
+    "0": {
+      "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+      "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6"
+    },
+    "1": {
+      "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+      "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895"
+    },
+    "2": {
+      "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+      "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638"
+    },
+    "3": {
+      "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+      "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1"
+    },
+    "4": {
+      "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+      "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+    }
+  },
+  "students": {
+    "0": {
+      "path": "runs\\phase66-main\\students\\model-0\\student.npz",
+      "sha256": "50da4d53565512b5b7eaeb8b9d364aadc3afdcd17a32736c70f128973c8fd2b3"
+    },
+    "1": {
+      "path": "runs\\phase66-main\\students\\model-1\\student.npz",
+      "sha256": "f4526ee0c86cb2a80a9ef8b3ec489f5c06ac94fbe7a4f6c274e36ea0f8b0dbce"
+    },
+    "2": {
+      "path": "runs\\phase66-main\\students\\model-2\\student.npz",
+      "sha256": "6b3128cbf357935bb554bc597a742ebd58c467fff648760254548aec539c05c4"
+    },
+    "3": {
+      "path": "runs\\phase66-main\\students\\model-3\\student.npz",
+      "sha256": "46e2f59972c2d25bf1658a2f348fbbe2a3c128d998c7e4cf252458830a642c86"
+    },
+    "4": {
+      "path": "runs\\phase66-main\\students\\model-4\\student.npz",
+      "sha256": "cda4b7e438b942b479e9d988d553ba23e02603aab8ac12eab9ac88f70693acf9"
+    }
+  },
+  "phase66_checkpoints": {
+    "0": {
+      "path": "runs/phase66-main/students/model-0/checkpoints/epoch-04.pt",
+      "sha256": "238c955a58b46c2ae86bed98c610a8175a79bbaf621cdac0ddaa156a85a45a63"
+    },
+    "1": {
+      "path": "runs/phase66-main/students/model-1/checkpoints/epoch-04.pt",
+      "sha256": "127bc03dc4db35e55db4db6778ad457e4fbb5093d525a326ce1f79ebf5a945dd"
+    },
+    "2": {
+      "path": "runs/phase66-main/students/model-2/checkpoints/epoch-04.pt",
+      "sha256": "4b6f7f6d0132fb932678f4d4ade72745523835d76d53fe1a0a56c1d732b75e24"
+    },
+    "3": {
+      "path": "runs/phase66-main/students/model-3/checkpoints/epoch-04.pt",
+      "sha256": "7cadbf38d18ad60222d5c2d2a131b1a34046a363e13517115d59900fcc73e547"
+    },
+    "4": {
+      "path": "runs/phase66-main/students/model-4/checkpoints/epoch-04.pt",
+      "sha256": "f7d5ccd70eaaee59d4a6071ee800f68501b67e5007a4c0d4a3d13770f883e00a"
+    }
+  },
+  "untrained": {
+    "0": {
+      "path": "runs\\phase67-setup\\untrained-0.npz",
+      "sha256": "f62741f8093a26d047e10caeae5a4543da75fc267cc021964dc26d76b243b94f"
+    },
+    "1": {
+      "path": "runs\\phase67-setup\\untrained-1.npz",
+      "sha256": "7cde2c5222d2f863d5768b151c065ebf8309c4f8f853fd13306229e4e7312329"
+    },
+    "2": {
+      "path": "runs\\phase67-setup\\untrained-2.npz",
+      "sha256": "e250dab455419f112a250f9bbd62e1864d0dcf0d95eaa6ae9f0006f6e9911a44"
+    },
+    "3": {
+      "path": "runs\\phase67-setup\\untrained-3.npz",
+      "sha256": "29d83c2e949616420533eb919ecb9f3bbb2666304b7ff5f3a35bb2ba58445120"
+    },
+    "4": {
+      "path": "runs\\phase67-setup\\untrained-4.npz",
+      "sha256": "0bfc476bb491d0a5a969ec3c74a1dbaa3c0a7ac6efaf7cc11e6a3b0f78c8c60b"
+    }
+  },
+  "phase66_journal_sha256": "363e987687a6118462d347bfced9e6f18910bf6a99c014ce57dffb3689fd5107",
+  "phase66_data_manifest_sha256": "57777c6fda1b65302b2c747c04a2d34deb4eb25bdfb4dfe1589fab01cd0473f5",
+  "diagnostics": {
+    "seed_start": 80000000000000,
+    "games_per_model": 5,
+    "conditions": [
+      "U",
+      "C"
+    ],
+    "teacher_visited": "existing phase66 validation games only, not its evaluation seeds"
+  },
+  "dagger": {
+    "rounds": 2,
+    "games_per_model_round": 20,
+    "seed_start": {
+      "1": 81000000000000,
+      "2": 82000000000000
+    },
+    "sampling_seed_start": 84000000000000,
+    "mix": "20000 original teacher states and 20000 accumulated student states with replacement each round",
+    "epochs_per_round": 2,
+    "batch_size": 1024,
+    "updates_per_round": 80,
+    "optimizer": "continue phase66 Adam state; learning_rate=0.001",
+    "behavior": "student, no teacher interventions; teacher labels on visited state"
+  },
+  "evaluation": {
+    "seed_start": 83000000000000,
+    "games_per_model": 200,
+    "order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "U"
+    ],
+    "max_steps": 4000,
+    "primary": "2048 reach D-C",
+    "comparisons": [
+      "D-C",
+      "C-U",
+      "B-A"
+    ],
+    "secondary": "4096 rate,8192 count,score,teacher action agreement,Q regret,time,model size"
+  },
+  "statistics": {
+    "model_seed": "paired 95% t interval df4, Bonferroni 3 comparisons",
+    "game_seed": "paired game-seed cluster percentile bootstrap 3000 replicates, Bonferroni 3",
+    "bootstrap_seed": 86000000000000,
+    "q_regret": "max legal teacher Q minus Q of chosen move; >=1024 is a descriptive large-gap threshold, not proof of catastrophic outcome",
+    "comparison_caveat": "DAgger data amount and method are confounded; metrics on policy-visited states condition on policy"
+  },
+  "seed_audit": "no matching seed fields in prior runs/artifacts/configs; Phase4/6.5/6.6 independent evaluation seed domains excluded; smoke seed 85000000000000",
+  "limits": {
+    "threads": 1,
+    "rss_bytes": 1073741824,
+    "wall_seconds": 6900,
+    "output_bytes": 2147483648
+  },
+  "missing": "Preserve reservation and partial logs; no duplicate execution. Analyze complete paired seed blocks only. No adaptive changes.",
+  "source_sha256": {
+    "scripts/experiment_phase67.py": "f57765f3ff113c9281aadda6e78c7ef61482199a464b36f1bfd8f7979e8adc5f",
+    "scripts/analyze_phase67.py": "12d769e1fab4aed01a9a3229c65689e755fb75e31ea4419d2b44108209825a1f",
+    "scripts/audit_phase67.py": "56500b19957439fb2bd53592a9d2b3b980ab5c9adfb8f252a26a58abce1e09ce",
+    "learning_2048_phase67/kernel.py": "dc35c2de02abb82e1b75c3fcc98aa558a05824a21204c8324a79cb936c7ba259",
+    "learning_2048_phase67/analysis.py": "0ddf3e1376d7f83a84e9b78735fbd0f3078cec248a6123bddfc883fd41af2091",
+    "learning_2048_phase66/kernel.py": "0692b83d8fa86b5ed48aa9aade427312073b6c737c219c95051a980d4736c3a1",
+    "learning_2048_phase66/student.py": "87c3985e348b732d6f1edddee3ad08fe85bdac81227d64192b70ee7ae2677354",
+    "learning_2048_phase64/expectimax.py": "c62d07e200abf6582a12654103e48763baf3d0522b60e06594e8d346be15245f",
+    "learning_2048_phase61/kernel.py": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391",
+    "learning_2048_phase61/model.py": "93525917213c4cd8dd17b69b0dc41f519a1e22fd057d6cee323cbd01682a81e8",
+    "learning_2048_phase6/kernel.py": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+    "src/learning_2048_phase14/kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+    "src/learning_2048_phase14/mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+    "artifacts/phase67/audit.json": "41a6972121a2925ef7cf3b127b46e3a7b4aa86c6a76e673d78ed295ae4592b7c",
+    "artifacts/phase67/smoke.json": "660f693be84ba416f881fb904bf2f905516831a92e27a4cae91d6793099dd4d5",
+    "pyproject.toml": "3e9e185f67948c217d34694114cdbc2e841a574c47b224ed1449bce59d128885"
+  }
+}
