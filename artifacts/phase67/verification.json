@@ -1,0 +1,18 @@
+{
+  "historical_models_verified": 85,
+  "phase65_logs_verified": 10,
+  "phase66_data_files_verified": 500,
+  "phase66_journal_sha256": "363e987687a6118462d347bfced9e6f18910bf6a99c014ce57dffb3689fd5107",
+  "study_event_counts": {
+    "teacher-validation": 200,
+    "diagnostic": 50,
+    "dagger-data": 200,
+    "dagger-train": 10,
+    "evaluation": 5000
+  },
+  "saved_student_moves_verified": 57021,
+  "study_journal_sha256": "3ecda4666e9f701388190eecb1a1924d0dd0985c45e4bb5a54995db42d24d578",
+  "study_bytes": 23441899,
+  "peak_rss_bytes": 466718720,
+  "elapsed_seconds": 573.375
+}

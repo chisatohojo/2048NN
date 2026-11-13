@@ -1455,3 +1455,21 @@ V2は従来の17パターンを維持し、各特徴を基数16に拡張しま�
 .\.venv\Scripts\python.exe -m scripts.verify_phase66
 .\.venv\Scripts\python.exe -m scripts.analyze_phase66
 ```
+
+## Phase 6.7: DAgger diagnosis
+
+The registered five-model study compares the original student, a DAgger
+student, an untrained student, and the one-step and two-step teachers on 200
+new shared development seeds per model. DAgger improved mean score and
+teacher agreement descriptively, but neither student reached 2048 in 1,000
+games. These are development results, not a new final evaluation. See the
+[study report](docs/phase67-report.md) and
+[preregistration](docs/phase67-preregistration.md).
+
+Verify the protected inputs and recompute the saved analysis without replaying
+games:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.verify_phase67
+.\.venv\Scripts\python.exe -m scripts.analyze_phase67
+```
