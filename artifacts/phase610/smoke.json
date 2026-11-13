@@ -1,0 +1,51 @@
+{
+  "A": [
+    {
+      "epoch": 1,
+      "loss": 1.644021987915039,
+      "updates": 2
+    },
+    {
+      "epoch": 2,
+      "loss": 1.6412732005119324,
+      "updates": 2
+    },
+    {
+      "epoch": 3,
+      "loss": 1.6379626393318176,
+      "updates": 2
+    },
+    {
+      "epoch": 4,
+      "loss": 1.6338831782341003,
+      "updates": 2
+    }
+  ],
+  "B": [
+    {
+      "epoch": 1,
+      "loss": 1.6440221071243286,
+      "updates": 2
+    },
+    {
+      "epoch": 2,
+      "loss": 1.6412817239761353,
+      "updates": 2
+    },
+    {
+      "epoch": 3,
+      "loss": 1.6380234956741333,
+      "updates": 2
+    },
+    {
+      "epoch": 4,
+      "loss": 1.6341285705566406,
+      "updates": 2
+    }
+  ],
+  "max_abs_bound": 38.544371247661175,
+  "synthetic_states": 1024,
+  "A_changes": 8,
+  "B_changes": 7,
+  "prior_smoke_failure": "synthetic boards without legal moves correctly rejected; no study data affected"
+}

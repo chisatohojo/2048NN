@@ -1,0 +1,94 @@
+{
+  "schema": "phase610-bounded-v1",
+  "baseline": "de5190ed04a8cbe87ebc0580303dc05f9c2e673e",
+  "teachers": {
+    "0": {
+      "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+      "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6"
+    },
+    "1": {
+      "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+      "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895"
+    },
+    "2": {
+      "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+      "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638"
+    },
+    "3": {
+      "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+      "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1"
+    },
+    "4": {
+      "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+      "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+    }
+  },
+  "source_sha256": {
+    "learning_2048_phase610/__init__.py": "4af29176d9c9f1b18843866d6d7c4ddc77af7058aa48c29345ad99d4ec03b147",
+    "learning_2048_phase610/kernel.py": "892e30fc8e0cad2aee6a246f8fbfaeeeda5f083fde0af1dff7f16cd190bd5da8",
+    "scripts/experiment_phase610.py": "81286a09838aa9a86c2cb015cfeff2f15f79d3135d4f583399840b8a0490564f",
+    "scripts/analyze_phase610.py": "1f586798ce1bcb7752ee11e0bc26f986d8a5475c5a4435faec05c8ebd0dab477",
+    "tests/test_phase610.py": "e00fa401343b3c9c11b591f2acb689e2f8836522e5020a1f6805cda435f96ca9",
+    "artifacts/phase610/smoke.json": "5702a4ece63f0e5f2cd850f29c58acbe2914043625e615cda7edc890dc455cd7",
+    "pyproject.toml": "2b5edb0c241e3581fb730e178f93b19f83796e73cfeb1500a6d21ad71aace6d3",
+    "scripts/experiment_phase68.py": "7ceac604d3cd454e4ffe5ccf5199cb13c8873d794bc035f51e32842924e87aed",
+    "scripts/analyze_phase68_portable.py": "63a1f8471be55c9caaa43ec783298c9a940ac57694a172aa6d58d82a2dccae57",
+    "learning_2048_phase68/kernel.py": "7dbb7a54cd064a7ad6cc02725d43b91f5b6b7aee85930f78f98dbfe624cd0b90",
+    "learning_2048_phase67/kernel.py": "dc35c2de02abb82e1b75c3fcc98aa558a05824a21204c8324a79cb936c7ba259",
+    "learning_2048_phase67/analysis.py": "0ddf3e1376d7f83a84e9b78735fbd0f3078cec248a6123bddfc883fd41af2091",
+    "learning_2048_phase66/kernel.py": "0692b83d8fa86b5ed48aa9aade427312073b6c737c219c95051a980d4736c3a1",
+    "learning_2048_phase66/student.py": "87c3985e348b732d6f1edddee3ad08fe85bdac81227d64192b70ee7ae2677354",
+    "learning_2048_phase64/expectimax.py": "c62d07e200abf6582a12654103e48763baf3d0522b60e06594e8d346be15245f",
+    "learning_2048_phase61/model.py": "93525917213c4cd8dd17b69b0dc41f519a1e22fd057d6cee323cbd01682a81e8",
+    "learning_2048_phase61/kernel.py": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391",
+    "learning_2048_phase6/kernel.py": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+    "src/learning_2048_phase14/kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6"
+  },
+  "seeds": {
+    "train_teacher": 101000000000000,
+    "train_one": 102000000000000,
+    "validation_teacher": 103000000000000,
+    "validation_one": 104000000000000,
+    "evaluation": 105000000000000,
+    "sampling": 106000000000000,
+    "statistics": 107000000000000
+  },
+  "data": {
+    "train_games_per_policy": 20,
+    "validation_games_per_policy": 5,
+    "train_positions_per_policy": 10000,
+    "validation_positions_per_policy": 1000
+  },
+  "learning": {
+    "epochs": 4,
+    "batch": 512,
+    "updates": 160,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "regularization": 0.001,
+    "bound": 100,
+    "initialization_seed_start": 610000
+  },
+  "evaluation": {
+    "games_per_model": 200,
+    "max_steps": 4000,
+    "conditions": "ABEF",
+    "comparisons": [
+      "B-A",
+      "B-E"
+    ],
+    "primary_tiles": [
+      2048,
+      4096
+    ],
+    "multiplicity": "Bonferroni 4",
+    "bootstrap": 3000
+  },
+  "limits": {
+    "threads": 1,
+    "rss_bytes": 1073741824,
+    "seconds": 6900,
+    "bytes": 2147483648
+  },
+  "seed_scan": "No matching numeric seed fields in prior JSON/JSONL ledger for 101-107 trillion"
+}
