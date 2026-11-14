@@ -1,0 +1,54 @@
+{
+  "synthetic_boards": 10000,
+  "stage_counts": [
+    5515,
+    4485
+  ],
+  "virtual_4096_boards": 445,
+  "games": [
+    {
+      "model": 0,
+      "seed": 161100000000000,
+      "steps": 3045,
+      "score": 64404,
+      "max_tile": 4096,
+      "pre_4096_checks_with_changed_stage2": 1882
+    },
+    {
+      "model": 1,
+      "seed": 161100000000001,
+      "steps": 1880,
+      "score": 36212,
+      "max_tile": 2048,
+      "pre_4096_checks_with_changed_stage2": 1880
+    },
+    {
+      "model": 2,
+      "seed": 161100000000002,
+      "steps": 4000,
+      "score": 101172,
+      "max_tile": 8192,
+      "pre_4096_checks_with_changed_stage2": 1877
+    },
+    {
+      "model": 3,
+      "seed": 161100000000003,
+      "steps": 3057,
+      "score": 64492,
+      "max_tile": 4096,
+      "pre_4096_checks_with_changed_stage2": 2002
+    },
+    {
+      "model": 4,
+      "seed": 161100000000004,
+      "steps": 1713,
+      "score": 34068,
+      "max_tile": 2048,
+      "pre_4096_checks_with_changed_stage2": 1713
+    }
+  ],
+  "elapsed_seconds": 6.238459500003955,
+  "rss_bytes": 127217664,
+  "training": false,
+  "evaluation": false
+}

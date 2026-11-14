@@ -1585,3 +1585,12 @@ for the assumptions, model and seed uncertainty, and projected costs.
 .\.venv\Scripts\python.exe -m scripts.analyze_phase615
 .\.venv\Scripts\python.exe -m scripts.summarize_phase615
 ```
+
+## Phase 6.16: two-stage inference and TD audit
+
+An isolated two-stage V2 inference policy switches weights only when the
+observed game reaches 4096. Initial weights matched the existing two-ply policy
+in 10,000 synthetic boards and five technical games. The existing TD(0) target
+is one-ply greedy and differs from the requested two-ply behavior; full training
+and evaluation were therefore stopped at the requested gate. See the
+[Phase 6.16 report](docs/phase616-report.md).

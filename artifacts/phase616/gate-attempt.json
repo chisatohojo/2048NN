@@ -1,0 +1,5 @@
+{
+  "initial_gate": "stopped: synthetic generator sampled a terminal board",
+  "resolution": "synthetic input generation guarantees a legal move; no policy code changed",
+  "training_or_evaluation": false
+}
