@@ -1,0 +1,579 @@
+{
+  "seed": 155000000000000,
+  "replicates": 5000,
+  "seed_grid": [
+    400,
+    800,
+    1600,
+    3200,
+    4096,
+    6400,
+    12800,
+    25600,
+    51200
+  ],
+  "event_count": 2000,
+  "arrivals": 973,
+  "cells_00_01_10_11": [
+    927,
+    26,
+    16,
+    4
+  ],
+  "models": [
+    {
+      "model": 0,
+      "cells_00_01_10_11": [
+        161,
+        5,
+        2,
+        2
+      ],
+      "n": 170,
+      "difference": 0.01764705882352941,
+      "a_ms_per_move": 0.05271539894689596,
+      "b_ms_per_move": 0.12732076847435128,
+      "a_seconds": 9.902956699967035,
+      "b_seconds": 24.74262689992611
+    },
+    {
+      "model": 1,
+      "cells_00_01_10_11": [
+        195,
+        4,
+        3,
+        0
+      ],
+      "n": 202,
+      "difference": 0.0049504950495049506,
+      "a_ms_per_move": 0.054368287404429665,
+      "b_ms_per_move": 0.14327091174102474,
+      "a_seconds": 12.535913499988965,
+      "b_seconds": 34.29891299988958
+    },
+    {
+      "model": 2,
+      "cells_00_01_10_11": [
+        181,
+        6,
+        1,
+        0
+      ],
+      "n": 188,
+      "difference": 0.026595744680851064,
+      "a_ms_per_move": 0.05398718687471592,
+      "b_ms_per_move": 0.13687909169434223,
+      "a_seconds": 11.806026000136626,
+      "b_seconds": 30.3986561998463
+    },
+    {
+      "model": 3,
+      "cells_00_01_10_11": [
+        190,
+        5,
+        8,
+        2
+      ],
+      "n": 205,
+      "difference": -0.014634146341463415,
+      "a_ms_per_move": 0.05434961908989287,
+      "b_ms_per_move": 0.13795297112294974,
+      "a_seconds": 13.426529899967136,
+      "b_seconds": 32.32776129998092
+    },
+    {
+      "model": 4,
+      "cells_00_01_10_11": [
+        200,
+        6,
+        2,
+        0
+      ],
+      "n": 208,
+      "difference": 0.019230769230769232,
+      "a_ms_per_move": 0.055753696427924895,
+      "b_ms_per_move": 0.14180736784413253,
+      "a_seconds": 13.623081199984881,
+      "b_seconds": 37.75451000008616
+    }
+  ],
+  "mcnemar_exact_two_sided_naive": 0.16414940178310644,
+  "mcnemar_note": "Descriptive only: ignores common-seed clustering and model uncertainty.",
+  "leave_one_model_out": [
+    {
+      "excluded_model": 0,
+      "n": 803,
+      "difference": 0.008717310087173101
+    },
+    {
+      "excluded_model": 1,
+      "n": 771,
+      "difference": 0.011673151750972763
+    },
+    {
+      "excluded_model": 2,
+      "n": 785,
+      "difference": 0.006369426751592357
+    },
+    {
+      "excluded_model": 3,
+      "n": 768,
+      "difference": 0.016927083333333332
+    },
+    {
+      "excluded_model": 4,
+      "n": 765,
+      "difference": 0.00784313725490196
+    }
+  ],
+  "model_sd_difference": 0.01619081001728163,
+  "model_mean_difference": 0.010757984288638249,
+  "simulations": {
+    "0.01": {
+      "transitions": {
+        "direction": "decrease",
+        "p01_to_00": 0.0051923076923076844,
+        "p11_to_10": 0.03374999999999995
+      },
+      "grid": {
+        "400": {
+          "positive_power": 0.0844,
+          "two_sided_rejection": 0.0844,
+          "mc_se": 0.00393132649369141,
+          "per_model_mean_difference": [
+            0.016788463533127178,
+            0.004549046310191383,
+            0.026716303093982503,
+            -0.014914458639690119,
+            0.01897415019747123
+          ]
+        },
+        "800": {
+          "positive_power": 0.061,
+          "two_sided_rejection": 0.061,
+          "mc_se": 0.003384641783113835,
+          "per_model_mean_difference": [
+            0.01717376587491646,
+            0.0047706074636876825,
+            0.02642042372523413,
+            -0.015307619807306548,
+            0.019009574568073027
+          ]
+        },
+        "1600": {
+          "positive_power": 0.0296,
+          "two_sided_rejection": 0.0296,
+          "mc_se": 0.0023968245659622234,
+          "per_model_mean_difference": [
+            0.017015913048848853,
+            0.004788281215870065,
+            0.026305979847778313,
+            -0.0152973477228495,
+            0.019245563437474876
+          ]
+        },
+        "3200": {
+          "positive_power": 0.0094,
+          "two_sided_rejection": 0.0094,
+          "mc_se": 0.0013646713890164183,
+          "per_model_mean_difference": [
+            0.01704770627980817,
+            0.004811537406087514,
+            0.026351857480391466,
+            -0.01512860527763429,
+            0.0191661962269295
+          ]
+        },
+        "4096": {
+          "positive_power": 0.0034,
+          "two_sided_rejection": 0.0034,
+          "mc_se": 0.0008232180756032997,
+          "per_model_mean_difference": [
+            0.017111393765002723,
+            0.004897821750454137,
+            0.026261892909433704,
+            -0.015205651535014974,
+            0.019183147047512457
+          ]
+        },
+        "6400": {
+          "positive_power": 0.001,
+          "two_sided_rejection": 0.001,
+          "mc_se": 0.0004469899327725402,
+          "per_model_mean_difference": [
+            0.01709949089341742,
+            0.004855877656286828,
+            0.026495721627376928,
+            -0.014930927908670054,
+            0.019046974282336225
+          ]
+        },
+        "12800": {
+          "positive_power": 0.0,
+          "two_sided_rejection": 0.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.01705415872308659,
+            0.00483477235381336,
+            0.02641835591931814,
+            -0.015084920209099942,
+            0.019069955061839075
+          ]
+        },
+        "25600": {
+          "positive_power": 0.0,
+          "two_sided_rejection": 0.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.01708169691450365,
+            0.004839320586813362,
+            0.026416421346431435,
+            -0.015088198510383304,
+            0.019075654416607052
+          ]
+        },
+        "51200": {
+          "positive_power": 0.0,
+          "two_sided_rejection": 0.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.017097110994485052,
+            0.0048540681868898755,
+            0.026458825705543233,
+            -0.015060669651017412,
+            0.01906701470588039
+          ]
+        }
+      }
+    },
+    "0.02": {
+      "transitions": {
+        "direction": "increase",
+        "p10_to_11": 0.295625,
+        "p00_to_01": 0.005102481121898598
+      },
+      "grid": {
+        "400": {
+          "positive_power": 0.413,
+          "two_sided_rejection": 0.413,
+          "mc_se": 0.0069632032858448125,
+          "per_model_mean_difference": [
+            0.0258423751909459,
+            0.01404887053502455,
+            0.03302829479309844,
+            0.001484430789887032,
+            0.02702644054952818
+          ]
+        },
+        "800": {
+          "positive_power": 0.5594,
+          "two_sided_rejection": 0.5594,
+          "mc_se": 0.007020991952708677,
+          "per_model_mean_difference": [
+            0.026180025988619057,
+            0.014422828763041778,
+            0.03296385826167208,
+            0.0015633234354052218,
+            0.02717625817085337
+          ]
+        },
+        "1600": {
+          "positive_power": 0.6864,
+          "two_sided_rejection": 0.6864,
+          "mc_se": 0.006561326695112811,
+          "per_model_mean_difference": [
+            0.025905397670144457,
+            0.014304706167356625,
+            0.03305554510216576,
+            0.0015659676032194212,
+            0.026857154389828407
+          ]
+        },
+        "3200": {
+          "positive_power": 0.8194,
+          "two_sided_rejection": 0.8194,
+          "mc_se": 0.00544028749240332,
+          "per_model_mean_difference": [
+            0.025905180160830633,
+            0.01425211892579379,
+            0.03316054179884646,
+            0.0016762396742336333,
+            0.026888616826777748
+          ]
+        },
+        "4096": {
+          "positive_power": 0.8552,
+          "two_sided_rejection": 0.8552,
+          "mc_se": 0.004976604464893709,
+          "per_model_mean_difference": [
+            0.025900954148313345,
+            0.014252445710159921,
+            0.033167871759298584,
+            0.0016003334491337096,
+            0.027040120530481822
+          ]
+        },
+        "6400": {
+          "positive_power": 0.9216,
+          "two_sided_rejection": 0.9216,
+          "mc_se": 0.0038014060556588796,
+          "per_model_mean_difference": [
+            0.025969710796594835,
+            0.014212515790432053,
+            0.03310973643488747,
+            0.0016205749058691293,
+            0.02697062452768304
+          ]
+        },
+        "12800": {
+          "positive_power": 0.983,
+          "two_sided_rejection": 0.983,
+          "mc_se": 0.0018281684823888641,
+          "per_model_mean_difference": [
+            0.025979130942354493,
+            0.014274437798693213,
+            0.03304868204823872,
+            0.001601507596187306,
+            0.026924682564263874
+          ]
+        },
+        "25600": {
+          "positive_power": 0.9988,
+          "two_sided_rejection": 0.9988,
+          "mc_se": 0.0004896039215529179,
+          "per_model_mean_difference": [
+            0.02592924078260313,
+            0.014250016899140882,
+            0.033081220552800314,
+            0.0015951973333092758,
+            0.02700257146720905
+          ]
+        },
+        "51200": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.025944041284649343,
+            0.014260998621092053,
+            0.03308130467849559,
+            0.0016495997040986738,
+            0.02697686467740646
+          ]
+        }
+      }
+    },
+    "0.03": {
+      "transitions": {
+        "direction": "increase",
+        "p10_to_11": 0.5996874999999999,
+        "p00_to_01": 0.010350593311758359
+      },
+      "grid": {
+        "400": {
+          "positive_power": 0.8628,
+          "two_sided_rejection": 0.8628,
+          "mc_se": 0.004865720090592963,
+          "per_model_mean_difference": [
+            0.034919346181961325,
+            0.023389825986146577,
+            0.039601326143016424,
+            0.018630108672335298,
+            0.034832163972583374
+          ]
+        },
+        "800": {
+          "positive_power": 0.977,
+          "two_sided_rejection": 0.977,
+          "mc_se": 0.002119952829663906,
+          "per_model_mean_difference": [
+            0.03459022980977375,
+            0.02359050838145392,
+            0.04004793042578738,
+            0.018599466137613836,
+            0.03494471724072576
+          ]
+        },
+        "1600": {
+          "positive_power": 0.9994,
+          "two_sided_rejection": 0.9994,
+          "mc_se": 0.0003463062228721987,
+          "per_model_mean_difference": [
+            0.03422241605017783,
+            0.023801861693237863,
+            0.03998116542959572,
+            0.018465365287560157,
+            0.03492131739769131
+          ]
+        },
+        "3200": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.03459794883517442,
+            0.0238052669148565,
+            0.03966393174702918,
+            0.01840934328414012,
+            0.03495186928936019
+          ]
+        },
+        "4096": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.03449803295321465,
+            0.023808203831220755,
+            0.039683967735355034,
+            0.01841524144940448,
+            0.03498233309322153
+          ]
+        },
+        "6400": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.03453064264826775,
+            0.02379492718402398,
+            0.039729645716627536,
+            0.018374671991824874,
+            0.03488965727504493
+          ]
+        },
+        "12800": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.034459420987590667,
+            0.023882436145655276,
+            0.0397435461545031,
+            0.018318393549894587,
+            0.03496324558406127
+          ]
+        },
+        "25600": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.03450525282158576,
+            0.02388495170446924,
+            0.03977540065123655,
+            0.01836146855883822,
+            0.03488626916006073
+          ]
+        },
+        "51200": {
+          "positive_power": 1.0,
+          "two_sided_rejection": 1.0,
+          "mc_se": 0.0,
+          "per_model_mean_difference": [
+            0.034483914572530854,
+            0.023850755776530622,
+            0.039795843042914496,
+            0.018340536580909145,
+            0.03494279108010764
+          ]
+        }
+      }
+    }
+  },
+  "iid_reference_simulations": {
+    "0.01": {
+      "500": {
+        "positive_power": 0.1932,
+        "mc_se": 0.005583435501552785
+      },
+      "1000": {
+        "positive_power": 0.3298,
+        "mc_se": 0.006648788761872346
+      },
+      "2000": {
+        "positive_power": 0.5832,
+        "mc_se": 0.006972485353157796
+      },
+      "4000": {
+        "positive_power": 0.8604,
+        "mc_se": 0.004901261878332966
+      },
+      "8000": {
+        "positive_power": 0.991,
+        "mc_se": 0.0013355897573731246
+      },
+      "16000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      }
+    },
+    "0.02": {
+      "500": {
+        "positive_power": 0.6022,
+        "mc_se": 0.006921779539973806
+      },
+      "1000": {
+        "positive_power": 0.8788,
+        "mc_se": 0.004615421107548042
+      },
+      "2000": {
+        "positive_power": 0.9928,
+        "mc_se": 0.0011956721958797892
+      },
+      "4000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      },
+      "8000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      },
+      "16000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      }
+    },
+    "0.03": {
+      "500": {
+        "positive_power": 0.9316,
+        "mc_se": 0.0035699142846852784
+      },
+      "1000": {
+        "positive_power": 0.9986,
+        "mc_se": 0.000528779727296718
+      },
+      "2000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      },
+      "4000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      },
+      "8000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      },
+      "16000": {
+        "positive_power": 1.0,
+        "mc_se": 0.0
+      }
+    }
+  },
+  "cost": {
+    "preflight_seconds": 120,
+    "elapsed_seconds": 795.125,
+    "wall_seconds_per_game": 0.3375625,
+    "prefix_segment_seconds": 234.05785330034269,
+    "a_segment_seconds": 61.29450730004464,
+    "b_segment_seconds": 159.52246739972907,
+    "total_checkpoint_bytes": 209667672,
+    "bytes_per_game": 104833.836,
+    "arrivals_per_seed_cluster": 2.4325,
+    "games_in_2h_wall_only": 20970,
+    "games_under_2gib_storage_only": 20480,
+    "note": "Single-thread measured wall extrapolation; CPU time was not recorded."
+  },
+  "simulation_note": "Resample 400 shared seed clusters; keep five empirical models fixed. Independent random conversions keep A marginal and expected discordance fixed. Power uses positive two-sided model t test; no new games or models. Not an unconditional power guarantee or a model-population simulation. IID reference uses an uncorrected normal McNemar statistic and ignores clustering."
+}

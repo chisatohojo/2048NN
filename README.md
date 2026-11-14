@@ -1573,3 +1573,15 @@ On 973 new 4096 checkpoints, 8192 was reached by 20 two-ply and 30 selective
 three-ply continuations. The exploratory paired interval includes zero, so the
 effect remains uncertain and the default policy is unchanged. See the
 [report](docs/phase614-report.md) and [preregistration](docs/phase614-preregistration.md).
+
+## Phase 6.15: planning the next comparison
+
+Saved paired outcomes and conditional power simulations suggest that the small
+observed 8192 difference is difficult to confirm reliably with five models.
+The selective three-ply option remains on hold; see the [planning report](docs/phase615-report.md)
+for the assumptions, model and seed uncertainty, and projected costs.
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.analyze_phase615
+.\.venv\Scripts\python.exe -m scripts.summarize_phase615
+```

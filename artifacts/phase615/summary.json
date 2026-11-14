@@ -1,0 +1,64 @@
+{
+  "scenario_grid": {
+    "0.01": {
+      "targets": {
+        "0.8": null,
+        "0.9": null
+      },
+      "power_at_4096_seeds": 0.0034
+    },
+    "0.02": {
+      "targets": {
+        "0.8": {
+          "seed_blocks": 3200,
+          "initial_games": 16000,
+          "expected_4096_checkpoints": 7784.0,
+          "seconds": 5521.0,
+          "bytes": 1677341376.0,
+          "power": 0.8194,
+          "mc_se": 0.00544028749240332
+        },
+        "0.9": {
+          "seed_blocks": 6400,
+          "initial_games": 32000,
+          "expected_4096_checkpoints": 15568.0,
+          "seconds": 10922.0,
+          "bytes": 3354682752.0,
+          "power": 0.9216,
+          "mc_se": 0.0038014060556588796
+        }
+      },
+      "power_at_4096_seeds": 0.8552
+    },
+    "0.03": {
+      "targets": {
+        "0.8": {
+          "seed_blocks": 400,
+          "initial_games": 2000,
+          "expected_4096_checkpoints": 973.0,
+          "seconds": 795.125,
+          "bytes": 209667672.0,
+          "power": 0.8628,
+          "mc_se": 0.004865720090592963
+        },
+        "0.9": {
+          "seed_blocks": 800,
+          "initial_games": 4000,
+          "expected_4096_checkpoints": 1946.0,
+          "seconds": 1470.25,
+          "bytes": 419335344.0,
+          "power": 0.977,
+          "mc_se": 0.002119952829663906
+        }
+      },
+      "power_at_4096_seeds": 1.0
+    }
+  },
+  "two_hour_seed_blocks": 4096,
+  "two_hour_projection_note": "Extrapolation with no meaningful safety margin.",
+  "observed_incremental_branch_seconds": 98.22796009968442,
+  "observed_net_8192_successes": 10,
+  "observed_segment_seconds_per_net_success": 9.822796009968442,
+  "observed_initial_games": 2000,
+  "planning_note": "Grid crossing is not a minimum sample size; estimates are conditional on the five fixed models and assumed conversions."
+}
