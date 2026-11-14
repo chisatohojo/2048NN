@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -23,8 +24,8 @@ def verify_frozen_manifest(path, commit, current):
         raise ValueError(f"Frozen manifest changed: {path}")
 
 
-def verify_frozen_pyproject(expected_digest, current):
-    """Verify original bytes and allow only the known later package addition."""
+def verify_frozen_pyproject(expected_digest, current, packages=None):
+    """Verify frozen bytes and only explicitly committed package additions."""
     commit = "38799c698f25019bf3e1e42624082610f2ff860c"
     frozen_plan = json.loads(
         subprocess.check_output(["git", "show", f"{commit}:configs/phase68-plan.json"])
@@ -35,15 +36,29 @@ def verify_frozen_pyproject(expected_digest, current):
     # The preregistration was made on Windows; its worktree used CRLF.
     if hashlib.sha256(frozen.replace(b"\n", b"\r\n")).hexdigest() != expected_digest:
         raise ValueError("Phase 6.8 frozen pyproject hash differs")
-    addition = ', "learning_2048_phase610"'
-    frozen_anchor = '"learning_2048_phase67", "learning_2048_phase68"]'
-    current_anchor = '"learning_2048_phase67", "learning_2048_phase68", "learning_2048_phase610"]'
+    if packages is None:
+        registry_path = "configs/phase68-package-compatibility.json"
+        registry = json.loads(Path(registry_path).read_text(encoding="utf-8"))
+        verify_frozen_manifest(registry_path, "HEAD", registry)
+        if registry.get("schema") != "phase68-packages-v1":
+            raise ValueError("Invalid package registry schema")
+        packages = registry.get("packages")
     if (
-        frozen.decode("utf-8").count(frozen_anchor) != 1
-        or current.count(current_anchor) != 1
-        or current.count(addition) != 1
-        or current.replace(addition, "", 1) != frozen.decode("utf-8")
+        not isinstance(packages, list)
+        or not packages
+        or packages[0] != "learning_2048_phase610"
+        or len(set(packages)) != len(packages)
+        or any(
+            not isinstance(x, str) or not re.fullmatch(r"learning_2048_[a-z0-9_]+", x)
+            for x in packages
+        )
     ):
+        raise ValueError("Invalid approved package list")
+    frozen_anchor = '"learning_2048_phase67", "learning_2048_phase68"]'
+    current_anchor = frozen_anchor[:-1] + "".join(f', "{p}"' for p in packages) + "]"
+    if frozen.decode("utf-8").count(frozen_anchor) != 1 or current != frozen.decode(
+        "utf-8"
+    ).replace(frozen_anchor, current_anchor, 1):
         raise ValueError("Current pyproject differs beyond the registered package addition")
 
 

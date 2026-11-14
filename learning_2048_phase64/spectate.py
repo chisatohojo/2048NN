@@ -10,14 +10,19 @@ from learning_2048_phase6.kernel import candidates
 from learning_2048_phase14.kernel import choose
 from learning_2048_phase61.interactive import NAMES, ranks
 from learning_2048_phase64.expectimax import action_values_depth
+from learning_2048_phase610.expectimax_fast import action_values2
 
 
-def decision(weights, board, tie, goal, paid):
+def decision(weights, board, tie, goal, paid, optimized=False):
     started = time.perf_counter()
     current = ranks(board)
     boards, gains, legal = candidates(current)
     target = 0 if goal == 0 else goal.bit_length() - 1
-    q, actual, nodes = action_values_depth(weights, current, target, paid, 2)
+    q, actual, nodes = (
+        action_values2(weights, current, target, paid)
+        if optimized
+        else action_values_depth(weights, current, target, paid, 2)
+    )
     if not np.array_equal(legal, actual) or not legal.any() or not np.isfinite(q[legal]).all():
         raise ValueError("Invalid search result")
     action = int(choose(q, legal, tie))
@@ -43,6 +48,7 @@ def decision(weights, board, tie, goal, paid):
         "direction": NAMES[action],
         "choices": choices,
         "depth": 2,
+        "search_engine": "optimized" if optimized else "reference",
         "seconds": time.perf_counter() - started,
         "nodes": int(nodes),
     }

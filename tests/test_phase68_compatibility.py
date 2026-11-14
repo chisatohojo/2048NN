@@ -10,7 +10,8 @@ def test_phase68_frozen_configuration_allows_only_known_addition():
     plan = json.loads(Path("configs/phase68-plan.json").read_text())
     digest = plan["source_sha256"]["pyproject.toml"]
     current = Path("pyproject.toml").read_text()
-    verify_frozen_pyproject(digest, current)
+    packages = ["learning_2048_phase610"]
+    verify_frozen_pyproject(digest, current, packages)
     for tampered in (
         current.replace('"learning_2048_phase610"', '"unknown_package"'),
         current.replace("requires-python", "requires-python-tampered"),
@@ -21,9 +22,16 @@ def test_phase68_frozen_configuration_allows_only_known_addition():
         ),
     ):
         with pytest.raises(ValueError):
-            verify_frozen_pyproject(digest, tampered)
+            verify_frozen_pyproject(digest, tampered, packages)
     with pytest.raises(ValueError):
-        verify_frozen_pyproject("0" * 64, current)
+        verify_frozen_pyproject("0" * 64, current, packages)
+    future = current.replace(
+        '"learning_2048_phase610"]',
+        '"learning_2048_phase610", "learning_2048_phase612"]',
+    )
+    verify_frozen_pyproject(digest, future, packages + ["learning_2048_phase612"])
+    with pytest.raises(ValueError):
+        verify_frozen_pyproject(digest, future, packages)
 
 
 def test_frozen_manifest_rejects_modified_values():

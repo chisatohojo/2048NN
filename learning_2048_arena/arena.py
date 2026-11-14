@@ -282,7 +282,7 @@ class Game:
     def step(self):
         if self.status != "playing":
             return False
-        if self.search_depth == 2 and self.next is None:
+        if self.search_depth in (2, 3) and self.next is None:
             if self.search_future is None:
                 self.search_future = self.search_pool.submit(
                     self.model["policy"].weights,
@@ -290,6 +290,7 @@ class Game:
                     self.ties[self.moves],
                     self.goal,
                     self.env.won,
+                    self.search_depth == 3,
                 )
                 return False
             if not self.search_future.done():
@@ -297,7 +298,7 @@ class Game:
             self.next = self.search_future.result()
             self.search_future = None
         chosen = self.next
-        if self.search_depth == 2:
+        if self.search_depth in (2, 3):
             self.last_decision = {**chosen, "last_played": True}
         board, _, terminated, truncated, info = self.env.step(chosen["action"])
         if not info["moved"]:
@@ -314,13 +315,14 @@ class Game:
         elif truncated or self.moves >= self.max_steps:
             self.status = "limit"
         self.next = self.decide() if self.status == "playing" and self.search_depth == 1 else None
-        if self.status == "playing" and self.search_depth == 2:
+        if self.status == "playing" and self.search_depth in (2, 3):
             self.search_future = self.search_pool.submit(
                 self.model["policy"].weights,
                 self.board,
                 self.ties[self.moves],
                 self.goal,
                 self.env.won,
+                self.search_depth == 3,
             )
         return True
 
@@ -461,13 +463,13 @@ class Arena:
         search_depth = self.search_depth if search_depth is None else search_depth
         if (
             type(search_depth) is not int
-            or search_depth not in (1, 2)
-            or (search_depth == 2 and (mode != "challenge" or family != "V"))
+            or search_depth not in (1, 2, 3)
+            or (search_depth in (2, 3) and (mode != "challenge" or family != "V"))
         ):
             raise ValueError("先読みは研究V2のチャレンジモードで利用できます")
-        if search_depth == 2 and self.models.items[family]["policy"].inference_bonus != 4096:
+        if search_depth in (2, 3) and self.models.items[family]["policy"].inference_bonus != 4096:
             raise ValueError("先読みは2048ボーナス4096のモデルを必要とします")
-        if search_depth == 2 and self.search_pool is None:
+        if search_depth in (2, 3) and self.search_pool is None:
             self.search_pool = SearchPool()
         if type(goal) is not int or (
             goal != 0 and (goal < 2048 or goal > 32768 or goal & (goal - 1))
@@ -593,7 +595,7 @@ class Arena:
     def step(self, *, pending=None):
         started = time.perf_counter()
         advanced = 0
-        offset = self.rounds % len(self.games) if self.search_depth == 2 else 0
+        offset = self.rounds % len(self.games) if self.search_depth in (2, 3) else 0
         for game in self.games[offset:] + self.games[:offset]:
             if pending is not None and game.index not in pending:
                 continue

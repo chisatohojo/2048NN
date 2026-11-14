@@ -112,7 +112,7 @@ class ArenaServer:
                 raise ValueError("1手進める前に一時停止してください")
             if a.waiting_round:
                 raise ValueError("周回終了後は再生して次の周回を開始してください")
-            if a.search_depth == 2:
+            if a.search_depth in (2, 3):
                 if a.manual_pending:
                     raise ValueError("先読みの1手進行中です")
                 a.manual_pending = {g.index for g in a.games if g.status == "playing"}

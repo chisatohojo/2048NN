@@ -1,0 +1,59 @@
+{
+  "games": [
+    {
+      "model": 0,
+      "seed": 134000000000000,
+      "B_steps": 200,
+      "C_steps": 200,
+      "max_nodes": 4746,
+      "triggers": 18,
+      "fallbacks": 0,
+      "seconds": 0.11220559999492252,
+      "rss": 108630016
+    },
+    {
+      "model": 1,
+      "seed": 134000000000001,
+      "B_steps": 200,
+      "C_steps": 200,
+      "max_nodes": 10000,
+      "triggers": 22,
+      "fallbacks": 1,
+      "seconds": 0.15881529999751365,
+      "rss": 109056000
+    },
+    {
+      "model": 2,
+      "seed": 134000000000002,
+      "B_steps": 200,
+      "C_steps": 200,
+      "max_nodes": 9670,
+      "triggers": 21,
+      "fallbacks": 0,
+      "seconds": 0.13434029999916675,
+      "rss": 108634112
+    },
+    {
+      "model": 3,
+      "seed": 134000000000003,
+      "B_steps": 200,
+      "C_steps": 200,
+      "max_nodes": 7396,
+      "triggers": 21,
+      "fallbacks": 0,
+      "seconds": 0.14226939999934984,
+      "rss": 109060096
+    },
+    {
+      "model": 4,
+      "seed": 134000000000004,
+      "B_steps": 200,
+      "C_steps": 200,
+      "max_nodes": 5126,
+      "triggers": 18,
+      "fallbacks": 0,
+      "seconds": 0.10187559999758378,
+      "rss": 108634112
+    }
+  ]
+}

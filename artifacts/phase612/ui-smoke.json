@@ -1,0 +1,18 @@
+{
+  "games": 99,
+  "all_steps": 1,
+  "browser_board_matches": true,
+  "arena_model_sha256": "cd4e5026c52c6da4dfb94cf1ab2dfaaf1e7e6e5a51d03a25f02c6b1856a30514",
+  "arena_model_file": "runs\\phase61-main\\model-0\\B\\checkpoint-003000.npz",
+  "evaluation_model_sha256": [
+    "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+    "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+    "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+    "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+    "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+  ],
+  "arena_model_is_evaluation_model": false,
+  "chosen_engine": "optimized",
+  "screenshot": "runs\\phase612-ui\\fast-arena.png",
+  "errors": []
+}

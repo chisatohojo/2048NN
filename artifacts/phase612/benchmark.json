@@ -1,0 +1,27 @@
+{
+  "seed": 130000000000000,
+  "positions": 1000,
+  "model_sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+  "positions_path": "runs\\phase612-benchmark\\positions.npz",
+  "positions_sha256": "22faaa2e820513dd3048b5bd9af669b37145b88de984c17017434bb931bbfdcb",
+  "threshold": 10.893623104348627,
+  "budget": 10000,
+  "B": {
+    "mean_ms": 0.0621748,
+    "median_ms": 0.0587,
+    "p95_ms": 0.10811999999999998,
+    "p99_ms": 0.15733299999999997
+  },
+  "C": {
+    "mean_ms": 0.1934801,
+    "median_ms": 0.060649999999999996,
+    "p95_ms": 0.2534099999999992,
+    "p99_ms": 3.3748269999999976
+  },
+  "nodes_B_mean": 35.736,
+  "nodes_C_mean": 108.148,
+  "triggers": 50,
+  "aborts": 0,
+  "warmup_seconds": 0.02123569999821484,
+  "rss_bytes": 112078848
+}
