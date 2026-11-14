@@ -1613,3 +1613,13 @@ and 6 learned-only successes. These exploratory observations do not establish
 why the learning degraded performance. The [diagnostic report](docs/phase617-report.md)
 describes the TD audit, uncertainty, reproducible outputs, and one proposed
 conservative comparison. The default policy remains unchanged.
+
+## Phase 6.18: frozen value blending
+
+An exploratory, preregistered 2,000-game comparison mixed the frozen Stage 1
+and Stage 2 values only after actual 4096. Conditional 8192 counts were
+18/997, 20/997, 26/997 and 10/997 at Stage 2 proportions 0, 0.10, 0.25 and
+1.00. Adjusted intervals for all three comparisons include zero; there is no
+confirmed improvement. See the [Phase 6.18 report](docs/phase618-report.md)
+and [preregistration](docs/phase618-preregistration.md). The arena default and
+saved weights are unchanged.
