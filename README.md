@@ -1530,3 +1530,17 @@ and [registration](docs/phase611-preregistration.md).
 .\.venv\Scripts\python.exe -m scripts.verify_phase611
 .\.venv\Scripts\python.exe -m scripts.verify_phase68
 ```
+
+## Phase 6.12: fast arena and independent confirmation
+
+The 99-board arena now offers an optional fast two-ply research V2 mode; its
+default and original reference two-ply remain unchanged. On 1,000 new shared
+game seeds per model, selective three-ply increased observed 4096 reach from
+47.82% to 49.88%, but the model-level interval included zero and the registered
+decision was HOLD. See the [Phase 6.12 report](docs/phase612-report.md) and
+[preregistration](docs/phase612-preregistration.md).
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.analyze_phase612_portable
+.\.venv\Scripts\python.exe -m scripts.verify_phase612
+```

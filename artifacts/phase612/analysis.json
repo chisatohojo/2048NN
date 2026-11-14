@@ -1,0 +1,288 @@
+{
+  "matched_seed_count": 1000,
+  "partial": false,
+  "event_count": 10000,
+  "conditions": {
+    "B": {
+      "games": 5000,
+      "mean_score": 49454.8568,
+      "median_score": 43614.0,
+      "mean_steps": 2390.3664,
+      "inference_seconds": 723.70167650043,
+      "seconds_per_game": 0.144740335300086,
+      "ms_per_move": 0.06055152687056094,
+      "nodes_per_move": 36.95908459891337,
+      "truncated": 52,
+      "triggers": 0,
+      "trigger_rate": 0.0,
+      "fallbacks": 0,
+      "fallback_rate_per_trigger": null,
+      "max_nodes": 0,
+      "max_tile_distribution": {
+        "256": 4,
+        "512": 20,
+        "1024": 264,
+        "2048": 2321,
+        "4096": 2347,
+        "8192": 44
+      },
+      "2048": {
+        "rate": 0.9424,
+        "count": 4712,
+        "per_model": [
+          0.918,
+          0.954,
+          0.93,
+          0.949,
+          0.961
+        ],
+        "model_ci95": [
+          0.9202475171843927,
+          0.9645524828156071
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.936,
+          0.9484000000000001
+        ]
+      },
+      "4096": {
+        "rate": 0.4782,
+        "count": 2391,
+        "per_model": [
+          0.385,
+          0.505,
+          0.48,
+          0.495,
+          0.526
+        ],
+        "model_ci95": [
+          0.41026270863837644,
+          0.5461372913616236
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.46440000000000003,
+          0.49260000000000004
+        ]
+      },
+      "8192": {
+        "rate": 0.0088,
+        "count": 44,
+        "per_model": [
+          0.005,
+          0.011,
+          0.005,
+          0.013,
+          0.01
+        ],
+        "model_ci95": [
+          0.004288810667401921,
+          0.01331118933259808
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.0064,
+          0.0116
+        ]
+      },
+      "16384": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "model_ci95": [
+          0.0,
+          0.0
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.0029912495450953314
+      }
+    },
+    "C": {
+      "games": 5000,
+      "mean_score": 50215.0008,
+      "median_score": 46302.0,
+      "mean_steps": 2418.746,
+      "inference_seconds": 2515.9976433993943,
+      "seconds_per_game": 0.5031995286798788,
+      "ms_per_move": 0.20804149285616547,
+      "nodes_per_move": 131.19672731241727,
+      "truncated": 51,
+      "triggers": 632377,
+      "trigger_rate": 0.052289657533283775,
+      "fallbacks": 1153,
+      "fallback_rate_per_trigger": 0.0018232794677858304,
+      "max_nodes": 10000,
+      "max_tile_distribution": {
+        "256": 1,
+        "512": 25,
+        "1024": 230,
+        "2048": 2250,
+        "4096": 2447,
+        "8192": 47
+      },
+      "2048": {
+        "rate": 0.9488,
+        "count": 4744,
+        "per_model": [
+          0.932,
+          0.95,
+          0.957,
+          0.948,
+          0.957
+        ],
+        "model_ci95": [
+          0.9360949192438466,
+          0.9615050807561534
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.9426000000000001,
+          0.9548000000000001
+        ]
+      },
+      "4096": {
+        "rate": 0.4988,
+        "count": 2494,
+        "per_model": [
+          0.431,
+          0.488,
+          0.506,
+          0.523,
+          0.546
+        ],
+        "model_ci95": [
+          0.44475266098909516,
+          0.5528473390109048
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.4854,
+          0.511805
+        ]
+      },
+      "8192": {
+        "rate": 0.0094,
+        "count": 47,
+        "per_model": [
+          0.012,
+          0.008,
+          0.005,
+          0.01,
+          0.012
+        ],
+        "model_ci95": [
+          0.005716629334016038,
+          0.013083370665983963
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.0068,
+          0.0124
+        ]
+      },
+      "16384": {
+        "rate": 0.0,
+        "count": 0,
+        "per_model": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "model_ci95": [
+          0.0,
+          0.0
+        ],
+        "game_seed_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "zero_seed_upper95": 0.0029912495450953314
+      }
+    }
+  },
+  "comparisons": {
+    "C-B/2048": {
+      "mean": 0.0064,
+      "per_model": [
+        0.014,
+        -0.004,
+        0.027,
+        -0.001,
+        -0.004
+      ],
+      "model_ci95": [
+        -0.010638417236327375,
+        0.023438417236327374
+      ],
+      "game_seed_bootstrap_ci95": [
+        -0.002399999999999999,
+        0.015399999999999999
+      ],
+      "confirmatory": false
+    },
+    "C-B/4096": {
+      "mean": 0.0206,
+      "per_model": [
+        0.046,
+        -0.017,
+        0.026,
+        0.028,
+        0.02
+      ],
+      "model_ci95": [
+        -0.008141236190541006,
+        0.04934123619054101
+      ],
+      "game_seed_bootstrap_ci95": [
+        0.0017999999999999989,
+        0.0396
+      ],
+      "confirmatory": true
+    },
+    "C-B/8192": {
+      "mean": 0.0006000000000000001,
+      "per_model": [
+        0.007,
+        -0.003,
+        0.0,
+        -0.003,
+        0.002
+      ],
+      "model_ci95": [
+        -0.004564486429523431,
+        0.005764486429523431
+      ],
+      "game_seed_bootstrap_ci95": [
+        -0.0032,
+        0.0044
+      ],
+      "confirmatory": false
+    }
+  },
+  "elapsed": 3407.8280000000013,
+  "peak_rss": 137801728,
+  "decision": {
+    "classification": "HOLD",
+    "complete": true,
+    "stable": true,
+    "time_ratio_C_over_B": 3.435776166320118,
+    "minimum_model_ci_exceeds_zero": false,
+    "mean_at_least_3pp": false,
+    "time_ratio_at_most_four": true,
+    "extra_4096_successes": 103,
+    "extra_inference_seconds": 1792.2959668989643,
+    "extra_seconds_per_net_additional_success": 17.40093171746567,
+    "note": "Cost per net extra success is descriptive for the fixed games, not causal."
+  },
+  "notes": [
+    "Only C-B/4096 is confirmatory. Other metrics and comparisons are secondary/exploratory.",
+    "Model-level and game-seed-cluster intervals are distinct and not joint.",
+    "Shared seed does not force the same trajectory after policies choose different actions."
+  ]
+}

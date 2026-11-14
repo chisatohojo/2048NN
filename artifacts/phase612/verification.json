@@ -1,0 +1,14 @@
+{
+  "registered_sources_verified": 27,
+  "teachers_verified": 5,
+  "distinct_game_seeds": 1000,
+  "prior_evaluation_overlap": 0,
+  "completed_seed_blocks": 1000,
+  "evaluation_games": 10000,
+  "remaining_games": 0,
+  "event_sha256": "701f9eacb37f6afa4b716b7ee39c5167084bea589990034137171c4011caa2f4",
+  "elapsed_seconds_including_60s_preflight": 3407.8280000000013,
+  "peak_sampled_rss_bytes": 137801728,
+  "run_bytes": 4523057,
+  "benchmark_data_sha256": "22faaa2e820513dd3048b5bd9af669b37145b88de984c17017434bb931bbfdcb"
+}
