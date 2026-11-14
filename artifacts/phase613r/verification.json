@@ -1,0 +1,11 @@
+{
+  "games": 5000,
+  "remaining": 0,
+  "continuation_events": 4632,
+  "snapshots_replayed": 46,
+  "old_ledger_unchanged": true,
+  "models_verified": 5,
+  "elapsed": 1199.7660000000033,
+  "max_rss": 134316032,
+  "continuation_bytes": 322246661
+}

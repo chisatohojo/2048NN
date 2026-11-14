@@ -1558,3 +1558,11 @@ failure are documented in the [Phase 6.13 report](docs/phase613-report.md) and
 .\.venv\Scripts\python.exe -m scripts.analyze_phase613
 .\.venv\Scripts\python.exe -m scripts.verify_phase613 --allow-partial
 ```
+
+## Phase 6.13R: recovery and completed long-play evaluation
+
+The interrupted evaluation was resumed from its verified 2,000-move state
+using immutable checkpoints, and all 5,000 games are complete. The original
+files and partial report remain preserved. See the [recovery report](docs/phase613r-report.md)
+and [recovery plan](docs/phase613r-recovery-plan.md). The original runner must
+still not be used against the preserved checkpoint files.
