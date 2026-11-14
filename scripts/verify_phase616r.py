@@ -14,6 +14,7 @@ from numba import njit  # noqa: E402
 
 from learning_2048_phase6.kernel import candidates  # noqa: E402
 from learning_2048_phase14.kernel import spawn  # noqa: E402
+from learning_2048_phase14.mechanics import PATTERNS  # noqa: E402
 from learning_2048_phase61.model import load_checkpoint  # noqa: E402
 from scripts.experiment_phase613 import digest, rng_state  # noqa: E402
 from scripts.phase613_core import initial, streams  # noqa: E402
@@ -43,6 +44,28 @@ def check_prefix(p, seed):
                           or any(r >= 12 for r in p["ranks"][:-1])):
         raise ValueError("Source is not first 4096")
     return board, score, chance
+
+
+@njit(cache=True)
+def replay_training(board, actions, chance):
+    board = board.copy()
+    score = 0
+    features = np.zeros(3, np.int64)
+    for j in range(len(actions)):
+        boards, gains, legal = candidates(board)
+        action = actions[j]
+        if not legal[action]:
+            raise ValueError("Illegal saved training action")
+        after = boards[action]
+        score += gains[action]
+        for p in range(len(PATTERNS)):
+            maximum = 0
+            for k in range(4):
+                maximum = max(maximum, int(after[PATTERNS[p, k]]))
+            for k in range(3):
+                features[k] += int(maximum >= 12+k)
+        board = spawn(after, chance[j, 0], chance[j, 1])
+    return board, score, features
 
 
 def main():
@@ -92,6 +115,15 @@ def main():
                             or branch["seed"] != expected_seed
                             or branch["weights_before_sha256"] != expected_weights):
                         raise ValueError("Training branch accounting differs")
+                    chance = np.random.default_rng(branch["seed"]).random((branch["updates"]+1, 2))
+                    board, score, features = replay_training(np.array(p["board"], np.int8),
+                        np.array(branch["actions"], np.int8), chance)
+                    _, _, remaining = candidates(board)
+                    if (int(score) != branch["game_score"]
+                            or int(score) != branch["learning_reward"]
+                            or features.tolist() != branch["afterstate_feature_updates"]
+                            or bool(not remaining.any()) != branch["terminal"]):
+                        raise ValueError("Training branch replay differs")
                     expected_weights = branch["weights_after_sha256"]
                     branch_updates += branch["updates"]
                     model_updates += branch["updates"]
