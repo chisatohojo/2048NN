@@ -1,0 +1,171 @@
+{
+  "boards": 10000,
+  "virtual_4096": 476,
+  "games": [
+    {
+      "model": 0,
+      "seed": 260100000000000,
+      "reached": true,
+      "prefix_steps": 1897,
+      "seconds": 3.8337604999978794,
+      "branch_count": 4
+    },
+    {
+      "model": 0,
+      "seed": 260100000000001,
+      "reached": false,
+      "prefix_steps": 584,
+      "seconds": 0.04242689999227878,
+      "branch_count": 0
+    },
+    {
+      "model": 0,
+      "seed": 260100000000002,
+      "reached": true,
+      "prefix_steps": 1913,
+      "seconds": 0.4756758000003174,
+      "branch_count": 4
+    },
+    {
+      "model": 0,
+      "seed": 260100000000003,
+      "reached": false,
+      "prefix_steps": 2010,
+      "seconds": 0.12625159999879543,
+      "branch_count": 0
+    },
+    {
+      "model": 1,
+      "seed": 260100000000010,
+      "reached": true,
+      "prefix_steps": 1877,
+      "seconds": 0.42488740000408143,
+      "branch_count": 4
+    },
+    {
+      "model": 1,
+      "seed": 260100000000011,
+      "reached": false,
+      "prefix_steps": 2128,
+      "seconds": 0.1308638000045903,
+      "branch_count": 0
+    },
+    {
+      "model": 1,
+      "seed": 260100000000012,
+      "reached": true,
+      "prefix_steps": 2047,
+      "seconds": 0.31147369999962393,
+      "branch_count": 4
+    },
+    {
+      "model": 1,
+      "seed": 260100000000013,
+      "reached": false,
+      "prefix_steps": 1484,
+      "seconds": 0.09635129998787306,
+      "branch_count": 0
+    },
+    {
+      "model": 2,
+      "seed": 260100000000020,
+      "reached": true,
+      "prefix_steps": 1871,
+      "seconds": 0.6563434999989113,
+      "branch_count": 4
+    },
+    {
+      "model": 2,
+      "seed": 260100000000021,
+      "reached": false,
+      "prefix_steps": 1986,
+      "seconds": 0.1204656000045361,
+      "branch_count": 0
+    },
+    {
+      "model": 2,
+      "seed": 260100000000022,
+      "reached": true,
+      "prefix_steps": 1967,
+      "seconds": 0.5013421999901766,
+      "branch_count": 4
+    },
+    {
+      "model": 2,
+      "seed": 260100000000023,
+      "reached": true,
+      "prefix_steps": 1872,
+      "seconds": 0.6144032000011066,
+      "branch_count": 4
+    },
+    {
+      "model": 3,
+      "seed": 260100000000030,
+      "reached": true,
+      "prefix_steps": 1891,
+      "seconds": 0.6602461000002222,
+      "branch_count": 4
+    },
+    {
+      "model": 3,
+      "seed": 260100000000031,
+      "reached": false,
+      "prefix_steps": 1844,
+      "seconds": 0.11351409999770112,
+      "branch_count": 0
+    },
+    {
+      "model": 3,
+      "seed": 260100000000032,
+      "reached": false,
+      "prefix_steps": 2018,
+      "seconds": 0.12298980000196025,
+      "branch_count": 0
+    },
+    {
+      "model": 3,
+      "seed": 260100000000033,
+      "reached": false,
+      "prefix_steps": 2055,
+      "seconds": 0.12166940000315662,
+      "branch_count": 0
+    },
+    {
+      "model": 4,
+      "seed": 260100000000040,
+      "reached": true,
+      "prefix_steps": 1904,
+      "seconds": 0.37600790000578854,
+      "branch_count": 4
+    },
+    {
+      "model": 4,
+      "seed": 260100000000041,
+      "reached": false,
+      "prefix_steps": 1937,
+      "seconds": 0.12153359998774249,
+      "branch_count": 0
+    },
+    {
+      "model": 4,
+      "seed": 260100000000042,
+      "reached": true,
+      "prefix_steps": 1906,
+      "seconds": 0.4934348999959184,
+      "branch_count": 4
+    },
+    {
+      "model": 4,
+      "seed": 260100000000043,
+      "reached": true,
+      "prefix_steps": 1860,
+      "seconds": 0.5264859000017168,
+      "branch_count": 4
+    }
+  ],
+  "games_seconds": 9.870127199974377,
+  "projected_2000_seconds": 987.0127199974377,
+  "elapsed_seconds": 18.548033900005976,
+  "rss_bytes": 228560896,
+  "note": "Estimate includes endpoint replays, so is conservative; compile is included."
+}
