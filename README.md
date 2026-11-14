@@ -1603,3 +1603,13 @@ afterstate TD implementation. In the preregistered exploratory comparison,
 games. The result did not improve performance; existing defaults remain intact.
 See the [report](docs/phase616r-report.md), [update specification](docs/phase616r-update-spec.md)
 and [preregistration](docs/phase616r-preregistration.md).
+
+## Phase 6.17: Stage 2 diagnosis
+
+Recorded Phase 6.16R actions were replayed without generating new games. On
+the same 4096-arrival boards, the frozen and learned values selected different
+actions in 222 of 982 cases; the paired 8192 outcomes were 19 baseline-only
+and 6 learned-only successes. These exploratory observations do not establish
+why the learning degraded performance. The [diagnostic report](docs/phase617-report.md)
+describes the TD audit, uncertainty, reproducible outputs, and one proposed
+conservative comparison. The default policy remains unchanged.

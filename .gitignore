@@ -15,6 +15,7 @@ checkpoints/
 logs/
 runs/
 artifacts/phase4/paired-differences.json
+artifacts/phase617/diagnostics.json
 data/
 *.pt
 *.pth

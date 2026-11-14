@@ -1,0 +1,2073 @@
+[
+  {
+    "id": "12/1",
+    "model": 1,
+    "divergence": {
+      "board": [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        2,
+        1,
+        2,
+        2,
+        12
+      ],
+      "score": 44388,
+      "empty": 7,
+      "max_rank": 12,
+      "max_positions": [
+        15
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 0,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          21271.47848471403,
+          21110.637860941886,
+          20624.496215447358,
+          19308.89786296338
+        ],
+        "q2": [
+          19110.04767471041,
+          19367.219142723083,
+          18658.005366516118,
+          17760.527483753856
+        ],
+        "v1": [
+          21057.569143414497,
+          20997.58971130848,
+          20289.561020970345,
+          5209.289556503296
+        ],
+        "v2": [
+          18979.077688217163,
+          19495.266374588013,
+          18108.89870738983,
+          9829.122819900513
+        ],
+        "q1_regret": 160.84062377214286
+      },
+      "a_empty_after_10": 7,
+      "b_empty_after_10": 6,
+      "a_remaining": 3577,
+      "b_remaining": 816
+    },
+    "first_difference": 7,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 17,
+          "available_after_divergence": 10,
+          "score": 44480,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 57,
+          "available_after_divergence": 50,
+          "score": 44884,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 17,
+          "available_after_divergence": 10,
+          "score": 44448,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 57,
+          "available_after_divergence": 50,
+          "score": 44876,
+          "empty": 6,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 129856,
+    "b_final_score": 58728,
+    "a_remaining": 3577,
+    "b_remaining": 816
+  },
+  {
+    "id": "41/2",
+    "model": 2,
+    "divergence": {
+      "board": [
+        12,
+        2,
+        1,
+        0,
+        6,
+        3,
+        2,
+        0,
+        3,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "score": 44732,
+      "empty": 5,
+      "max_rank": 12,
+      "max_positions": [
+        0
+      ],
+      "legal_count": 3,
+      "comparison": {
+        "a": 2,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "q1": [
+          19663.784807840984,
+          18092.957888660432,
+          19972.738549296064,
+          null
+        ],
+        "q2": [
+          17590.984696769712,
+          16042.425406532288,
+          17472.715458043418,
+          null
+        ],
+        "v1": [
+          19842.439136505127,
+          17692.059051513672,
+          19434.41890335083,
+          null
+        ],
+        "v2": [
+          17524.77582168579,
+          18297.64340209961,
+          17323.935611724854,
+          null
+        ],
+        "q1_regret": 308.9537414550796
+      },
+      "a_empty_after_10": 5,
+      "b_empty_after_10": 6,
+      "a_remaining": 2666,
+      "b_remaining": 1759
+    },
+    "first_difference": 4,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 14,
+          "available_after_divergence": 10,
+          "score": 44836,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 54,
+          "available_after_divergence": 50,
+          "score": 45352,
+          "empty": 5,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 14,
+          "available_after_divergence": 10,
+          "score": 44844,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 54,
+          "available_after_divergence": 50,
+          "score": 45348,
+          "empty": 4,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 110912,
+    "b_final_score": 79504,
+    "a_remaining": 2666,
+    "b_remaining": 1759
+  },
+  {
+    "id": "46/3",
+    "model": 3,
+    "divergence": {
+      "board": [
+        0,
+        2,
+        0,
+        12,
+        0,
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "score": 44356,
+      "empty": 9,
+      "max_rank": 12,
+      "max_positions": [
+        3
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 1,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          21939.651999334696,
+          22254.568524338138,
+          21505.115501408578,
+          17256.525315666204
+        ],
+        "q2": [
+          19837.614646005626,
+          19528.127817440036,
+          19041.675938024222,
+          15964.146099715766
+        ],
+        "v1": [
+          22963.451469421387,
+          19230.633165359497,
+          14951.671991825104,
+          16057.452541351318
+        ],
+        "v2": [
+          19577.135679244995,
+          17677.936296463013,
+          17350.358459472656,
+          14806.009273529053
+        ],
+        "q1_regret": 314.9165250034421
+      },
+      "a_empty_after_10": 7,
+      "b_empty_after_10": 8,
+      "a_remaining": 2231,
+      "b_remaining": 662
+    },
+    "first_difference": 0,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44424,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 44828,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44428,
+          "empty": 8,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 44832,
+          "empty": 7,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 101808,
+    "b_final_score": 55568,
+    "a_remaining": 2231,
+    "b_remaining": 662
+  },
+  {
+    "id": "64/2",
+    "model": 2,
+    "divergence": {
+      "board": [
+        12,
+        4,
+        3,
+        1,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "score": 44368,
+      "empty": 9,
+      "max_rank": 12,
+      "max_positions": [
+        0
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 0,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          20841.4268304348,
+          20442.684826723736,
+          16523.068034095766,
+          19662.339338323807
+        ],
+        "q2": [
+          19215.286920413968,
+          19517.55520932939,
+          15756.408622932435,
+          18333.009023327297
+        ],
+        "v1": [
+          18392.272311210632,
+          18737.392498016357,
+          14696.416298389435,
+          19311.971405029297
+        ],
+        "v2": [
+          17547.79203891754,
+          17980.02783203125,
+          14613.80233991146,
+          18655.370666503906
+        ],
+        "q1_regret": 398.74200371106417
+      },
+      "a_empty_after_10": 7,
+      "b_empty_after_10": 6,
+      "a_remaining": 3693,
+      "b_remaining": 1368
+    },
+    "first_difference": 0,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44448,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 44768,
+          "empty": 3,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44440,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 44760,
+          "empty": 1,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 132928,
+    "b_final_score": 71320,
+    "a_remaining": 3693,
+    "b_remaining": 1368
+  },
+  {
+    "id": "75/4",
+    "model": 4,
+    "divergence": {
+      "board": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        3,
+        1,
+        1,
+        2,
+        12
+      ],
+      "score": 44392,
+      "empty": 8,
+      "max_rank": 12,
+      "max_positions": [
+        15
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 2,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          22983.39856092155,
+          23882.27617068771,
+          24024.90337122947,
+          21672.095541699728
+        ],
+        "q2": [
+          19955.107111129164,
+          21367.379755412214,
+          21247.922475392825,
+          20353.82720985413
+        ],
+        "v1": [
+          12692.210884094238,
+          23404.30356054008,
+          24087.344192504883,
+          15055.080248832703
+        ],
+        "v2": [
+          17183.1001663208,
+          21073.93231201172,
+          21371.240814208984,
+          15437.60959148407
+        ],
+        "q1_regret": 142.62720054175952
+      },
+      "a_empty_after_10": 7,
+      "b_empty_after_10": 8,
+      "a_remaining": 4524,
+      "b_remaining": 1734
+    },
+    "first_difference": 1,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 11,
+          "available_after_divergence": 10,
+          "score": 44448,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 51,
+          "available_after_divergence": 50,
+          "score": 44832,
+          "empty": 3,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 11,
+          "available_after_divergence": 10,
+          "score": 44468,
+          "empty": 8,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 51,
+          "available_after_divergence": 50,
+          "score": 44868,
+          "empty": 7,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 154348,
+    "b_final_score": 78588,
+    "a_remaining": 4524,
+    "b_remaining": 1734
+  },
+  {
+    "id": "85/4",
+    "model": 4,
+    "divergence": {
+      "board": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        1,
+        2,
+        0,
+        4,
+        2,
+        1,
+        12,
+        4,
+        2,
+        1
+      ],
+      "score": 44384,
+      "empty": 4,
+      "max_rank": 12,
+      "max_positions": [
+        12
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 2,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          20076.105644039315,
+          22145.466857833864,
+          22395.196808094446,
+          20976.80673905372
+        ],
+        "q2": [
+          17680.615909694305,
+          19707.243910369874,
+          19581.19129210578,
+          19091.910519905094
+        ],
+        "v1": [
+          14290.50746306777,
+          19375.253883361816,
+          22169.484594345093,
+          20268.640895843506
+        ],
+        "v2": [
+          17226.412113189697,
+          17498.67845916748,
+          19336.48082923889,
+          18807.86564064026
+        ],
+        "q1_regret": 249.72995026058197
+      },
+      "a_empty_after_10": 8,
+      "b_empty_after_10": 6,
+      "a_remaining": 3376,
+      "b_remaining": 908
+    },
+    "first_difference": 9,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 19,
+          "available_after_divergence": 10,
+          "score": 44540,
+          "empty": 8,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 59,
+          "available_after_divergence": 50,
+          "score": 45096,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 19,
+          "available_after_divergence": 10,
+          "score": 44488,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 59,
+          "available_after_divergence": 50,
+          "score": 44864,
+          "empty": 2,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 125808,
+    "b_final_score": 60256,
+    "a_remaining": 3376,
+    "b_remaining": 908
+  },
+  {
+    "id": "88/0",
+    "model": 0,
+    "divergence": {
+      "board": [
+        1,
+        1,
+        3,
+        12,
+        0,
+        0,
+        2,
+        5,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0
+      ],
+      "score": 44484,
+      "empty": 8,
+      "max_rank": 12,
+      "max_positions": [
+        3
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 2,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          19303.150934373014,
+          17915.731673532064,
+          19514.93362835116,
+          16911.804900074003
+        ],
+        "q2": [
+          17781.18617553711,
+          16826.73960133129,
+          17152.073178116483,
+          15092.876183572744
+        ],
+        "v1": [
+          20465.616668701172,
+          17661.505462646484,
+          13697.369932174683,
+          10401.639411449432
+        ],
+        "v2": [
+          17696.755774497986,
+          15649.109756469727,
+          15893.277265548706,
+          8992.911704540253
+        ],
+        "q1_regret": 211.78269397814438
+      },
+      "a_empty_after_10": 5,
+      "b_empty_after_10": 7,
+      "a_remaining": 3320,
+      "b_remaining": 832
+    },
+    "first_difference": 3,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 13,
+          "available_after_divergence": 10,
+          "score": 44528,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 53,
+          "available_after_divergence": 50,
+          "score": 45020,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 13,
+          "available_after_divergence": 10,
+          "score": 44552,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 53,
+          "available_after_divergence": 50,
+          "score": 45120,
+          "empty": 4,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 124784,
+    "b_final_score": 58972,
+    "a_remaining": 3320,
+    "b_remaining": 832
+  },
+  {
+    "id": "101/1",
+    "model": 1,
+    "divergence": {
+      "board": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        1,
+        3,
+        2,
+        7,
+        12,
+        1,
+        4,
+        2,
+        10
+      ],
+      "score": 54232,
+      "empty": 4,
+      "max_rank": 12,
+      "max_positions": [
+        11
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 2,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          12110.097769904138,
+          12773.974132049083,
+          13244.272325944901,
+          12848.314822483064
+        ],
+        "q2": [
+          11384.089383971692,
+          11851.039859712124,
+          11782.038912665845,
+          11780.642532110216
+        ],
+        "v1": [
+          12659.450560569763,
+          12912.982997179031,
+          11058.596553087234,
+          3472.8093779087067
+        ],
+        "v2": [
+          12071.489170074463,
+          11712.77266740799,
+          10443.369659900665,
+          6187.531134605408
+        ],
+        "q1_regret": 470.29819389581826
+      },
+      "a_empty_after_10": 3,
+      "b_empty_after_10": 4,
+      "a_remaining": 1577,
+      "b_remaining": 230
+    },
+    "first_difference": 3,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 13,
+          "available_after_divergence": 10,
+          "score": 54316,
+          "empty": 3,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 53,
+          "available_after_divergence": 50,
+          "score": 54704,
+          "empty": 1,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 13,
+          "available_after_divergence": 10,
+          "score": 54308,
+          "empty": 4,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 53,
+          "available_after_divergence": 50,
+          "score": 54724,
+          "empty": 2,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 99920,
+    "b_final_score": 57284,
+    "a_remaining": 1577,
+    "b_remaining": 230
+  },
+  {
+    "id": "101/4",
+    "model": 4,
+    "divergence": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        4,
+        2,
+        0,
+        1,
+        12,
+        4,
+        4,
+        2
+      ],
+      "score": 44500,
+      "empty": 6,
+      "max_rank": 12,
+      "max_positions": [
+        12
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 2,
+        "b": 3,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          19401.17220104635,
+          20225.47394459247,
+          21293.416701912884,
+          20539.710393831134
+        ],
+        "q2": [
+          17232.575524941087,
+          18390.026006734373,
+          19023.811317443848,
+          19154.91331406534
+        ],
+        "v1": [
+          7741.948337554932,
+          16754.55548095703,
+          21393.92120075226,
+          20726.177795410156
+        ],
+        "v2": [
+          9797.178855895996,
+          14908.759674072266,
+          19199.136004447937,
+          18782.58529663086
+        ],
+        "q1_regret": 753.7063080817497
+      },
+      "a_empty_after_10": 5,
+      "b_empty_after_10": 8,
+      "a_remaining": 2589,
+      "b_remaining": 1387
+    },
+    "first_difference": 0,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44588,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 45044,
+          "empty": 5,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44692,
+          "empty": 8,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 44944,
+          "empty": 3,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 109324,
+    "b_final_score": 71476,
+    "a_remaining": 2589,
+    "b_remaining": 1387
+  },
+  {
+    "id": "110/1",
+    "model": 1,
+    "divergence": {
+      "board": [
+        1,
+        2,
+        3,
+        5,
+        0,
+        0,
+        3,
+        4,
+        0,
+        0,
+        3,
+        6,
+        1,
+        0,
+        1,
+        12
+      ],
+      "score": 44788,
+      "empty": 5,
+      "max_rank": 12,
+      "max_positions": [
+        15
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 1,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          20867.75399832726,
+          20949.777751127876,
+          20065.39013914381,
+          18134.913464097182
+        ],
+        "q2": [
+          19132.24127539227,
+          19103.12888975143,
+          18493.209453392035,
+          16365.958913262684
+        ],
+        "v1": [
+          21038.304217338562,
+          20127.03640651703,
+          19747.06105709076,
+          8581.227730751038
+        ],
+        "v2": [
+          19152.70358133316,
+          18180.919342517853,
+          18275.309566020966,
+          10239.742137432098
+        ],
+        "q1_regret": 82.0237528006146
+      },
+      "a_empty_after_10": 5,
+      "b_empty_after_10": 5,
+      "a_remaining": 2320,
+      "b_remaining": 420
+    },
+    "first_difference": 12,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 22,
+          "available_after_divergence": 10,
+          "score": 44864,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 62,
+          "available_after_divergence": 50,
+          "score": 45392,
+          "empty": 4,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 22,
+          "available_after_divergence": 10,
+          "score": 44864,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 62,
+          "available_after_divergence": 50,
+          "score": 45444,
+          "empty": 3,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 104288,
+    "b_final_score": 51384,
+    "a_remaining": 2320,
+    "b_remaining": 420
+  },
+  {
+    "id": "126/1",
+    "model": 1,
+    "divergence": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0,
+        1,
+        4,
+        8,
+        1,
+        3,
+        2,
+        12
+      ],
+      "score": 46148,
+      "empty": 6,
+      "max_rank": 12,
+      "max_positions": [
+        15
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 0,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          17686.307708522254,
+          17518.062164415634,
+          17655.997226456235,
+          16827.692090470453
+        ],
+        "q2": [
+          15942.068411128865,
+          16343.882299314228,
+          16269.193465096612,
+          15770.839373186658
+        ],
+        "v1": [
+          16329.99492263794,
+          17237.161666870117,
+          17561.232864379883,
+          12444.398937225342
+        ],
+        "v2": [
+          15655.003953933716,
+          16154.846702575684,
+          15884.518920898438,
+          16166.908142089844
+        ],
+        "q1_regret": 168.2455441066195
+      },
+      "a_empty_after_10": 5,
+      "b_empty_after_10": 0,
+      "a_remaining": 3392,
+      "b_remaining": 872
+    },
+    "first_difference": 2,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 12,
+          "available_after_divergence": 10,
+          "score": 46204,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 52,
+          "available_after_divergence": 50,
+          "score": 46656,
+          "empty": 5,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 12,
+          "available_after_divergence": 10,
+          "score": 46164,
+          "empty": 0,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 52,
+          "available_after_divergence": 50,
+          "score": 46624,
+          "empty": 4,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 129260,
+    "b_final_score": 61200,
+    "a_remaining": 3392,
+    "b_remaining": 872
+  },
+  {
+    "id": "146/0",
+    "model": 0,
+    "divergence": {
+      "board": [
+        1,
+        3,
+        2,
+        12,
+        1,
+        1,
+        4,
+        7,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        1,
+        0
+      ],
+      "score": 45116,
+      "empty": 5,
+      "max_rank": 12,
+      "max_positions": [
+        3
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 0,
+        "b": 1,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          17269.052591407297,
+          16994.795309707097,
+          15618.029582500456,
+          16863.149064213892
+        ],
+        "q2": [
+          15356.355557278792,
+          15539.96892392295,
+          13574.468005214134,
+          14972.732405233386
+        ],
+        "v1": [
+          17026.35932660103,
+          17476.51858854294,
+          4679.120601654053,
+          14951.151803016663
+        ],
+        "v2": [
+          14627.886188745499,
+          15498.560504436493,
+          7719.741207122803,
+          13543.151986122131
+        ],
+        "q1_regret": 274.2572817002001
+      },
+      "a_empty_after_10": 4,
+      "b_empty_after_10": 5,
+      "a_remaining": 3341,
+      "b_remaining": 450
+    },
+    "first_difference": 2,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 12,
+          "available_after_divergence": 10,
+          "score": 45184,
+          "empty": 4,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 52,
+          "available_after_divergence": 50,
+          "score": 45632,
+          "empty": 4,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 12,
+          "available_after_divergence": 10,
+          "score": 45220,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 52,
+          "available_after_divergence": 50,
+          "score": 45592,
+          "empty": 3,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 127804,
+    "b_final_score": 52048,
+    "a_remaining": 3341,
+    "b_remaining": 450
+  },
+  {
+    "id": "197/0",
+    "model": 0,
+    "divergence": {
+      "board": [
+        12,
+        4,
+        3,
+        2,
+        0,
+        4,
+        3,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "score": 44424,
+      "empty": 7,
+      "max_rank": 12,
+      "max_positions": [
+        0
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 1,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          20844.493702040778,
+          20891.58457730157,
+          18614.908267119197,
+          20078.538677733286
+        ],
+        "q2": [
+          18634.457051955334,
+          18502.131703867235,
+          16593.028030201458,
+          18344.124571398326
+        ],
+        "v1": [
+          20732.238943099976,
+          20298.5011177063,
+          9737.77337360382,
+          17901.53302192688
+        ],
+        "v2": [
+          18511.75256538391,
+          18662.28497314453,
+          11934.695391654968,
+          16489.83438062668
+        ],
+        "q1_regret": 47.09087526079384
+      },
+      "a_empty_after_10": 8,
+      "b_empty_after_10": 6,
+      "a_remaining": 2241,
+      "b_remaining": 802
+    },
+    "first_difference": 4,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 14,
+          "available_after_divergence": 10,
+          "score": 44560,
+          "empty": 8,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 54,
+          "available_after_divergence": 50,
+          "score": 44928,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 14,
+          "available_after_divergence": 10,
+          "score": 44520,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 54,
+          "available_after_divergence": 50,
+          "score": 44912,
+          "empty": 5,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 102536,
+    "b_final_score": 57936,
+    "a_remaining": 2241,
+    "b_remaining": 802
+  },
+  {
+    "id": "234/1",
+    "model": 1,
+    "divergence": {
+      "board": [
+        0,
+        3,
+        3,
+        12,
+        0,
+        1,
+        3,
+        4,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "score": 44444,
+      "empty": 7,
+      "max_rank": 12,
+      "max_positions": [
+        3
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 1,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          19679.006375577712,
+          20766.360998545748,
+          18225.942701678807,
+          19400.83383781645
+        ],
+        "q2": [
+          19427.592976453572,
+          18454.303603405424,
+          16607.199209276834,
+          17118.792123411764
+        ],
+        "v1": [
+          18779.91955947876,
+          20884.20798110962,
+          8074.745478630066,
+          12230.566505432129
+        ],
+        "v2": [
+          17355.07320022583,
+          18328.784828186035,
+          7665.807332992554,
+          13928.629989624023
+        ],
+        "q1_regret": 1087.354622968036
+      },
+      "a_empty_after_10": 7,
+      "b_empty_after_10": 6,
+      "a_remaining": 3166,
+      "b_remaining": 1579
+    },
+    "first_difference": 1,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 11,
+          "available_after_divergence": 10,
+          "score": 44532,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 51,
+          "available_after_divergence": 50,
+          "score": 45156,
+          "empty": 9,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 11,
+          "available_after_divergence": 10,
+          "score": 44536,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 51,
+          "available_after_divergence": 50,
+          "score": 45152,
+          "empty": 8,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 121972,
+    "b_final_score": 76108,
+    "a_remaining": 3166,
+    "b_remaining": 1579
+  },
+  {
+    "id": "243/4",
+    "model": 4,
+    "divergence": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        4,
+        3,
+        2,
+        0,
+        12,
+        8,
+        0,
+        0
+      ],
+      "score": 46172,
+      "empty": 8,
+      "max_rank": 12,
+      "max_positions": [
+        12
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 2,
+        "b": 3,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          18706.127780845014,
+          17548.08897323609,
+          19543.226152420044,
+          19391.53781673908
+        ],
+        "q2": [
+          18210.601401340962,
+          16681.216459274292,
+          18548.414920079707,
+          19654.546285057062
+        ],
+        "v1": [
+          12891.706871032715,
+          11776.982421875,
+          19668.540937423706,
+          18443.78288269043
+        ],
+        "v2": [
+          16736.43667793274,
+          10213.27799987793,
+          17680.57247543335,
+          17282.570861816406
+        ],
+        "q1_regret": 151.68833568096306
+      },
+      "a_empty_after_10": 6,
+      "b_empty_after_10": 5,
+      "a_remaining": 3118,
+      "b_remaining": 1043
+    },
+    "first_difference": 1,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 11,
+          "available_after_divergence": 10,
+          "score": 46252,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 51,
+          "available_after_divergence": 50,
+          "score": 46620,
+          "empty": 3,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 11,
+          "available_after_divergence": 10,
+          "score": 46208,
+          "empty": 5,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 51,
+          "available_after_divergence": 50,
+          "score": 46680,
+          "empty": 7,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 124236,
+    "b_final_score": 67572,
+    "a_remaining": 3118,
+    "b_remaining": 1043
+  },
+  {
+    "id": "320/4",
+    "model": 4,
+    "divergence": {
+      "board": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        4,
+        1,
+        1,
+        12,
+        3,
+        5,
+        2
+      ],
+      "score": 44520,
+      "empty": 6,
+      "max_rank": 12,
+      "max_positions": [
+        12
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 1,
+        "b": 2,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          20004.88600239754,
+          23548.698019460273,
+          23543.446897302354,
+          23148.396237802503
+        ],
+        "q2": [
+          17915.854165649416,
+          20755.485983633997,
+          20866.373513770104,
+          20467.029249475687
+        ],
+        "v1": [
+          12063.28549194336,
+          23498.517268657684,
+          21947.187678813934,
+          20542.837871074677
+        ],
+        "v2": [
+          14413.594284057617,
+          20804.235525488853,
+          19784.616436362267,
+          19141.48049581051
+        ],
+        "q1_regret": 5.251122157918871
+      },
+      "a_empty_after_10": 6,
+      "b_empty_after_10": 4,
+      "a_remaining": 2910,
+      "b_remaining": 887
+    },
+    "first_difference": 7,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 17,
+          "available_after_divergence": 10,
+          "score": 44620,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 57,
+          "available_after_divergence": 50,
+          "score": 45216,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 17,
+          "available_after_divergence": 10,
+          "score": 44584,
+          "empty": 4,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 57,
+          "available_after_divergence": 50,
+          "score": 44992,
+          "empty": 3,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 114780,
+    "b_final_score": 60092,
+    "a_remaining": 2910,
+    "b_remaining": 887
+  },
+  {
+    "id": "333/2",
+    "model": 2,
+    "divergence": {
+      "board": [
+        2,
+        1,
+        2,
+        1,
+        5,
+        1,
+        1,
+        0,
+        2,
+        3,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      "score": 44444,
+      "empty": 6,
+      "max_rank": 12,
+      "max_positions": [
+        12
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 0,
+        "b": 2,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          21954.93001926116,
+          19343.033153709795,
+          21684.10220016071,
+          21878.837169508428
+        ],
+        "q2": [
+          19606.989976654735,
+          17252.65071133205,
+          19675.646453721183,
+          19662.8224391767
+        ],
+        "v1": [
+          21478.039301276207,
+          10808.604103088379,
+          21865.218362808228,
+          21207.448273181915
+        ],
+        "v2": [
+          19696.92907524109,
+          12691.721321105957,
+          19790.977709531784,
+          19020.043769836426
+        ],
+        "q1_regret": 270.82781910045014
+      },
+      "a_empty_after_10": 6,
+      "b_empty_after_10": 4,
+      "a_remaining": 3304,
+      "b_remaining": 1156
+    },
+    "first_difference": 9,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 19,
+          "available_after_divergence": 10,
+          "score": 44512,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 59,
+          "available_after_divergence": 50,
+          "score": 45116,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 19,
+          "available_after_divergence": 10,
+          "score": 44500,
+          "empty": 4,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 59,
+          "available_after_divergence": 50,
+          "score": 44920,
+          "empty": 4,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 125840,
+    "b_final_score": 67544,
+    "a_remaining": 3304,
+    "b_remaining": 1156
+  },
+  {
+    "id": "345/4",
+    "model": 4,
+    "divergence": {
+      "board": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        12,
+        6,
+        3,
+        2
+      ],
+      "score": 44592,
+      "empty": 6,
+      "max_rank": 12,
+      "max_positions": [
+        12
+      ],
+      "legal_count": 3,
+      "comparison": {
+        "a": 1,
+        "b": 3,
+        "legal": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q1": [
+          20380.648201605985,
+          22662.102496202788,
+          null,
+          22450.35182348887
+        ],
+        "q2": [
+          18244.13747636607,
+          19972.141858609517,
+          null,
+          20442.89828564326
+        ],
+        "v1": [
+          12677.468509674072,
+          22672.593700408936,
+          null,
+          21957.24298477173
+        ],
+        "v2": [
+          15578.579372406006,
+          20032.15887260437,
+          null,
+          19443.214025497437
+        ],
+        "q1_regret": 211.7506727139189
+      },
+      "a_empty_after_10": 6,
+      "b_empty_after_10": 3,
+      "a_remaining": 3724,
+      "b_remaining": 381
+    },
+    "first_difference": 5,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 15,
+          "available_after_divergence": 10,
+          "score": 44696,
+          "empty": 6,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 55,
+          "available_after_divergence": 50,
+          "score": 45196,
+          "empty": 5,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 15,
+          "available_after_divergence": 10,
+          "score": 44640,
+          "empty": 3,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 55,
+          "available_after_divergence": 50,
+          "score": 45192,
+          "empty": 5,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 133312,
+    "b_final_score": 49780,
+    "a_remaining": 3724,
+    "b_remaining": 381
+  },
+  {
+    "id": "374/2",
+    "model": 2,
+    "divergence": {
+      "board": [
+        12,
+        4,
+        4,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "score": 44424,
+      "empty": 7,
+      "max_rank": 12,
+      "max_positions": [
+        0
+      ],
+      "legal_count": 4,
+      "comparison": {
+        "a": 3,
+        "b": 0,
+        "legal": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "q1": [
+          20120.570067715646,
+          20220.956085905764,
+          20233.640262180237,
+          20884.055534930365
+        ],
+        "q2": [
+          18687.31862369113,
+          17954.596753136317,
+          18481.662583462396,
+          18488.71269522773
+        ],
+        "v1": [
+          19660.554708957672,
+          11708.360801696777,
+          17121.527215719223,
+          20908.787784576416
+        ],
+        "v2": [
+          19166.464132785797,
+          15125.847221255302,
+          18222.443803548813,
+          18496.47999191284
+        ],
+        "q1_regret": 763.4854672147194
+      },
+      "a_empty_after_10": 7,
+      "b_empty_after_10": 7,
+      "a_remaining": 3101,
+      "b_remaining": 1313
+    },
+    "first_difference": 0,
+    "after": {
+      "A": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44516,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 44908,
+          "empty": 6,
+          "max_rank": 12
+        }
+      },
+      "B": {
+        "10": {
+          "replayed_moves": 10,
+          "available_after_divergence": 10,
+          "score": 44516,
+          "empty": 7,
+          "max_rank": 12
+        },
+        "50": {
+          "replayed_moves": 50,
+          "available_after_divergence": 50,
+          "score": 45128,
+          "empty": 9,
+          "max_rank": 12
+        }
+      }
+    },
+    "a_final_score": 117944,
+    "b_final_score": 70272,
+    "a_remaining": 3101,
+    "b_remaining": 1313
+  }
+]
