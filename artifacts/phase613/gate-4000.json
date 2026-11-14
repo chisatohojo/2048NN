@@ -1,0 +1,16 @@
+{
+  "seed": 147000000000146,
+  "model": 0,
+  "steps": 4000,
+  "score": 101248,
+  "max_tile": 8192,
+  "truncated_at_4000": true,
+  "split_and_old_actions_equal": true,
+  "prior_search_no_survivor": {
+    "model": 0,
+    "offsets": [
+      5,
+      104
+    ]
+  }
+}

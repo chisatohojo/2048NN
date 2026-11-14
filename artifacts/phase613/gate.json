@@ -1,0 +1,70 @@
+{
+  "games": [
+    {
+      "model": 0,
+      "seed": 147000000000000,
+      "steps": 1893,
+      "score": 36344,
+      "max_tile": 2048,
+      "first": {
+        "2048": 1012,
+        "4096": null,
+        "8192": null,
+        "16384": null
+      }
+    },
+    {
+      "model": 1,
+      "seed": 147000000000001,
+      "steps": 1631,
+      "score": 32000,
+      "max_tile": 2048,
+      "first": {
+        "2048": 1292,
+        "4096": null,
+        "8192": null,
+        "16384": null
+      }
+    },
+    {
+      "model": 2,
+      "seed": 147000000000002,
+      "steps": 3350,
+      "score": 72352,
+      "max_tile": 4096,
+      "first": {
+        "2048": 1080,
+        "4096": 1901,
+        "8192": null,
+        "16384": null
+      }
+    },
+    {
+      "model": 3,
+      "seed": 147000000000003,
+      "steps": 1724,
+      "score": 33920,
+      "max_tile": 2048,
+      "first": {
+        "2048": 1186,
+        "4096": null,
+        "8192": null,
+        "16384": null
+      }
+    },
+    {
+      "model": 4,
+      "seed": 147000000000004,
+      "steps": 1234,
+      "score": 20296,
+      "max_tile": 1024,
+      "first": {
+        "2048": null,
+        "4096": null,
+        "8192": null,
+        "16384": null
+      }
+    }
+  ],
+  "all_action_q_board_score_first_match": true
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "phase613-v1",
+  "baseline": "ad93033a5b5d63579a02ddce3700846671e6090c",
+  "models": {
+    "0": {
+      "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+      "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6"
+    },
+    "1": {
+      "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+      "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895"
+    },
+    "2": {
+      "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+      "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638"
+    },
+    "3": {
+      "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+      "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1"
+    },
+    "4": {
+      "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+      "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+    }
+  },
+  "source_sha256": {
+    "scripts/phase613_core.py": "95140ac92a70c26b4fba5e3edf62a2b734eccb9d8abd533b85131d71e3a28f37",
+    "scripts/experiment_phase613.py": "62c51bc7c4f4d191e938b1d52000a274a068418c5ae7ca96eef367eaf727492a",
+    "scripts/analyze_phase613.py": "90bc6729efaae98d0ba94a08502e1c83aeef23f28cae4473b9615d208ed08e79",
+    "scripts/gate_phase613.py": "4527c9532d05042093c74adc43ecf08fbaf103b490fdd8f02b6a84805adf0977",
+    "scripts/gate_phase613_4000.py": "1bdaf1a2a7316f533b469d1078f604006daadcc771783549ccaea632a418b516",
+    "scripts/smoke_phase613.py": "7716787559f099927306d18e411ad14cee503439353d0da14a8d4c4253b381f5",
+    "tests/test_phase613.py": "cb368327a74716415aeb017cb22f59fa57381b1ace2aa03c45579ace9f755a83",
+    "learning_2048_phase610/expectimax_fast.py": "98d69f26fee8b861b091f77e8969eee5f5f2ccc79ef1131a3fb2e93a89c58110",
+    "learning_2048_phase6/kernel.py": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+    "src/learning_2048_phase14/kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+    "src/learning_2048_phase14/mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+    "learning_2048_phase61/model.py": "93525917213c4cd8dd17b69b0dc41f519a1e22fd057d6cee323cbd01682a81e8",
+    "configs/phase612-preregistration.json": "e853ecc80770c8c15dbdc769773eee33e8a213eda77b4fbc2dc0a4992b9371e6",
+    "artifacts/phase613/smoke.json": "f5a99e4cfe6c3b078484f0f38fb8b9b9c8466c0e6decc7aa9391f05c570879e0",
+    "artifacts/phase613/gate.json": "905154505b442e7dbf499846c644b8c87e9130ee3dc0c48a044dd2ce43ef9efa",
+    "artifacts/phase613/gate-4000.json": "a4365893b762d54722075ad0fd50b88852b2c0d9396aa853730ba74a8069e33f",
+    "docs/phase613-preregistration.md": "633d8fb654624a8954fcd42ea9941b225a1e7c36dfdd60f2c66cdbdbb15ba26f"
+  },
+  "seed_start": 146000000000000,
+  "seed_count": 1000,
+  "technical_seed_start": 147000000000000,
+  "bootstrap_seed": 148000000000000,
+  "max_steps": 12000,
+  "segment_steps": 1000,
+  "preflight_seconds": 120,
+  "limits": {
+    "threads": 1,
+    "rss_bytes": 1073741824,
+    "seconds": 6900,
+    "artifact_bytes": 2147483648
+  },
+  "analysis": "five model t95 df4; shared seed cluster bootstrap 5000 95%; zero seed cluster upper 95%; horizons paired on same trajectory",
+  "seed_audit": "new 146 trillion domain; technical 145 and 147 trillion; no matches in historical configs, scripts or docs before this phase",
+  "no_learning": true
+}
