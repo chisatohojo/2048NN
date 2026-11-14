@@ -1,0 +1,8 @@
+{
+  "technical_only": true,
+  "training_batches": 5,
+  "resume_replayed_batches": 0,
+  "evaluation_games": 5,
+  "arrivals": 1,
+  "seconds": 2.625
+}

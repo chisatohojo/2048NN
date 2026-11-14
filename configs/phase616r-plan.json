@@ -1,0 +1,80 @@
+{
+  "schema": "phase616r-v1",
+  "baseline": "dcd141fa410958d8cfd2309bee4ee6e349f4a47f",
+  "models": {
+    "0": {
+      "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+      "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6"
+    },
+    "1": {
+      "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+      "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895"
+    },
+    "2": {
+      "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+      "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638"
+    },
+    "3": {
+      "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+      "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1"
+    },
+    "4": {
+      "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+      "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+    }
+  },
+  "threshold": 10.893623104348627,
+  "node_budget": 10000,
+  "train_seed_start": 172000000000000,
+  "train_games_per_model": 300,
+  "batch_size": 10,
+  "branch_seed_start": 176000000000000,
+  "updates_per_model": 400000,
+  "validation_seed_start": 173000000000000,
+  "validation_games_per_model": 20,
+  "eval_seed_start": 174000000000000,
+  "eval_games_per_model": 400,
+  "bootstrap_seed": 179000000000000,
+  "alpha": 0.1,
+  "additional_4096_bonus": 0,
+  "preflight_seconds": 180,
+  "limits": {
+    "seconds": 6900,
+    "rss_bytes": 1073741824,
+    "artifact_bytes": 2147483648,
+    "threads": 1
+  },
+  "primary": "B minus A 8192 conditional on 4096, model t95 and separate shared-seed bootstrap",
+  "source_sha256": {
+    "learning_2048_phase61/onpolicy.py": "1c9f4fbf59242854aa936774314003354b4c3de1cd623564e151268717b46f64",
+    "learning_2048_phase61/two_stage.py": "89efe9bb2be1319ba34563d6cc25870b3d1953a3cee0faa1897699763f310479",
+    "learning_2048_phase61/kernel.py": "50f45fb531de32abf71ce17d900cddd23ed8af2af52b3ddc1f2edd6e5a440391",
+    "learning_2048_phase61/model.py": "93525917213c4cd8dd17b69b0dc41f519a1e22fd057d6cee323cbd01682a81e8",
+    "learning_2048_phase610/expectimax_fast.py": "98d69f26fee8b861b091f77e8969eee5f5f2ccc79ef1131a3fb2e93a89c58110",
+    "learning_2048_phase6/kernel.py": "0a6add6d2cc02d8977401f95fdc934d60835b6f91fd6d4b42a144f1ac5fa35cd",
+    "src/learning_2048_phase14/kernel.py": "7a0960e462f62f6acbf2f782f876b02add5f0ef961be365efc8eda0242eed5c6",
+    "src/learning_2048_phase14/mechanics.py": "0637a9692e4ac7ce7e6447f95bb6d5925d68b4d887bbb5f2d88257b4ff8aa193",
+    "scripts/train_phase616r.py": "c9407bf702e60deace5c528a796ee9b5a07b5abbad98cc3d684e1eca06a4a4b0",
+    "scripts/eval_phase616r.py": "cb6531e86c9acaec9cd6207e186b081241bf2904ec2440ee4dbc40a0ee5fb5c3",
+    "scripts/experiment_phase616r.py": "bc3ab35f5741102b5bee4010ac97b071fe46e4a988ee920c1573c32a09d26e21",
+    "scripts/analyze_phase616r.py": "7056a5c14ddd9167666c538ce3aa131947284fd6d2c12b488240154b1fbf9bf9",
+    "scripts/diagnose_phase616r.py": "a055f5bf6e310e73d15ea2afc7f5696bb5b32d1b982856e5cc8a3903fa963d4c",
+    "scripts/phase613_core.py": "95140ac92a70c26b4fba5e3edf62a2b734eccb9d8abd533b85131d71e3a28f37",
+    "scripts/phase613r_store.py": "f6aed6842dc89a5114adf81324bf46bdcec0fba1f899b1633aeb30d1b1b5a5c9",
+    "scripts/experiment_phase613.py": "62c51bc7c4f4d191e938b1d52000a274a068418c5ae7ca96eef367eaf727492a",
+    "scripts/experiment_phase614.py": "c53236f398480a27cbbf1ec7231e832230cf23338e2c00cfb843b72e6bcc260a",
+    "scripts/phase614_core.py": "8399bd847107df68e10bcfba165f6abd0c3ecf415754fc3932334d0f66bd7013",
+    "scripts/pilot_phase616r.py": "a8ef824a594c6e7c91e77cf47563acac26fc414ffac87522388e22379c6e440c",
+    "scripts/smoke_runner_phase616r.py": "9143d1b5c34a74f3ea9e0485b6574be2ae7329de81cf426c1d1bfc8978507cb2",
+    "scripts/smoke_eval_phase616r.py": "127e61ae696fbb06737a1e2e015833f69f1d36904de306d539f8ca99948f2f52",
+    "tests/test_phase616r.py": "4d04048c82b30b1a1f27f09cbb00aa11efdf52941b1cbf3ccdd9b4dfd07ee2ae",
+    "docs/phase616r-update-spec.md": "585c0f0747c36c2c57515f072cfcb33f52dbaaf358cf42f099b86f8105db1075",
+    "docs/phase616r-preregistration.md": "6a2c64c7f9f482b2eeb1d65d6d259ee86bf763d547982f51ec2afeba1f0f7ed9",
+    "artifacts/phase616r/pilot-v2.json": "a8816783edf1add94c655a83e6fa60c93b0f59c6fd87509b63c8241cf2106a06",
+    "artifacts/phase616r/runner-smoke-v2.json": "e568eb102ec81d8ce152ec4b98d4b3ad2d65271dc9e1e01f2b873a40066334a2",
+    "artifacts/phase616r/eval-smoke.json": "53be5bd5e35c3c5a006a7e08df7e3400abe8137bb5d2d74ffca5d341a94f21cc",
+    "artifacts/phase616r/target-example.json": "b840cde5ffdb40d7e95bc46b7decad5321a083a1a2ba3d5725f3236f314c0c9f",
+    "configs/phase614-plan.json": "65884a266256f324466bb03c3e606a862329e0a2e73d97dc784a93a83fb3543e",
+    "pyproject.toml": "2b5edb0c241e3581fb730e178f93b19f83796e73cfeb1500a6d21ad71aace6d3"
+  }
+}

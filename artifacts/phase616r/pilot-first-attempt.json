@@ -1,0 +1,6 @@
+{
+  "outcome": "stopped: technical pilot incorrectly required at least 200 moves",
+  "reason": "natural game end before the checkpoint; no nonfinite error reported",
+  "checkpoint_preserved": "runs/phase616r-pilot/model-0-branch-0.npz",
+  "resolution": "separate pilot records early natural termination"
+}
