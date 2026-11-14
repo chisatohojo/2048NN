@@ -1566,3 +1566,10 @@ using immutable checkpoints, and all 5,000 games are complete. The original
 files and partial report remain preserved. See the [recovery report](docs/phase613r-report.md)
 and [recovery plan](docs/phase613r-recovery-plan.md). The original runner must
 still not be used against the preserved checkpoint files.
+
+## Phase 6.14: paired search after 4096
+
+On 973 new 4096 checkpoints, 8192 was reached by 20 two-ply and 30 selective
+three-ply continuations. The exploratory paired interval includes zero, so the
+effect remains uncertain and the default policy is unchanged. See the
+[report](docs/phase614-report.md) and [preregistration](docs/phase614-preregistration.md).

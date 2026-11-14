@@ -1,0 +1,10 @@
+{
+  "games": 2000,
+  "arrival_checkpoints_replayed": 973,
+  "canonical_event_sha256": "0f6927d540d408e12375d7952bda183fb0bead7ea95d0b9634e0a82a945cdb6a",
+  "models_verified": 5,
+  "registered_sources_verified": 23,
+  "elapsed": 795.125,
+  "rss": 132235264,
+  "bytes": 209667672
+}

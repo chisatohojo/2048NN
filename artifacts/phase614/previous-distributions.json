@@ -1,0 +1,49 @@
+{
+  "post_4096_games_with_arrays": {
+    "failure": 2183,
+    "success": 46
+  },
+  "state_counts_by_max_rank_and_empty": {
+    "success": {
+      "rank12/empty7": 2665,
+      "rank12/empty9": 114,
+      "rank12/empty8": 717,
+      "rank12/empty6": 6492,
+      "rank12/empty5": 13851,
+      "rank12/empty4": 21303,
+      "rank12/empty3": 21118,
+      "rank12/empty2": 13450,
+      "rank12/empty1": 5765,
+      "rank12/empty0": 1437,
+      "rank13/empty3": 13603,
+      "rank13/empty2": 9260,
+      "rank13/empty4": 13246,
+      "rank13/empty5": 7800,
+      "rank13/empty7": 965,
+      "rank13/empty6": 3062,
+      "rank13/empty8": 197,
+      "rank13/empty1": 4781,
+      "rank13/empty0": 1470,
+      "rank13/empty9": 38,
+      "rank12/empty10": 16,
+      "rank13/empty10": 3
+    },
+    "failure": {
+      "rank12/empty7": 66965,
+      "rank12/empty8": 18663,
+      "rank12/empty6": 172489,
+      "rank12/empty5": 373558,
+      "rank12/empty4": 587990,
+      "rank12/empty3": 587630,
+      "rank12/empty2": 387963,
+      "rank12/empty1": 194844,
+      "rank12/empty9": 3701,
+      "rank12/empty0": 59822,
+      "rank12/empty10": 372,
+      "rank12/empty11": 14
+    }
+  },
+  "moves_4096_to_8192_median": 1883,
+  "survival_after_4096_median": 1100.0,
+  "note": "Retrospective state counts are correlated within games; not used for selection."
+}

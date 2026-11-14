@@ -1,0 +1,49 @@
+{
+  "event_count": 2000,
+  "analysis_reproduced": true,
+  "paired_outcomes": {
+    "00": 927,
+    "01": 26,
+    "10": 16,
+    "11": 4
+  },
+  "per_model": [
+    {
+      "model": 0,
+      "arrivals": 170,
+      "a_successes": 4,
+      "b_successes": 7
+    },
+    {
+      "model": 1,
+      "arrivals": 202,
+      "a_successes": 3,
+      "b_successes": 4
+    },
+    {
+      "model": 2,
+      "arrivals": 188,
+      "a_successes": 1,
+      "b_successes": 6
+    },
+    {
+      "model": 3,
+      "arrivals": 205,
+      "a_successes": 10,
+      "b_successes": 7
+    },
+    {
+      "model": 4,
+      "arrivals": 208,
+      "a_successes": 2,
+      "b_successes": 6
+    }
+  ],
+  "a_ms_per_move": 0.05431517079801244,
+  "b_ms_per_move": 0.13794831635934243,
+  "per_move_ratio": 2.5397750634412146,
+  "b_trigger_rate": 0.03855004310818208,
+  "nodes_per_move_a": 32.81286613965301,
+  "nodes_per_move_b": 86.70507344821354,
+  "analysis_sha256": "7e26f4b63c412daf7544d92a6302c09c236c6fae240c2245cda00b5206bea8f0"
+}
