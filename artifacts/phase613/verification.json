@@ -1,0 +1,11 @@
+{
+  "games": 368,
+  "remaining": 4632,
+  "partial": true,
+  "snapshots_replayed": 3,
+  "ledger_sha256": "2ff9b677b6824b6755f9c06732386f337b1e9ce17a22a8385f44c146015277a9",
+  "models_verified": 5,
+  "sources_verified": 17,
+  "elapsed": 182.06299999999464,
+  "max_rss": 128577536
+}

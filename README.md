@@ -1544,3 +1544,17 @@ decision was HOLD. See the [Phase 6.12 report](docs/phase612-report.md) and
 .\.venv\Scripts\python.exe -m scripts.analyze_phase612_portable
 .\.venv\Scripts\python.exe -m scripts.verify_phase612
 ```
+
+## Phase 6.13: long-play evaluation (interrupted)
+
+The preregistered 12,000-move evaluation stopped after 368 of 5,000 games when
+Windows denied a checkpoint replacement. Both checkpoint files and the ledger
+are preserved; do not restart or overwrite them without an integrity and budget
+audit. Partial matched-seed results, the recovery constraints and the exact
+failure are documented in the [Phase 6.13 report](docs/phase613-report.md) and
+[preregistration](docs/phase613-preregistration.md).
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.analyze_phase613
+.\.venv\Scripts\python.exe -m scripts.verify_phase613 --allow-partial
+```
