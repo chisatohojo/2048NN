@@ -1,0 +1,283 @@
+{
+  "games": [
+    {
+      "model": 0,
+      "seed": 153100000000000,
+      "reached_4096": false,
+      "seconds": 3.257793999990099,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 170885120
+    },
+    {
+      "model": 1,
+      "seed": 153100000000001,
+      "reached_4096": false,
+      "seconds": 0.10856819999753498,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171683840
+    },
+    {
+      "model": 2,
+      "seed": 153100000000002,
+      "reached_4096": false,
+      "seconds": 0.06996979999530595,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171929600
+    },
+    {
+      "model": 3,
+      "seed": 153100000000003,
+      "reached_4096": false,
+      "seconds": 0.10270920000039041,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171945984
+    },
+    {
+      "model": 4,
+      "seed": 153100000000004,
+      "reached_4096": true,
+      "seconds": 0.4661145999998553,
+      "a_steps": 1300,
+      "b_steps": 1534,
+      "triggers": 73,
+      "fallbacks": 0,
+      "rss": 171950080
+    },
+    {
+      "model": 0,
+      "seed": 153100000000005,
+      "reached_4096": false,
+      "seconds": 0.11703909999050666,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171950080
+    },
+    {
+      "model": 1,
+      "seed": 153100000000006,
+      "reached_4096": false,
+      "seconds": 0.12150459999975283,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171958272
+    },
+    {
+      "model": 2,
+      "seed": 153100000000007,
+      "reached_4096": true,
+      "seconds": 0.30853429999842774,
+      "a_steps": 1254,
+      "b_steps": 999,
+      "triggers": 33,
+      "fallbacks": 0,
+      "rss": 171958272
+    },
+    {
+      "model": 3,
+      "seed": 153100000000008,
+      "reached_4096": true,
+      "seconds": 0.4671966000023531,
+      "a_steps": 1493,
+      "b_steps": 1652,
+      "triggers": 68,
+      "fallbacks": 0,
+      "rss": 171958272
+    },
+    {
+      "model": 4,
+      "seed": 153100000000009,
+      "reached_4096": true,
+      "seconds": 0.4019698000047356,
+      "a_steps": 1419,
+      "b_steps": 1423,
+      "triggers": 54,
+      "fallbacks": 0,
+      "rss": 171958272
+    },
+    {
+      "model": 0,
+      "seed": 153100000000010,
+      "reached_4096": true,
+      "seconds": 0.39093349999166094,
+      "a_steps": 1625,
+      "b_steps": 1084,
+      "triggers": 51,
+      "fallbacks": 0,
+      "rss": 171958272
+    },
+    {
+      "model": 1,
+      "seed": 153100000000011,
+      "reached_4096": true,
+      "seconds": 0.4043406000128016,
+      "a_steps": 1125,
+      "b_steps": 1448,
+      "triggers": 58,
+      "fallbacks": 0,
+      "rss": 171958272
+    },
+    {
+      "model": 2,
+      "seed": 153100000000012,
+      "reached_4096": false,
+      "seconds": 0.11946209998859558,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 3,
+      "seed": 153100000000013,
+      "reached_4096": true,
+      "seconds": 0.22389690000272822,
+      "a_steps": 870,
+      "b_steps": 490,
+      "triggers": 24,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 4,
+      "seed": 153100000000014,
+      "reached_4096": false,
+      "seconds": 0.13672090000181925,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 0,
+      "seed": 153100000000015,
+      "reached_4096": true,
+      "seconds": 0.23268749999988358,
+      "a_steps": 591,
+      "b_steps": 537,
+      "triggers": 24,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 1,
+      "seed": 153100000000016,
+      "reached_4096": false,
+      "seconds": 0.1172662000026321,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 2,
+      "seed": 153100000000017,
+      "reached_4096": true,
+      "seconds": 0.39314260000537615,
+      "a_steps": 1067,
+      "b_steps": 1872,
+      "triggers": 59,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 3,
+      "seed": 153100000000018,
+      "reached_4096": false,
+      "seconds": 0.08933560000150464,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 171970560
+    },
+    {
+      "model": 4,
+      "seed": 153100000000019,
+      "reached_4096": true,
+      "seconds": 0.5760663999972166,
+      "a_steps": 1279,
+      "b_steps": 3100,
+      "triggers": 115,
+      "fallbacks": 0,
+      "rss": 171982848
+    },
+    {
+      "model": 0,
+      "seed": 153100000000020,
+      "reached_4096": true,
+      "seconds": 0.39493989999755286,
+      "a_steps": 922,
+      "b_steps": 1847,
+      "triggers": 78,
+      "fallbacks": 0,
+      "rss": 172036096
+    },
+    {
+      "model": 1,
+      "seed": 153100000000021,
+      "reached_4096": true,
+      "seconds": 0.48588890000246465,
+      "a_steps": 1774,
+      "b_steps": 1918,
+      "triggers": 82,
+      "fallbacks": 0,
+      "rss": 172036096
+    },
+    {
+      "model": 2,
+      "seed": 153100000000022,
+      "reached_4096": true,
+      "seconds": 0.22032349999062717,
+      "a_steps": 662,
+      "b_steps": 512,
+      "triggers": 22,
+      "fallbacks": 0,
+      "rss": 172036096
+    },
+    {
+      "model": 3,
+      "seed": 153100000000023,
+      "reached_4096": false,
+      "seconds": 0.11689989999285899,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 172048384
+    },
+    {
+      "model": 4,
+      "seed": 153100000000024,
+      "reached_4096": false,
+      "seconds": 0.09429809999710415,
+      "a_steps": 0,
+      "b_steps": 0,
+      "triggers": 0,
+      "fallbacks": 0,
+      "rss": 172048384
+    }
+  ],
+  "measured_games": 20,
+  "mean_seconds": 0.2706223499990301,
+  "twofold_estimate_seconds": 1202.4893999961205,
+  "technical_only": true
+}

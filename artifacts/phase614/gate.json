@@ -1,0 +1,40 @@
+{
+  "games": [
+    {
+      "seed": 153100000000004,
+      "model": 4,
+      "arrival_step": 1894,
+      "final_step": 3194,
+      "score": 70184
+    },
+    {
+      "seed": 153100000000007,
+      "model": 2,
+      "arrival_step": 1870,
+      "final_step": 3124,
+      "score": 68504
+    },
+    {
+      "seed": 153100000000008,
+      "model": 3,
+      "arrival_step": 1882,
+      "final_step": 3375,
+      "score": 74432
+    },
+    {
+      "seed": 153100000000009,
+      "model": 4,
+      "arrival_step": 1886,
+      "final_step": 3305,
+      "score": 72164
+    },
+    {
+      "seed": 153100000000010,
+      "model": 0,
+      "arrival_step": 1998,
+      "final_step": 3623,
+      "score": 78368
+    }
+  ],
+  "replay_and_rng_match": true
+}
