@@ -1,0 +1,22 @@
+{
+  "schema": "phase613r-v1",
+  "phase613_base": "1c7a092fb7a4127d44ea687d2bc8147fe4ff757a",
+  "phase613_preregistration_commit": "66aef0e",
+  "unchanged_legacy_plan_sha256": "19b67ee43e2ab65773a13b84a6811ee82d0742d9c4eac812bd757d0bcfeda9ec",
+  "evidence_manifest_sha256": "3190f122b94c194f79b05fe6d672970e5dd09b52db9642c77bd2581124c00c64",
+  "source_sha256": {
+    "scripts/experiment_phase613r.py": "53cbfde848e32a9c0eae4726e26a77de7ec53532aca6cf520849404bb9bfec06",
+    "scripts/phase613r_engine.py": "df3e0827c387d5781620c5166f2f55f697681c281161263c4efac8e5cb863eed",
+    "scripts/phase613r_store.py": "f6aed6842dc89a5114adf81324bf46bdcec0fba1f899b1633aeb30d1b1b5a5c9",
+    "scripts/analyze_phase613r.py": "f7474e18afaf857addd6a6acc5843d2d17a6f717b15244416171ba8471dad1f0",
+    "tests/test_phase613r.py": "421ae3a8ea360f853d3bcf1817493c6592d96b2020f07d8a6dfd66b8b3349f61",
+    "docs/phase613r-recovery-plan.md": "11038734637e5d19fe5570d1ed02ee2ed22e9f7eda6df5f1319e0e31d4393ee7",
+    "artifacts/phase613r/manifest.json": "3190f122b94c194f79b05fe6d672970e5dd09b52db9642c77bd2581124c00c64",
+    "artifacts/phase613r/replay-audit.json": "95ef57520e23367a2ec1b8d2e3209c1d568354dc00297b2f539cc76f98873e94"
+  },
+  "old_games": 368,
+  "start_game": "73/3",
+  "start_moves": 2000,
+  "budget_used_seconds": 182.235,
+  "policy": "original Phase 6.13 frozen sources, weights, seeds and evaluation rules"
+}

@@ -1,0 +1,117 @@
+{
+  "files": [
+    {
+      "source": "runs\\phase613-independent\\checkpoint.json",
+      "bytes": 12097,
+      "mtime_ns": 1794627480863364800,
+      "sha256": "be1fc6635e6d126c89e6228b9a44615799bfac4eea8a9444474061a412cae3bb",
+      "copy": "runs\\phase613r-evidence\\runs\\phase613-independent\\checkpoint.json"
+    },
+    {
+      "source": "runs\\phase613-independent\\checkpoint.tmp",
+      "bytes": 25095,
+      "mtime_ns": 1794627480936096700,
+      "sha256": "3adbb5ff16b620f7685c992abbb4c70e0ff2c824d7d4cd8b11134974e0761270",
+      "copy": "runs\\phase613r-evidence\\runs\\phase613-independent\\checkpoint.tmp"
+    },
+    {
+      "source": "runs\\phase613-independent\\events.jsonl",
+      "bytes": 274260,
+      "mtime_ns": 1794627480781126600,
+      "sha256": "2ff9b677b6824b6755f9c06732386f337b1e9ce17a22a8385f44c146015277a9",
+      "copy": "runs\\phase613r-evidence\\runs\\phase613-independent\\events.jsonl"
+    },
+    {
+      "source": "configs\\phase613-preregistration.json",
+      "bytes": 3481,
+      "mtime_ns": 1794627389028994600,
+      "sha256": "19b67ee43e2ab65773a13b84a6811ee82d0742d9c4eac812bd757d0bcfeda9ec",
+      "copy": "runs\\phase613r-evidence\\configs\\phase613-preregistration.json"
+    },
+    {
+      "source": "docs\\phase613-preregistration.md",
+      "bytes": 2843,
+      "mtime_ns": 1794627376062754500,
+      "sha256": "633d8fb654624a8954fcd42ea9941b225a1e7c36dfdd60f2c66cdbdbb15ba26f",
+      "copy": "runs\\phase613r-evidence\\docs\\phase613-preregistration.md"
+    },
+    {
+      "source": "docs\\phase613-report.md",
+      "bytes": 4384,
+      "mtime_ns": 1794627630925977000,
+      "sha256": "2a1a2695ac1e32e5b5849a814ff7baa66ede5f28ba07694fa4c35461f79aafc0",
+      "copy": "runs\\phase613r-evidence\\docs\\phase613-report.md"
+    },
+    {
+      "source": "artifacts\\phase613\\analysis.json",
+      "bytes": 5971,
+      "mtime_ns": 1794627496391073900,
+      "sha256": "c5237f8b43da69f1183d91f6b75e19ca8ba0841ba53920513acff095ebb7f6c8",
+      "copy": "runs\\phase613r-evidence\\artifacts\\phase613\\analysis.json"
+    },
+    {
+      "source": "artifacts\\phase613\\gate-4000.json",
+      "bytes": 279,
+      "mtime_ns": 1794627358313454200,
+      "sha256": "a4365893b762d54722075ad0fd50b88852b2c0d9396aa853730ba74a8069e33f",
+      "copy": "runs\\phase613r-evidence\\artifacts\\phase613\\gate-4000.json"
+    },
+    {
+      "source": "artifacts\\phase613\\gate.json",
+      "bytes": 1348,
+      "mtime_ns": 1794627291310864700,
+      "sha256": "905154505b442e7dbf499846c644b8c87e9130ee3dc0c48a044dd2ce43ef9efa",
+      "copy": "runs\\phase613r-evidence\\artifacts\\phase613\\gate.json"
+    },
+    {
+      "source": "artifacts\\phase613\\interruption-audit.json",
+      "bytes": 335,
+      "mtime_ns": 1794627535768678500,
+      "sha256": "4d7dfa2bd64a11f03e33260c3eb1d443bfc1c10ea78ae06d4d452beb987283ac",
+      "copy": "runs\\phase613r-evidence\\artifacts\\phase613\\interruption-audit.json"
+    },
+    {
+      "source": "artifacts\\phase613\\smoke.json",
+      "bytes": 948,
+      "mtime_ns": 1794627127580526100,
+      "sha256": "f5a99e4cfe6c3b078484f0f38fb8b9b9c8466c0e6decc7aa9391f05c570879e0",
+      "copy": "runs\\phase613r-evidence\\artifacts\\phase613\\smoke.json"
+    },
+    {
+      "source": "artifacts\\phase613\\verification.json",
+      "bytes": 291,
+      "mtime_ns": 1794627512703439000,
+      "sha256": "ad98f222deb1e2880df84972bc04e0af3bac8b64d474e76b0dd18e855d1d8ecc",
+      "copy": "runs\\phase613r-evidence\\artifacts\\phase613\\verification.json"
+    },
+    {
+      "source": "scripts\\experiment_phase613.py",
+      "bytes": 8266,
+      "mtime_ns": 1794627254579143500,
+      "sha256": "62c51bc7c4f4d191e938b1d52000a274a068418c5ae7ca96eef367eaf727492a",
+      "copy": "runs\\phase613r-evidence\\scripts\\experiment_phase613.py"
+    },
+    {
+      "source": "scripts\\phase613_core.py",
+      "bytes": 2498,
+      "mtime_ns": 1794627254579143500,
+      "sha256": "95140ac92a70c26b4fba5e3edf62a2b734eccb9d8abd533b85131d71e3a28f37",
+      "copy": "runs\\phase613r-evidence\\scripts\\phase613_core.py"
+    },
+    {
+      "source": "scripts\\analyze_phase613.py",
+      "bytes": 3058,
+      "mtime_ns": 1794627207294082700,
+      "sha256": "90bc6729efaae98d0ba94a08502e1c83aeef23f28cae4473b9615d208ed08e79",
+      "copy": "runs\\phase613r-evidence\\scripts\\analyze_phase613.py"
+    },
+    {
+      "source": "scripts\\verify_phase613.py",
+      "bytes": 4560,
+      "mtime_ns": 1794627504702256300,
+      "sha256": "79eaf32d3f14dde9ea75d13ec76f2b2f2fe5cf54daa231ff27e117cb02992ae8",
+      "copy": "runs\\phase613r-evidence\\scripts\\verify_phase613.py"
+    }
+  ],
+  "error_transcript_sha256": "2c40acd4aa921cf671806b3747fee6778a08f5dce611ab9fd3ec39e811e3f407"
+}

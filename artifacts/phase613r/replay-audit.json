@@ -1,0 +1,21 @@
+{
+  "id": "73/3",
+  "steps": [
+    1000,
+    2000
+  ],
+  "fields": [
+    "board",
+    "score",
+    "paid",
+    "actions",
+    "ranks",
+    "empty",
+    "scores",
+    "high",
+    "nodes",
+    "over"
+  ],
+  "replayed": true,
+  "temporary_sha256": "3adbb5ff16b620f7685c992abbb4c70e0ff2c824d7d4cd8b11134974e0761270"
+}
