@@ -1594,3 +1594,12 @@ in 10,000 synthetic boards and five technical games. The existing TD(0) target
 is one-ply greedy and differs from the requested two-ply behavior; full training
 and evaluation were therefore stopped at the requested gate. See the
 [Phase 6.16 report](docs/phase616-report.md).
+
+## Phase 6.16R: on-policy Stage 2
+
+The selected two-ply next action is now supported by an isolated SARSA-style
+afterstate TD implementation. In the preregistered exploratory comparison,
+8192 after 4096 was reached by 19/982 frozen-baseline and 6/982 learned-Stage-2
+games. The result did not improve performance; existing defaults remain intact.
+See the [report](docs/phase616r-report.md), [update specification](docs/phase616r-update-spec.md)
+and [preregistration](docs/phase616r-preregistration.md).

@@ -1,0 +1,232 @@
+{
+  "training": [
+    {
+      "model": 0,
+      "source_games": 300,
+      "arrivals": 138,
+      "branches": 276,
+      "updates": 264689,
+      "branch_8192": 4,
+      "branch_16384": 0,
+      "mean_arrival_empty": 6.5144927536231885,
+      "mean_final_empty": 0.0,
+      "game_score_sum": 4969656,
+      "learning_reward_sum": 4969656,
+      "bonus_sum": 0,
+      "feature_updates_4096_8192_16384": [
+        1062958,
+        17591,
+        0
+      ],
+      "abs_td_histogram": [
+        732,
+        6828,
+        63867,
+        169277,
+        23942,
+        43,
+        0
+      ],
+      "max_abs_td": 15287.607048034668,
+      "model_bytes": 1007706,
+      "weight_changed_count": 83532,
+      "weight_mean_abs_change": 1.6578880979959985,
+      "weight_max_abs_change": 2352.6607666015625,
+      "seconds": 14.9714814000763
+    },
+    {
+      "model": 1,
+      "source_games": 300,
+      "arrivals": 147,
+      "branches": 292,
+      "updates": 317838,
+      "branch_8192": 4,
+      "branch_16384": 0,
+      "mean_arrival_empty": 6.684931506849315,
+      "mean_final_empty": 0.0,
+      "game_score_sum": 6000012,
+      "learning_reward_sum": 6000012,
+      "bonus_sum": 0,
+      "feature_updates_4096_8192_16384": [
+        1212833,
+        17313,
+        0
+      ],
+      "abs_td_histogram": [
+        917,
+        8516,
+        80274,
+        200504,
+        27579,
+        48,
+        0
+      ],
+      "max_abs_td": 14072.656284332275,
+      "model_bytes": 1031100,
+      "weight_changed_count": 88979,
+      "weight_mean_abs_change": 1.8266569260652603,
+      "weight_max_abs_change": 2102.0477905273438,
+      "seconds": 18.320816600011312
+    },
+    {
+      "model": 2,
+      "source_games": 300,
+      "arrivals": 155,
+      "branches": 310,
+      "updates": 305804,
+      "branch_8192": 1,
+      "branch_16384": 0,
+      "mean_arrival_empty": 6.748387096774193,
+      "mean_final_empty": 0.0,
+      "game_score_sum": 5681900,
+      "learning_reward_sum": 5681900,
+      "bonus_sum": 0,
+      "feature_updates_4096_8192_16384": [
+        1215710,
+        5347,
+        0
+      ],
+      "abs_td_histogram": [
+        849,
+        7884,
+        72689,
+        195416,
+        28897,
+        69,
+        0
+      ],
+      "max_abs_td": 14218.915094852448,
+      "model_bytes": 1025658,
+      "weight_changed_count": 86682,
+      "weight_mean_abs_change": 1.876145399374174,
+      "weight_max_abs_change": 2472.5065307617188,
+      "seconds": 17.572851399992942
+    },
+    {
+      "model": 3,
+      "source_games": 300,
+      "arrivals": 144,
+      "branches": 288,
+      "updates": 272252,
+      "branch_8192": 2,
+      "branch_16384": 0,
+      "mean_arrival_empty": 6.513888888888889,
+      "mean_final_empty": 0.0,
+      "game_score_sum": 5009732,
+      "learning_reward_sum": 5009732,
+      "bonus_sum": 0,
+      "feature_updates_4096_8192_16384": [
+        1082880,
+        10023,
+        0
+      ],
+      "abs_td_histogram": [
+        787,
+        6882,
+        65014,
+        173774,
+        25740,
+        55,
+        0
+      ],
+      "max_abs_td": 15718.361253738403,
+      "model_bytes": 1019097,
+      "weight_changed_count": 83804,
+      "weight_mean_abs_change": 1.7433195643383086,
+      "weight_max_abs_change": 2366.2449493408203,
+      "seconds": 15.478363499874831
+    },
+    {
+      "model": 4,
+      "source_games": 300,
+      "arrivals": 155,
+      "branches": 310,
+      "updates": 330996,
+      "branch_8192": 3,
+      "branch_16384": 0,
+      "mean_arrival_empty": 6.516129032258065,
+      "mean_final_empty": 0.0,
+      "game_score_sum": 6222148,
+      "learning_reward_sum": 6222148,
+      "bonus_sum": 0,
+      "feature_updates_4096_8192_16384": [
+        1295346,
+        14693,
+        0
+      ],
+      "abs_td_histogram": [
+        1000,
+        8496,
+        80535,
+        211261,
+        29644,
+        60,
+        0
+      ],
+      "max_abs_td": 18454.4228951931,
+      "model_bytes": 1062298,
+      "weight_changed_count": 90857,
+      "weight_mean_abs_change": 1.954851220060365,
+      "weight_max_abs_change": 1582.697265625,
+      "seconds": 19.41829480016895
+    }
+  ],
+  "evaluation": {
+    "games": 2000,
+    "seed_blocks": 400,
+    "partial": false,
+    "2048": 1891,
+    "4096": 982,
+    "A": {
+      "8192_count": 19,
+      "conditional_8192": 0.019348268839103868,
+      "unconditional_8192": 0.0095,
+      "16384_count": 0,
+      "over": 982,
+      "truncated": 0,
+      "mean_survival": 1174.5132382892057,
+      "mean_score": 67823.54786150713,
+      "nodes": 37967756,
+      "seconds": 64.53479149985651,
+      "moves": 1153372
+    },
+    "B": {
+      "8192_count": 6,
+      "conditional_8192": 0.006109979633401222,
+      "unconditional_8192": 0.003,
+      "16384_count": 0,
+      "over": 982,
+      "truncated": 0,
+      "mean_survival": 969.7566191446028,
+      "mean_score": 63467.2016293279,
+      "nodes": 29117829,
+      "seconds": 49.37780229997588,
+      "moves": 952301
+    },
+    "B_minus_A": {
+      "pooled": -0.013238289205702648,
+      "per_model": [
+        -0.0111731843575419,
+        -0.01932367149758454,
+        -0.016666666666666666,
+        0.0,
+        -0.017937219730941704
+      ],
+      "model_t95": [
+        -0.02283920328433385,
+        -0.003201093616760074
+      ],
+      "seed_cluster_bootstrap95": [
+        -0.023933402705515087,
+        -0.0031846289454309676
+      ],
+      "a_only": 19,
+      "b_only": 6,
+      "both": 0,
+      "neither": 957
+    }
+  },
+  "validation_games": 100,
+  "elapsed_seconds": 981.656999999992,
+  "max_rss": 192798720
+}

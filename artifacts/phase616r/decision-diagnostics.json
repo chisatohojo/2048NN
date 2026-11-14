@@ -1,0 +1,52 @@
+{
+  "models": [
+    {
+      "changed": 38118,
+      "moves": 160584,
+      "value_sum": -189134652.95632568,
+      "value_abs": 197625640.0231762,
+      "action_change_rate": 0.23737109550141983,
+      "mean_value_change": -1177.7926378488871,
+      "mean_abs_value_change": 1230.6683108103932
+    },
+    {
+      "changed": 47390,
+      "moves": 197455,
+      "value_sum": -238246739.3004287,
+      "value_abs": 250337316.19970202,
+      "action_change_rate": 0.24000405155605076,
+      "mean_value_change": -1206.5875227288682,
+      "mean_abs_value_change": 1267.8195852204403
+    },
+    {
+      "changed": 40061,
+      "moves": 177020,
+      "value_sum": -246648992.21197134,
+      "value_abs": 257372998.88967836,
+      "action_change_rate": 0.22630776183482093,
+      "mean_value_change": -1393.3396916279028,
+      "mean_abs_value_change": 1453.9204546925678
+    },
+    {
+      "changed": 44096,
+      "moves": 186188,
+      "value_sum": -262771298.21243763,
+      "value_abs": 272491278.69841325,
+      "action_change_rate": 0.23683588630846242,
+      "mean_value_change": -1411.3224171935765,
+      "mean_abs_value_change": 1463.5276102563712
+    },
+    {
+      "changed": 55242,
+      "moves": 231054,
+      "value_sum": -360601188.4795774,
+      "value_abs": 373198433.10795337,
+      "action_change_rate": 0.23908696668311305,
+      "mean_value_change": -1560.6792718566976,
+      "mean_abs_value_change": 1615.200053268731
+    }
+  ],
+  "arrivals": 982,
+  "seconds": 100.72917479999887,
+  "note": "Reference and learned decisions compared on B-visited actual boards; counts within games are correlated."
+}
