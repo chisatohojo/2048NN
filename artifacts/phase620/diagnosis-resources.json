@@ -1,0 +1,13 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "scripts.analyze_phase620"
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 268.68799999996554,
+  "peak_tree_rss_bytes": 308047872,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

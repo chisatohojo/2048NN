@@ -1,0 +1,27 @@
+{
+  "baseline": "defe953c01dec97d2a963f470f3a47a77041054c",
+  "elapsed_seconds_at_commit_preparation": 1168.66113615036,
+  "artifact_bytes_at_commit_preparation": 246231805,
+  "new_python_files": [
+    "scripts/analyze_phase620.py",
+    "scripts/audit_phase620.py",
+    "scripts/check_phase620.py",
+    "scripts/phase620_features.py",
+    "scripts/phase620_guard.py",
+    "scripts/plot_phase620.py",
+    "scripts/summarize_phase620.py"
+  ],
+  "baseline_tests": 551,
+  "final_tests": 559,
+  "failures": 0,
+  "skipped": 0,
+  "ruff": "passed",
+  "wheel": "passed",
+  "historical_files_unchanged": 111154,
+  "new_training": false,
+  "new_research_game_rollouts": 0,
+  "new_search_implementation": false,
+  "github_push": false,
+  "initial_monolithic_pytest_safety_stop": "RSS exceeded 1 GiB; preserved; all tests subsequently passed in isolated file processes",
+  "post_commit_evidence": "runs/phase620/post-commit.json"
+}

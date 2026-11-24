@@ -1,0 +1,731 @@
+[
+  {
+    "phase": "618",
+    "id": "27/2",
+    "model": 2,
+    "seed": 261000000000027,
+    "model_sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+    "prefix_action_sha256": "65ab704a52ff3b9300fc0302296b411d09d3d6c2bd94875c1e99be6e082a17f3",
+    "arrival_step": 1916,
+    "post_moves": 3592,
+    "first8192_relative": 1871,
+    "natural_end": true,
+    "final_score": 131428,
+    "final_max_tile": 8192,
+    "outcome": "success",
+    "archive_key": "00137.npz",
+    "observation": "representative_success",
+    "relative_step": 0,
+    "available": true,
+    "step": 1916,
+    "score": 44576,
+    "max_tile": 4096,
+    "max_positions": [
+      12
+    ],
+    "next_recorded_action": 3,
+    "features": {
+      "empty": 6.0,
+      "empty_rate": 0.375,
+      "legal": 4.0,
+      "forced": 0.0,
+      "crowded": 0.0,
+      "adjacent_equal": 1.0,
+      "merge_max": 1.0,
+      "gain_max": 4.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 1.0,
+      "max_corner_distance": 0.0,
+      "max_neighbor_rank": 1.5,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -13.0,
+      "smoothness": 3.3333333333333335,
+      "q_gap": 1013.6372482320767,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 3.0,
+      "selected_delta_before_spawn": 1.0,
+      "selected_delta_after_spawn": 0.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 3592,
+    "board_4x4": [
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        2,
+        0
+      ],
+      [
+        4,
+        32,
+        8,
+        0
+      ],
+      [
+        4096,
+        2,
+        4,
+        0
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "27/2",
+    "model": 2,
+    "seed": 261000000000027,
+    "model_sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+    "prefix_action_sha256": "65ab704a52ff3b9300fc0302296b411d09d3d6c2bd94875c1e99be6e082a17f3",
+    "arrival_step": 1916,
+    "post_moves": 3592,
+    "first8192_relative": 1871,
+    "natural_end": true,
+    "final_score": 131428,
+    "final_max_tile": 8192,
+    "outcome": "success",
+    "archive_key": "00137.npz",
+    "observation": "representative_success_8192",
+    "relative_step": 1871,
+    "available": true,
+    "step": 3787,
+    "score": 97136,
+    "max_tile": 8192,
+    "max_positions": [
+      12
+    ],
+    "next_recorded_action": 3,
+    "features": {
+      "empty": 7.0,
+      "empty_rate": 0.4375,
+      "legal": 4.0,
+      "forced": 0.0,
+      "crowded": 0.0,
+      "adjacent_equal": 0.0,
+      "merge_max": 0.0,
+      "gain_max": 0.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 1.0,
+      "max_corner_distance": 0.0,
+      "max_neighbor_rank": 1.5,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -17.0,
+      "smoothness": 4.222222222222222,
+      "q_gap": 185.4200308816762,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 3.0,
+      "selected_delta_before_spawn": 0.0,
+      "selected_delta_after_spawn": -1.0
+    },
+    "already_8192": true,
+    "remaining_to_natural_end": 1721,
+    "board_4x4": [
+      [
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        2
+      ],
+      [
+        4,
+        32,
+        2,
+        0
+      ],
+      [
+        8192,
+        2,
+        4,
+        0
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "152/3",
+    "model": 3,
+    "seed": 261000000000152,
+    "model_sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+    "prefix_action_sha256": "4d528ba932a2701e8ab054bf99c186206a0381bd8d246947b45066b8f8d8f79e",
+    "arrival_step": 2380,
+    "post_moves": 4,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 51712,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "00763.npz",
+    "observation": "crowded_at4096",
+    "relative_step": 0,
+    "available": true,
+    "step": 2380,
+    "score": 51692,
+    "max_tile": 4096,
+    "max_positions": [
+      9
+    ],
+    "next_recorded_action": 0,
+    "features": {
+      "empty": 0.0,
+      "empty_rate": 0.0,
+      "legal": 4.0,
+      "forced": 0.0,
+      "crowded": 1.0,
+      "adjacent_equal": 2.0,
+      "merge_max": 1.0,
+      "gain_max": 4.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 0.0,
+      "max_corner_distance": 2.0,
+      "max_neighbor_rank": 4.75,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -44.0,
+      "smoothness": 3.9583333333333335,
+      "q_gap": 1688.6678499460222,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 0.0,
+      "selected_delta_before_spawn": 1.0,
+      "selected_delta_after_spawn": 0.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 4,
+    "board_4x4": [
+      [
+        4,
+        2,
+        64,
+        2
+      ],
+      [
+        2,
+        2,
+        256,
+        512
+      ],
+      [
+        64,
+        4096,
+        32,
+        16
+      ],
+      [
+        2,
+        128,
+        8,
+        2
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "210/1",
+    "model": 1,
+    "seed": 261000000000210,
+    "model_sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+    "prefix_action_sha256": "e71c801f3ce6800c8be2bc8e1b86a7b81b9f7194764e2984aff22b354cc7f005",
+    "arrival_step": 1928,
+    "post_moves": 1423,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 72372,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "01051.npz",
+    "observation": "empty_decrease_0",
+    "relative_step": 0,
+    "available": true,
+    "step": 1928,
+    "score": 45100,
+    "max_tile": 4096,
+    "max_positions": [
+      15
+    ],
+    "next_recorded_action": 1,
+    "features": {
+      "empty": 10.0,
+      "empty_rate": 0.625,
+      "legal": 4.0,
+      "forced": 0.0,
+      "crowded": 0.0,
+      "adjacent_equal": 0.0,
+      "merge_max": 0.0,
+      "gain_max": 0.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 1.0,
+      "max_corner_distance": 0.0,
+      "max_neighbor_rank": 5.5,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -4.0,
+      "smoothness": 5.25,
+      "q_gap": 867.540704226496,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 1.0,
+      "selected_delta_before_spawn": 0.0,
+      "selected_delta_after_spawn": -1.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 1423,
+    "board_4x4": [
+      [
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        128
+      ],
+      [
+        0,
+        4,
+        16,
+        4096
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "210/1",
+    "model": 1,
+    "seed": 261000000000210,
+    "model_sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+    "prefix_action_sha256": "e71c801f3ce6800c8be2bc8e1b86a7b81b9f7194764e2984aff22b354cc7f005",
+    "arrival_step": 1928,
+    "post_moves": 1423,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 72372,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "01051.npz",
+    "observation": "empty_decrease_100",
+    "relative_step": 100,
+    "available": true,
+    "step": 2028,
+    "score": 46504,
+    "max_tile": 4096,
+    "max_positions": [
+      15
+    ],
+    "next_recorded_action": 0,
+    "features": {
+      "empty": 6.0,
+      "empty_rate": 0.375,
+      "legal": 3.0,
+      "forced": 0.0,
+      "crowded": 0.0,
+      "adjacent_equal": 2.0,
+      "merge_max": 2.0,
+      "gain_max": 20.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 1.0,
+      "max_corner_distance": 0.0,
+      "max_neighbor_rank": 4.5,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -5.0,
+      "smoothness": 2.8333333333333335,
+      "q_gap": 40.78480643033254,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 0.0,
+      "selected_delta_before_spawn": 2.0,
+      "selected_delta_after_spawn": 1.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 1323,
+    "board_4x4": [
+      [
+        2,
+        4,
+        8,
+        32
+      ],
+      [
+        0,
+        0,
+        8,
+        64
+      ],
+      [
+        0,
+        0,
+        2,
+        256
+      ],
+      [
+        0,
+        0,
+        2,
+        4096
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "210/1",
+    "model": 1,
+    "seed": 261000000000210,
+    "model_sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+    "prefix_action_sha256": "e71c801f3ce6800c8be2bc8e1b86a7b81b9f7194764e2984aff22b354cc7f005",
+    "arrival_step": 1928,
+    "post_moves": 1423,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 72372,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "01051.npz",
+    "observation": "empty_decrease_250",
+    "relative_step": 250,
+    "available": true,
+    "step": 2178,
+    "score": 49208,
+    "max_tile": 4096,
+    "max_positions": [
+      15
+    ],
+    "next_recorded_action": 1,
+    "features": {
+      "empty": 6.0,
+      "empty_rate": 0.375,
+      "legal": 4.0,
+      "forced": 0.0,
+      "crowded": 0.0,
+      "adjacent_equal": 2.0,
+      "merge_max": 1.0,
+      "gain_max": 8.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 1.0,
+      "max_corner_distance": 0.0,
+      "max_neighbor_rank": 5.5,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -3.0,
+      "smoothness": 3.0,
+      "q_gap": 73.77758690969858,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 1.0,
+      "selected_delta_before_spawn": 1.0,
+      "selected_delta_after_spawn": 0.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 1173,
+    "board_4x4": [
+      [
+        2,
+        0,
+        0,
+        32
+      ],
+      [
+        0,
+        0,
+        2,
+        128
+      ],
+      [
+        0,
+        4,
+        4,
+        512
+      ],
+      [
+        0,
+        2,
+        4,
+        4096
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "210/1",
+    "model": 1,
+    "seed": 261000000000210,
+    "model_sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+    "prefix_action_sha256": "e71c801f3ce6800c8be2bc8e1b86a7b81b9f7194764e2984aff22b354cc7f005",
+    "arrival_step": 1928,
+    "post_moves": 1423,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 72372,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "01051.npz",
+    "observation": "empty_decrease_500",
+    "relative_step": 500,
+    "available": true,
+    "step": 2428,
+    "score": 52672,
+    "max_tile": 4096,
+    "max_positions": [
+      15
+    ],
+    "next_recorded_action": 0,
+    "features": {
+      "empty": 1.0,
+      "empty_rate": 0.0625,
+      "legal": 4.0,
+      "forced": 0.0,
+      "crowded": 1.0,
+      "adjacent_equal": 3.0,
+      "merge_max": 2.0,
+      "gain_max": 40.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 1.0,
+      "max_corner_distance": 0.0,
+      "max_neighbor_rank": 8.5,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -7.0,
+      "smoothness": 1.7619047619047619,
+      "q_gap": 423.6977836211536,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 0.0,
+      "selected_delta_before_spawn": 1.0,
+      "selected_delta_after_spawn": 0.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 923,
+    "board_4x4": [
+      [
+        4,
+        16,
+        16,
+        64
+      ],
+      [
+        2,
+        4,
+        32,
+        256
+      ],
+      [
+        4,
+        4,
+        64,
+        512
+      ],
+      [
+        2,
+        0,
+        256,
+        4096
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "1/2",
+    "model": 2,
+    "seed": 261000000000001,
+    "model_sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+    "prefix_action_sha256": "df734f0e7240d3e5f0629013f3dc3b98408d91cf09e3c584ac3d502df9f310d8",
+    "arrival_step": 1926,
+    "post_moves": 1462,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 73460,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "00007.npz",
+    "observation": "blocked",
+    "relative_step": 878,
+    "available": true,
+    "step": 2804,
+    "score": 62416,
+    "max_tile": 4096,
+    "max_positions": [
+      14
+    ],
+    "next_recorded_action": 0,
+    "features": {
+      "empty": 4.0,
+      "empty_rate": 0.25,
+      "legal": 3.0,
+      "forced": 0.0,
+      "crowded": 0.0,
+      "adjacent_equal": 1.0,
+      "merge_max": 1.0,
+      "gain_max": 8.0,
+      "high_equal_pairs": 1.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": 1.0,
+      "high_equal_distance": 2.0,
+      "high_spread": 2.0,
+      "max_corner": 0.0,
+      "max_corner_distance": 1.0,
+      "max_neighbor_rank": 2.0,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -29.0,
+      "smoothness": 5.4375,
+      "q_gap": 510.2060443210612,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 0.0,
+      "selected_delta_before_spawn": 1.0,
+      "selected_delta_after_spawn": 0.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 584,
+    "board_4x4": [
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        16,
+        4,
+        2,
+        0
+      ],
+      [
+        8,
+        1024,
+        8,
+        0
+      ],
+      [
+        1024,
+        2,
+        4096,
+        4
+      ]
+    ]
+  },
+  {
+    "phase": "618",
+    "id": "0/2",
+    "model": 2,
+    "seed": 261000000000000,
+    "model_sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+    "prefix_action_sha256": "a196be2517845f9daf3719344710a63ec681fed778cdc835eb18088f911e5c0e",
+    "arrival_step": 2065,
+    "post_moves": 909,
+    "first8192_relative": null,
+    "natural_end": true,
+    "final_score": 62864,
+    "final_max_tile": 4096,
+    "outcome": "failure",
+    "archive_key": "00002.npz",
+    "observation": "danger_survived",
+    "relative_step": 275,
+    "available": true,
+    "step": 2340,
+    "score": 51344,
+    "max_tile": 4096,
+    "max_positions": [
+      8
+    ],
+    "next_recorded_action": 0,
+    "features": {
+      "empty": 0.0,
+      "empty_rate": 0.0,
+      "legal": 2.0,
+      "forced": 0.0,
+      "crowded": 1.0,
+      "adjacent_equal": 1.0,
+      "merge_max": 1.0,
+      "gain_max": 4.0,
+      "high_equal_pairs": 0.0,
+      "high_clear_pairs": 0.0,
+      "high_blocked_fraction": null,
+      "high_equal_distance": null,
+      "high_spread": null,
+      "max_corner": 0.0,
+      "max_corner_distance": 1.0,
+      "max_neighbor_rank": 6.0,
+      "max_neighbor_empty_rate": 0.0,
+      "monotonicity": -31.0,
+      "smoothness": 3.2916666666666665,
+      "q_gap": 9072.645355510711,
+      "q_tie": 0.0,
+      "q_small": 0.0,
+      "selected_action": 0.0,
+      "selected_delta_before_spawn": 1.0,
+      "selected_delta_after_spawn": 0.0
+    },
+    "already_8192": false,
+    "remaining_to_natural_end": 634,
+    "board_4x4": [
+      [
+        2,
+        128,
+        4,
+        2
+      ],
+      [
+        512,
+        16,
+        8,
+        2
+      ],
+      [
+        4096,
+        256,
+        32,
+        8
+      ],
+      [
+        2,
+        64,
+        8,
+        2
+      ]
+    ]
+  }
+]

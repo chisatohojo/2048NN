@@ -1,0 +1,14 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "scripts.phase620_guard",
+    "verify"
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 374.14000000001397,
+  "peak_tree_rss_bytes": 26746880,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

@@ -1,0 +1,19 @@
+{
+  "phase": "614",
+  "normal_start_games_verified": 2000,
+  "arrival_games": 973,
+  "successes": 20,
+  "failures": 953,
+  "censored": 0,
+  "checkpoints_verified": 11484,
+  "prefix_moves_replayed": 3699391,
+  "post_boards_analyzed": 1129470,
+  "post_moves_replayed": 1128497,
+  "q_values": "unrecorded; recomputed by unchanged fixed action_values2",
+  "per_move_board_and_score": "unrecorded; deterministic reconstruction",
+  "end_rng_state": "unrecorded; indexed stream position reconstructed only",
+  "recorded_arrival_rng": "verified",
+  "seconds": 86.98400000005495,
+  "archive": "runs\\phase620\\phase614-trajectories.zip",
+  "archive_sha256": "2a4765ec706f3349bc2e0b1c75c0ea9630c6611dac85710d3c619c687689dfc0"
+}

@@ -1,0 +1,8 @@
+{
+  "tests": 551,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "files": 52,
+  "isolation": "one pytest process per file"
+}

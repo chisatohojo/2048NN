@@ -1,0 +1,45 @@
+{
+  "feature_names": [
+    "empty",
+    "empty_rate",
+    "legal",
+    "forced",
+    "crowded",
+    "adjacent_equal",
+    "merge_max",
+    "gain_max",
+    "high_equal_pairs",
+    "high_clear_pairs",
+    "high_blocked_fraction",
+    "high_equal_distance",
+    "high_spread",
+    "max_corner",
+    "max_corner_distance",
+    "max_neighbor_rank",
+    "max_neighbor_empty_rate",
+    "monotonicity",
+    "smoothness",
+    "q_gap",
+    "q_tie",
+    "q_small",
+    "selected_action",
+    "selected_delta_before_spawn",
+    "selected_delta_after_spawn"
+  ],
+  "action_feature_columns": [
+    "empty_delta_before_spawn",
+    "empty_delta_after_spawn",
+    "merge_count",
+    "merge_score"
+  ],
+  "board_encoding": "row-major log2 ranks; empty=0",
+  "actions": [
+    "up",
+    "right",
+    "down",
+    "left"
+  ],
+  "trajectory_rows": "T=0 through natural end inclusive",
+  "npz_missing": "NaN; illegal q=-inf; JSON missing=null",
+  "protocol_sha256": "5410d434b0e453b1fd65fdc3006c3c4a4e126a64bea8ec31d7f2e4c8ef38577a"
+}

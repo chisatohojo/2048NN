@@ -1,0 +1,13 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "scripts.plot_phase620"
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 2.172000000020489,
+  "peak_tree_rss_bytes": 112406528,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

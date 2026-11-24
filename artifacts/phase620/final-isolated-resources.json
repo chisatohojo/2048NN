@@ -1,0 +1,14 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "scripts.check_phase620",
+    "final-isolated"
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 184.875,
+  "peak_tree_rss_bytes": 694341632,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

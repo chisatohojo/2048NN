@@ -1,0 +1,15 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "."
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 0.2660000000614673,
+  "peak_tree_rss_bytes": 6279168,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

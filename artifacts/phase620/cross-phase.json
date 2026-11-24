@@ -1,0 +1,22 @@
+{
+  "pooling_used": false,
+  "note": "Same five source model hashes; disjoint seed domains. Phase agreement is a replication across seeds conditional on these models.",
+  "618/616r": {
+    "same_model_hash_set": true,
+    "seed_overlap": 0,
+    "source_game_overlap": 0,
+    "prefix_action_sha_overlap": 0
+  },
+  "618/614": {
+    "same_model_hash_set": true,
+    "seed_overlap": 0,
+    "source_game_overlap": 0,
+    "prefix_action_sha_overlap": 0
+  },
+  "616r/614": {
+    "same_model_hash_set": true,
+    "seed_overlap": 0,
+    "source_game_overlap": 0,
+    "prefix_action_sha_overlap": 0
+  }
+}

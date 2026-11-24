@@ -1,0 +1,14 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "returncode": 15,
+  "stop_reason": "RSS > 1 GiB",
+  "seconds": 127.5,
+  "peak_tree_rss_bytes": 1166721024,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

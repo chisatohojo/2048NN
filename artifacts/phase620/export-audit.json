@@ -1,0 +1,9 @@
+{
+  "games": 2952,
+  "boards": 3440363,
+  "independent_literal_action_checks": 35420,
+  "available_observations": 30318,
+  "all_checks_passed": true,
+  "implementation_lock_verified": true,
+  "schema_sha256": "400dbea61d4f98e2a4593380e295edc1e83bedf95a3780137c2aee19a7a6fd49"
+}

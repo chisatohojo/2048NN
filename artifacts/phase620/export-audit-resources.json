@@ -1,0 +1,13 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "scripts.audit_phase620"
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 17.84299999999348,
+  "peak_tree_rss_bytes": 93908992,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    ".tools/bootstrap/bin/uv.exe",
+    "build",
+    "--wheel",
+    "--out-dir",
+    "runs/phase620/final-wheel"
+  ],
+  "returncode": 0,
+  "stop_reason": null,
+  "seconds": 0.7970000000204891,
+  "peak_tree_rss_bytes": 61997056,
+  "compute_threads": 1,
+  "sample_interval_seconds": 0.25
+}
