@@ -1,0 +1,18 @@
+{
+  "expected_arrivals": 2492.5,
+  "targets": {
+    "0.008": {
+      "power": 0.47661059373134873,
+      "approx_95pct_halfwidth": 0.008241269855347337
+    },
+    "0.01": {
+      "power": 0.6616730851125137,
+      "approx_95pct_halfwidth": 0.008237902971707458
+    },
+    "0.02": {
+      "power": 0.9974903405266886,
+      "approx_95pct_halfwidth": 0.008209791911269646
+    }
+  },
+  "note": "Optimistic independent normal approximation: ignores clustering and between-model variation; not an independent-model power estimate."
+}

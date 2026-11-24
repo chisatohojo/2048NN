@@ -1,0 +1,212 @@
+{
+  "games": 2000,
+  "arrivals": 997,
+  "cells_00_01_10_11": [
+    953,
+    26,
+    18,
+    0
+  ],
+  "model_cells": [
+    [
+      175,
+      2,
+      3,
+      0
+    ],
+    [
+      202,
+      3,
+      3,
+      0
+    ],
+    [
+      206,
+      5,
+      6,
+      0
+    ],
+    [
+      187,
+      7,
+      2,
+      0
+    ],
+    [
+      183,
+      9,
+      4,
+      0
+    ]
+  ],
+  "model_effects": [
+    -0.005555555555555556,
+    0.0,
+    -0.004608294930875576,
+    0.025510204081632654,
+    0.025510204081632654
+  ],
+  "model_sd": 0.015967075054888705,
+  "model_t95": [
+    -0.011654430716905861,
+    0.02799705378763953
+  ],
+  "common_seed_bootstrap95": [
+    -0.005859375,
+    0.021421616358325218
+  ],
+  "discordance": 0.044132397191574725,
+  "iid_arrivals_required": {
+    "0.008": {
+      "80pct": 5410,
+      "90pct": 7242
+    },
+    "0.01": {
+      "80pct": 3462,
+      "90pct": 4634
+    },
+    "0.02": {
+      "80pct": 864,
+      "90pct": 1156
+    }
+  },
+  "iid_normal_start_games_required": {
+    "0.008": {
+      "80pct": 10853,
+      "90pct": 14528
+    },
+    "0.01": {
+      "80pct": 6945,
+      "90pct": 9296
+    },
+    "0.02": {
+      "80pct": 1734,
+      "90pct": 2319
+    }
+  },
+  "simulation": {
+    "0.008": {
+      "transition": {
+        "direction": "decrease",
+        "p01_to_10": 0.0004615384615384586
+      },
+      "grid": {
+        "1000": {
+          "positive_power": 0.0092,
+          "mc_se": 0.0013502118352317904
+        },
+        "2000": {
+          "positive_power": 0.0012,
+          "mc_se": 0.0004896039215529222
+        },
+        "4000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        },
+        "8000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        },
+        "16000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        },
+        "32000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        },
+        "64000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        }
+      }
+    },
+    "0.01": {
+      "transition": {
+        "direction": "increase",
+        "p10_to_11": 0.05472222222222223,
+        "p00_to_01": 0.0010335781741867788
+      },
+      "grid": {
+        "1000": {
+          "positive_power": 0.0286,
+          "mc_se": 0.0023572034277931976
+        },
+        "2000": {
+          "positive_power": 0.0076,
+          "mc_se": 0.0012281889105508158
+        },
+        "4000": {
+          "positive_power": 0.0008,
+          "mc_se": 0.00039983996798719363
+        },
+        "8000": {
+          "positive_power": 0.0002,
+          "mc_se": 0.00019997999899989998
+        },
+        "16000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        },
+        "32000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        },
+        "64000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0
+        }
+      }
+    },
+    "0.02": {
+      "transition": {
+        "direction": "increase",
+        "p10_to_11": 0.3316666666666667,
+        "p00_to_01": 0.006264428121720882
+      },
+      "grid": {
+        "1000": {
+          "positive_power": 0.4244,
+          "mc_se": 0.00698977310075227
+        },
+        "2000": {
+          "positive_power": 0.4984,
+          "mc_se": 0.007071031607905596
+        },
+        "4000": {
+          "positive_power": 0.5842,
+          "mc_se": 0.006970084074098389
+        },
+        "8000": {
+          "positive_power": 0.6716,
+          "mc_se": 0.006641587761973789
+        },
+        "16000": {
+          "positive_power": 0.7636,
+          "mc_se": 0.006008577868347884
+        },
+        "32000": {
+          "positive_power": 0.8474,
+          "mc_se": 0.005085533207049187
+        },
+        "64000": {
+          "positive_power": 0.9422,
+          "mc_se": 0.0033002775640845715
+        }
+      }
+    }
+  },
+  "replicates": 5000,
+  "simulation_seed": 263000000000000,
+  "cost": {
+    "historical_4_arm_elapsed_seconds_including_120s": 951.6089999999967,
+    "historical_4_arm_bytes": 419440270,
+    "candidate_normal_games": 5000,
+    "expected_arrivals": 2492.5,
+    "expected_branch_games": 4985.0,
+    "four_arm_upper_proxy_seconds": 2199.022499999992,
+    "four_arm_upper_proxy_bytes": 1048600675,
+    "note": "2.5 times measured four-arm cost with one preflight; conservative proxy, not a CPU-time measurement."
+  },
+  "simulation_note": "Resample 400 common seed clusters with five empirical models; independent conversions preserve expected discordance, and baseline marginal except for the tiny -0.0024pp adjustment to exactly +0.8pp. Effects shift uniformly in expectation. Two-sided 5% five-model t, positive rejection only. Fixed-model power is conditional on empirical heterogeneity and does not imply generalization to new trained models."
+}

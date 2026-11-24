@@ -1623,3 +1623,12 @@ and Stage 2 values only after actual 4096. Conditional 8192 counts were
 confirmed improvement. See the [Phase 6.18 report](docs/phase618-report.md)
 and [preregistration](docs/phase618-preregistration.md). The arena default and
 saved weights are unchanged.
+
+## Phase 6.19: blend replication power gate
+
+The saved 997 Phase 6.18 paired outcomes were analyzed before any new games.
+The planned 5,000-game replication fits the approximate time and storage
+budget, but its ability to resolve a +0.8-point effect is poor under both the
+fixed-five-model simulation and an optimistic independent-game approximation.
+The replication is on hold and no new games were run. See the
+[Phase 6.19 report](docs/phase619-report.md).

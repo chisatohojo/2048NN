@@ -1,0 +1,13 @@
+{
+  "train_sources": 1500,
+  "td_updates": 1491579,
+  "evaluation_counts": {
+    "validation": 100,
+    "evaluation": 2000
+  },
+  "evaluation_arrivals": 982,
+  "canonical_evaluation_sha256": "c9a70f895066b7c311f86b3318c4be4c41a1037e82a94dd35d7ade782397a572",
+  "source_models": 5,
+  "source_files": 30,
+  "bytes": 200480368
+}

@@ -1,0 +1,317 @@
+{
+  "games": 2000,
+  "arrivals": 997,
+  "cells_00_01_10_11": [
+    953,
+    26,
+    18,
+    0
+  ],
+  "model_cells": [
+    [
+      175,
+      2,
+      3,
+      0
+    ],
+    [
+      202,
+      3,
+      3,
+      0
+    ],
+    [
+      206,
+      5,
+      6,
+      0
+    ],
+    [
+      187,
+      7,
+      2,
+      0
+    ],
+    [
+      183,
+      9,
+      4,
+      0
+    ]
+  ],
+  "model_effects": [
+    -0.005555555555555556,
+    0.0,
+    -0.004608294930875576,
+    0.025510204081632654,
+    0.025510204081632654
+  ],
+  "model_sd": 0.015967075054888705,
+  "model_t95": [
+    -0.011654430716905861,
+    0.02799705378763953
+  ],
+  "common_seed_bootstrap95": [
+    -0.005859375,
+    0.021421616358325218
+  ],
+  "discordance": 0.044132397191574725,
+  "iid_arrivals_required": {
+    "0.008": {
+      "80pct": 5410,
+      "90pct": 7242
+    },
+    "0.01": {
+      "80pct": 3462,
+      "90pct": 4634
+    },
+    "0.02": {
+      "80pct": 864,
+      "90pct": 1156
+    }
+  },
+  "iid_normal_start_games_required": {
+    "0.008": {
+      "80pct": 10853,
+      "90pct": 14528
+    },
+    "0.01": {
+      "80pct": 6945,
+      "90pct": 9296
+    },
+    "0.02": {
+      "80pct": 1734,
+      "90pct": 2319
+    }
+  },
+  "simulation": {
+    "0.008": {
+      "transition": {
+        "direction": "decrease",
+        "p01_to_10": 0.0004615384615384586
+      },
+      "grid": {
+        "1000": {
+          "positive_power": 0.0092,
+          "mc_se": 0.0013502118352317904,
+          "median_ci": [
+            -0.014086204200916436,
+            0.030224786052232076
+          ],
+          "median_half_width": 0.022145513811763502
+        },
+        "2000": {
+          "positive_power": 0.0012,
+          "mc_se": 0.0004896039215529222,
+          "median_ci": [
+            -0.012834436242826854,
+            0.02908380218540338
+          ],
+          "median_half_width": 0.020959602086976732
+        },
+        "4000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.012155402022860758,
+            0.028500962592468572
+          ],
+          "median_half_width": 0.020294156695781128
+        },
+        "8000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.011956334380248722,
+            0.028178755181952925
+          ],
+          "median_half_width": 0.02009485529120702
+        },
+        "16000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.011840347920743139,
+            0.028164401488930787
+          ],
+          "median_half_width": 0.020000911018832244
+        },
+        "32000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.011722874619472606,
+            0.02805173750614925
+          ],
+          "median_half_width": 0.01991362796018795
+        },
+        "64000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.011727073719796397,
+            0.02799660985335408
+          ],
+          "median_half_width": 0.01985596113843354
+        }
+      }
+    },
+    "0.01": {
+      "transition": {
+        "direction": "increase",
+        "p10_to_11": 0.05472222222222223,
+        "p00_to_01": 0.0010335781741867788
+      },
+      "grid": {
+        "1000": {
+          "positive_power": 0.0286,
+          "mc_se": 0.0023572034277931976,
+          "median_ci": [
+            -0.011766039706080832,
+            0.03180981933196042
+          ],
+          "median_half_width": 0.02179418141690685
+        },
+        "2000": {
+          "positive_power": 0.0076,
+          "mc_se": 0.0012281889105508158,
+          "median_ci": [
+            -0.010811643953268077,
+            0.03100298755785902
+          ],
+          "median_half_width": 0.02088934806565571
+        },
+        "4000": {
+          "positive_power": 0.0008,
+          "mc_se": 0.00039983996798719363,
+          "median_ci": [
+            -0.010102717814248726,
+            0.030391383330092316
+          ],
+          "median_half_width": 0.020252709010210743
+        },
+        "8000": {
+          "positive_power": 0.0002,
+          "mc_se": 0.00019997999899989998,
+          "median_ci": [
+            -0.009833640282583312,
+            0.030018646785651755
+          ],
+          "median_half_width": 0.01991586679211574
+        },
+        "16000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.009662554019610078,
+            0.029907059527517384
+          ],
+          "median_half_width": 0.019791921092452893
+        },
+        "32000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.009561355127756667,
+            0.029830186413118673
+          ],
+          "median_half_width": 0.019717461521216957
+        },
+        "64000": {
+          "positive_power": 0.0,
+          "mc_se": 0.0,
+          "median_ci": [
+            -0.009527457379253009,
+            0.029798635049740126
+          ],
+          "median_half_width": 0.01965708934115114
+        }
+      }
+    },
+    "0.02": {
+      "transition": {
+        "direction": "increase",
+        "p10_to_11": 0.3316666666666667,
+        "p00_to_01": 0.006264428121720882
+      },
+      "grid": {
+        "1000": {
+          "positive_power": 0.4244,
+          "mc_se": 0.00698977310075227,
+          "median_ci": [
+            -0.0011560892149940216,
+            0.04137428392379883
+          ],
+          "median_half_width": 0.021280285915709855
+        },
+        "2000": {
+          "positive_power": 0.4984,
+          "mc_se": 0.007071031607905596,
+          "median_ci": [
+            -2.1668085700001644e-05,
+            0.04023609940068183
+          ],
+          "median_half_width": 0.020107024398648213
+        },
+        "4000": {
+          "positive_power": 0.5842,
+          "mc_se": 0.006970084074098389,
+          "median_ci": [
+            0.0006935531835139449,
+            0.039592517910815375
+          ],
+          "median_half_width": 0.01941198146516243
+        },
+        "8000": {
+          "positive_power": 0.6716,
+          "mc_se": 0.006641587761973789,
+          "median_ci": [
+            0.001005987171958541,
+            0.03927049286887007
+          ],
+          "median_half_width": 0.019129904431259136
+        },
+        "16000": {
+          "positive_power": 0.7636,
+          "mc_se": 0.006008577868347884,
+          "median_ci": [
+            0.0011502816558541292,
+            0.03901918935330698
+          ],
+          "median_half_width": 0.018951954164787184
+        },
+        "32000": {
+          "positive_power": 0.8474,
+          "mc_se": 0.005085533207049187,
+          "median_ci": [
+            0.001205264725294813,
+            0.03897913433777361
+          ],
+          "median_half_width": 0.018893691943091644
+        },
+        "64000": {
+          "positive_power": 0.9422,
+          "mc_se": 0.0033002775640845715,
+          "median_ci": [
+            0.0012748624940638123,
+            0.03891589241810136
+          ],
+          "median_half_width": 0.01882566343046722
+        }
+      }
+    }
+  },
+  "replicates": 5000,
+  "simulation_seed": 263000000000000,
+  "cost": {
+    "historical_4_arm_elapsed_seconds_including_120s": 951.6089999999967,
+    "historical_4_arm_bytes": 419440270,
+    "candidate_normal_games": 5000,
+    "expected_arrivals": 2492.5,
+    "expected_branch_games": 4985.0,
+    "four_arm_upper_proxy_seconds": 2199.022499999992,
+    "four_arm_upper_proxy_bytes": 1048600675,
+    "note": "2.5 times measured four-arm cost with one preflight; conservative proxy, not a CPU-time measurement."
+  },
+  "simulation_note": "Resample 400 common seed clusters with five empirical models; independent conversions preserve expected discordance, and baseline marginal except for the tiny -0.0024pp adjustment to exactly +0.8pp. Conversion probabilities are shared but model effects can shift by different amounts because their category proportions differ. Two-sided 5% five-model t, positive rejection only. Fixed-model power is conditional on empirical heterogeneity and does not imply generalization to new trained models."
+}
