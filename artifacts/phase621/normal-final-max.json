@@ -1,0 +1,27 @@
+{
+  "scope": "Pre-registered final maximum tile; full normal-start denominator supplement, saved records only",
+  "nonarrival_games": 1049,
+  "nonarrival_natural": 1049,
+  "nonarrival_truncated": 0,
+  "shared_nonarrival_natural_max_hist": {
+    "2048": 931,
+    "1024": 103,
+    "512": 15
+  },
+  "all_normal_natural_max_hist": {
+    "A": {
+      "2048": 931,
+      "1024": 103,
+      "512": 15,
+      "4096": 929,
+      "8192": 22
+    },
+    "B": {
+      "2048": 931,
+      "1024": 103,
+      "512": 15,
+      "4096": 934,
+      "8192": 17
+    }
+  }
+}

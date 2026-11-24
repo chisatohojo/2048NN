@@ -1,0 +1,23 @@
+{
+  "games": 2000,
+  "arrivals": 951,
+  "paired_cells": {
+    "both": 1,
+    "A_only": 21,
+    "B_only": 16,
+    "neither": 913
+  },
+  "conditions": {
+    "A": {
+      "wins8192": 22,
+      "natural_within500": 87,
+      "post_moves_total": 1111240
+    },
+    "B": {
+      "wins8192": 17,
+      "natural_within500": 88,
+      "post_moves_total": 1098429
+    }
+  },
+  "all_counts_means_reconciled": true
+}

@@ -1,0 +1,22 @@
+{
+  "baseline": "85288f5d3a16531ea5d288626a77fe572df0a63b",
+  "preregistration_commit": "43f4c618dad03183a764bc735f4ee9d4acf1a02d",
+  "judgment": "HOLD: C direction; D uncertainty; no confirmed 8192/survival improvement",
+  "normal_start_games": 2000,
+  "paired_arrivals": 951,
+  "baseline_tests": 559,
+  "all_tests": 573,
+  "test_collection_exact_match": true,
+  "ruff": "passed",
+  "wheel": "passed",
+  "preregistered_source_files": 354,
+  "historical_files_unchanged": 111544,
+  "session_elapsed_seconds_at_commit_preparation": 3345.0089299678802,
+  "elapsed_seconds_since_initial_task_time": 3472.1259400844574,
+  "new_artifact_bytes_at_commit_preparation": 330884744,
+  "new_model_training": false,
+  "weights_changed": false,
+  "default_changed": false,
+  "github_push": false,
+  "post_commit_evidence": "runs/phase621/post-commit.json"
+}
