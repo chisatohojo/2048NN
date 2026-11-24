@@ -16,6 +16,7 @@ def server(archive, port):
         "/": ("index.html", "text/html; charset=utf-8"),
         "/arena.css": ("arena.css", "text/css; charset=utf-8"),
         "/arena.js": ("arena.js", "text/javascript; charset=utf-8"),
+        "/board.js": ("board.js", "text/javascript; charset=utf-8"),
     }
 
     class Handler(BaseHTTPRequestHandler):

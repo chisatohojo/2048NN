@@ -1,0 +1,10 @@
+{
+  "legacy_group_count": 6637,
+  "legacy_max_recorded": 1000993147203355,
+  "phase71_selection_and_reserved_count": 44,
+  "new_namespace_min": "20282409603651670423947251286016",
+  "gate_count": 12,
+  "pilot_count": 80,
+  "gate_pilot_disjoint": true,
+  "intentional_seed_reuse": "A/B/C correspondence only"
+}

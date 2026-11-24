@@ -12,11 +12,14 @@ const node = (tag, text, cls) => {
   return el;
 };
 const option = (value, text) => new Option(text, value);
+const liveArchive = new URLSearchParams(location.search).get("source") === "live";
+let partialCatalog = false;
+let selectionRevision = 0;
 
 // Replace this source with a subscribed frame provider when a live service exists.
 const replaySource = {
   async get(path) {
-    const response = await fetch(path);
+    const response = await fetch(path + (liveArchive ? "?source=live" : ""));
     const data = await response.json();
     if (!response.ok) throw new Error(data.error);
     if (data.schema_version !== 1) throw new Error("未対応のリプレイ形式");
@@ -46,13 +49,7 @@ function seek(target) {
     card.el.classList.toggle("finished", at === final);
     card.state.textContent = at === final ? endLabel[card.data.end_reason] : timer ? "再生中" : "待機";
     card.meta.textContent = `得点 ${number(frame.score)}　最大 ${frame.max_tile}　${at} / ${final} 手`;
-    frame.board.forEach((value, i) => {
-      const tile = card.tiles[i];
-      tile.dataset.value = value;
-      tile.dataset.high = value > 256;
-      tile.dataset.digits = String(value).length;
-      tile.textContent = value || "";
-    });
+    renderArenaTiles(card.tiles, frame.board);
   }
   $("seek").max = limit;
   $("seek").value = step;
@@ -107,9 +104,9 @@ function inspect(info) {
     const button = node("button", `#${i+1} · ${number(game.score)} 点 · ${game.step_count} 手`);
     button.title = game.seed;
     if (cards.some(card => card.data.id === game.id)) button.className = "active";
-    button.onclick = () => {
+    button.onclick = async () => {
       $("compare").value = "";
-      if (info.generation !== current().generation) selectGeneration(info.generation, false);
+      if (info.generation !== current().generation) await selectGeneration(info.generation, false);
       $("individual").value = info.id;
       $("ranking").value = "fixed";
       $("seed").value = i;
@@ -123,9 +120,14 @@ function recordGame(gen) {
   const info = gen.individuals.find(p => p.games.some(game => game.id === id));
   return {info, game: info.games.find(game => game.id === id)};
 }
-function selection() {
+async function selection() {
   const gen = current(), compare = $("compare").value, index = seedIndex();
-  if (compare !== "") return [recordGame(gen), recordGame(generations[Number(compare)])];
+  if (compare !== "") {
+    const selected = generations[Number(compare)];
+    const comparison = selected.individuals ? selected :
+      (await replaySource.get("/api/generation/" + compare)).generation;
+    return [recordGame(gen), recordGame(comparison)];
+  }
   const mode = $("ranking").value;
   if (mode === "record") return [recordGame(gen)];
   let people = [...gen.individuals];
@@ -179,7 +181,8 @@ async function refresh() {
   $("error").hidden = true;
   mount([], "8", 0);
   try {
-    const picked = selection();
+    const picked = await selection();
+    if (token !== revision) return;
     const compare = $("compare").value !== "";
     const recorded = $("ranking").value === "record";
     $("seed-note").textContent = compare ?
@@ -195,8 +198,22 @@ async function refresh() {
     graphs();
   } catch (error) { if (token === revision) fail(error); }
 }
-function selectGeneration(number, load = true) {
+async function selectGeneration(number, load = true) {
+  const token = ++selectionRevision;
   $("generation").value = number;
+  if (partialCatalog) {
+    pause();
+    ++revision;
+    const target = generations[number];
+    if (!target.individuals) {
+      try {
+        const incoming = await replaySource.get("/api/generation/" + number);
+        if (selectionRevision !== token) return;
+        for (const item of generations) delete item.individuals;
+        target.individuals = incoming.generation.individuals;
+      } catch (error) { if (selectionRevision === token) fail(error); return; }
+    }
+  }
   const gen = current();
   $("individual").replaceChildren(...gen.individuals.map(p => option(p.id,p.id)));
   $("seed").replaceChildren(...gen.seeds.map((seed,i) => option(i,`#${i+1} · ${seed}`)));
@@ -278,6 +295,11 @@ $("individual").onchange = () => { $("ranking").value = "fixed"; $("compare").va
 
 replaySource.catalog().then(data => {
   generations = data.generations;
+  partialCatalog = Boolean(data.partial);
+  if (!generations.length) {
+    $("screen-status").textContent = "REPLAY · 確定世代なし";
+    return;
+  }
   const items = generations.map(g => option(g.generation,`第 ${g.generation} 世代`));
   $("generation").append(...items);
   $("compare").append(...items.map(item => item.cloneNode(true)));

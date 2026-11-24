@@ -1,0 +1,17 @@
+.mode-bar{display:flex;align-items:center;gap:9px;margin-bottom:11px}.run-name{font:13px Consolas,monospace;color:var(--muted);margin-left:auto}
+.live-tools{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px}
+.control-group{display:flex;gap:8px;align-items:end;flex-wrap:wrap}
+.control-group label{display:grid;gap:3px;font-size:13px;color:var(--muted)}
+button:disabled{opacity:.42;cursor:default}
+.feed-strip{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:7px 11px;background:#232e34;border:1px solid var(--line);border-radius:7px;margin:9px 0 13px;font-size:13px;flex-wrap:wrap}
+#checkpoint-status{font-family:Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
+.live-workspace{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:15px;align-items:start}
+.live-workspace .card.live-active{border-color:var(--accent);outline:1px solid var(--accent)}
+.live-workspace .card.waiting .board{opacity:.34}
+.live-workspace .card .state{white-space:nowrap}
+.live-workspace .card-meta{font-variant-numeric:tabular-nums}
+.timeline h2{font-size:19px;margin:6px 0}.timeline h3{font-size:14px;margin:13px 0 3px}
+.timeline p,.timeline li{font-size:13px;color:var(--muted)}.timeline ul{list-style:none;padding:0;margin:4px 0;max-height:285px;overflow:auto}
+.timeline li{padding:5px 0;border-bottom:1px solid var(--line)}
+#replay-frame{width:100%;height:calc(100vh - 178px);display:block;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+@media(max-width:1000px){.live-workspace{grid-template-columns:1fr}}
