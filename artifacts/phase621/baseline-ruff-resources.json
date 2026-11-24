@@ -1,0 +1,12 @@
+{
+  "returncode": 1,
+  "stop_reason": null,
+  "seconds": 0.7029999999795109,
+  "peak_tree_rss_bytes": 17645568,
+  "numeric_threads": 1,
+  "allowed_logical_cpus": [
+    0,
+    1
+  ],
+  "sample_interval_seconds": 0.25
+}

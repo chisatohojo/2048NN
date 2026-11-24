@@ -1,0 +1,287 @@
+{
+  "boards": 10000,
+  "nonterminal_boards": 9990,
+  "virtual4096_boards": 539,
+  "max_reference_abs_error": 0.0,
+  "max_root_q_increment": 400.00000000001455,
+  "disabled_tree_bitwise_equal": true,
+  "legal_mask_and_nodes_identical": true,
+  "technical_games": [
+    {
+      "seed": 320100000000000,
+      "model": 0,
+      "arrived": true,
+      "prefix_steps": 2361,
+      "prefix_parity": true,
+      "A": {
+        "moves": 433,
+        "over": true
+      },
+      "B": {
+        "moves": 352,
+        "over": true
+      },
+      "seconds": 2.187649799976498
+    },
+    {
+      "seed": 320100000000001,
+      "model": 0,
+      "arrived": false,
+      "prefix_steps": 1912,
+      "prefix_parity": true,
+      "seconds": 0.3215953999897465
+    },
+    {
+      "seed": 320100000000002,
+      "model": 0,
+      "arrived": false,
+      "prefix_steps": 1893,
+      "prefix_parity": true,
+      "seconds": 0.27470039995387197
+    },
+    {
+      "seed": 320100000000003,
+      "model": 0,
+      "arrived": false,
+      "prefix_steps": 1903,
+      "prefix_parity": true,
+      "seconds": 0.3022205999586731
+    },
+    {
+      "seed": 320100000000010,
+      "model": 1,
+      "arrived": false,
+      "prefix_steps": 1611,
+      "prefix_parity": true,
+      "seconds": 0.32071180001366884
+    },
+    {
+      "seed": 320100000000011,
+      "model": 1,
+      "arrived": true,
+      "prefix_steps": 1929,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1818,
+        "over": true
+      },
+      "B": {
+        "moves": 1297,
+        "over": true
+      },
+      "seconds": 0.5497353000100702
+    },
+    {
+      "seed": 320100000000012,
+      "model": 1,
+      "arrived": true,
+      "prefix_steps": 1908,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1009,
+        "over": true
+      },
+      "B": {
+        "moves": 1732,
+        "over": true
+      },
+      "seconds": 0.6465006000362337
+    },
+    {
+      "seed": 320100000000013,
+      "model": 1,
+      "arrived": true,
+      "prefix_steps": 2364,
+      "prefix_parity": true,
+      "A": {
+        "moves": 362,
+        "over": true
+      },
+      "B": {
+        "moves": 1030,
+        "over": true
+      },
+      "seconds": 0.5909653000999242
+    },
+    {
+      "seed": 320100000000020,
+      "model": 2,
+      "arrived": true,
+      "prefix_steps": 1867,
+      "prefix_parity": true,
+      "A": {
+        "moves": 2747,
+        "over": true
+      },
+      "B": {
+        "moves": 1762,
+        "over": true
+      },
+      "seconds": 0.7689203000627458
+    },
+    {
+      "seed": 320100000000021,
+      "model": 2,
+      "arrived": false,
+      "prefix_steps": 1860,
+      "prefix_parity": true,
+      "seconds": 0.35871160007081926
+    },
+    {
+      "seed": 320100000000022,
+      "model": 2,
+      "arrived": true,
+      "prefix_steps": 1906,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1302,
+        "over": true
+      },
+      "B": {
+        "moves": 1805,
+        "over": true
+      },
+      "seconds": 0.6599551000399515
+    },
+    {
+      "seed": 320100000000023,
+      "model": 2,
+      "arrived": true,
+      "prefix_steps": 1894,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1054,
+        "over": true
+      },
+      "B": {
+        "moves": 1797,
+        "over": true
+      },
+      "seconds": 0.6776558000128716
+    },
+    {
+      "seed": 320100000000030,
+      "model": 3,
+      "arrived": true,
+      "prefix_steps": 1877,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1907,
+        "over": true
+      },
+      "B": {
+        "moves": 1589,
+        "over": true
+      },
+      "seconds": 0.6888276999816298
+    },
+    {
+      "seed": 320100000000031,
+      "model": 3,
+      "arrived": false,
+      "prefix_steps": 1988,
+      "prefix_parity": true,
+      "seconds": 0.36674810003023595
+    },
+    {
+      "seed": 320100000000032,
+      "model": 3,
+      "arrived": true,
+      "prefix_steps": 1873,
+      "prefix_parity": true,
+      "A": {
+        "moves": 919,
+        "over": true
+      },
+      "B": {
+        "moves": 1781,
+        "over": true
+      },
+      "seconds": 0.6268192999996245
+    },
+    {
+      "seed": 320100000000033,
+      "model": 3,
+      "arrived": false,
+      "prefix_steps": 2032,
+      "prefix_parity": true,
+      "seconds": 0.3384067000588402
+    },
+    {
+      "seed": 320100000000040,
+      "model": 4,
+      "arrived": true,
+      "prefix_steps": 1855,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1400,
+        "over": true
+      },
+      "B": {
+        "moves": 1840,
+        "over": true
+      },
+      "seconds": 0.6498441000003368
+    },
+    {
+      "seed": 320100000000041,
+      "model": 4,
+      "arrived": true,
+      "prefix_steps": 1866,
+      "prefix_parity": true,
+      "A": {
+        "moves": 1472,
+        "over": true
+      },
+      "B": {
+        "moves": 1562,
+        "over": true
+      },
+      "seconds": 0.6381278000771999
+    },
+    {
+      "seed": 320100000000042,
+      "model": 4,
+      "arrived": true,
+      "prefix_steps": 1953,
+      "prefix_parity": true,
+      "A": {
+        "moves": 800,
+        "over": true
+      },
+      "B": {
+        "moves": 1131,
+        "over": true
+      },
+      "seconds": 0.5514800000237301
+    },
+    {
+      "seed": 320100000000043,
+      "model": 4,
+      "arrived": false,
+      "prefix_steps": 1821,
+      "prefix_parity": true,
+      "seconds": 0.3438931000418961
+    }
+  ],
+  "runner_smoke": {
+    "first": {
+      "complete": false,
+      "next_index": 0,
+      "commits_this_invocation": 2
+    },
+    "resumed": {
+      "complete": true,
+      "games": 5,
+      "commits_this_invocation": 23
+    },
+    "completed_noop": {
+      "complete": true,
+      "games": 5,
+      "commits_this_invocation": 0
+    }
+  },
+  "elapsed_seconds": 20.75,
+  "projected_2000_seconds_2x": 2372.6937600877136,
+  "status": "PASS"
+}

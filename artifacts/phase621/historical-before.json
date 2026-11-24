@@ -1,0 +1,13 @@
+{
+  "files": 111544,
+  "bytes": 4810258859,
+  "original_111154_verified": 111154,
+  "seed_metadata_files_scanned": 57451,
+  "reserved_seed_domain": [
+    320000000000000,
+    322000001000000
+  ],
+  "collisions": 0,
+  "scan": "Numeric tokens in historical source/config/log/data and NPZ/SB3 JSON metadata; no weight deserialization. New domains are above historical registered domains.",
+  "manifest_sha256": "68d86aa6e7ba6bc08e5475ca3b4244bf5958f33db2e540504268667d92f4cc57"
+}
