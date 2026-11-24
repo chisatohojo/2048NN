@@ -1,0 +1,211 @@
+{
+  "baseline": "f459cda3d69567399f20ea5fb36298972abe8e36",
+  "elapsed_seconds_at_audit": 5277.585395336151,
+  "own_files_before_this_report": 384,
+  "own_bytes_before_this_report": 42440533,
+  "required_documents": [
+    {
+      "path": "docs/phase6-final-summary.md",
+      "sha256": "cf8f28f440876d8f10fd1032c041c314629428ed4d65443decc0a37b018dcd06"
+    },
+    {
+      "path": "docs/phase7-research-survey.md",
+      "sha256": "14114ce6a45947b8298d6eb7dc2654060e7a82be42e80beff5b02ac21aaabcc5"
+    },
+    {
+      "path": "docs/phase7-architecture.md",
+      "sha256": "7757f9b1917de589ec46246961b0688908d6cd027013392c864801b000f854b7"
+    },
+    {
+      "path": "docs/phase7-evolution-arena-design.md",
+      "sha256": "97ab8aef78cab09506d05a7370bcd469206958f9875305e50b8eda79cf437311"
+    },
+    {
+      "path": "docs/phase7-roadmap.md",
+      "sha256": "d6eca4b2dd0bad43543d799cd81d7dc74f0d9df454011fe287f9ad882003c9b2"
+    }
+  ],
+  "own_scripts": [
+    {
+      "path": "scripts/phase70_support.py",
+      "sha256": "749a17b271cb2937261b2ae57e029dc7c2964df285c750677f7cdb97bb7874aa"
+    },
+    {
+      "path": "scripts/catalog_phase70_seeds.py",
+      "sha256": "021302e5b4d93667828592dc175c3c5b8f4c663a76d4440d6160e3f523ebbe17"
+    },
+    {
+      "path": "scripts/probe_phase70_browser.py",
+      "sha256": "44afde6ed51d4cec4f50095a9f68095382b97a770a3af44305066c92372bb200"
+    },
+    {
+      "path": "scripts/freeze_phase70.py",
+      "sha256": "def71558301230e7e3fdbeda7f2378ba9e616332167cff5eece684a2788823e0"
+    },
+    {
+      "path": "scripts/audit_phase70.py",
+      "sha256": "8c7fee5e1c046b8cc6761766f6a0c918008c44b96cf503ca84a552e11a3eebae"
+    }
+  ],
+  "local_links_verified_excluding_self_report": 77,
+  "historical_tracked_files_modified": 0,
+  "historical_files_unchanged": 130902,
+  "historical_final_hash_result_reused": true,
+  "freeze_index_entries_and_seed_ledger_rechecked": true,
+  "seed_entries_validated": 6637,
+  "new_pytest_tests": 0,
+  "wheel": {
+    "path": "runs/phase70/final-wheel/learning_2048-0.1.0-py3-none-any.whl",
+    "sha256": "7803c3775626af20ba7a806be31ba030097ffbebda8e035aed5687a88f8fda65"
+  },
+  "job_resources": {
+    "browser-probe-resources.json": {
+      "returncode": 0,
+      "seconds": 1.0320000000065193,
+      "peak_tree_rss_bytes": 175407104,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "catalog-public-resources.json": {
+      "returncode": 0,
+      "seconds": 9.547000000020489,
+      "peak_tree_rss_bytes": 35061760,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "freeze-index-resources.json": {
+      "returncode": 0,
+      "seconds": 0.25,
+      "peak_tree_rss_bytes": 2117632,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "hardware-resources.json": {
+      "returncode": 0,
+      "seconds": 3.172000000020489,
+      "peak_tree_rss_bytes": 213458944,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "preservation-final-resources.json": {
+      "returncode": 0,
+      "seconds": 643.375,
+      "peak_tree_rss_bytes": 27484160,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "protection-resources.json": {
+      "returncode": 0,
+      "seconds": 669.2029999999795,
+      "peak_tree_rss_bytes": 200364032,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "pytest-resources.json": {
+      "returncode": 0,
+      "seconds": 309.2970000000205,
+      "peak_tree_rss_bytes": 696131584,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "ruff-final-resources.json": {
+      "returncode": 0,
+      "seconds": 0.2660000000614673,
+      "peak_tree_rss_bytes": 2117632,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "ruff-resources.json": {
+      "returncode": 0,
+      "seconds": 0.26599999994505197,
+      "peak_tree_rss_bytes": 2142208,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "seed-ledger-resources.json": {
+      "returncode": 0,
+      "seconds": 242.9220000000205,
+      "peak_tree_rss_bytes": 544415744,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "wheel-resources.json": {
+      "returncode": 0,
+      "seconds": 2.077999999979511,
+      "peak_tree_rss_bytes": 62554112,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    }
+  },
+  "new_experimental_training_games": 0,
+  "new_performance_evaluation_games": 0,
+  "new_dependencies": 0,
+  "scope": "Freeze, survey and design. Existing pytest technical fixtures ran. Resource peaks are sampled per verification job, not a system-wide hard cap.",
+  "network": "Public research GET only; no local models/logs/code uploaded; no push."
+}

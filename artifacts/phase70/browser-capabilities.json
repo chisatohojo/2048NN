@@ -1,0 +1,52 @@
+{
+  "scope": "about:blank, canvas text metrics only; no game/UI implementation",
+  "primary_display_pixels": [
+    1920,
+    1080
+  ],
+  "browser_version": "141.0.7390.37",
+  "capabilities": {
+    "text_widths": [
+      {
+        "font_px": 16,
+        "label": "131072",
+        "width": 53.390625
+      },
+      {
+        "font_px": 18,
+        "label": "131072",
+        "width": 60.064453125
+      },
+      {
+        "font_px": 20,
+        "label": "131072",
+        "width": 66.73828125
+      },
+      {
+        "font_px": 24,
+        "label": "131072",
+        "width": 80.0859375
+      },
+      {
+        "font_px": 28,
+        "label": "131072",
+        "width": 93.43359375
+      }
+    ],
+    "device_pixel_ratio": 1,
+    "media_recorder": true,
+    "webm_vp8": true,
+    "mp4_h264": false
+  },
+  "bundled_ffmpeg": {
+    "version": {
+      "returncode": 0,
+      "text": "ffmpeg version n7.0.1-playwright-build-1011 Copyright (c) 2000-2024 the FFmpeg developers\nbuilt with gcc 9.3-win32 (GCC) 20200320\nconfiguration: --arch=x86_64 --target-os=mingw32 --cross-prefix=/usr/bin/x86_64-w64-mingw32- --disable-doc --pkg-config=pkg-config --pkg-config-flags=--static --extra-cflags=-I//root/prefix/include --extra-ldflags='-L//root/prefix/lib -static' --prefix=/root/prefix --bindir=/root/ffmpeg/bin --extra-version=playwright-build-1011 --disable-debug --disable-autodetect --disable-everything --enable-ffmpeg --enable-protocol=pipe --enable-protocol=file --enable-parser=mjpeg --enable-decoder=mjpeg --enable-demuxer=image2pipe --enable-filter=pad --enable-filter=crop --enable-filter=scale --enable-muxer=webm --enable-libvpx --enable-static --enable-encoder=libvpx_vp8 --enable-decoder=libvpx_vp8 --enable-demuxer=matroska --enable-encoder=png --enable-zlib --enable-muxer=image2 --disable-iconv --disable-bzlib\nlibavutil      59.  8.100 / 59.  8.100\nlibavcodec     61.  3.100 / 61.  3.100\nlibavformat    61.  1.100 / 61.  1.100\nlibavdevice    61.  1.100 / 61.  1.100\nlibavfilter    10.  1.100 / 10.  1.100\nlibswscale      8.  1.100 /  8.  1.100\nlibswresample   5.  1.100 /  5.  1.100\n"
+    },
+    "encoders": {
+      "returncode": 0,
+      "text": "Encoders:\n V..... = Video\n A..... = Audio\n S..... = Subtitle\n .F.... = Frame-level multithreading\n ..S... = Slice-level multithreading\n ...X.. = Codec is experimental\n ....B. = Supports draw_horiz_band\n .....D = Supports direct rendering method 1\n ------\n VF...D png                  PNG (Portable Network Graphics) image\n V....D libvpx               libvpx VP8 (codec vp8)\nffmpeg version n7.0.1-playwright-build-1011 Copyright (c) 2000-2024 the FFmpeg developers\n  built with gcc 9.3-win32 (GCC) 20200320\n  configuration: --arch=x86_64 --target-os=mingw32 --cross-prefix=/usr/bin/x86_64-w64-mingw32- --disable-doc --pkg-config=pkg-config --pkg-config-flags=--static --extra-cflags=-I//root/prefix/include --extra-ldflags='-L//root/prefix/lib -static' --prefix=/root/prefix --bindir=/root/ffmpeg/bin --extra-version=playwright-build-1011 --disable-debug --disable-autodetect --disable-everything --enable-ffmpeg --enable-protocol=pipe --enable-protocol=file --enable-parser=mjpeg --enable-decoder=mjpeg --enable-demuxer=image2pipe --enable-filter=pad --enable-filter=crop --enable-filter=scale --enable-muxer=webm --enable-libvpx --enable-static --enable-encoder=libvpx_vp8 --enable-decoder=libvpx_vp8 --enable-demuxer=matroska --enable-encoder=png --enable-zlib --enable-muxer=image2 --disable-iconv --disable-bzlib\n  libavutil      59.  8.100 / 59.  8.100\n  libavcodec     61.  3.100 / 61.  3.100\n  libavformat    61.  1.100 / 61.  1.100\n  libavdevice    61.  1.100 / 61.  1.100\n  libavfilter    10.  1.100 / 10.  1.100\n  libswscale      8.  1.100 /  8.  1.100\n  libswresample   5.  1.100 /  5.  1.100\n"
+    }
+  },
+  "no_video_export_attempted": true
+}

@@ -1,0 +1,17 @@
+{
+  "cpu": "Intel Core i9-12900K",
+  "physical_cores": 16,
+  "logical_cpus": 24,
+  "ram_total_bytes": 16800235520,
+  "ram_available_bytes_at_probe": 5078081536,
+  "gpu_query": "NVIDIA GeForce RTX 4060, 8188, 610.88",
+  "torch_version": "2.9.0+cpu",
+  "torch_cuda_build": null,
+  "torch_cuda_available": false,
+  "playwright_version": "1.56.0",
+  "ffmpeg_on_path": null,
+  "nvidia_smi_on_path": "C:\\Windows\\system32\\nvidia-smi.EXE",
+  "disk_free_bytes": 27891367936,
+  "bundled_browser_root": ".tools/playwright",
+  "no_benchmark_or_training": true
+}

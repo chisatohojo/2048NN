@@ -1,0 +1,375 @@
+{
+  "baseline": "f459cda3d69567399f20ea5fb36298972abe8e36",
+  "control_models": [
+    {
+      "model_id": 0,
+      "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+      "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+      "verified": true
+    },
+    {
+      "model_id": 1,
+      "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+      "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+      "verified": true
+    },
+    {
+      "model_id": 2,
+      "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+      "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+      "verified": true
+    },
+    {
+      "model_id": 3,
+      "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+      "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+      "verified": true
+    },
+    {
+      "model_id": 4,
+      "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+      "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9",
+      "verified": true
+    }
+  ],
+  "source_and_entrypoints": [
+    {
+      "path": "learning_2048_phase610/expectimax_fast.py",
+      "sha256": "98d69f26fee8b861b091f77e8969eee5f5f2ccc79ef1131a3fb2e93a89c58110"
+    },
+    {
+      "path": "learning_2048_arena/cli.py",
+      "sha256": "1628a8cfec8e880b9ad11ceeba13c0fcb387a3b502581005d719332fa576eee1"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "2b5edb0c241e3581fb730e178f93b19f83796e73cfeb1500a6d21ad71aace6d3"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "95ad71739f74c03f0f2ae2c9a6163cf214eb01f41010df849ddc19cb9bd89b9e"
+    }
+  ],
+  "original_reports": [
+    {
+      "path": "docs/phase0-report.md",
+      "sha256": "16698d5656ecb861c4c9dceccfe2513223f515d772a24139348d53b4ab02440e"
+    },
+    {
+      "path": "docs/phase1-report.md",
+      "sha256": "3e566d43748bf5a93cdd1663ecf51512033d44ba197d89bc45c03275e4ff8237"
+    },
+    {
+      "path": "docs/phase1.1-report.md",
+      "sha256": "fb9e043fa3454d11c6ee299c4ee943f60490d0cd0e1c473d526067af89193a6e"
+    },
+    {
+      "path": "docs/phase1.2-report.md",
+      "sha256": "ea72e7a3925d037a2fc2209b2006b2f54608ce001ac51b5156b0b3ea39e6076f"
+    },
+    {
+      "path": "docs/phase1.3-report.md",
+      "sha256": "f000330d8b380f1017eff59c89e3d33fbbe98f3465104e36c40e0e6389735aad"
+    },
+    {
+      "path": "docs/phase1.4-report.md",
+      "sha256": "5bf1b06472e6901c588f568ab84f3560231cda895fd848843c786057dbaca7a9"
+    },
+    {
+      "path": "docs/phase2-report.md",
+      "sha256": "8fa2600c057a4af680c079652c696db41eaf9853b12cdb48c24016f9ff90c5e5"
+    },
+    {
+      "path": "docs/phase3a-report.md",
+      "sha256": "10c1acafa7b173debea26370dab993cf38d6af95fe37daabdf793b99046de214"
+    },
+    {
+      "path": "docs/phase3b-report.md",
+      "sha256": "9bc7b46e1ecf0bade5fd2d54e70d33e027496d2eb5dacb3e935433eb21332897"
+    },
+    {
+      "path": "docs/phase3c-report.md",
+      "sha256": "5675862ee72d293ec4fdf109c42d4a1e609aac37b5422084dd6452514d55083c"
+    },
+    {
+      "path": "docs/phase3d-report.md",
+      "sha256": "62dad8d97266eb243d35d022512a1a34b0ada73922eb0d2f11572555d51e71ae"
+    },
+    {
+      "path": "docs/phase3e-report.md",
+      "sha256": "bb3af3f5f5e1cc59b600ee9d1998cc82750b3a043e2ade97041925970d55c4d6"
+    },
+    {
+      "path": "docs/phase3f-report.md",
+      "sha256": "c2869295c70f18059436332a0395880004d9ede6d7206386b0a4a722a44ad7a4"
+    },
+    {
+      "path": "docs/phase3g-report.md",
+      "sha256": "2bb87f614e6f632ebd245cdcce2c16358b956d915a2a6bae95c549401ebd66da"
+    },
+    {
+      "path": "docs/phase4-report.md",
+      "sha256": "2709e483537e40de701cadb903b95de32b9dd633efb1aa93122cffcdbfced32b"
+    },
+    {
+      "path": "docs/phase5-report.md",
+      "sha256": "c04a16920bb1d17f0fc4936cc37483197303ac69b2f0f14ccfc00d7d05c78f5c"
+    },
+    {
+      "path": "docs/phase51-report.md",
+      "sha256": "6eb969509b4458aa280ba4e5cfe1c3888eb81a0ca159b57232587572c321d99b"
+    },
+    {
+      "path": "docs/phase52-report.md",
+      "sha256": "11fd0a2e4672a54541107011ebd9ad84d17a8d896e7a0c6ecbb9e800cab2e6b1"
+    },
+    {
+      "path": "docs/phase6-report.md",
+      "sha256": "880d01740c4a7ce2f9bbe97ed4010371709d6df8947f952209fa2db9ba9b4236"
+    },
+    {
+      "path": "docs/phase61-report.md",
+      "sha256": "77b278995f25aa006c8199616aa58fc179db8b229a10e5100ba6c09e0525e799"
+    },
+    {
+      "path": "docs/phase610-report.md",
+      "sha256": "c1c17b3a1aa06062012a5437da12add06f3b71d5dd8868abebfc1a63b935aa00"
+    },
+    {
+      "path": "docs/phase611-report.md",
+      "sha256": "5cb3538c7dd098a9ac81daad3249290404434dfe2879a853521472072c4ac1fd"
+    },
+    {
+      "path": "docs/phase612-report.md",
+      "sha256": "f824097cebfe88754b192abad0ebab96b4d262a6b2b02b5b151d7eb53bda5860"
+    },
+    {
+      "path": "docs/phase613-report.md",
+      "sha256": "2a1a2695ac1e32e5b5849a814ff7baa66ede5f28ba07694fa4c35461f79aafc0"
+    },
+    {
+      "path": "docs/phase613r-report.md",
+      "sha256": "165976a5bb3b3e563766cffa3209e44e0098b7adeb98f7b1488cb41633d39d24"
+    },
+    {
+      "path": "docs/phase614-report.md",
+      "sha256": "1ce365a705b31705eb6fa644e61d0e1c18504139d449ffd6c7f13a567f7c6982"
+    },
+    {
+      "path": "docs/phase615-report.md",
+      "sha256": "3fde0c7a965076de446c543d10dc10121dd6dc520f25016b2b75741bc210ff23"
+    },
+    {
+      "path": "docs/phase616-report.md",
+      "sha256": "b6347a7aca2ed80fb70e9c3d0a416f3d204e998ac995451337943bdf1be7e704"
+    },
+    {
+      "path": "docs/phase616r-report.md",
+      "sha256": "1afa528a19a306eecb32901e0c13969d4182812ee8156a9c824039a623040ebf"
+    },
+    {
+      "path": "docs/phase617-report.md",
+      "sha256": "e683434f23ecc84be9ec58d0d7976d602b56d487b9fbfcda93fdee26db8442c7"
+    },
+    {
+      "path": "docs/phase618-report.md",
+      "sha256": "986b39b6160949213e82fb60b457abd06e1506279f49511ad825fddd42f1e54d"
+    },
+    {
+      "path": "docs/phase619-report.md",
+      "sha256": "9a8ce148f29abbb4f0abba9a92d540c152abb25a39565e0ab69ca8b5ace77337"
+    },
+    {
+      "path": "docs/phase62-report.md",
+      "sha256": "606351e8be8551c214382eec5640e6f96167ab9f23567d03596fc7a64df8ede1"
+    },
+    {
+      "path": "docs/phase620-report.md",
+      "sha256": "d08523976ebcb5f19bc97a235defa09db1eb00fe2d163db3bf97ad31b6ddc372"
+    },
+    {
+      "path": "docs/phase621-report.md",
+      "sha256": "f0638385abaeae92f5ffda44d172e0196787863f7ecad3f37e75f1b75db877ae"
+    },
+    {
+      "path": "docs/phase63-report.md",
+      "sha256": "8b205773fd8d4e2362ed9e3a13f8df2b438b5fe10c2e119f0fea9e459079ea8a"
+    },
+    {
+      "path": "docs/phase64-report.md",
+      "sha256": "a30b4c6b7f8cd9c05e0552030d52ebf40ad69a9a6840501e98cdeaa638a8f98e"
+    },
+    {
+      "path": "docs/phase65-report.md",
+      "sha256": "d8bbcd8dfb80cb421817071a8ab944329e2337c1d41bd29a42291f48eb759e35"
+    },
+    {
+      "path": "docs/phase66-report.md",
+      "sha256": "4a61d798f6d9db4d3b257568164afeb8b3565545918b1e23e309be754ca07ac6"
+    },
+    {
+      "path": "docs/phase67-report.md",
+      "sha256": "ee7e9b75fb224448c7c728a39b5db9f5e87910eb1e866707d44f1eb0ba4c7c23"
+    },
+    {
+      "path": "docs/phase68-report.md",
+      "sha256": "528d130ff5c7618daf59e7fd268b7e70127fbe9b2e82c697d4090650791546fd"
+    },
+    {
+      "path": "docs/phase69-report.md",
+      "sha256": "3a536292c94f493b6d8fb43fc169ff2fb06ea02d559a007b12874c2ba2706d83"
+    }
+  ],
+  "original_config_and_seed_plans": [
+    {
+      "path": "configs/dqn-initial.json",
+      "sha256": "9eb59ed0a2a406c9e9ce273928ec68afea748137105654e53e5004ddf12df41c"
+    },
+    {
+      "path": "configs/dqn-smoke.json",
+      "sha256": "a8f77e98fd572db10d2c21d9bb8c62f5c69fc672cf45958f1aafe8e27f42248e"
+    },
+    {
+      "path": "configs/phase11-plan.json",
+      "sha256": "057cab9326dd99d9a34eceed38d3a4f0db945c366259ae2abdf780d8586758b0"
+    },
+    {
+      "path": "configs/phase12-plan.json",
+      "sha256": "f751252a40836fb62627f3ada4d5e731cd10ed985222e0441cc6e9a5b1633fd5"
+    },
+    {
+      "path": "configs/phase13-plan.json",
+      "sha256": "5e37a18455bf9fac433fbedbed9ff906039f78b135574b00e104c62e5e9addd1"
+    },
+    {
+      "path": "configs/phase14-plan.json",
+      "sha256": "6d37883c956de97199780c025a570d02d014ba21e19b0d2fbc441495692e8cab"
+    },
+    {
+      "path": "configs/phase3a-plan.json",
+      "sha256": "451656b6acec51331dbd17b75899d86df58fdfdfacd1b80f5fd3d426b3b8c769"
+    },
+    {
+      "path": "configs/phase3b-plan.json",
+      "sha256": "3a44d0ad6bf46ad029ebd1a23afbee8a64999551e90b9234e438f93498f532a7"
+    },
+    {
+      "path": "configs/phase3c-plan.json",
+      "sha256": "2e57df01a4849bd6a4b96ff6cd598c4ad2763566d17bdd0628e9645185e71576"
+    },
+    {
+      "path": "configs/phase3d-plan.json",
+      "sha256": "f94e1dc58434a51466833830efc900a460d3a32ba26ab5f6a70058478ff94499"
+    },
+    {
+      "path": "configs/phase3e-plan.json",
+      "sha256": "cf79063ce6543f4d5a655a9cb0d4fff50b7f67c0ef3621ddd03ff57bcc808b69"
+    },
+    {
+      "path": "configs/phase3f-plan.json",
+      "sha256": "2e5aa543d33acfe89a09e5f45b8ceaa0f039be5b9bd349def6cae88a6baf2ef0"
+    },
+    {
+      "path": "configs/phase3g-plan.json",
+      "sha256": "94bd548da29ffb42b4d92e2b909f0a1f3ff8a8d8f788c3f2ed89cd2235991af1"
+    },
+    {
+      "path": "configs/phase4-preregistration.json",
+      "sha256": "631b1276cea8799d66aee08e78bbc7e20e042700da48bed664e2372ffefb0e66"
+    },
+    {
+      "path": "configs/phase6-plan.json",
+      "sha256": "58ef18a157a717811a9f23423f544bdfee73f28e796f8b27e7856e00697931a9"
+    },
+    {
+      "path": "configs/phase61-plan.json",
+      "sha256": "f0be29c31d22539307020bc9ad36bb5eae0025c3a3965627ec4c3b66ace45fd5"
+    },
+    {
+      "path": "configs/phase610-plan.json",
+      "sha256": "9d1767df4e616968becd0d448325c43262610a41f4504cc6f0778d23503e0b9a"
+    },
+    {
+      "path": "configs/phase611-plan.json",
+      "sha256": "d705a07d1eca51c0433bddf880fcb7d0db77ed6a923cb014742a5ff5b97d3d8c"
+    },
+    {
+      "path": "configs/phase612-preregistration.json",
+      "sha256": "e853ecc80770c8c15dbdc769773eee33e8a213eda77b4fbc2dc0a4992b9371e6"
+    },
+    {
+      "path": "configs/phase613-preregistration.json",
+      "sha256": "19b67ee43e2ab65773a13b84a6811ee82d0742d9c4eac812bd757d0bcfeda9ec"
+    },
+    {
+      "path": "configs/phase613r-recovery.json",
+      "sha256": "6491cc919fdb38e464cd0ff190db0f33608152ac7a666cd4266cf8267f524626"
+    },
+    {
+      "path": "configs/phase614-plan.json",
+      "sha256": "65884a266256f324466bb03c3e606a862329e0a2e73d97dc784a93a83fb3543e"
+    },
+    {
+      "path": "configs/phase616r-plan.json",
+      "sha256": "03a72c6b1fa2e9add0d85e412a2cdd2a91ffa1d03754ae7d217c958467861c43"
+    },
+    {
+      "path": "configs/phase618-plan.json",
+      "sha256": "854293031bb1fe50fa5492a8482775cc9b94c0add8336120205ed626ed2d8721"
+    },
+    {
+      "path": "configs/phase62-collection.json",
+      "sha256": "d52fd9ceac8cd85ad6e5104d217f7ed347f40339e56f34702fca0a5b4df1af1b"
+    },
+    {
+      "path": "configs/phase62-plan.json",
+      "sha256": "671551054ef4d4f2bd65737877002f981b71aa9f77265f845a1d18961a1094dc"
+    },
+    {
+      "path": "configs/phase621-plan.json",
+      "sha256": "99a6bec50099f061735f4eb3469f25d064add5e360bbf27706b634dfff64ccae"
+    },
+    {
+      "path": "configs/phase63-plan.json",
+      "sha256": "1d6572df4d6cadeb2a60462c1396052f269662df88ec12bcad58a424a05a6a3a"
+    },
+    {
+      "path": "configs/phase64-plan.json",
+      "sha256": "bc9e9910ca4cdd6b5bcf4ec175f6e66b2386da92dace745c0194b4088959f32f"
+    },
+    {
+      "path": "configs/phase65-preregistration.json",
+      "sha256": "2064862e88a47f5fa7fea7455cda9cddd64b6f167b566e3899b4ac578a47ebcf"
+    },
+    {
+      "path": "configs/phase66-plan.json",
+      "sha256": "74d90f299c1f2b86bbfc0c4bb9493f9f38510d2b12fff1ca854fc9ee9d275083"
+    },
+    {
+      "path": "configs/phase67-preregistration.json",
+      "sha256": "fb24fc7ac348547141bef2391806c9a78dc00c9d7c536b159a87931676746923"
+    },
+    {
+      "path": "configs/phase68-package-compatibility.json",
+      "sha256": "9f2a1fee467e9c4010b8190685ced8e1c185efc52a1625d805b8a101cf3991ae"
+    },
+    {
+      "path": "configs/phase68-plan.json",
+      "sha256": "b8b4c586150f6a053d3849133872bb6f6f179699086915c1d98b56de26d2a7ed"
+    }
+  ],
+  "seed_ledger": {
+    "path": "artifacts/phase70/legacy-seed-ledger.json",
+    "sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b"
+  },
+  "phase621_decision": "HOLD; no default policy/model change",
+  "legacy_arena": {
+    "command": "arena-2048",
+    "count": 99,
+    "family": "B",
+    "mode": "challenge",
+    "port": 18745,
+    "default_root": "runs/phase5"
+  },
+  "limits": "Index supplements the complete historical hash manifest. Legacy UI family B and five fast-2-ply research controls are distinct labels. No binary model conversion, chmod, checkpoint edit, inference or gameplay."
+}
