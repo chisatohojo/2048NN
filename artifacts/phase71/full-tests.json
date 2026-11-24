@@ -1,0 +1,11 @@
+{
+  "tests": 581,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "files": 55,
+  "collected_nodeids_exact_match": true,
+  "duplicate_nodeids": 0,
+  "omitted_nodeids": 0,
+  "isolation": "one process per test file"
+}

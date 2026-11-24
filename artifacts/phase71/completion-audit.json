@@ -1,0 +1,34 @@
+{
+  "baseline_commit": "223dae6d32125d00b48851bd7fb283892096f5f2",
+  "preregistration_commit": "5b326b662ad58fe965c43105bb18d2921e328f06",
+  "registered_source_hashes_confirmed": 13,
+  "base_design_documents_confirmed": 5,
+  "legacy_nodes_exactly_preserved": 573,
+  "new_nodes": 8,
+  "existing_format_findings": 67,
+  "new_format_findings": 0,
+  "local_links_checked_excluding_self": 14,
+  "historical_files_verified_before_and_after": 130902,
+  "sampled_peak_single_job_rss_bytes": 713613312,
+  "phase71_artifact_bytes_before_this_record": 63987845,
+  "elapsed_seconds_at_audit": 1586.6583995819092,
+  "pilot_games": 1280,
+  "replayed_steps": 147858,
+  "independent_evaluation_games": 0,
+  "wheel": {
+    "path": "runs/phase71/wheel/learning_2048-0.1.0-py3-none-any.whl",
+    "sha256": "9b469841ee19146cc0b3f7ba0ead62fca68dd5560c198e85344ac0d4cec19421"
+  },
+  "completion_evidence": [
+    "baseline-hash-resources.json",
+    "final-hash-resources.json",
+    "formatting-resources.json",
+    "pilot-resources.json",
+    "pytest-resources.json",
+    "replay-audit-resources.json",
+    "ruff-resources.json",
+    "seed-audit-resources.json",
+    "targeted-resources.json",
+    "wheel-resources.json"
+  ]
+}
