@@ -1632,3 +1632,24 @@ budget, but its ability to resolve a +0.8-point effect is poor under both the
 fixed-five-model simulation and an optimistic independent-game approximation.
 The replication is on hold and no new games were run. See the
 [Phase 6.19 report](docs/phase619-report.md).
+
+## Phase 7.3 — 2048 EVOLUTION ARENA ライブ学習
+
+```powershell
+.\.venv\Scripts\python.exe -B -m scripts.phase73_live --run-id local-live-01 --gap-ms 28
+```
+
+ブラウザで `http://127.0.0.1:18747` を開き、LIVEの「学習開始」を押します。
+起動時に学習を開始する場合は `--autostart` を追加します。
+32個体・20世代の技術試験用計画は `configs/phase73-pilot.json` です。
+同じ計画で別の実行IDを使うと、同じseedで再現を試せます。新しい試験には別のseedを登録した `--plan` を使用します。
+
+1・4・8面、観戦対象、画面更新頻度は学習とは独立です。ブラウザを閉じてもサービスは継続します。
+一時停止・安全終了は実行中のゲームを保存した直後に反映されます。
+同じ実行ID・計画・`--gap-ms` でサービスを起動すると、確定済みゲームを飛ばして再開できます。
+Ctrl+Cはサービスを安全終了します。状態変更はlocalhostの画面から操作できます。
+
+REPLAYでは確定した世代またはPhase 7.1を選べます。
+記録は `runs/phase73/live/<run-id>/` に保存します。
+Phase 7.2の読み取り専用サーバーは従来どおりポート18746で起動できます。
+検証結果と制限は[Phase 7.3報告書](docs/phase73-report.md)を参照してください。

@@ -1,0 +1,243 @@
+{
+  "A": {
+    "events": {
+      "finished": true,
+      "events": 75476,
+      "dropped_frames": 42992,
+      "polls": 0,
+      "checkpoint_count": 391,
+      "checkpoint_seconds": 7.628473801538348
+    },
+    "resources": {
+      "wall_seconds": 20.640999999945052,
+      "tree_cpu_percent_one_core": 24.98062109400575,
+      "peak_rss_bytes": {
+        "python": 112533504,
+        "browser": 0,
+        "tree": 112533504
+      }
+    },
+    "final_hash": "297f6a56ad82aaae29a4c11adccac912bd80aa1e26678add67adb6925751cb30",
+    "final_games": 384,
+    "boards_compared": 0,
+    "active_boards_compared": 0,
+    "bytes": 11391371,
+    "generations": [
+      {
+        "best_score": 2748,
+        "games": 128,
+        "generation": 0,
+        "generation_seconds": 3.510999999963684,
+        "historical_best": 2748,
+        "max_tile": 256,
+        "mean_game_ms": 6.85290859375,
+        "mean_inference_us": 19.119213250517596,
+        "mean_score": 989.90625,
+        "natural_ends": 128,
+        "representative_game_id": "g000-game00097",
+        "steps": 14490
+      },
+      {
+        "best_score": 3076,
+        "games": 128,
+        "generation": 1,
+        "generation_seconds": 3.445999999856582,
+        "historical_best": 3076,
+        "max_tile": 256,
+        "mean_game_ms": 7.00750078125,
+        "mean_inference_us": 20.31093660765277,
+        "mean_score": 940.90625,
+        "natural_ends": 128,
+        "representative_game_id": "g001-game00030",
+        "steps": 14008
+      },
+      {
+        "best_score": 2508,
+        "games": 128,
+        "generation": 2,
+        "generation_seconds": 3.565999998734338,
+        "historical_best": 3076,
+        "max_tile": 256,
+        "mean_game_ms": 7.14438125,
+        "mean_inference_us": 19.08086647533142,
+        "mean_score": 1004.0625,
+        "natural_ends": 128,
+        "representative_game_id": "g002-game00027",
+        "steps": 14634
+      }
+    ]
+  },
+  "B": {
+    "observed_generations": [
+      0,
+      1,
+      2
+    ],
+    "events": {
+      "emitted": 75476,
+      "frames": 43132,
+      "evicted": 75220,
+      "evicted_frames": 42992,
+      "delivered": 3457,
+      "polls": 308
+    },
+    "view": {
+      "frames": 182,
+      "recoveries": 163,
+      "cursor": 75476
+    },
+    "resources": {
+      "wall_seconds": 21.14000000001397,
+      "tree_cpu_percent_one_core": 38.21251182589717,
+      "peak_rss_bytes": {
+        "python": 120918016,
+        "browser": 517193728,
+        "tree": 711225344
+      }
+    },
+    "final_hash": "297f6a56ad82aaae29a4c11adccac912bd80aa1e26678add67adb6925751cb30",
+    "final_games": 384,
+    "boards_compared": 0,
+    "active_boards_compared": 0,
+    "bytes": 11391332,
+    "generations": [
+      {
+        "best_score": 2748,
+        "games": 128,
+        "generation": 0,
+        "generation_seconds": 3.413999999896629,
+        "historical_best": 2748,
+        "max_tile": 256,
+        "mean_game_ms": 6.26911484375,
+        "mean_inference_us": 17.872587991718426,
+        "mean_score": 989.90625,
+        "natural_ends": 128,
+        "representative_game_id": "g000-game00097",
+        "steps": 14490
+      },
+      {
+        "best_score": 3076,
+        "games": 128,
+        "generation": 1,
+        "generation_seconds": 3.4639999994775335,
+        "historical_best": 3076,
+        "max_tile": 256,
+        "mean_game_ms": 6.076946875,
+        "mean_inference_us": 17.576456310679614,
+        "mean_score": 940.90625,
+        "natural_ends": 128,
+        "representative_game_id": "g001-game00030",
+        "steps": 14008
+      },
+      {
+        "best_score": 2508,
+        "games": 128,
+        "generation": 2,
+        "generation_seconds": 3.52599999941886,
+        "historical_best": 3076,
+        "max_tile": 256,
+        "mean_game_ms": 6.77176171875,
+        "mean_inference_us": 19.009915265819323,
+        "mean_score": 1004.0625,
+        "natural_ends": 128,
+        "representative_game_id": "g002-game00027",
+        "steps": 14634
+      }
+    ]
+  },
+  "C": {
+    "paused_at": 9,
+    "closed_at": 21,
+    "stopped_at": 30,
+    "reconnected_metrics": {
+      "frames": 2,
+      "recoveries": 2,
+      "cursor": 5756
+    },
+    "duplicate_start_rejected": true,
+    "before_restart_metrics": {
+      "emitted": 5757,
+      "frames": 3266,
+      "evicted": 5501,
+      "evicted_frames": 3123,
+      "delivered": 476,
+      "polls": 31
+    },
+    "resources": {
+      "wall_seconds": 2.625,
+      "tree_cpu_percent_one_core": 70.23809523809524,
+      "peak_rss_bytes": {
+        "python": 164601856,
+        "browser": 270811136,
+        "tree": 502190080
+      }
+    },
+    "after_restart_metrics": {
+      "emitted": 69734,
+      "frames": 39866,
+      "evicted": 69478,
+      "evicted_frames": 39726,
+      "delivered": 2272,
+      "polls": 506
+    },
+    "restart_resources": {
+      "wall_seconds": 18.906000000075437,
+      "tree_cpu_percent_one_core": 49.58743256089386,
+      "peak_rss_bytes": {
+        "python": 123871232,
+        "browser": 510562304,
+        "tree": 711524352
+      }
+    },
+    "final_hash": "297f6a56ad82aaae29a4c11adccac912bd80aa1e26678add67adb6925751cb30",
+    "final_games": 384,
+    "boards_compared": 0,
+    "active_boards_compared": 0,
+    "bytes": 11391359,
+    "generations": [
+      {
+        "best_score": 2748,
+        "games": 128,
+        "generation": 0,
+        "generation_seconds": 3.6350000001490104,
+        "historical_best": 2748,
+        "max_tile": 256,
+        "mean_game_ms": 6.73309453125,
+        "mean_inference_us": 19.037639751552792,
+        "mean_score": 989.90625,
+        "natural_ends": 128,
+        "representative_game_id": "g000-game00097",
+        "steps": 14490
+      },
+      {
+        "best_score": 3076,
+        "games": 128,
+        "generation": 1,
+        "generation_seconds": 3.3989999994169966,
+        "historical_best": 3076,
+        "max_tile": 256,
+        "mean_game_ms": 5.8641390625,
+        "mean_inference_us": 16.750035693889206,
+        "mean_score": 940.90625,
+        "natural_ends": 128,
+        "representative_game_id": "g001-game00030",
+        "steps": 14008
+      },
+      {
+        "best_score": 2508,
+        "games": 128,
+        "generation": 2,
+        "generation_seconds": 3.5320000006817334,
+        "historical_best": 3076,
+        "max_tile": 256,
+        "mean_game_ms": 6.51604296875,
+        "mean_inference_us": 18.306382397157304,
+        "mean_score": 1004.0625,
+        "natural_ends": 128,
+        "representative_game_id": "g002-game00027",
+        "steps": 14634
+      }
+    ]
+  },
+  "equivalent": true
+}

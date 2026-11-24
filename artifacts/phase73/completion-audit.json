@@ -1,0 +1,29 @@
+{
+  "baseline": "5efbc62b74743318a9149c6164711f560371883e",
+  "preregistration_verified": true,
+  "tests": {
+    "tests": 594,
+    "files": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "retry_from": "tests/test_phase52.py",
+    "retained_original_pass_count": 344
+  },
+  "legacy_hashes_checked": 130902,
+  "readme_append_only": true,
+  "phase71_and_seed_hashes": 2621,
+  "phase72_artifact_hashes": 27,
+  "wheel_sha256": "a91987e78d51c1636628c45348a2574e28fc6fac0b430f7b28275d6621048154",
+  "wheel_source_and_static_bytes_match": true,
+  "gate_games_per_condition": 384,
+  "gate_semantic_hash": "297f6a56ad82aaae29a4c11adccac912bd80aa1e26678add67adb6925751cb30",
+  "pilot_games": 2560,
+  "pilot_verified_steps": 342667,
+  "output_bytes_at_audit": 143550182,
+  "cumulative_seconds_at_audit": 1571.7352471351624,
+  "report_relative_links_checked_excluding_self": 12
+}
