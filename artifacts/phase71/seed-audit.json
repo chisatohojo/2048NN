@@ -1,0 +1,13 @@
+{
+  "ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "entries": 6637,
+  "highest_recorded_seed": 1000993147203355,
+  "selection_game_seeds": 40,
+  "independent_reserved_unused_seeds": [
+    1267650600228229401496703208376,
+    1267650600228229401496703208377,
+    1267650600228229401496703208378,
+    1267650600228229401496703208379
+  ],
+  "overlap_detected": false
+}
