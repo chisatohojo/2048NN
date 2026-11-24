@@ -1,0 +1,59 @@
+{
+  "games": 1280,
+  "steps": 147858,
+  "generations": 10,
+  "representatives": 10,
+  "full_reconstruction_seconds": 0.6772385999793187,
+  "archive_load_seconds": 0.35332380002364516,
+  "modes": [
+    {
+      "boards": 1,
+      "selection_to_dom_ms": 45.22790003102273,
+      "seek_p50_ms": 0.3999999761581421,
+      "seek_p95_ms": 0.5,
+      "process_tree_sample_peak_rss_bytes": 421048320,
+      "process_tree_cpu_percent_of_one_core": 9.189553162897802,
+      "overflow": false,
+      "clipped": 0,
+      "minTile": 120.25,
+      "tileFont": "26px",
+      "finalCardBottom": 891.875
+    },
+    {
+      "boards": 4,
+      "selection_to_dom_ms": 39.02729996480048,
+      "seek_p50_ms": 1.100000023841858,
+      "seek_p95_ms": 1.7999999523162842,
+      "process_tree_sample_peak_rss_bytes": 481878016,
+      "process_tree_cpu_percent_of_one_core": 26.26234697965895,
+      "overflow": false,
+      "clipped": 0,
+      "minTile": 60.75,
+      "tileFont": "26px",
+      "finalCardBottom": 1027.359375
+    },
+    {
+      "boards": 8,
+      "selection_to_dom_ms": 42.55170002579689,
+      "seek_p50_ms": 1.9000000953674316,
+      "seek_p95_ms": 4.399999976158142,
+      "process_tree_sample_peak_rss_bytes": 594821120,
+      "process_tree_cpu_percent_of_one_core": 18.62938294218694,
+      "overflow": false,
+      "clipped": 0,
+      "minTile": 60.75,
+      "tileFont": "26px",
+      "finalCardBottom": 1027.359375
+    }
+  ],
+  "browser_boards_compared": 31,
+  "chromium": "141.0.7390.37",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 11.76,
+    "played_video_frames": 294,
+    "codec_support": "probably",
+    "path": "artifacts/phase72/arena-replay.webm"
+  }
+}

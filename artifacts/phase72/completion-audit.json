@@ -1,0 +1,23 @@
+{
+  "baseline": "4efabfbaeb360aa516af8fb63d52e8b904e7d127",
+  "pytests": 589,
+  "unchanged_baseline_nodes": 581,
+  "new_pytests": 8,
+  "first_generation_hashes_verified": 130902,
+  "phase71_and_seed_hashes_verified": 2621,
+  "ruff_lint": true,
+  "added_files_format_checked": true,
+  "existing_format_findings": 67,
+  "baseline_sources_modified": 0,
+  "decoded_games": 1280,
+  "reconstructed_steps": 147858,
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "wheel_sha256": "11dd08bec2acff31a72826fb8c95a695484fff323365f97260d5e77bab0acbb7",
+  "wheel_source_and_static_bytes_match": true,
+  "webm_codec": "VP8",
+  "webm_sha256": "04e08843209932745919fa1f9529458e8d0701cdcbf67015be89ad54901e4d8d",
+  "local_document_links": 13,
+  "elapsed_seconds": 1081.5761187076569,
+  "new_artifact_bytes_before_completion": 30930414
+}

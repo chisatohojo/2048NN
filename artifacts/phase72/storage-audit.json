@@ -1,0 +1,21 @@
+{
+  "games": {
+    "files": 2560,
+    "bytes": 1843756
+  },
+  "populations": {
+    "files": 20,
+    "bytes": 35906348
+  },
+  "results": {
+    "files": 20,
+    "bytes": 542632
+  },
+  "aggregate": {
+    "bytes": 38292736,
+    "mean_per_generation_bytes": 3829273.6,
+    "same_profile_100_generations_bytes": 382927360,
+    "same_profile_1000_generations_bytes": 3829273600,
+    "all_genomes_raw_fp32_bytes": 26506240
+  }
+}
