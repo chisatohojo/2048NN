@@ -1,0 +1,15 @@
+.study-overview h2,.study-replay h2{font-size:clamp(23px,2vw,32px)}
+.study-overview p,.study-overview .card p{margin-top:7px;color:var(--muted)}
+.study-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.study-choices a{display:block;padding:20px;color:var(--ink);text-decoration:none}
+.study-choices a:hover,.study-choices a:focus-visible{border-color:var(--accent)}
+.study-replay .controls{margin:12px 0}
+.study-replay .controls select{max-width:100%}
+.study-replay .board{max-width:420px;margin:auto;gap:7px}
+.study-replay .tile{font-size:clamp(21px,2vw,35px)}
+.study-replay .card{padding:15px}
+.study-replay .boards[data-mode="compare"]{grid-template-columns:repeat(2,minmax(0,440px))}
+.study-replay .card-head{flex-wrap:wrap;margin-bottom:12px}
+.study-replay .card-meta{font-size:15px}
+.study-replay .hash{margin-top:10px}
+@media(max-width:720px){.study-choices,.study-replay .boards[data-mode="compare"]{grid-template-columns:minmax(0,1fr)}}

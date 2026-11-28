@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phase 7.5 | 2048 Evolution Arena</title>
+  <link rel="stylesheet" href="/arena.css">
+  <link rel="stylesheet" href="/study.css">
+  <script src="/board.js" defer></script>
+  <script src="/study.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div><p class="kicker">2048 · PHASE 7.5</p><h1>EVOLUTION ARENA</h1></div>
+  <span class="status">REPLAY · 100世代</span>
+</header>
+<main>
+  <nav class="study-links" aria-label="リプレイの種類">
+    <a href="/">概要</a>
+    <a href="/replay?source=live">学習ゲーム</a>
+    <a href="/records">歴代記録</a>
+    <a href="/independent">独立評価</a>
+  </nav>
+  <p id="study-error" class="error" role="alert" hidden></p>
+  <section id="overview" class="study-overview" hidden>
+    <h2>100世代の進化記録</h2>
+    <p>学習は32個体、100世代、12,800ゲーム。独立評価は5世代の代表個体、共通200 seed、1,000ゲーム。</p>
+    <div class="study-choices">
+      <a class="card" href="/replay?source=live"><h3>学習ゲーム</h3><p>世代別の得点、個体と親子関係、1・4・8面リプレイ。選抜用seedは世代ごとに異なります。</p></a>
+      <a class="card" href="/records"><h3>歴代記録</h3><p>最高得点と最大タイルを更新したゲームを再生します。</p></a>
+      <a class="card" href="/independent"><h3>独立評価</h3><p>選抜に使用していない同じseedで、任意の代表2個体の保存済みゲームを比較します。</p></a>
+    </div>
+  </section>
+  <section id="study-replay" class="study-replay" hidden>
+    <h2 id="study-heading"></h2>
+    <p id="study-note" class="seed-note"></p>
+    <section id="study-choice" class="controls" aria-label="観戦するゲーム"></section>
+    <section class="transport" aria-label="再生操作">
+      <button id="study-first">最初へ</button>
+      <button id="study-back" aria-label="1手戻る">−1</button>
+      <button id="study-play" class="primary">再生</button>
+      <button id="study-next" aria-label="1手進む">+1</button>
+      <button id="study-last">最後へ</button>
+      <label class="seek"><span id="study-position">0 / 0 手</span><input id="study-seek" type="range" min="0" max="0" value="0" aria-label="操作数"></label>
+      <label class="speed">速度 <select id="study-speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>2</option><option>5</option><option>10</option></select></label>
+    </section>
+    <section id="study-boards" class="boards" aria-label="リプレイ盤面"></section>
+  </section>
+</main>
+</body>
+</html>
