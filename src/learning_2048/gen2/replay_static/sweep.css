@@ -1,0 +1,4 @@
+.sweep-game{font:12px Consolas,monospace;color:var(--muted);margin-top:2px}
+.live-workspace .boards:not([data-mode="1"]) .board-button{max-width:264px}
+.live-workspace .card .card-head{gap:8px}
+@media(max-width:600px){.live-workspace .boards{grid-template-columns:1fr}.mode-bar{flex-wrap:wrap}}

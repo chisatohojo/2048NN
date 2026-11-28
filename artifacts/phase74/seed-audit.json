@@ -1,0 +1,10 @@
+{
+  "legacy_groups_checked": 6637,
+  "maximum_legacy_seed": 1000993147203355,
+  "maximum_phase71_or_phase73_game_and_evolution_seed": "20282409603651670423947251286496",
+  "new_seed_namespace": "324518553658426726783156020576256",
+  "benchmark_game_seeds": 40,
+  "observed_prefix_game_seeds": 8,
+  "intentional_correspondence": true,
+  "historical_overlap": false
+}
