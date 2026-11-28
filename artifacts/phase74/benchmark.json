@@ -1,0 +1,403 @@
+{
+  "runs": [
+    {
+      "run": "compare-1-1",
+      "repeat": 1,
+      "width": 1,
+      "games": 1280,
+      "steps": 145812,
+      "generation_seconds": [
+        3.125,
+        3.4380000000819564,
+        3.156999999890104,
+        3.0619999999180436,
+        2.952999999979511,
+        2.9380000000819564,
+        2.844000000040978,
+        2.8910000000614673,
+        2.969000000040978,
+        2.672000000020489
+      ],
+      "final_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+      "bytes": 38292526,
+      "generation_best": [
+        3036,
+        2480,
+        4636,
+        2604,
+        2596,
+        3128,
+        2744,
+        3168,
+        2520,
+        2648
+      ],
+      "games_per_second": 42.59709141718795,
+      "steps_per_second": 4852.474291971101,
+      "resources": {
+        "wall_seconds": 31.781000000191852,
+        "tree_cpu_percent_one_core": 33.57941852029696,
+        "peak_rss_bytes": {
+          "python": 118267904,
+          "browser": 0,
+          "tree": 118267904
+        }
+      },
+      "output": {
+        "status": "STOPPED",
+        "metrics": {
+          "emitted": 2194,
+          "frames": 0,
+          "evicted": 1938,
+          "evicted_frames": 0,
+          "delivered": 0,
+          "polls": 1,
+          "board_frames_sent": 32
+        },
+        "write_metrics": {
+          "encode_ns": 137858400,
+          "hash_ns": 36381900,
+          "write_verify_ns": 24485640100,
+          "commits": 1311,
+          "index_ns": 189951600,
+          "trace_encode_ns": 0,
+          "game_compute_ns": 5849610900,
+          "inference_ns": 2008250800
+        }
+      }
+    },
+    {
+      "run": "compare-1-4",
+      "repeat": 1,
+      "width": 4,
+      "games": 1280,
+      "steps": 145812,
+      "generation_seconds": [
+        2.9840000001713634,
+        3.1409999998286366,
+        3.4689999998081475,
+        3.094000000040978,
+        3.0630000000819564,
+        3.0630000000819564,
+        3.093000000109896,
+        3.1089999999385327,
+        2.9840000001713634,
+        3.0629999998491257
+      ],
+      "final_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+      "bytes": 38292871,
+      "generation_best": [
+        3036,
+        2480,
+        4636,
+        2604,
+        2596,
+        3128,
+        2744,
+        3168,
+        2520,
+        2648
+      ],
+      "games_per_second": 41.2065801756631,
+      "steps_per_second": 4694.073334823272,
+      "resources": {
+        "wall_seconds": 32.82899999991059,
+        "tree_cpu_percent_one_core": 38.361661945335825,
+        "peak_rss_bytes": {
+          "python": 118067200,
+          "browser": 0,
+          "tree": 118067200
+        }
+      },
+      "output": {
+        "status": "STOPPED",
+        "metrics": {
+          "emitted": 40428,
+          "frames": 36954,
+          "evicted": 40172,
+          "evicted_frames": 36715,
+          "delivered": 0,
+          "polls": 1,
+          "board_frames_sent": 32
+        },
+        "write_metrics": {
+          "encode_ns": 145453100,
+          "hash_ns": 40173000,
+          "write_verify_ns": 24141688300,
+          "commits": 1311,
+          "index_ns": 165270400,
+          "trace_encode_ns": 16499100,
+          "game_compute_ns": 6276772300,
+          "inference_ns": 2247905000
+        }
+      }
+    },
+    {
+      "run": "compare-1-8",
+      "repeat": 1,
+      "width": 8,
+      "games": 1280,
+      "steps": 145812,
+      "generation_seconds": [
+        3.3589999999385327,
+        3.327999999979511,
+        3.328999999910593,
+        3.3910000000614673,
+        3.125,
+        3.219000000040978,
+        3.030999999959022,
+        3.077999999979511,
+        3.125,
+        3.0159999998286366
+      ],
+      "final_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+      "bytes": 38292840,
+      "generation_best": [
+        3036,
+        2480,
+        4636,
+        2604,
+        2596,
+        3128,
+        2744,
+        3168,
+        2520,
+        2648
+      ],
+      "games_per_second": 39.99875003943844,
+      "steps_per_second": 4556.482609961405,
+      "resources": {
+        "wall_seconds": 33.78100000019185,
+        "tree_cpu_percent_one_core": 36.17048044738346,
+        "peak_rss_bytes": {
+          "python": 118435840,
+          "browser": 0,
+          "tree": 118435840
+        }
+      },
+      "output": {
+        "status": "STOPPED",
+        "metrics": {
+          "emitted": 22411,
+          "frames": 18937,
+          "evicted": 22155,
+          "evicted_frames": 18706,
+          "delivered": 0,
+          "polls": 1,
+          "board_frames_sent": 32
+        },
+        "write_metrics": {
+          "encode_ns": 154952200,
+          "hash_ns": 38876800,
+          "write_verify_ns": 24949795700,
+          "commits": 1311,
+          "index_ns": 169579700,
+          "trace_encode_ns": 17924600,
+          "game_compute_ns": 6541147400,
+          "inference_ns": 2348128200
+        }
+      }
+    },
+    {
+      "run": "compare-2-8",
+      "repeat": 2,
+      "width": 8,
+      "games": 1280,
+      "steps": 145812,
+      "generation_seconds": [
+        3.156999999890104,
+        3.1089999999385327,
+        3.547000000020489,
+        3.219000000040978,
+        3.2340000001713634,
+        3.1410000000614673,
+        3.0619999999180436,
+        3.422000000020489,
+        3.25,
+        11.952999999979511
+      ],
+      "final_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+      "bytes": 38292798,
+      "generation_best": [
+        3036,
+        2480,
+        4636,
+        2604,
+        2596,
+        3128,
+        2744,
+        3168,
+        2520,
+        2648
+      ],
+      "games_per_second": 31.148099479211652,
+      "steps_per_second": 3548.25521973657,
+      "resources": {
+        "wall_seconds": 42.95399999991059,
+        "tree_cpu_percent_one_core": 29.86479722500047,
+        "peak_rss_bytes": {
+          "python": 118665216,
+          "browser": 0,
+          "tree": 118665216
+        }
+      },
+      "output": {
+        "status": "STOPPED",
+        "metrics": {
+          "emitted": 22411,
+          "frames": 18937,
+          "evicted": 22155,
+          "evicted_frames": 18706,
+          "delivered": 0,
+          "polls": 1,
+          "board_frames_sent": 32
+        },
+        "write_metrics": {
+          "encode_ns": 148355200,
+          "hash_ns": 38904000,
+          "write_verify_ns": 34141027500,
+          "commits": 1311,
+          "index_ns": 186810100,
+          "trace_encode_ns": 19296000,
+          "game_compute_ns": 6500993400,
+          "inference_ns": 2333959700
+        }
+      }
+    },
+    {
+      "run": "compare-2-4",
+      "repeat": 2,
+      "width": 4,
+      "games": 1280,
+      "steps": 145812,
+      "generation_seconds": [
+        16.5,
+        4.688000000081956,
+        3.296000000089407,
+        3.202999999979511,
+        3.375,
+        3.344000000040978,
+        2.9369999999180436,
+        3.2660000000614673,
+        3.047000000020489,
+        3.1869999999180436
+      ],
+      "final_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+      "bytes": 38292906,
+      "generation_best": [
+        3036,
+        2480,
+        4636,
+        2604,
+        2596,
+        3128,
+        2744,
+        3168,
+        2520,
+        2648
+      ],
+      "games_per_second": 27.32532075223613,
+      "steps_per_second": 3112.780991816449,
+      "resources": {
+        "wall_seconds": 49.42100000008941,
+        "tree_cpu_percent_one_core": 28.89712875088356,
+        "peak_rss_bytes": {
+          "python": 120123392,
+          "browser": 0,
+          "tree": 120123392
+        }
+      },
+      "output": {
+        "status": "STOPPED",
+        "metrics": {
+          "emitted": 40428,
+          "frames": 36954,
+          "evicted": 40172,
+          "evicted_frames": 36715,
+          "delivered": 0,
+          "polls": 1,
+          "board_frames_sent": 32
+        },
+        "write_metrics": {
+          "encode_ns": 149225200,
+          "hash_ns": 41864600,
+          "write_verify_ns": 39778544300,
+          "commits": 1311,
+          "index_ns": 183483200,
+          "trace_encode_ns": 18164100,
+          "game_compute_ns": 6772607400,
+          "inference_ns": 2414944300
+        }
+      }
+    },
+    {
+      "run": "compare-2-1",
+      "repeat": 2,
+      "width": 1,
+      "games": 1280,
+      "steps": 145812,
+      "generation_seconds": [
+        3.0619999999180436,
+        2.953999999910593,
+        2.905999999959022,
+        2.9369999999180436,
+        2.8910000000614673,
+        2.8119999999180436,
+        2.952999999979511,
+        2.8130000000819564,
+        2.8120000001508743,
+        2.5630000000819564
+      ],
+      "final_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+      "bytes": 38292486,
+      "generation_best": [
+        3036,
+        2480,
+        4636,
+        2604,
+        2596,
+        3128,
+        2744,
+        3168,
+        2520,
+        2648
+      ],
+      "games_per_second": 44.59464167511806,
+      "steps_per_second": 5080.026478072121,
+      "resources": {
+        "wall_seconds": 30.313000000081956,
+        "tree_cpu_percent_one_core": 35.15405931439049,
+        "peak_rss_bytes": {
+          "python": 118452224,
+          "browser": 0,
+          "tree": 118452224
+        }
+      },
+      "output": {
+        "status": "STOPPED",
+        "metrics": {
+          "emitted": 2194,
+          "frames": 0,
+          "evicted": 1938,
+          "evicted_frames": 0,
+          "delivered": 0,
+          "polls": 1,
+          "board_frames_sent": 32
+        },
+        "write_metrics": {
+          "encode_ns": 140461800,
+          "hash_ns": 39969400,
+          "write_verify_ns": 23050635300,
+          "commits": 1311,
+          "index_ns": 159233400,
+          "trace_encode_ns": 0,
+          "game_compute_ns": 5869287800,
+          "inference_ns": 2004367000
+        }
+      }
+    }
+  ],
+  "reference": "compare-1-1",
+  "canonical_games_equal": true,
+  "final_checkpoint_equal": true
+}

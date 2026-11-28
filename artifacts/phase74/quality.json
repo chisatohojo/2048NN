@@ -1,0 +1,9 @@
+{
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "same_existing_paths": true,
+  "previous_wheel_sha256_verified": true,
+  "previous_registered_sources_verified": true,
+  "video_codec": "VP8",
+  "video_sha256": "fc69e41826b8fa30f6f31bc69a8db83022ec193e52e0213a9ea4d3d6af0d5660"
+}

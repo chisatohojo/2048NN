@@ -1,0 +1,39 @@
+{
+  "baseline": "a595690597a4b6156a792044befdf4ad633176e2",
+  "preregistered_source_hashes": 29,
+  "tests": {
+    "tests": 600,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 58,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "old_timed_test": {
+    "file": "tests/test_phase52.py",
+    "initial": {
+      "returncode": 0,
+      "tests": 14,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "recheck": null
+  },
+  "legacy_protected_files": 130902,
+  "phase70_to_73_checked": 12786,
+  "readme_append_only": true,
+  "benchmark_games": 7680,
+  "observed_games": 256,
+  "exact_final_checkpoint_hash": "c5a0bdfc31312080c0b7752828769d37faaced7cd9b3681872dfe73da537b04e",
+  "progress_inflight_restored": 8,
+  "active_boards_compared": 45,
+  "wheel_sha256": "459a1b9e775482fcfa8e8857b00b2482eedb6d5c5bd7b00809156547cee25b17",
+  "wheel_bytes_match_sources": true,
+  "output_bytes_at_audit": 275367904,
+  "cumulative_seconds_at_audit": 1942.466099023819,
+  "report_links_other_than_self": 13
+}

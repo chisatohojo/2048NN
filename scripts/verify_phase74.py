@@ -351,10 +351,14 @@ def second_observation(playwright, name, observations):
         frame.locator("#generation").select_option("1")
         frame.locator(".card[data-individual^='g001']").first.wait_for()
         page.screenshot(path=ROOT / "sweep-replay.png")
+        try:
+            clip = video_info(browser)
+        except Exception as error:
+            clip = {"error": str(error)}
         measurements.update(
             packet_after_restart=finished["metrics"],
             write_metrics_after_restart=finished["state"]["write_metrics"],
-            video=video_info(browser),
+            video=clip,
             replay=True,
         )
         browser.close()

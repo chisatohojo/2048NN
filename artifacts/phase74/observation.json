@@ -1,0 +1,85 @@
+{
+  "stopped_generation": 0,
+  "committed_at_stop": 1,
+  "saved_inflight": 8,
+  "browser_close_sequence_advanced": true,
+  "full_packet_bytes": 28232,
+  "unchanged_delta_bytes": 384,
+  "sampling_before_restart": {
+    "wall_seconds": 6.047000000020489,
+    "tree_cpu_percent_one_core": 53.22887382154943,
+    "peak_rss_bytes": {
+      "python": 117149696,
+      "browser": 303247360,
+      "tree": 491335680
+    }
+  },
+  "packet_before_restart": {
+    "emitted": 131,
+    "frames": 76,
+    "evicted": 0,
+    "evicted_frames": 0,
+    "delivered": 970,
+    "polls": 46,
+    "board_frames_sent": 296
+  },
+  "view": {
+    "redraws": 123,
+    "recoveries": 0,
+    "received": 1465895,
+    "cursor": 2445
+  },
+  "packet_after_restart": {
+    "emitted": 4305,
+    "frames": 3695,
+    "evicted": 4049,
+    "evicted_frames": 3466,
+    "delivered": 2445,
+    "polls": 175,
+    "board_frames_sent": 2739
+  },
+  "write_metrics_after_restart": {
+    "encode_ns": 22111700,
+    "hash_ns": 7451300,
+    "write_verify_ns": 5147740400,
+    "commits": 261,
+    "index_ns": 40538500,
+    "trace_encode_ns": 4217100,
+    "game_compute_ns": 1807185200,
+    "inference_ns": 702027500
+  },
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "seconds": 14.16,
+    "frames": 354
+  },
+  "replay": true,
+  "sampling_after_restart": {
+    "wall_seconds": 21.561999999918044,
+    "tree_cpu_percent_one_core": 74.49448103172736,
+    "peak_rss_bytes": {
+      "python": 124092416,
+      "browser": 481607680,
+      "tree": 771207168
+    }
+  },
+  "archive": {
+    "games": 256,
+    "steps": 29209,
+    "generation_seconds": [
+      3.7009999996516854,
+      3.308000000892207
+    ],
+    "final_hash": "faf5ccf7d7968da8fbbfa2e2dbc3c35f036e6491d815e28642ab68605f04858c",
+    "bytes": 7662168,
+    "generation_best": [
+      3036,
+      2480
+    ]
+  },
+  "boards_compared": 45,
+  "active_boards_compared": 45,
+  "canonical_prefix_equal": true,
+  "no_rewritten_committed_games": true
+}
