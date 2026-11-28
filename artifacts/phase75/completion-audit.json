@@ -1,0 +1,64 @@
+{
+  "baseline_commit": "ebcc84620bd912c930e586586d4a34d6d04b8098",
+  "preregistration_commit": "a44355d3ca6ad8fa41195702784f79c42208c937",
+  "archive": {
+    "champions_sha256": "da002c341b33a7cb7a205f4cceee47b667eb0ce266a7f197b5e3b289526e1050",
+    "id": "study-final",
+    "independent_games": 1000,
+    "independent_sha256": "d1f81a5f58c553345d1c11e7a33b25c0469ac7ab415cb91bfb4419defe20e73c",
+    "plan_sha256": "c621ecbc1c0aafaf39fc77c59ccacd2963ca694b24c08d18d584f679eb2e33a1",
+    "run_id": "phase75-evolution-100g",
+    "schema_version": 1,
+    "source_commit": "a44355d3ca6ad8fa41195702784f79c42208c937",
+    "training_games": 12800,
+    "training_sha256": "52a9c15360b340129730018f7d29ac0b01282bdbb8405ec40356a55ceb960302"
+  },
+  "training_and_evaluation": {
+    "epoch_elapsed_seconds": 355.48630118370056,
+    "independent": {
+      "commits": 1000,
+      "encode_ns": 35205000,
+      "game_compute_ns": 6448448900,
+      "hash_ns": 14681600,
+      "index_ns": 0,
+      "inference_ns": 2256431400,
+      "trace_encode_ns": 0,
+      "write_verify_ns": 19303910600
+    },
+    "independent_seconds": 26.684675500029698,
+    "python_sampled_peak_rss": 59011072,
+    "status": "complete",
+    "train_seconds": 328.70192799996585,
+    "training": {
+      "commits": 13101,
+      "encode_ns": 1401798800,
+      "game_compute_ns": 79738389100,
+      "hash_ns": 359088300,
+      "index_ns": 1917740900,
+      "inference_ns": 27739418800,
+      "trace_encode_ns": 0,
+      "write_verify_ns": 236433082000
+    }
+  },
+  "protection": {
+    "legacy_files": 130902,
+    "phase70_to_74_files": 29826,
+    "unchanged": true,
+    "manifest_sha256": "1be9b224ddb65b6230ef913ead84c16be4ddf8dae56a2679f5aec83abc629e1e"
+  },
+  "tests": {
+    "tests": 604,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 59,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "phase_cumulative_seconds_at_audit": 2625.7064578533173,
+  "new_files_bytes_at_audit": 432244290,
+  "report_links_verified": 20,
+  "report": "docs/phase75-report.md"
+}

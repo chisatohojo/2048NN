@@ -3,15 +3,18 @@
 import base64
 import hashlib
 import json
+import os
 import time
+from pathlib import Path
 from statistics import median
 from threading import Thread
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import Error, sync_playwright
 
 from learning_2048.gen2.live_archive import pair
+from learning_2048.gen2.replay import decode_game
 from learning_2048.gen2.sweep_archive import game_folder
 from scripts.phase70_support import write_json
 from scripts.phase75_run import ARTIFACTS, RUN, champions, load_plan
@@ -64,6 +67,16 @@ def viewport_fits(page, selector):
     )
 
 
+def equal_tiles(page, selector):
+    return page.evaluate(
+        """selector => [...document.querySelectorAll(selector)].every(board => {
+            const heights = [...board.children].map(tile => tile.getBoundingClientRect().height);
+            return Math.max(...heights) - Math.min(...heights) <= 1;
+        })""",
+        selector,
+    )
+
+
 def check_training(page, url):
     page.goto(url + "/replay?source=live")
     wait_training(page, 8, 0)
@@ -76,11 +89,14 @@ def check_training(page, url):
         wait_training(page, 8, g)
         timings.append((time.perf_counter() - started) * 1000)
     board_count = 0
+    progressed_count = 0
     first_data = None
+    plan = load_plan()
     for count in (8, 4, 1):
         page.select_option("#count", str(count))
         wait_training(page, count, 99)
         assert viewport_fits(page, "#boards .card, #boards .tile, #boards .card-meta")
+        saved_games = []
         for i, card in enumerate(page.locator("#boards .card").all()):
             ident = card.get_attribute("data-game")
             slot = int(ident.split("game")[1])
@@ -88,6 +104,18 @@ def check_training(page, url):
             same_board(page, f"#boards .card:nth-child({i + 1}) .tile", saved["start"]["board"])
             board_count += 1
             first_data = saved if count == 1 else first_data
+            saved_games.append(saved)
+        page.locator("#seek").evaluate(
+            """control => {
+                control.value = '48';
+                control.dispatchEvent(new Event('input', {bubbles: true}));
+            }"""
+        )
+        for i, saved in enumerate(saved_games):
+            frame = decode_game(saved, plan["step_cap"])[min(48, saved["step_count"])]
+            same_board(page, f"#boards .card:nth-child({i + 1}) .tile", frame["board"])
+            progressed_count += 1
+        assert equal_tiles(page, "#boards .board")
         page.screenshot(path=ARTIFACTS / f"arena-{count}.png")
     page.click("#last")
     same_board(page, "#boards .card .tile", first_data["finish"]["board"])
@@ -106,9 +134,12 @@ def check_training(page, url):
     assert page.locator("#boards .card").nth(1).get_attribute("data-game").startswith("g000-")
     assert viewport_fits(page, "#boards .card")
     assert page.locator("#seed-note").is_visible() and page.locator("#error").is_hidden()
+    page.locator(".progress").scroll_into_view_if_needed()
+    page.screenshot(path=ARTIFACTS / "arena-growth.png")
     return {
         "generations_available": 100,
         "training_initial_boards_compared": board_count,
+        "training_progressed_boards_compared": progressed_count,
         "training_final_boards_compared": 1,
         "training_zoom_and_restore": True,
         "generation_comparison": [99, 0],
@@ -137,6 +168,13 @@ def check_independent(page, url, plan):
     page.click("#study-play")
     page.wait_for_function("Number(document.querySelector('#study-seek').value) > 3")
     page.click("#study-play")
+    page.locator("#study-seek").evaluate(
+        """control => {
+            control.value = '48';
+            control.dispatchEvent(new Event('input', {bubbles: true}));
+        }"""
+    )
+    assert equal_tiles(page, "#study-boards .board")
     page.screenshot(path=ARTIFACTS / "arena-independent.png")
     page.select_option("#study-right", "49")
     page.wait_for_selector('[data-game-id="g049-eval00199"]')
@@ -185,31 +223,42 @@ def record_video(browser, url):
     video = page.video
     context.close()
     path = ARTIFACTS / "independent-replay.webm"
+    data = Path(video.path()).read_bytes()
     with path.open("xb") as stream:
-        stream.write(video.path().read_bytes())
+        stream.write(data)
     page = browser.new_page()
     page.set_content("<video muted></video>")
     metadata = page.evaluate(
         """data => new Promise((resolve, reject) => {
             const video = document.querySelector('video');
+            const timeout = setTimeout(() => reject(Error('WebM playback timeout')), 12000);
             video.onerror = () => reject(Error('WebM playback failed'));
-            video.onended = () => resolve({
-                width: video.videoWidth, height: video.videoHeight, seconds: video.duration,
-                frames: video.getVideoPlaybackQuality().totalVideoFrames
-            });
+            video.onended = () => {
+                clearTimeout(timeout);
+                resolve({
+                    width: video.videoWidth, height: video.videoHeight, seconds: video.duration,
+                    frames: video.getVideoPlaybackQuality().totalVideoFrames
+                });
+            };
             video.src = 'data:video/webm;base64,' + data;
             video.playbackRate = 4;
             video.play().catch(reject);
         })""",
-        base64.b64encode(path.read_bytes()).decode("ascii"),
+        base64.b64encode(data).decode("ascii"),
     )
     assert metadata["width"] == 1280 and metadata["height"] == 720
     assert 10 <= metadata["seconds"] <= 20 and metadata["frames"] > 0
-    assert b"V_VP8" in path.read_bytes()[:8192]
-    return {**metadata, "codec": "VP8", "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+    assert b"V_VP8" in data[:8192]
+    return {
+        **metadata,
+        "verified": True,
+        "codec": "VP8",
+        "sha256": hashlib.sha256(data).hexdigest(),
+    }
 
 
 def main():
+    os.environ.setdefault("PLAYWRIGHT_BROWSERS_PATH", str(Path(".tools/playwright").resolve()))
     plan = load_plan()
     before = inventory()
     with study_server(RUN, plan, 0) as server, sync_playwright() as playwright:
@@ -229,7 +278,10 @@ def main():
             records = check_records(page, url)
             assert not errors, errors
             context.close()
-            video = record_video(browser, url)
+            try:
+                video = record_video(browser, url)
+            except (AssertionError, Error, OSError) as failure:
+                video = {"verified": False, "error": str(failure)}
             browser.close()
             try:
                 urlopen(Request(url + "/api/control", method="POST"), timeout=5)

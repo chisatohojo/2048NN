@@ -105,16 +105,17 @@ def study_server(root, plan, port):
                         self.end_headers()
                         return
                     nav = (
-                        b'<nav class="study-links"><a href="/">Phase 7.5</a>'
-                        b'<a href="/records">Records</a><a href="/independent">'
-                        b"Independent replay</a></nav>"
-                    )
+                        '<nav class="study-links"><a href="/">Phase 7.5 概要</a>'
+                        '<a href="/records">歴代記録</a><a href="/independent">'
+                        "独立評価</a></nav>"
+                    ).encode()
                     body = (
                         (STATIC / "index.html").read_bytes().replace(b"<main>", b"<main>" + nav, 1)
                     )
                     self.send(200, "text/html; charset=utf-8", body)
                 elif route == "/arena.css":
                     extra = (
+                        b".board{grid-template-rows:repeat(4,minmax(0,1fr))}"
                         b"#charts .bars{overflow-x:auto;align-items:stretch}"
                         b"#charts .bars button{flex:0 0 26px}"
                         b".study-links{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 16px}"
@@ -134,6 +135,8 @@ def study_server(root, plan, port):
                     saved = records_by_id[ident]
                     replay = selection_archive.game(ident, complete)
                     self.json({**saved, **replay, "seed_role": "selection"})
+                elif route.startswith("/api/") and args.get("source") != ["live"]:
+                    self.json({"error": "Unknown study endpoint"}, 404)
                 else:
                     super().do_GET()
             except KeyError as error:

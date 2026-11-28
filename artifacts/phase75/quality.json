@@ -1,0 +1,18 @@
+{
+  "baseline_tests": 600,
+  "legacy_format_findings": 67,
+  "same_existing_paths": true,
+  "new_format_findings": 0,
+  "changed_python_files_checked": 6,
+  "ruff_lint_passed": true,
+  "baseline_wheel_sha256_verified": true,
+  "wheel_sha256": "06d28f2702c8f482a9a4d3c86796106b40018f0a24904135b8c7f1e71eafbe43",
+  "wheel_bytes": 610608,
+  "wheel_replay_assets_verified": [
+    "learning_2048/gen2/replay_static/study.css",
+    "learning_2048/gen2/replay_static/study.html",
+    "learning_2048/gen2/replay_static/study.js"
+  ],
+  "preregistered_source_commit": "a44355d3ca6ad8fa41195702784f79c42208c937",
+  "preregistered_source_hash_count": 30
+}
