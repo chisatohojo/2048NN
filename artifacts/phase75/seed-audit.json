@@ -1,0 +1,19 @@
+{
+  "legacy_groups": 6637,
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "earlier_configs": {
+    "phase71-plan.json": 41,
+    "phase73-gate.json": 13,
+    "phase73-pilot.json": 81,
+    "phase74-benchmark.json": 41,
+    "phase74-ui.json": 9
+  },
+  "registered_games": {
+    "selection": 400,
+    "independent": 200
+  },
+  "prior_overlap": false,
+  "internal_unique": 602,
+  "initialization_draws_verified": 32
+}
