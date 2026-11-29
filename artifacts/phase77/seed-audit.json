@@ -1,0 +1,14 @@
+{
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "prior_distinct_registered_seeds": 2310,
+  "independent_overlap": 0,
+  "new_independent_seeds": 200,
+  "intentional_control_reuse": {
+    "selection_seeds": 1200,
+    "evolution_streams": 3,
+    "initial_genomes": 96,
+    "control_plan_sha256": "75f146fe2e926d90a6b3d0557da59ce323367d9b4ecc81a730fe4bc4fb84fe7a"
+  },
+  "software_test_namespace_starts": 324518553658426726783156020636256
+}
