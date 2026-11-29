@@ -1,0 +1,11 @@
+{
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "prior_distinct_registered_seeds": 2511,
+  "overlap": 0,
+  "training": 1600,
+  "independent": 200,
+  "technical": 2,
+  "bootstrap": 1,
+  "parent_id": "phase76-evolution-b"
+}
