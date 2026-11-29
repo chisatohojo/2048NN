@@ -1669,3 +1669,16 @@ UIの「進行速度」は学習進行、「画面更新」は画面の取得頻
 起動し直し、「学習開始」で続きから進みます。完了世代はREPLAYで観戦できます。
 過去のPhase 7.3起動手順もそのまま利用できます。
 [Phase 7.4報告書](docs/phase74-report.md)
+
+## Phase 7.8 の500世代を観戦する
+
+親runの第0〜99世代と継続runの第100〜499世代を読み取り専用でつなぎます。
+以下をリポジトリ直下で実行し、[ローカルのEVOLUTION ARENA](http://127.0.0.1:18762/)を開きます。
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.phase78_view --run-id phase78-evolution-b-500g --port 18762
+```
+
+学習のリプレイは1・4・8面。創始系譜、成長曲線、歴代記録と1024以上の
+到達ゲーム、新規独立共通seedによる6世代代表の比較を表示します。
+起動には親runと継続runの保存データが必要です。[Phase 7.8 報告書](docs/phase78-report.md)
