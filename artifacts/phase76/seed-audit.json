@@ -1,0 +1,21 @@
+{
+  "legacy_groups": 6637,
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "earlier_configs": {
+    "phase71-plan.json": 41,
+    "phase73-gate.json": 13,
+    "phase73-pilot.json": 81,
+    "phase74-benchmark.json": 41,
+    "phase74-ui.json": 9,
+    "phase75-plan.json": 602
+  },
+  "earlier_draws_checked": 3229,
+  "initialization_draws_unique": 96,
+  "registered_seed_count": 1404,
+  "prior_overlap": false,
+  "phase75_final_checkpoint_verified": true,
+  "selection_per_lineage": 400,
+  "independent_shared": 200,
+  "diagnostic_boards": 17
+}
