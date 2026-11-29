@@ -1,0 +1,50 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "generations": 500,
+  "python_boards_compared": 21,
+  "tile_record_game": "g089-game00072",
+  "tile_frame": 520,
+  "comparison_seed": "324518553658426726783156020648256",
+  "videos": {
+    "independent-000-499": {
+      "width": 1280,
+      "height": 720,
+      "seconds": 13.12,
+      "frames": 328,
+      "verified": true,
+      "codec": "VP8",
+      "sha256": "5bdb9affc2ce8890c4359d46177e12fb74e5f21eec1f183d40f95fc7ba63f089"
+    },
+    "independent-099-499": {
+      "width": 1280,
+      "height": 720,
+      "seconds": 13.2,
+      "frames": 330,
+      "verified": true,
+      "codec": "VP8",
+      "sha256": "bf1d5c2d4950124b98e3f27e9e1be77fe891dddf1e63882ed2a75d15dd2d8392"
+    },
+    "historical-score": {
+      "width": 1280,
+      "height": 720,
+      "seconds": 12.44,
+      "frames": 311,
+      "verified": true,
+      "codec": "VP8",
+      "sha256": "5abaa59495a0b92be9beab83e2eef2e37d9b6ca5009bd6828459fbf647289faf"
+    },
+    "historical-tile": {
+      "width": 1280,
+      "height": 720,
+      "seconds": 12.88,
+      "frames": 322,
+      "verified": true,
+      "codec": "VP8",
+      "sha256": "ee06d4ebfb91dbe431b108bc6df2df97baf0cd1465410a5ac6cd47c2fb65dbfb"
+    }
+  },
+  "read_only_http": true
+}

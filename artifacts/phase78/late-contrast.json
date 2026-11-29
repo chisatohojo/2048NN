@@ -1,0 +1,14 @@
+{
+  "exploratory": true,
+  "scores_499_minus_399": {
+    "pairs": 200,
+    "mean_difference": -152.52,
+    "interval_95": [
+      -436.865,
+      135.62099999999992
+    ],
+    "positive": 91,
+    "ties": 0,
+    "negative": 109
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "baseline_tests": 613,
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "same_existing_paths": true,
+  "changed_python_files_checked": 9,
+  "wheel_sha256": "22805ad016538630f6d0866c3fbea027b53d05d4442182f62b961cb00fd1b28b",
+  "wheel_bytes": 615075,
+  "wheel_path": "runs/phase78/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "new_wheel_asset_verified": "learning_2048/gen2/replay_static/phase78-lineage.js",
+  "prior_wheel_sha256_verified": true,
+  "preregistered_source_commit": "7bdc18eb042811cccb138b0ad394d7a2a38d33f3"
+}

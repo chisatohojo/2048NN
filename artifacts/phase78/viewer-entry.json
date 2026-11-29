@@ -1,0 +1,13 @@
+{
+  "run_id": "phase78-evolution-b-500g",
+  "cli_verified": true,
+  "generations": 500,
+  "boundary": [
+    99,
+    100
+  ],
+  "independent_seeds": 200,
+  "partial_catalog_ms": 3.1309998594224453,
+  "initial_full_catalog_ms": 271.9570000190288,
+  "cached_catalog_ms": 5.7518999092280865
+}

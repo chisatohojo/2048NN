@@ -1,0 +1,24 @@
+{
+  "registered_source_commit": "7bdc18eb042811cccb138b0ad394d7a2a38d33f3",
+  "parent_source_commit": "102c997a754ff984d32f176f7207a3ae5715c9bb",
+  "parent_id": "phase76-evolution-b",
+  "parent_training_games_replayed": 12800,
+  "checkpoint_hashes": {
+    "population_sha256": "b8d6497f47a97a8cf3fdc9217b16b6eb42c368b7a865b52482bfeaacabc4400c",
+    "result_sha256": "faf7c7479f4c65b2fb51246a4729199868bbe8e65a51a9c0fc73942af0612c56",
+    "final_sha256": "632d26a39f2f549cdaf93e4075b0f979ff1e6d012b9bd617ff544aef2a14f5a3"
+  },
+  "parent_completed_before_reproduction": true,
+  "parent_founder_counts": {
+    "g000-i026": 30,
+    "g099-i030": 1,
+    "g099-i031": 1
+  },
+  "initial_child_population_sha256": "6ebf8c4e73b95b38b831b27bd45a51a2e03ab73f85d563a41febb1760f51bc26",
+  "initial_child_rng_sha256": "11410b65d0706bd148a47b7f3034677826723776c41aaf4d2374d76386273b66",
+  "parent_unchanged": true,
+  "uninterrupted_equals_resumed": true,
+  "technical_games_compared": 64,
+  "technical_games_executed": 128,
+  "committed_files_preserved_on_resume": 80
+}
