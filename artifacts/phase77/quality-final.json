@@ -1,0 +1,17 @@
+{
+  "baseline_tests": 608,
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "same_existing_paths": true,
+  "changed_python_files_checked": 9,
+  "wheel_sha256": "1af498f4a0c7092f74ba3de3fdb4c922a6995bc578c421e7a1d6f7d5a70f41b9",
+  "wheel_bytes": 613630,
+  "new_wheel_assets_verified": [
+    "learning_2048/gen2/lineage_cap.py",
+    "learning_2048/gen2/replay_static/phase77-founders.js"
+  ],
+  "prior_wheel_sha256_verified": true,
+  "preregistered_source_hash_count": 38,
+  "preregistered_source_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6",
+  "wheel_path": "runs/phase77/wheel-final/learning_2048-0.1.0-py3-none-any.whl"
+}

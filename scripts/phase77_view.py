@@ -151,6 +151,8 @@ def study_server(run_id, plan, control, port):
                         b"#charts .bars button{flex:0 0 26px}"
                         b".study-links{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 16px}"
                         b".study-links a{color:var(--accent)}"
+                        b".founder-panel{margin-top:16px;padding:16px;background:var(--panel);"
+                        b"border:1px solid var(--line);border-radius:10px}"
                         b".founder-table{border-collapse:collapse;width:100%;max-width:720px}"
                         b".founder-table td,.founder-table th{text-align:left;padding:6px 10px;"
                         b"border-bottom:1px solid var(--line)}.founder-row{margin-top:8px}"

@@ -1,0 +1,20 @@
+[
+  {
+    "run_id": "phase77-lineage-cap-a",
+    "cli_verified": true,
+    "generations": 100,
+    "independent_seeds": 200
+  },
+  {
+    "run_id": "phase77-lineage-cap-b",
+    "cli_verified": true,
+    "generations": 100,
+    "independent_seeds": 200
+  },
+  {
+    "run_id": "phase77-lineage-cap-c",
+    "cli_verified": true,
+    "generations": 100,
+    "independent_seeds": 200
+  }
+]

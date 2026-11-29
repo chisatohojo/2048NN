@@ -1,0 +1,144 @@
+{
+  "baseline_commit": "b7a78085c95dc447ac5b12c9292aba220d7769ea",
+  "preregistration_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6",
+  "archive": {
+    "id": "phase77-final",
+    "lineages": {
+      "phase77-lineage-cap-a": {
+        "champions_sha256": "202df1c0c902f685ae38016637cdcab2596e25e90bd969789c99686648e9f35f",
+        "id": "study-final",
+        "independent_games": 600,
+        "independent_sha256": "d7409a94991250703b6970c95565b963954c04aab82cd11abc7c5d32d36b9e02",
+        "plan_sha256": "d09b6167fb4a846fa1e832a2bcfa4f54dd53a5e11cfbc18b1cbf1d2364bd34a4",
+        "run_id": "phase77-lineage-cap-a",
+        "schema_version": 1,
+        "source_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6",
+        "training_games": 12800,
+        "training_sha256": "5b561a445baf16117b274ef1d5af70f0378b6d2264adfc1829bf210b1c39fe76"
+      },
+      "phase77-lineage-cap-b": {
+        "champions_sha256": "78336b90b7aa660bce4ab51db1be1430a64965f05a6521946b7f4a80dabf421d",
+        "id": "study-final",
+        "independent_games": 600,
+        "independent_sha256": "c4c03d14c526ceb9e3c924800f84a9d7dd6821405e3048d13cb0b727e3e7611e",
+        "plan_sha256": "d09b6167fb4a846fa1e832a2bcfa4f54dd53a5e11cfbc18b1cbf1d2364bd34a4",
+        "run_id": "phase77-lineage-cap-b",
+        "schema_version": 1,
+        "source_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6",
+        "training_games": 12800,
+        "training_sha256": "3926048e46ba1b7e351e69d9426c8989aac1b6f2a0a2a083587169b7da44ae04"
+      },
+      "phase77-lineage-cap-c": {
+        "champions_sha256": "c5b710b3e42a984e5d227a0f9bc3287d64bf16304cfcfa35f70f8246ce327e59",
+        "id": "study-final",
+        "independent_games": 600,
+        "independent_sha256": "7848ee05f688a557ee05e0f51803a55953e95b37a82055302cec647db8123e53",
+        "plan_sha256": "d09b6167fb4a846fa1e832a2bcfa4f54dd53a5e11cfbc18b1cbf1d2364bd34a4",
+        "run_id": "phase77-lineage-cap-c",
+        "schema_version": 1,
+        "source_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6",
+        "training_games": 12800,
+        "training_sha256": "114e44ac04a31b2da1cf1371afff31eafe56d302fa97d94a0f5ddbda06beed3c"
+      }
+    },
+    "plan_sha256": "d09b6167fb4a846fa1e832a2bcfa4f54dd53a5e11cfbc18b1cbf1d2364bd34a4",
+    "schema_version": 1,
+    "source_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6"
+  },
+  "champions_committed_before_independent_games": true,
+  "tests": {
+    "tests": 613,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 61,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "protection": {
+    "legacy_files": 130902,
+    "phase70_to_76_files": 144110,
+    "phase76_files": 85309,
+    "unchanged": true,
+    "manifest_sha256": "aac8b67a427c2bc22a373162d81faf525e9175b98831826a5f2a28d6085bd6a7"
+  },
+  "study_profile": {
+    "epoch_elapsed_seconds": 995.2290060520172,
+    "profiles": {
+      "phase77-lineage-cap-a": {
+        "independent": {
+          "commits": 600,
+          "encode_ns": 16145800,
+          "game_compute_ns": 3242409300,
+          "hash_ns": 7488100,
+          "inference_ns": 1124415700,
+          "write_verify_ns": 10756072400
+        },
+        "independent_seconds": 14.07462939992547,
+        "train_seconds": 306.45035719987936,
+        "training": {
+          "commits": 13101,
+          "encode_ns": 1365185200,
+          "game_compute_ns": 66982177400,
+          "hash_ns": 349625400,
+          "index_ns": 1752984500,
+          "inference_ns": 23162967900,
+          "trace_encode_ns": 0,
+          "write_verify_ns": 227504156000
+        }
+      },
+      "phase77-lineage-cap-b": {
+        "independent": {
+          "commits": 600,
+          "encode_ns": 17277700,
+          "game_compute_ns": 3805162500,
+          "hash_ns": 7599200,
+          "inference_ns": 1338529900,
+          "write_verify_ns": 10813126500
+        },
+        "independent_seconds": 16.39483100012876,
+        "train_seconds": 320.07998490007594,
+        "training": {
+          "commits": 13101,
+          "encode_ns": 1388980100,
+          "game_compute_ns": 73868370300,
+          "hash_ns": 355294800,
+          "index_ns": 1808474100,
+          "inference_ns": 25721254200,
+          "trace_encode_ns": 0,
+          "write_verify_ns": 226940386600
+        }
+      },
+      "phase77-lineage-cap-c": {
+        "independent": {
+          "commits": 600,
+          "encode_ns": 16619900,
+          "game_compute_ns": 3316349800,
+          "hash_ns": 7358700,
+          "inference_ns": 1158844600,
+          "write_verify_ns": 10867125600
+        },
+        "independent_seconds": 15.331721700029448,
+        "train_seconds": 321.4996510001365,
+        "training": {
+          "commits": 13101,
+          "encode_ns": 1416565900,
+          "game_compute_ns": 66138471300,
+          "hash_ns": 342421000,
+          "index_ns": 1796372400,
+          "inference_ns": 22901780800,
+          "trace_encode_ns": 0,
+          "write_verify_ns": 228906853600
+        }
+      }
+    },
+    "python_sampled_peak_rss": 67424256,
+    "status": "complete"
+  },
+  "phase_cumulative_seconds_at_audit": 4173.473410844803,
+  "new_files_bytes_at_audit": 1251748686,
+  "report_links_verified": 25,
+  "verified_clips": 3
+}

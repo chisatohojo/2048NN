@@ -1,0 +1,20 @@
+{
+  "catalog_100_generations_ms": [
+    40.846,
+    33.6205,
+    34.1403
+  ],
+  "latest_summary_ms": [
+    0.0493,
+    0.031,
+    0.0291
+  ],
+  "representative_roundtrips_ms": {
+    "g000-game00057": 1.4932,
+    "g024-game00012": 2.7365,
+    "g049-game00022": 1.7302,
+    "g074-game00102": 1.4789,
+    "g099-game00056": 1.882
+  },
+  "run_file_bytes": 388050636
+}

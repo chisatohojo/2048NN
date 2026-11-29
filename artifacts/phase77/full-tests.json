@@ -1,0 +1,11 @@
+{
+  "tests": 613,
+  "errors": 0,
+  "failures": 0,
+  "skipped": 0,
+  "files": 61,
+  "collected_nodeids_exact_match": true,
+  "omitted_nodeids": 0,
+  "duplicate_nodeids": 0,
+  "legacy_timed_file_run_in_isolation": true
+}

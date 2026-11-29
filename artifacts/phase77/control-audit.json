@@ -1,0 +1,30 @@
+{
+  "source_commit": "d58ba2d035a7b8b9a7ff569fd6290c9c4b3577c6",
+  "control_source_commit": "102c997a754ff984d32f176f7207a3ae5715c9bb",
+  "matched_before_training": true,
+  "old_training_games_verified": 38400,
+  "seed_overlap_only_registered_matches": true,
+  "pairs": {
+    "phase77-lineage-cap-a": {
+      "control_run": "phase76-evolution-a",
+      "training_sha256": "38a60a6bf55fb3a29a77ae5dd31bbfe7ed243687bf7966547bb06b24d15326a2",
+      "population_0_sha256": "8b530b05a7ca727f86058308b623886b11373f46175b2e07f53bd0c40ad8bff3",
+      "evolution_rng_0_sha256": "987cb19426f1e6ef1d670cd39286b2b2cde7f5a9a7796564d372b29221ccf404",
+      "schedule_sha256": "82b07ad0236441d2957718a62b1f70bd8c51e4c4603cf6b969bc1e9004a971c5"
+    },
+    "phase77-lineage-cap-b": {
+      "control_run": "phase76-evolution-b",
+      "training_sha256": "bf94e8598b496f98d4b3a7ff7eec16a8172e505c563e61e2c54f561681fd5734",
+      "population_0_sha256": "b283545c5d51a74f17161b40b96973168391054a7c7e723b73bc56644285b133",
+      "evolution_rng_0_sha256": "e6898cf64d68969d34155a988af65894fa349fcc491a5c0a5189ebc57665c213",
+      "schedule_sha256": "0c0c0a4de2805fcca31ba8cfc805191d8b48659fda09f15b5d72bc11674b7969"
+    },
+    "phase77-lineage-cap-c": {
+      "control_run": "phase76-evolution-c",
+      "training_sha256": "81f6d0d2cef6666b1703f603609e07fa2e6570352d68ee3cf9eb17f9feadd86f",
+      "population_0_sha256": "7a838e4308436f938df457da40905bb0dffc2fe408718367ee5c613d2f00f055",
+      "evolution_rng_0_sha256": "abfd8a0bcafb1a99159620838332d2a94f534b1ce96d952362e31be17692568f",
+      "schedule_sha256": "c7828752fa5ef0094fcaa562104a1698956bd5a3d309f721f755aafa297880bb"
+    }
+  }
+}

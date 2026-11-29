@@ -1,0 +1,4775 @@
+{
+  "schema_version": 1,
+  "champions": [
+    {
+      "role": "initial",
+      "generation": 0,
+      "run_id": "phase76-evolution-a",
+      "individual_id": "g000-i009",
+      "sha256": "c0a8924f53367b63d74c28e736a74320e13f58ca8abebe0635fd94e834039da5",
+      "selection_fitness": 7.309600419297834,
+      "games": 200,
+      "mean_score": 941.36,
+      "median_score": 884.0,
+      "best_score": 2840,
+      "mean_log1p_score": 6.730148345002504,
+      "scores": [
+        2364,
+        688,
+        584,
+        1392,
+        1396,
+        1644,
+        980,
+        536,
+        1064,
+        160,
+        868,
+        532,
+        1352,
+        1028,
+        584,
+        556,
+        584,
+        552,
+        1752,
+        1284,
+        916,
+        800,
+        204,
+        576,
+        528,
+        516,
+        632,
+        1088,
+        1172,
+        1416,
+        1744,
+        884,
+        716,
+        1428,
+        540,
+        732,
+        340,
+        884,
+        1288,
+        936,
+        620,
+        504,
+        1644,
+        496,
+        444,
+        360,
+        756,
+        1272,
+        1292,
+        1304,
+        684,
+        436,
+        1304,
+        1052,
+        708,
+        704,
+        904,
+        928,
+        684,
+        1368,
+        320,
+        1344,
+        548,
+        716,
+        612,
+        632,
+        1360,
+        352,
+        496,
+        2840,
+        668,
+        1300,
+        1648,
+        1028,
+        472,
+        644,
+        604,
+        1248,
+        948,
+        1340,
+        1180,
+        944,
+        628,
+        764,
+        288,
+        700,
+        904,
+        1704,
+        1528,
+        560,
+        744,
+        1332,
+        596,
+        784,
+        1272,
+        584,
+        772,
+        544,
+        516,
+        988,
+        1080,
+        1012,
+        1112,
+        932,
+        1332,
+        788,
+        628,
+        1464,
+        1276,
+        1196,
+        808,
+        1664,
+        692,
+        1296,
+        556,
+        1260,
+        772,
+        248,
+        1144,
+        648,
+        624,
+        1108,
+        1256,
+        808,
+        964,
+        1828,
+        988,
+        1332,
+        1408,
+        336,
+        1052,
+        848,
+        660,
+        1064,
+        1060,
+        472,
+        1376,
+        840,
+        980,
+        1672,
+        668,
+        1000,
+        1384,
+        1960,
+        1200,
+        896,
+        596,
+        216,
+        1340,
+        1332,
+        916,
+        624,
+        792,
+        1428,
+        1132,
+        440,
+        1480,
+        640,
+        1096,
+        1224,
+        1228,
+        360,
+        688,
+        1408,
+        680,
+        752,
+        248,
+        632,
+        1036,
+        1000,
+        2512,
+        940,
+        1328,
+        192,
+        708,
+        564,
+        248,
+        780,
+        732,
+        1352,
+        2092,
+        1336,
+        1184,
+        392,
+        548,
+        788,
+        356,
+        668,
+        1440,
+        720,
+        1376,
+        536,
+        1516,
+        988,
+        516,
+        1580,
+        748,
+        1036,
+        332,
+        628
+      ],
+      "max_tile": 256,
+      "max_tile_distribution": {
+        "16": 4,
+        "32": 23,
+        "64": 94,
+        "128": 76,
+        "256": 3
+      },
+      "reached": {
+        "256": 3,
+        "512": 0,
+        "1024": 0,
+        "2048": 0
+      },
+      "reach_rate": {
+        "256": 0.015,
+        "512": 0.0,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "mean_moves": 108.665,
+      "steps": 21733,
+      "natural_ends": 200,
+      "step_caps": 0
+    },
+    {
+      "role": "control",
+      "generation": 99,
+      "run_id": "phase76-evolution-a",
+      "individual_id": "g099-i011",
+      "sha256": "52e22cf63b70362c683face970f8d1dea5c8ac6bda032f2d4079f78453cc5d8e",
+      "selection_fitness": 7.84342308231378,
+      "games": 200,
+      "mean_score": 1830.06,
+      "median_score": 1662.0,
+      "best_score": 5412,
+      "mean_log1p_score": 7.3696661772670025,
+      "scores": [
+        1572,
+        504,
+        1804,
+        4600,
+        1168,
+        1184,
+        1136,
+        2792,
+        2400,
+        1916,
+        1756,
+        1688,
+        1824,
+        1668,
+        1752,
+        2320,
+        1588,
+        3680,
+        1300,
+        2740,
+        1320,
+        2408,
+        1084,
+        2640,
+        5100,
+        2436,
+        2852,
+        1876,
+        2588,
+        232,
+        1448,
+        3208,
+        2652,
+        1308,
+        2784,
+        1692,
+        2540,
+        1328,
+        2964,
+        516,
+        616,
+        2512,
+        1472,
+        1352,
+        532,
+        2552,
+        1032,
+        908,
+        4620,
+        1184,
+        5412,
+        2312,
+        3064,
+        1088,
+        1404,
+        1332,
+        820,
+        1460,
+        2052,
+        2276,
+        1428,
+        2352,
+        392,
+        904,
+        1144,
+        4708,
+        1696,
+        2816,
+        1580,
+        4964,
+        1312,
+        1768,
+        1004,
+        1732,
+        3020,
+        1824,
+        576,
+        1012,
+        2708,
+        3492,
+        312,
+        1928,
+        2296,
+        1664,
+        2892,
+        1728,
+        856,
+        2408,
+        2644,
+        708,
+        1468,
+        1816,
+        620,
+        1372,
+        1652,
+        2812,
+        1628,
+        736,
+        3128,
+        3264,
+        2756,
+        1000,
+        2048,
+        1568,
+        1412,
+        1368,
+        3048,
+        2568,
+        572,
+        2204,
+        1124,
+        1324,
+        1328,
+        820,
+        1220,
+        1552,
+        448,
+        3164,
+        872,
+        1332,
+        1404,
+        836,
+        1148,
+        1640,
+        732,
+        608,
+        1844,
+        1136,
+        1476,
+        2032,
+        1156,
+        712,
+        2040,
+        996,
+        1888,
+        968,
+        2172,
+        1660,
+        2340,
+        1828,
+        1784,
+        816,
+        1216,
+        992,
+        2500,
+        1368,
+        2632,
+        1176,
+        2508,
+        1272,
+        912,
+        2084,
+        892,
+        936,
+        784,
+        2844,
+        2020,
+        2836,
+        408,
+        3192,
+        1016,
+        1796,
+        1384,
+        3392,
+        1080,
+        1100,
+        3152,
+        1824,
+        2188,
+        808,
+        1944,
+        2076,
+        1384,
+        1016,
+        1128,
+        832,
+        1824,
+        916,
+        2836,
+        656,
+        2412,
+        5256,
+        728,
+        1724,
+        3084,
+        3052,
+        2252,
+        2084,
+        2224,
+        3128,
+        1364,
+        1944,
+        1444,
+        1444,
+        1428,
+        2520,
+        1760,
+        3124,
+        1488,
+        952
+      ],
+      "max_tile": 512,
+      "max_tile_distribution": {
+        "32": 5,
+        "64": 38,
+        "128": 97,
+        "256": 53,
+        "512": 7
+      },
+      "reached": {
+        "256": 60,
+        "512": 7,
+        "1024": 0,
+        "2048": 0
+      },
+      "reach_rate": {
+        "256": 0.3,
+        "512": 0.035,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "mean_moves": 170.31,
+      "steps": 34062,
+      "natural_ends": 200,
+      "step_caps": 0
+    },
+    {
+      "role": "capped",
+      "generation": 99,
+      "run_id": "phase77-lineage-cap-a",
+      "individual_id": "g099-i018",
+      "sha256": "0e7b81243824bf0323607fd7a42dcca45887df32590986e7c44a1b4eef4e34e3",
+      "selection_fitness": 7.501021218445295,
+      "games": 200,
+      "mean_score": 1676.26,
+      "median_score": 1446.0,
+      "best_score": 5640,
+      "mean_log1p_score": 7.291110772459005,
+      "scores": [
+        1492,
+        740,
+        712,
+        1724,
+        1424,
+        1460,
+        1112,
+        1388,
+        1948,
+        988,
+        2516,
+        2760,
+        1324,
+        1232,
+        1056,
+        2484,
+        820,
+        1408,
+        1308,
+        1228,
+        1284,
+        3188,
+        1676,
+        1460,
+        2732,
+        1608,
+        1424,
+        2332,
+        1212,
+        1852,
+        3616,
+        612,
+        3136,
+        2068,
+        1396,
+        2496,
+        2484,
+        1924,
+        2616,
+        392,
+        1752,
+        636,
+        1296,
+        1220,
+        1460,
+        960,
+        916,
+        2456,
+        1432,
+        1784,
+        2748,
+        2432,
+        2404,
+        952,
+        3420,
+        1180,
+        832,
+        1008,
+        3096,
+        272,
+        700,
+        1800,
+        1332,
+        1564,
+        1704,
+        852,
+        3364,
+        824,
+        1744,
+        1540,
+        792,
+        1404,
+        3276,
+        712,
+        1384,
+        2308,
+        792,
+        992,
+        2440,
+        1496,
+        1496,
+        1300,
+        2148,
+        1500,
+        1096,
+        1648,
+        832,
+        1732,
+        764,
+        2412,
+        1204,
+        2884,
+        1796,
+        2612,
+        1216,
+        1200,
+        2796,
+        1376,
+        604,
+        456,
+        644,
+        1284,
+        768,
+        448,
+        2788,
+        3180,
+        2628,
+        2504,
+        2520,
+        1820,
+        3188,
+        1820,
+        676,
+        728,
+        700,
+        1336,
+        1364,
+        980,
+        1236,
+        1416,
+        1344,
+        2496,
+        1092,
+        1400,
+        2280,
+        688,
+        916,
+        2512,
+        2604,
+        880,
+        1128,
+        3120,
+        1288,
+        1708,
+        2792,
+        1836,
+        1896,
+        412,
+        1048,
+        2376,
+        1200,
+        1384,
+        3148,
+        484,
+        2308,
+        2536,
+        664,
+        1132,
+        428,
+        1732,
+        884,
+        2044,
+        1624,
+        1228,
+        1228,
+        2832,
+        792,
+        928,
+        1308,
+        288,
+        628,
+        2448,
+        2028,
+        3304,
+        1504,
+        1756,
+        1764,
+        2176,
+        2768,
+        1180,
+        1332,
+        1132,
+        3068,
+        1224,
+        2592,
+        752,
+        2136,
+        2532,
+        1124,
+        1700,
+        1184,
+        1100,
+        900,
+        3000,
+        2732,
+        3140,
+        3148,
+        3056,
+        688,
+        2804,
+        1048,
+        900,
+        5640,
+        1488,
+        1376,
+        2516,
+        2200,
+        940,
+        1528,
+        1720
+      ],
+      "max_tile": 512,
+      "max_tile_distribution": {
+        "32": 9,
+        "64": 49,
+        "128": 88,
+        "256": 53,
+        "512": 1
+      },
+      "reached": {
+        "256": 54,
+        "512": 1,
+        "1024": 0,
+        "2048": 0
+      },
+      "reach_rate": {
+        "256": 0.27,
+        "512": 0.005,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "mean_moves": 161.695,
+      "steps": 32339,
+      "natural_ends": 200,
+      "step_caps": 0
+    }
+  ],
+  "comparison": {
+    "capped_minus_control": {
+      "score": {
+        "pairs": 200,
+        "mean_difference": -153.8,
+        "interval_95": [
+          -331.7605,
+          19.622499999999782
+        ],
+        "positive": 89,
+        "ties": 0,
+        "negative": 111
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": -0.07855540480799786,
+        "interval_95": [
+          -0.1850481674609434,
+          0.02583772623716674
+        ],
+        "positive": 89,
+        "ties": 0,
+        "negative": 111
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": -8.615,
+        "interval_95": [
+          -20.215125,
+          2.6802499999999783
+        ],
+        "positive": 96,
+        "ties": 0,
+        "negative": 104
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": -0.03,
+        "interval_95": [
+          -0.12,
+          0.06
+        ],
+        "positive": 38,
+        "ties": 118,
+        "negative": 44
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": -0.03,
+        "interval_95": [
+          -0.06,
+          -0.005
+        ],
+        "positive": 1,
+        "ties": 192,
+        "negative": 7
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "relative_improvement": -0.08404096040566977
+    },
+    "control_minus_initial": {
+      "score": {
+        "pairs": 200,
+        "mean_difference": 888.7,
+        "interval_95": [
+          740.6195,
+          1039.2469999999994
+        ],
+        "positive": 152,
+        "ties": 0,
+        "negative": 48
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": 0.6395178322644989,
+        "interval_95": [
+          0.5301303472774295,
+          0.7478667514682548
+        ],
+        "positive": 152,
+        "ties": 0,
+        "negative": 48
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": 61.645,
+        "interval_95": [
+          51.705,
+          71.62524999999998
+        ],
+        "positive": 157,
+        "ties": 1,
+        "negative": 42
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": 0.285,
+        "interval_95": [
+          0.22,
+          0.35
+        ],
+        "positive": 58,
+        "ties": 141,
+        "negative": 1
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": 0.035,
+        "interval_95": [
+          0.01,
+          0.065
+        ],
+        "positive": 7,
+        "ties": 193,
+        "negative": 0
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "relative_improvement": 0.9440596583666185
+    },
+    "capped_minus_initial": {
+      "score": {
+        "pairs": 200,
+        "mean_difference": 734.9,
+        "interval_95": [
+          604.3795,
+          864.9014999999998
+        ],
+        "positive": 159,
+        "ties": 0,
+        "negative": 41
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": 0.560962427456501,
+        "interval_95": [
+          0.4586567280625469,
+          0.6614288557832251
+        ],
+        "positive": 159,
+        "ties": 0,
+        "negative": 41
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": 53.03,
+        "interval_95": [
+          44.159875,
+          61.79512499999999
+        ],
+        "positive": 164,
+        "ties": 2,
+        "negative": 34
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": 0.255,
+        "interval_95": [
+          0.19,
+          0.32
+        ],
+        "positive": 54,
+        "ties": 143,
+        "negative": 3
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": 0.005,
+        "interval_95": [
+          0.0,
+          0.015
+        ],
+        "positive": 1,
+        "ties": 199,
+        "negative": 0
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "relative_improvement": 0.7806790175915697
+    }
+  },
+  "per_seed": {
+    "initial": [
+      {
+        "score": 2364,
+        "max_tile": 128,
+        "step_count": 220,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 688,
+        "max_tile": 64,
+        "step_count": 90,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 584,
+        "max_tile": 64,
+        "step_count": 80,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1392,
+        "max_tile": 128,
+        "step_count": 139,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1396,
+        "max_tile": 128,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1644,
+        "max_tile": 128,
+        "step_count": 168,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 980,
+        "max_tile": 128,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 536,
+        "max_tile": 64,
+        "step_count": 70,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1064,
+        "max_tile": 128,
+        "step_count": 116,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 160,
+        "max_tile": 16,
+        "step_count": 41,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 868,
+        "max_tile": 64,
+        "step_count": 106,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 532,
+        "max_tile": 32,
+        "step_count": 80,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1352,
+        "max_tile": 128,
+        "step_count": 140,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1028,
+        "max_tile": 128,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 584,
+        "max_tile": 64,
+        "step_count": 79,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 556,
+        "max_tile": 64,
+        "step_count": 75,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 584,
+        "max_tile": 64,
+        "step_count": 81,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 552,
+        "max_tile": 64,
+        "step_count": 77,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1752,
+        "max_tile": 128,
+        "step_count": 163,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1284,
+        "max_tile": 128,
+        "step_count": 131,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 916,
+        "max_tile": 64,
+        "step_count": 112,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 800,
+        "max_tile": 64,
+        "step_count": 91,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 204,
+        "max_tile": 16,
+        "step_count": 46,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 576,
+        "max_tile": 64,
+        "step_count": 76,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 528,
+        "max_tile": 64,
+        "step_count": 74,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 516,
+        "max_tile": 32,
+        "step_count": 80,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 632,
+        "max_tile": 64,
+        "step_count": 87,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1088,
+        "max_tile": 64,
+        "step_count": 135,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1172,
+        "max_tile": 128,
+        "step_count": 127,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1416,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1744,
+        "max_tile": 128,
+        "step_count": 175,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 884,
+        "max_tile": 64,
+        "step_count": 113,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 716,
+        "max_tile": 32,
+        "step_count": 102,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1428,
+        "max_tile": 128,
+        "step_count": 153,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 540,
+        "max_tile": 32,
+        "step_count": 86,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 732,
+        "max_tile": 64,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 340,
+        "max_tile": 32,
+        "step_count": 60,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 884,
+        "max_tile": 64,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1288,
+        "max_tile": 128,
+        "step_count": 139,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 936,
+        "max_tile": 64,
+        "step_count": 109,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 620,
+        "max_tile": 64,
+        "step_count": 85,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 504,
+        "max_tile": 32,
+        "step_count": 77,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1644,
+        "max_tile": 128,
+        "step_count": 155,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 496,
+        "max_tile": 32,
+        "step_count": 75,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 444,
+        "max_tile": 64,
+        "step_count": 66,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 360,
+        "max_tile": 32,
+        "step_count": 61,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 756,
+        "max_tile": 64,
+        "step_count": 101,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1272,
+        "max_tile": 128,
+        "step_count": 138,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1292,
+        "max_tile": 128,
+        "step_count": 139,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1304,
+        "max_tile": 128,
+        "step_count": 131,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 684,
+        "max_tile": 64,
+        "step_count": 89,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 436,
+        "max_tile": 64,
+        "step_count": 65,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1304,
+        "max_tile": 128,
+        "step_count": 136,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1052,
+        "max_tile": 128,
+        "step_count": 111,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 708,
+        "max_tile": 64,
+        "step_count": 98,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 704,
+        "max_tile": 64,
+        "step_count": 93,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 904,
+        "max_tile": 64,
+        "step_count": 111,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 928,
+        "max_tile": 64,
+        "step_count": 113,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 684,
+        "max_tile": 64,
+        "step_count": 90,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1368,
+        "max_tile": 128,
+        "step_count": 143,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 320,
+        "max_tile": 32,
+        "step_count": 59,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1344,
+        "max_tile": 128,
+        "step_count": 140,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 548,
+        "max_tile": 64,
+        "step_count": 72,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 716,
+        "max_tile": 64,
+        "step_count": 96,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 612,
+        "max_tile": 64,
+        "step_count": 83,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 632,
+        "max_tile": 64,
+        "step_count": 88,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1360,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 352,
+        "max_tile": 32,
+        "step_count": 62,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 496,
+        "max_tile": 32,
+        "step_count": 78,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2840,
+        "max_tile": 256,
+        "step_count": 235,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 668,
+        "max_tile": 64,
+        "step_count": 88,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1300,
+        "max_tile": 128,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1648,
+        "max_tile": 128,
+        "step_count": 168,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1028,
+        "max_tile": 128,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 472,
+        "max_tile": 32,
+        "step_count": 74,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 644,
+        "max_tile": 64,
+        "step_count": 87,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 604,
+        "max_tile": 64,
+        "step_count": 82,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1248,
+        "max_tile": 128,
+        "step_count": 127,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 948,
+        "max_tile": 64,
+        "step_count": 114,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1340,
+        "max_tile": 128,
+        "step_count": 140,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1180,
+        "max_tile": 64,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 944,
+        "max_tile": 128,
+        "step_count": 102,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 628,
+        "max_tile": 64,
+        "step_count": 86,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 764,
+        "max_tile": 64,
+        "step_count": 103,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 288,
+        "max_tile": 32,
+        "step_count": 54,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 700,
+        "max_tile": 64,
+        "step_count": 92,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 904,
+        "max_tile": 128,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1704,
+        "max_tile": 128,
+        "step_count": 160,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1528,
+        "max_tile": 128,
+        "step_count": 155,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 560,
+        "max_tile": 64,
+        "step_count": 76,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 744,
+        "max_tile": 64,
+        "step_count": 93,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 136,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 596,
+        "max_tile": 64,
+        "step_count": 81,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 784,
+        "max_tile": 64,
+        "step_count": 96,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1272,
+        "max_tile": 128,
+        "step_count": 132,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 584,
+        "max_tile": 64,
+        "step_count": 79,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 772,
+        "max_tile": 64,
+        "step_count": 99,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 544,
+        "max_tile": 64,
+        "step_count": 75,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 516,
+        "max_tile": 64,
+        "step_count": 72,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 988,
+        "max_tile": 128,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1080,
+        "max_tile": 128,
+        "step_count": 116,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1012,
+        "max_tile": 64,
+        "step_count": 121,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1112,
+        "max_tile": 128,
+        "step_count": 121,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 932,
+        "max_tile": 64,
+        "step_count": 115,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 138,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 788,
+        "max_tile": 64,
+        "step_count": 102,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 628,
+        "max_tile": 64,
+        "step_count": 86,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1464,
+        "max_tile": 128,
+        "step_count": 148,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1276,
+        "max_tile": 128,
+        "step_count": 139,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1196,
+        "max_tile": 128,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 808,
+        "max_tile": 64,
+        "step_count": 106,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1664,
+        "max_tile": 128,
+        "step_count": 157,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 692,
+        "max_tile": 64,
+        "step_count": 93,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1296,
+        "max_tile": 128,
+        "step_count": 133,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 556,
+        "max_tile": 64,
+        "step_count": 78,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1260,
+        "max_tile": 128,
+        "step_count": 135,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 772,
+        "max_tile": 64,
+        "step_count": 99,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 248,
+        "max_tile": 32,
+        "step_count": 49,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1144,
+        "max_tile": 128,
+        "step_count": 122,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 648,
+        "max_tile": 64,
+        "step_count": 88,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 624,
+        "max_tile": 64,
+        "step_count": 86,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1108,
+        "max_tile": 64,
+        "step_count": 135,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1256,
+        "max_tile": 128,
+        "step_count": 127,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 808,
+        "max_tile": 64,
+        "step_count": 103,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 964,
+        "max_tile": 64,
+        "step_count": 118,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1828,
+        "max_tile": 128,
+        "step_count": 174,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 988,
+        "max_tile": 64,
+        "step_count": 117,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1408,
+        "max_tile": 128,
+        "step_count": 148,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 336,
+        "max_tile": 32,
+        "step_count": 60,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1052,
+        "max_tile": 64,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 848,
+        "max_tile": 64,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 660,
+        "max_tile": 64,
+        "step_count": 88,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1064,
+        "max_tile": 128,
+        "step_count": 116,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1060,
+        "max_tile": 128,
+        "step_count": 109,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 472,
+        "max_tile": 64,
+        "step_count": 70,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1376,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 840,
+        "max_tile": 64,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 980,
+        "max_tile": 128,
+        "step_count": 101,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1672,
+        "max_tile": 128,
+        "step_count": 152,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 668,
+        "max_tile": 64,
+        "step_count": 88,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1000,
+        "max_tile": 128,
+        "step_count": 111,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1384,
+        "max_tile": 128,
+        "step_count": 139,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1960,
+        "max_tile": 128,
+        "step_count": 184,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1200,
+        "max_tile": 128,
+        "step_count": 131,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 896,
+        "max_tile": 64,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 596,
+        "max_tile": 32,
+        "step_count": 89,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 216,
+        "max_tile": 16,
+        "step_count": 48,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1340,
+        "max_tile": 128,
+        "step_count": 137,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 138,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 916,
+        "max_tile": 64,
+        "step_count": 108,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 624,
+        "max_tile": 64,
+        "step_count": 85,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 792,
+        "max_tile": 64,
+        "step_count": 103,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1428,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1132,
+        "max_tile": 128,
+        "step_count": 121,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 440,
+        "max_tile": 32,
+        "step_count": 71,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1480,
+        "max_tile": 128,
+        "step_count": 154,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 640,
+        "max_tile": 64,
+        "step_count": 83,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1096,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1224,
+        "max_tile": 128,
+        "step_count": 126,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1228,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 360,
+        "max_tile": 32,
+        "step_count": 62,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 688,
+        "max_tile": 64,
+        "step_count": 89,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1408,
+        "max_tile": 128,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 680,
+        "max_tile": 64,
+        "step_count": 94,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 752,
+        "max_tile": 64,
+        "step_count": 101,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 248,
+        "max_tile": 32,
+        "step_count": 50,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 632,
+        "max_tile": 64,
+        "step_count": 86,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1036,
+        "max_tile": 64,
+        "step_count": 118,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1000,
+        "max_tile": 64,
+        "step_count": 113,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2512,
+        "max_tile": 256,
+        "step_count": 208,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 940,
+        "max_tile": 64,
+        "step_count": 116,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1328,
+        "max_tile": 128,
+        "step_count": 134,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 192,
+        "max_tile": 16,
+        "step_count": 47,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 708,
+        "max_tile": 64,
+        "step_count": 93,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 564,
+        "max_tile": 64,
+        "step_count": 79,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 248,
+        "max_tile": 32,
+        "step_count": 49,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 780,
+        "max_tile": 64,
+        "step_count": 101,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 732,
+        "max_tile": 64,
+        "step_count": 90,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1352,
+        "max_tile": 128,
+        "step_count": 139,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2092,
+        "max_tile": 256,
+        "step_count": 174,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1336,
+        "max_tile": 64,
+        "step_count": 153,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1184,
+        "max_tile": 128,
+        "step_count": 130,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 392,
+        "max_tile": 32,
+        "step_count": 65,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 548,
+        "max_tile": 64,
+        "step_count": 73,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 788,
+        "max_tile": 64,
+        "step_count": 98,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 356,
+        "max_tile": 32,
+        "step_count": 59,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 668,
+        "max_tile": 64,
+        "step_count": 92,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1440,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 720,
+        "max_tile": 64,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1376,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 536,
+        "max_tile": 64,
+        "step_count": 77,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1516,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 988,
+        "max_tile": 128,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 516,
+        "max_tile": 64,
+        "step_count": 70,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1580,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 748,
+        "max_tile": 64,
+        "step_count": 99,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1036,
+        "max_tile": 64,
+        "step_count": 127,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 332,
+        "max_tile": 32,
+        "step_count": 61,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 628,
+        "max_tile": 64,
+        "step_count": 87,
+        "end_reason": "natural_game_over"
+      }
+    ],
+    "control": [
+      {
+        "score": 1572,
+        "max_tile": 128,
+        "step_count": 165,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 504,
+        "max_tile": 64,
+        "step_count": 72,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1804,
+        "max_tile": 128,
+        "step_count": 180,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 4600,
+        "max_tile": 512,
+        "step_count": 309,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1168,
+        "max_tile": 128,
+        "step_count": 125,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1184,
+        "max_tile": 64,
+        "step_count": 143,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1136,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2792,
+        "max_tile": 256,
+        "step_count": 241,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2400,
+        "max_tile": 256,
+        "step_count": 202,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1916,
+        "max_tile": 128,
+        "step_count": 195,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1756,
+        "max_tile": 128,
+        "step_count": 180,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1688,
+        "max_tile": 128,
+        "step_count": 168,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1824,
+        "max_tile": 128,
+        "step_count": 171,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1668,
+        "max_tile": 128,
+        "step_count": 173,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1752,
+        "max_tile": 128,
+        "step_count": 175,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2320,
+        "max_tile": 256,
+        "step_count": 194,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1588,
+        "max_tile": 128,
+        "step_count": 168,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3680,
+        "max_tile": 256,
+        "step_count": 292,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1300,
+        "max_tile": 128,
+        "step_count": 132,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2740,
+        "max_tile": 256,
+        "step_count": 233,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1320,
+        "max_tile": 128,
+        "step_count": 137,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2408,
+        "max_tile": 256,
+        "step_count": 199,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1084,
+        "max_tile": 64,
+        "step_count": 130,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2640,
+        "max_tile": 128,
+        "step_count": 240,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 5100,
+        "max_tile": 512,
+        "step_count": 344,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2436,
+        "max_tile": 256,
+        "step_count": 206,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2852,
+        "max_tile": 256,
+        "step_count": 230,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1876,
+        "max_tile": 128,
+        "step_count": 192,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2588,
+        "max_tile": 256,
+        "step_count": 214,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 232,
+        "max_tile": 32,
+        "step_count": 47,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1448,
+        "max_tile": 128,
+        "step_count": 148,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3208,
+        "max_tile": 256,
+        "step_count": 258,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2652,
+        "max_tile": 256,
+        "step_count": 213,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1308,
+        "max_tile": 128,
+        "step_count": 137,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2784,
+        "max_tile": 256,
+        "step_count": 239,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1692,
+        "max_tile": 128,
+        "step_count": 171,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2540,
+        "max_tile": 256,
+        "step_count": 219,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1328,
+        "max_tile": 128,
+        "step_count": 137,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2964,
+        "max_tile": 256,
+        "step_count": 247,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 516,
+        "max_tile": 64,
+        "step_count": 72,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 616,
+        "max_tile": 64,
+        "step_count": 84,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2512,
+        "max_tile": 256,
+        "step_count": 210,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1472,
+        "max_tile": 128,
+        "step_count": 156,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1352,
+        "max_tile": 128,
+        "step_count": 140,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 532,
+        "max_tile": 64,
+        "step_count": 73,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2552,
+        "max_tile": 256,
+        "step_count": 219,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1032,
+        "max_tile": 128,
+        "step_count": 112,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 908,
+        "max_tile": 64,
+        "step_count": 118,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 4620,
+        "max_tile": 512,
+        "step_count": 316,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1184,
+        "max_tile": 128,
+        "step_count": 119,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 5412,
+        "max_tile": 512,
+        "step_count": 374,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2312,
+        "max_tile": 256,
+        "step_count": 196,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3064,
+        "max_tile": 256,
+        "step_count": 250,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1088,
+        "max_tile": 128,
+        "step_count": 118,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1404,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 133,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 820,
+        "max_tile": 64,
+        "step_count": 102,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1460,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2052,
+        "max_tile": 128,
+        "step_count": 204,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2276,
+        "max_tile": 256,
+        "step_count": 188,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1428,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2352,
+        "max_tile": 256,
+        "step_count": 198,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 392,
+        "max_tile": 32,
+        "step_count": 61,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 904,
+        "max_tile": 64,
+        "step_count": 117,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1144,
+        "max_tile": 64,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 4708,
+        "max_tile": 512,
+        "step_count": 326,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1696,
+        "max_tile": 128,
+        "step_count": 161,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2816,
+        "max_tile": 256,
+        "step_count": 229,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1580,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 4964,
+        "max_tile": 512,
+        "step_count": 347,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1312,
+        "max_tile": 128,
+        "step_count": 133,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1768,
+        "max_tile": 128,
+        "step_count": 181,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1004,
+        "max_tile": 128,
+        "step_count": 108,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1732,
+        "max_tile": 128,
+        "step_count": 173,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3020,
+        "max_tile": 256,
+        "step_count": 256,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1824,
+        "max_tile": 128,
+        "step_count": 171,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 576,
+        "max_tile": 64,
+        "step_count": 79,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1012,
+        "max_tile": 128,
+        "step_count": 108,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2708,
+        "max_tile": 256,
+        "step_count": 230,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3492,
+        "max_tile": 256,
+        "step_count": 294,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 312,
+        "max_tile": 32,
+        "step_count": 57,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1928,
+        "max_tile": 128,
+        "step_count": 176,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2296,
+        "max_tile": 256,
+        "step_count": 192,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1664,
+        "max_tile": 128,
+        "step_count": 168,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2892,
+        "max_tile": 256,
+        "step_count": 235,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1728,
+        "max_tile": 128,
+        "step_count": 172,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 856,
+        "max_tile": 64,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2408,
+        "max_tile": 256,
+        "step_count": 204,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2644,
+        "max_tile": 256,
+        "step_count": 226,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 708,
+        "max_tile": 64,
+        "step_count": 94,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1468,
+        "max_tile": 128,
+        "step_count": 151,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1816,
+        "max_tile": 128,
+        "step_count": 174,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 620,
+        "max_tile": 64,
+        "step_count": 85,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1372,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1652,
+        "max_tile": 128,
+        "step_count": 166,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2812,
+        "max_tile": 256,
+        "step_count": 240,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1628,
+        "max_tile": 128,
+        "step_count": 159,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 736,
+        "max_tile": 64,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3128,
+        "max_tile": 256,
+        "step_count": 258,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3264,
+        "max_tile": 256,
+        "step_count": 273,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2756,
+        "max_tile": 256,
+        "step_count": 235,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1000,
+        "max_tile": 128,
+        "step_count": 105,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2048,
+        "max_tile": 128,
+        "step_count": 193,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1568,
+        "max_tile": 128,
+        "step_count": 161,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1412,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1368,
+        "max_tile": 128,
+        "step_count": 143,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3048,
+        "max_tile": 256,
+        "step_count": 248,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2568,
+        "max_tile": 256,
+        "step_count": 212,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 572,
+        "max_tile": 64,
+        "step_count": 80,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2204,
+        "max_tile": 128,
+        "step_count": 201,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1124,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1324,
+        "max_tile": 128,
+        "step_count": 137,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1328,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 820,
+        "max_tile": 64,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1220,
+        "max_tile": 128,
+        "step_count": 127,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1552,
+        "max_tile": 128,
+        "step_count": 160,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 448,
+        "max_tile": 32,
+        "step_count": 71,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3164,
+        "max_tile": 256,
+        "step_count": 259,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 872,
+        "max_tile": 64,
+        "step_count": 114,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 138,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1404,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 836,
+        "max_tile": 64,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1148,
+        "max_tile": 64,
+        "step_count": 138,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1640,
+        "max_tile": 128,
+        "step_count": 160,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 732,
+        "max_tile": 64,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 608,
+        "max_tile": 64,
+        "step_count": 83,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1844,
+        "max_tile": 128,
+        "step_count": 172,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1136,
+        "max_tile": 128,
+        "step_count": 122,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1476,
+        "max_tile": 128,
+        "step_count": 154,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2032,
+        "max_tile": 128,
+        "step_count": 186,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1156,
+        "max_tile": 64,
+        "step_count": 134,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 712,
+        "max_tile": 64,
+        "step_count": 92,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2040,
+        "max_tile": 128,
+        "step_count": 188,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 996,
+        "max_tile": 64,
+        "step_count": 119,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1888,
+        "max_tile": 128,
+        "step_count": 187,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 968,
+        "max_tile": 128,
+        "step_count": 108,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2172,
+        "max_tile": 128,
+        "step_count": 208,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1660,
+        "max_tile": 128,
+        "step_count": 167,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2340,
+        "max_tile": 256,
+        "step_count": 195,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1828,
+        "max_tile": 128,
+        "step_count": 181,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1784,
+        "max_tile": 128,
+        "step_count": 167,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 816,
+        "max_tile": 64,
+        "step_count": 106,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1216,
+        "max_tile": 128,
+        "step_count": 122,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 992,
+        "max_tile": 64,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2500,
+        "max_tile": 256,
+        "step_count": 216,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1368,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2632,
+        "max_tile": 256,
+        "step_count": 223,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1176,
+        "max_tile": 128,
+        "step_count": 127,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2508,
+        "max_tile": 256,
+        "step_count": 208,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1272,
+        "max_tile": 128,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 912,
+        "max_tile": 64,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2084,
+        "max_tile": 128,
+        "step_count": 193,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 892,
+        "max_tile": 64,
+        "step_count": 109,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 936,
+        "max_tile": 64,
+        "step_count": 109,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 784,
+        "max_tile": 64,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2844,
+        "max_tile": 256,
+        "step_count": 235,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2020,
+        "max_tile": 128,
+        "step_count": 187,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2836,
+        "max_tile": 256,
+        "step_count": 234,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 408,
+        "max_tile": 32,
+        "step_count": 68,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3192,
+        "max_tile": 256,
+        "step_count": 266,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1016,
+        "max_tile": 128,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1796,
+        "max_tile": 128,
+        "step_count": 171,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1384,
+        "max_tile": 128,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3392,
+        "max_tile": 256,
+        "step_count": 279,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1080,
+        "max_tile": 128,
+        "step_count": 116,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1100,
+        "max_tile": 128,
+        "step_count": 118,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3152,
+        "max_tile": 256,
+        "step_count": 263,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1824,
+        "max_tile": 128,
+        "step_count": 170,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2188,
+        "max_tile": 128,
+        "step_count": 207,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 808,
+        "max_tile": 64,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1944,
+        "max_tile": 128,
+        "step_count": 177,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2076,
+        "max_tile": 256,
+        "step_count": 171,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1384,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1016,
+        "max_tile": 64,
+        "step_count": 123,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1128,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 832,
+        "max_tile": 64,
+        "step_count": 109,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1824,
+        "max_tile": 128,
+        "step_count": 169,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 916,
+        "max_tile": 64,
+        "step_count": 108,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2836,
+        "max_tile": 256,
+        "step_count": 247,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 656,
+        "max_tile": 64,
+        "step_count": 87,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2412,
+        "max_tile": 256,
+        "step_count": 204,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 5256,
+        "max_tile": 512,
+        "step_count": 364,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 728,
+        "max_tile": 64,
+        "step_count": 99,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1724,
+        "max_tile": 128,
+        "step_count": 172,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3084,
+        "max_tile": 256,
+        "step_count": 251,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3052,
+        "max_tile": 256,
+        "step_count": 253,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2252,
+        "max_tile": 256,
+        "step_count": 188,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2084,
+        "max_tile": 128,
+        "step_count": 197,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2224,
+        "max_tile": 128,
+        "step_count": 216,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3128,
+        "max_tile": 256,
+        "step_count": 259,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1364,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1944,
+        "max_tile": 128,
+        "step_count": 180,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1444,
+        "max_tile": 128,
+        "step_count": 149,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1444,
+        "max_tile": 128,
+        "step_count": 147,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1428,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2520,
+        "max_tile": 256,
+        "step_count": 216,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1760,
+        "max_tile": 128,
+        "step_count": 166,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3124,
+        "max_tile": 256,
+        "step_count": 261,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1488,
+        "max_tile": 128,
+        "step_count": 156,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 952,
+        "max_tile": 64,
+        "step_count": 117,
+        "end_reason": "natural_game_over"
+      }
+    ],
+    "capped": [
+      {
+        "score": 1492,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 740,
+        "max_tile": 64,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 712,
+        "max_tile": 64,
+        "step_count": 95,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1724,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1424,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1460,
+        "max_tile": 128,
+        "step_count": 154,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1112,
+        "max_tile": 64,
+        "step_count": 131,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1388,
+        "max_tile": 128,
+        "step_count": 140,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1948,
+        "max_tile": 128,
+        "step_count": 181,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 988,
+        "max_tile": 64,
+        "step_count": 117,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2516,
+        "max_tile": 256,
+        "step_count": 221,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2760,
+        "max_tile": 256,
+        "step_count": 223,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1324,
+        "max_tile": 64,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1232,
+        "max_tile": 128,
+        "step_count": 126,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1056,
+        "max_tile": 64,
+        "step_count": 121,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2484,
+        "max_tile": 256,
+        "step_count": 214,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 820,
+        "max_tile": 64,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1408,
+        "max_tile": 128,
+        "step_count": 148,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1308,
+        "max_tile": 128,
+        "step_count": 133,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1228,
+        "max_tile": 128,
+        "step_count": 134,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1284,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3188,
+        "max_tile": 256,
+        "step_count": 252,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1676,
+        "max_tile": 128,
+        "step_count": 170,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1460,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2732,
+        "max_tile": 256,
+        "step_count": 216,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1608,
+        "max_tile": 128,
+        "step_count": 169,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1424,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2332,
+        "max_tile": 256,
+        "step_count": 197,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1212,
+        "max_tile": 64,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1852,
+        "max_tile": 128,
+        "step_count": 187,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3616,
+        "max_tile": 256,
+        "step_count": 307,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 612,
+        "max_tile": 64,
+        "step_count": 83,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3136,
+        "max_tile": 256,
+        "step_count": 257,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2068,
+        "max_tile": 256,
+        "step_count": 175,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1396,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2496,
+        "max_tile": 256,
+        "step_count": 216,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2484,
+        "max_tile": 256,
+        "step_count": 211,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1924,
+        "max_tile": 128,
+        "step_count": 199,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2616,
+        "max_tile": 256,
+        "step_count": 230,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 392,
+        "max_tile": 32,
+        "step_count": 64,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1752,
+        "max_tile": 128,
+        "step_count": 170,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 636,
+        "max_tile": 64,
+        "step_count": 85,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1296,
+        "max_tile": 64,
+        "step_count": 155,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1220,
+        "max_tile": 128,
+        "step_count": 126,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1460,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 960,
+        "max_tile": 64,
+        "step_count": 123,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 916,
+        "max_tile": 64,
+        "step_count": 117,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2456,
+        "max_tile": 256,
+        "step_count": 202,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1432,
+        "max_tile": 128,
+        "step_count": 147,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1784,
+        "max_tile": 128,
+        "step_count": 174,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2748,
+        "max_tile": 256,
+        "step_count": 221,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2432,
+        "max_tile": 256,
+        "step_count": 209,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2404,
+        "max_tile": 128,
+        "step_count": 225,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 952,
+        "max_tile": 64,
+        "step_count": 113,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3420,
+        "max_tile": 256,
+        "step_count": 294,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1180,
+        "max_tile": 64,
+        "step_count": 132,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 832,
+        "max_tile": 64,
+        "step_count": 108,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1008,
+        "max_tile": 64,
+        "step_count": 121,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3096,
+        "max_tile": 256,
+        "step_count": 255,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 272,
+        "max_tile": 32,
+        "step_count": 51,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 700,
+        "max_tile": 64,
+        "step_count": 93,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1800,
+        "max_tile": 128,
+        "step_count": 176,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 135,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1564,
+        "max_tile": 128,
+        "step_count": 163,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1704,
+        "max_tile": 128,
+        "step_count": 180,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 852,
+        "max_tile": 64,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3364,
+        "max_tile": 256,
+        "step_count": 284,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 824,
+        "max_tile": 64,
+        "step_count": 106,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1744,
+        "max_tile": 128,
+        "step_count": 177,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1540,
+        "max_tile": 128,
+        "step_count": 160,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 792,
+        "max_tile": 64,
+        "step_count": 96,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1404,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3276,
+        "max_tile": 256,
+        "step_count": 275,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 712,
+        "max_tile": 64,
+        "step_count": 95,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1384,
+        "max_tile": 128,
+        "step_count": 147,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2308,
+        "max_tile": 256,
+        "step_count": 192,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 792,
+        "max_tile": 64,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 992,
+        "max_tile": 128,
+        "step_count": 106,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2440,
+        "max_tile": 128,
+        "step_count": 227,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1496,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1496,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1300,
+        "max_tile": 64,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2148,
+        "max_tile": 128,
+        "step_count": 202,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1500,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1096,
+        "max_tile": 128,
+        "step_count": 118,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1648,
+        "max_tile": 128,
+        "step_count": 164,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 832,
+        "max_tile": 64,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1732,
+        "max_tile": 128,
+        "step_count": 177,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 764,
+        "max_tile": 64,
+        "step_count": 103,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2412,
+        "max_tile": 256,
+        "step_count": 200,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1204,
+        "max_tile": 128,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2884,
+        "max_tile": 256,
+        "step_count": 238,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1796,
+        "max_tile": 128,
+        "step_count": 171,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2612,
+        "max_tile": 256,
+        "step_count": 228,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1216,
+        "max_tile": 128,
+        "step_count": 130,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1200,
+        "max_tile": 128,
+        "step_count": 126,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2796,
+        "max_tile": 256,
+        "step_count": 228,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1376,
+        "max_tile": 128,
+        "step_count": 144,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 604,
+        "max_tile": 64,
+        "step_count": 82,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 456,
+        "max_tile": 32,
+        "step_count": 75,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 644,
+        "max_tile": 64,
+        "step_count": 87,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1284,
+        "max_tile": 128,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 768,
+        "max_tile": 64,
+        "step_count": 104,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 448,
+        "max_tile": 32,
+        "step_count": 74,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2788,
+        "max_tile": 256,
+        "step_count": 225,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3180,
+        "max_tile": 256,
+        "step_count": 263,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2628,
+        "max_tile": 256,
+        "step_count": 222,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2504,
+        "max_tile": 128,
+        "step_count": 233,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2520,
+        "max_tile": 256,
+        "step_count": 216,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1820,
+        "max_tile": 128,
+        "step_count": 170,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3188,
+        "max_tile": 256,
+        "step_count": 261,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1820,
+        "max_tile": 128,
+        "step_count": 170,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 676,
+        "max_tile": 32,
+        "step_count": 97,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 728,
+        "max_tile": 64,
+        "step_count": 96,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 700,
+        "max_tile": 64,
+        "step_count": 93,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1336,
+        "max_tile": 128,
+        "step_count": 137,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1364,
+        "max_tile": 128,
+        "step_count": 142,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 980,
+        "max_tile": 64,
+        "step_count": 115,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1236,
+        "max_tile": 128,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1416,
+        "max_tile": 128,
+        "step_count": 150,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1344,
+        "max_tile": 128,
+        "step_count": 141,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2496,
+        "max_tile": 256,
+        "step_count": 207,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1092,
+        "max_tile": 64,
+        "step_count": 132,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1400,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2280,
+        "max_tile": 256,
+        "step_count": 188,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 688,
+        "max_tile": 64,
+        "step_count": 91,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 916,
+        "max_tile": 64,
+        "step_count": 114,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2512,
+        "max_tile": 256,
+        "step_count": 214,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2604,
+        "max_tile": 256,
+        "step_count": 218,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 880,
+        "max_tile": 64,
+        "step_count": 105,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1128,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3120,
+        "max_tile": 256,
+        "step_count": 250,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1288,
+        "max_tile": 128,
+        "step_count": 132,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1708,
+        "max_tile": 128,
+        "step_count": 159,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2792,
+        "max_tile": 256,
+        "step_count": 241,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1836,
+        "max_tile": 128,
+        "step_count": 173,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1896,
+        "max_tile": 128,
+        "step_count": 197,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 412,
+        "max_tile": 32,
+        "step_count": 69,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1048,
+        "max_tile": 64,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2376,
+        "max_tile": 256,
+        "step_count": 201,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1200,
+        "max_tile": 128,
+        "step_count": 126,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1384,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3148,
+        "max_tile": 256,
+        "step_count": 255,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 484,
+        "max_tile": 32,
+        "step_count": 78,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2308,
+        "max_tile": 128,
+        "step_count": 220,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2536,
+        "max_tile": 256,
+        "step_count": 220,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 664,
+        "max_tile": 64,
+        "step_count": 91,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1132,
+        "max_tile": 128,
+        "step_count": 121,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 428,
+        "max_tile": 32,
+        "step_count": 69,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1732,
+        "max_tile": 128,
+        "step_count": 174,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 884,
+        "max_tile": 64,
+        "step_count": 107,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2044,
+        "max_tile": 128,
+        "step_count": 188,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1624,
+        "max_tile": 128,
+        "step_count": 163,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1228,
+        "max_tile": 128,
+        "step_count": 129,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1228,
+        "max_tile": 128,
+        "step_count": 128,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2832,
+        "max_tile": 256,
+        "step_count": 243,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 792,
+        "max_tile": 64,
+        "step_count": 100,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 928,
+        "max_tile": 64,
+        "step_count": 113,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1308,
+        "max_tile": 128,
+        "step_count": 134,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 288,
+        "max_tile": 32,
+        "step_count": 55,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 628,
+        "max_tile": 64,
+        "step_count": 81,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2448,
+        "max_tile": 256,
+        "step_count": 210,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2028,
+        "max_tile": 128,
+        "step_count": 199,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3304,
+        "max_tile": 256,
+        "step_count": 267,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1504,
+        "max_tile": 128,
+        "step_count": 159,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1756,
+        "max_tile": 128,
+        "step_count": 176,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1764,
+        "max_tile": 128,
+        "step_count": 167,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2176,
+        "max_tile": 256,
+        "step_count": 179,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2768,
+        "max_tile": 256,
+        "step_count": 239,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1180,
+        "max_tile": 128,
+        "step_count": 128,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1332,
+        "max_tile": 128,
+        "step_count": 138,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1132,
+        "max_tile": 64,
+        "step_count": 135,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3068,
+        "max_tile": 256,
+        "step_count": 248,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1224,
+        "max_tile": 128,
+        "step_count": 128,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2592,
+        "max_tile": 256,
+        "step_count": 201,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 752,
+        "max_tile": 64,
+        "step_count": 103,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2136,
+        "max_tile": 128,
+        "step_count": 201,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2532,
+        "max_tile": 256,
+        "step_count": 217,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1124,
+        "max_tile": 64,
+        "step_count": 133,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1700,
+        "max_tile": 128,
+        "step_count": 170,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1184,
+        "max_tile": 128,
+        "step_count": 126,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1100,
+        "max_tile": 128,
+        "step_count": 120,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 900,
+        "max_tile": 64,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3000,
+        "max_tile": 256,
+        "step_count": 249,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2732,
+        "max_tile": 256,
+        "step_count": 217,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3140,
+        "max_tile": 256,
+        "step_count": 261,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3148,
+        "max_tile": 256,
+        "step_count": 258,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 3056,
+        "max_tile": 256,
+        "step_count": 250,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 688,
+        "max_tile": 64,
+        "step_count": 91,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2804,
+        "max_tile": 256,
+        "step_count": 231,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1048,
+        "max_tile": 128,
+        "step_count": 114,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 900,
+        "max_tile": 64,
+        "step_count": 110,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 5640,
+        "max_tile": 512,
+        "step_count": 397,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1488,
+        "max_tile": 128,
+        "step_count": 146,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1376,
+        "max_tile": 128,
+        "step_count": 145,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2516,
+        "max_tile": 256,
+        "step_count": 219,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 2200,
+        "max_tile": 128,
+        "step_count": 204,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 940,
+        "max_tile": 64,
+        "step_count": 114,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1528,
+        "max_tile": 128,
+        "step_count": 158,
+        "end_reason": "natural_game_over"
+      },
+      {
+        "score": 1720,
+        "max_tile": 128,
+        "step_count": 174,
+        "end_reason": "natural_game_over"
+      }
+    ]
+  },
+  "seed_order": [
+    "324518553658426726783156020626256",
+    "324518553658426726783156020626257",
+    "324518553658426726783156020626258",
+    "324518553658426726783156020626259",
+    "324518553658426726783156020626260",
+    "324518553658426726783156020626261",
+    "324518553658426726783156020626262",
+    "324518553658426726783156020626263",
+    "324518553658426726783156020626264",
+    "324518553658426726783156020626265",
+    "324518553658426726783156020626266",
+    "324518553658426726783156020626267",
+    "324518553658426726783156020626268",
+    "324518553658426726783156020626269",
+    "324518553658426726783156020626270",
+    "324518553658426726783156020626271",
+    "324518553658426726783156020626272",
+    "324518553658426726783156020626273",
+    "324518553658426726783156020626274",
+    "324518553658426726783156020626275",
+    "324518553658426726783156020626276",
+    "324518553658426726783156020626277",
+    "324518553658426726783156020626278",
+    "324518553658426726783156020626279",
+    "324518553658426726783156020626280",
+    "324518553658426726783156020626281",
+    "324518553658426726783156020626282",
+    "324518553658426726783156020626283",
+    "324518553658426726783156020626284",
+    "324518553658426726783156020626285",
+    "324518553658426726783156020626286",
+    "324518553658426726783156020626287",
+    "324518553658426726783156020626288",
+    "324518553658426726783156020626289",
+    "324518553658426726783156020626290",
+    "324518553658426726783156020626291",
+    "324518553658426726783156020626292",
+    "324518553658426726783156020626293",
+    "324518553658426726783156020626294",
+    "324518553658426726783156020626295",
+    "324518553658426726783156020626296",
+    "324518553658426726783156020626297",
+    "324518553658426726783156020626298",
+    "324518553658426726783156020626299",
+    "324518553658426726783156020626300",
+    "324518553658426726783156020626301",
+    "324518553658426726783156020626302",
+    "324518553658426726783156020626303",
+    "324518553658426726783156020626304",
+    "324518553658426726783156020626305",
+    "324518553658426726783156020626306",
+    "324518553658426726783156020626307",
+    "324518553658426726783156020626308",
+    "324518553658426726783156020626309",
+    "324518553658426726783156020626310",
+    "324518553658426726783156020626311",
+    "324518553658426726783156020626312",
+    "324518553658426726783156020626313",
+    "324518553658426726783156020626314",
+    "324518553658426726783156020626315",
+    "324518553658426726783156020626316",
+    "324518553658426726783156020626317",
+    "324518553658426726783156020626318",
+    "324518553658426726783156020626319",
+    "324518553658426726783156020626320",
+    "324518553658426726783156020626321",
+    "324518553658426726783156020626322",
+    "324518553658426726783156020626323",
+    "324518553658426726783156020626324",
+    "324518553658426726783156020626325",
+    "324518553658426726783156020626326",
+    "324518553658426726783156020626327",
+    "324518553658426726783156020626328",
+    "324518553658426726783156020626329",
+    "324518553658426726783156020626330",
+    "324518553658426726783156020626331",
+    "324518553658426726783156020626332",
+    "324518553658426726783156020626333",
+    "324518553658426726783156020626334",
+    "324518553658426726783156020626335",
+    "324518553658426726783156020626336",
+    "324518553658426726783156020626337",
+    "324518553658426726783156020626338",
+    "324518553658426726783156020626339",
+    "324518553658426726783156020626340",
+    "324518553658426726783156020626341",
+    "324518553658426726783156020626342",
+    "324518553658426726783156020626343",
+    "324518553658426726783156020626344",
+    "324518553658426726783156020626345",
+    "324518553658426726783156020626346",
+    "324518553658426726783156020626347",
+    "324518553658426726783156020626348",
+    "324518553658426726783156020626349",
+    "324518553658426726783156020626350",
+    "324518553658426726783156020626351",
+    "324518553658426726783156020626352",
+    "324518553658426726783156020626353",
+    "324518553658426726783156020626354",
+    "324518553658426726783156020626355",
+    "324518553658426726783156020626356",
+    "324518553658426726783156020626357",
+    "324518553658426726783156020626358",
+    "324518553658426726783156020626359",
+    "324518553658426726783156020626360",
+    "324518553658426726783156020626361",
+    "324518553658426726783156020626362",
+    "324518553658426726783156020626363",
+    "324518553658426726783156020626364",
+    "324518553658426726783156020626365",
+    "324518553658426726783156020626366",
+    "324518553658426726783156020626367",
+    "324518553658426726783156020626368",
+    "324518553658426726783156020626369",
+    "324518553658426726783156020626370",
+    "324518553658426726783156020626371",
+    "324518553658426726783156020626372",
+    "324518553658426726783156020626373",
+    "324518553658426726783156020626374",
+    "324518553658426726783156020626375",
+    "324518553658426726783156020626376",
+    "324518553658426726783156020626377",
+    "324518553658426726783156020626378",
+    "324518553658426726783156020626379",
+    "324518553658426726783156020626380",
+    "324518553658426726783156020626381",
+    "324518553658426726783156020626382",
+    "324518553658426726783156020626383",
+    "324518553658426726783156020626384",
+    "324518553658426726783156020626385",
+    "324518553658426726783156020626386",
+    "324518553658426726783156020626387",
+    "324518553658426726783156020626388",
+    "324518553658426726783156020626389",
+    "324518553658426726783156020626390",
+    "324518553658426726783156020626391",
+    "324518553658426726783156020626392",
+    "324518553658426726783156020626393",
+    "324518553658426726783156020626394",
+    "324518553658426726783156020626395",
+    "324518553658426726783156020626396",
+    "324518553658426726783156020626397",
+    "324518553658426726783156020626398",
+    "324518553658426726783156020626399",
+    "324518553658426726783156020626400",
+    "324518553658426726783156020626401",
+    "324518553658426726783156020626402",
+    "324518553658426726783156020626403",
+    "324518553658426726783156020626404",
+    "324518553658426726783156020626405",
+    "324518553658426726783156020626406",
+    "324518553658426726783156020626407",
+    "324518553658426726783156020626408",
+    "324518553658426726783156020626409",
+    "324518553658426726783156020626410",
+    "324518553658426726783156020626411",
+    "324518553658426726783156020626412",
+    "324518553658426726783156020626413",
+    "324518553658426726783156020626414",
+    "324518553658426726783156020626415",
+    "324518553658426726783156020626416",
+    "324518553658426726783156020626417",
+    "324518553658426726783156020626418",
+    "324518553658426726783156020626419",
+    "324518553658426726783156020626420",
+    "324518553658426726783156020626421",
+    "324518553658426726783156020626422",
+    "324518553658426726783156020626423",
+    "324518553658426726783156020626424",
+    "324518553658426726783156020626425",
+    "324518553658426726783156020626426",
+    "324518553658426726783156020626427",
+    "324518553658426726783156020626428",
+    "324518553658426726783156020626429",
+    "324518553658426726783156020626430",
+    "324518553658426726783156020626431",
+    "324518553658426726783156020626432",
+    "324518553658426726783156020626433",
+    "324518553658426726783156020626434",
+    "324518553658426726783156020626435",
+    "324518553658426726783156020626436",
+    "324518553658426726783156020626437",
+    "324518553658426726783156020626438",
+    "324518553658426726783156020626439",
+    "324518553658426726783156020626440",
+    "324518553658426726783156020626441",
+    "324518553658426726783156020626442",
+    "324518553658426726783156020626443",
+    "324518553658426726783156020626444",
+    "324518553658426726783156020626445",
+    "324518553658426726783156020626446",
+    "324518553658426726783156020626447",
+    "324518553658426726783156020626448",
+    "324518553658426726783156020626449",
+    "324518553658426726783156020626450",
+    "324518553658426726783156020626451",
+    "324518553658426726783156020626452",
+    "324518553658426726783156020626453",
+    "324518553658426726783156020626454",
+    "324518553658426726783156020626455"
+  ],
+  "independent_sha256": "d7409a94991250703b6970c95565b963954c04aab82cd11abc7c5d32d36b9e02"
+}

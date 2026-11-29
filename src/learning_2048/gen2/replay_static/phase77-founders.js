@@ -5,7 +5,7 @@
   const individual = document.getElementById("individual");
   const grid = document.getElementById("boards");
   const panel = document.createElement("section");
-  panel.className = "progress";
+  panel.className = "founder-panel";
   panel.id = "founder-comparison";
   document.querySelector("main").append(panel);
   const heading = document.createElement("h2");

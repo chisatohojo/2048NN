@@ -1,0 +1,36 @@
+{
+  "generations_available": 100,
+  "training_initial_boards_compared": 13,
+  "training_progressed_boards_compared": 13,
+  "training_final_boards_compared": 1,
+  "training_zoom_and_restore": true,
+  "generation_comparison": [
+    99,
+    0
+  ],
+  "median_switch_to_eight_boards_ms": 70.0409000273794,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "founders_panel": true,
+  "independent_final_boards_compared": 2,
+  "historical_record_games": [
+    "g071-game00090",
+    "g010-game00034"
+  ],
+  "video_seed": "324518553658426726783156020626256",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "seconds": 12.96,
+    "frames": 324,
+    "generated": true,
+    "verified": true,
+    "codec": "VP8",
+    "sha256": "f28e7a88cfc3c79f7a10576b76c81255db12604a3357036349d77a86853392ac",
+    "bytes": 1151972
+  },
+  "archive_inventory_unchanged": true,
+  "read_only_http": true
+}

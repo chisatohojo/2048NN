@@ -1,0 +1,686 @@
+{
+  "schema_version": 1,
+  "lineages": [
+    {
+      "run_id": "phase77-lineage-cap-a",
+      "control_id": "phase76-evolution-a",
+      "score": {
+        "pairs": 200,
+        "mean_difference": -153.8,
+        "interval_95": [
+          -331.7605,
+          19.622499999999782
+        ],
+        "positive": 89,
+        "ties": 0,
+        "negative": 111
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": -0.07855540480799786,
+        "interval_95": [
+          -0.1850481674609434,
+          0.02583772623716674
+        ],
+        "positive": 89,
+        "ties": 0,
+        "negative": 111
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": -8.615,
+        "interval_95": [
+          -20.215125,
+          2.6802499999999783
+        ],
+        "positive": 96,
+        "ties": 0,
+        "negative": 104
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": -0.03,
+        "interval_95": [
+          -0.12,
+          0.06
+        ],
+        "positive": 38,
+        "ties": 118,
+        "negative": 44
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": -0.03,
+        "interval_95": [
+          -0.06,
+          -0.005
+        ],
+        "positive": 1,
+        "ties": 192,
+        "negative": 7
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "relative_improvement": -0.08404096040566977,
+      "means": {
+        "initial": 941.36,
+        "control": 1830.06,
+        "capped": 1676.26
+      },
+      "training_games": 12800,
+      "transitions": 99,
+      "independent_games": 600,
+      "training_steps": 1783325,
+      "independent_steps": 88134,
+      "training_records": {
+        "control": {
+          "score": {
+            "id": "g087-game00115",
+            "generation": 87,
+            "individual_id": "g087-i028",
+            "score": 7992,
+            "max_tile": 512,
+            "step": 558
+          },
+          "tile": {
+            "id": "g016-game00020",
+            "generation": 16,
+            "individual_id": "g016-i005",
+            "score": 4904,
+            "max_tile": 512,
+            "tile_reached": 512,
+            "step": 298
+          }
+        },
+        "capped": {
+          "score": {
+            "id": "g056-game00111",
+            "generation": 56,
+            "individual_id": "g056-i027",
+            "score": 7840,
+            "max_tile": 512,
+            "step": 546
+          },
+          "tile": {
+            "id": "g014-game00112",
+            "generation": 14,
+            "individual_id": "g014-i028",
+            "score": 4364,
+            "max_tile": 512,
+            "tile_reached": 512,
+            "step": 274
+          }
+        }
+      },
+      "final_diversity": {
+        "generation": 99,
+        "control": {
+          "mean_score": 1899.65625,
+          "best_score": 6392,
+          "max_tile": 512,
+          "mean_l2": 3.655188494780334,
+          "action_disagreement": 0.1880929791271347,
+          "max_founder_share": 0.9375,
+          "founder_count": 3,
+          "unique_weights": 32,
+          "founder_sizes": {
+            "g012-i031": 30,
+            "g099-i030": 1,
+            "g099-i031": 1
+          },
+          "mutation_children_by_founder": {
+            "g012-i031": 29
+          }
+        },
+        "capped": {
+          "mean_score": 1376.25,
+          "best_score": 5572,
+          "max_tile": 512,
+          "mean_l2": 11.339118267519074,
+          "action_disagreement": 0.508657495256167,
+          "max_founder_share": 0.53125,
+          "founder_count": 5,
+          "unique_weights": 32,
+          "founder_sizes": {
+            "g012-i031": 17,
+            "g031-i030": 11,
+            "g097-i031": 2,
+            "g099-i030": 1,
+            "g099-i031": 1
+          },
+          "mutation_children_by_founder": {
+            "founder:g097-i031": 2,
+            "founder:g012-i031": 16,
+            "founder:g031-i030": 11
+          },
+          "founder_by_individual": {
+            "g099-i000": "founder:g012-i031",
+            "g099-i001": "founder:g097-i031",
+            "g099-i002": "founder:g012-i031",
+            "g099-i003": "founder:g012-i031",
+            "g099-i004": "founder:g012-i031",
+            "g099-i005": "founder:g031-i030",
+            "g099-i006": "founder:g012-i031",
+            "g099-i007": "founder:g012-i031",
+            "g099-i008": "founder:g031-i030",
+            "g099-i009": "founder:g012-i031",
+            "g099-i010": "founder:g012-i031",
+            "g099-i011": "founder:g012-i031",
+            "g099-i012": "founder:g012-i031",
+            "g099-i013": "founder:g012-i031",
+            "g099-i014": "founder:g012-i031",
+            "g099-i015": "founder:g012-i031",
+            "g099-i016": "founder:g012-i031",
+            "g099-i017": "founder:g012-i031",
+            "g099-i018": "founder:g012-i031",
+            "g099-i019": "founder:g012-i031",
+            "g099-i020": "founder:g031-i030",
+            "g099-i021": "founder:g031-i030",
+            "g099-i022": "founder:g031-i030",
+            "g099-i023": "founder:g031-i030",
+            "g099-i024": "founder:g031-i030",
+            "g099-i025": "founder:g031-i030",
+            "g099-i026": "founder:g031-i030",
+            "g099-i027": "founder:g097-i031",
+            "g099-i028": "founder:g031-i030",
+            "g099-i029": "founder:g031-i030",
+            "g099-i030": "founder:g099-i030",
+            "g099-i031": "founder:g099-i031"
+          }
+        }
+      },
+      "action_difference": 0.32056451612903225,
+      "cap_audit": {
+        "transitions_with_founder_at_cap": 78,
+        "restricted_tournaments": 536,
+        "short_tournaments": 0,
+        "mutation_children": 2871,
+        "max_mutation_children_from_one_founder": 16,
+        "max_founder_size": 17
+      },
+      "first_divergence": {
+        "population": 6,
+        "rng": null
+      }
+    },
+    {
+      "run_id": "phase77-lineage-cap-b",
+      "control_id": "phase76-evolution-b",
+      "score": {
+        "pairs": 200,
+        "mean_difference": -104.52,
+        "interval_95": [
+          -323.501,
+          108.46199999999982
+        ],
+        "positive": 98,
+        "ties": 1,
+        "negative": 101
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": -0.01827443332204135,
+        "interval_95": [
+          -0.12945298528132837,
+          0.0906614174119013
+        ],
+        "positive": 98,
+        "ties": 1,
+        "negative": 101
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": -7.005,
+        "interval_95": [
+          -21.145374999999998,
+          6.83
+        ],
+        "positive": 99,
+        "ties": 2,
+        "negative": 99
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": -0.005,
+        "interval_95": [
+          -0.1,
+          0.09
+        ],
+        "positive": 48,
+        "ties": 103,
+        "negative": 49
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": -0.02,
+        "interval_95": [
+          -0.055,
+          0.015
+        ],
+        "positive": 5,
+        "ties": 186,
+        "negative": 9
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "relative_improvement": -0.04982552485555747,
+      "means": {
+        "initial": 1388.84,
+        "control": 2097.72,
+        "capped": 1993.2
+      },
+      "training_games": 12800,
+      "transitions": 99,
+      "independent_games": 600,
+      "training_steps": 1986871,
+      "independent_steps": 104336,
+      "training_records": {
+        "control": {
+          "score": {
+            "id": "g089-game00072",
+            "generation": 89,
+            "individual_id": "g089-i018",
+            "score": 11412,
+            "max_tile": 1024,
+            "step": 667
+          },
+          "tile": {
+            "id": "g089-game00072",
+            "generation": 89,
+            "individual_id": "g089-i018",
+            "score": 11412,
+            "max_tile": 1024,
+            "tile_reached": 1024,
+            "step": 520
+          }
+        },
+        "capped": {
+          "score": {
+            "id": "g071-game00090",
+            "generation": 71,
+            "individual_id": "g071-i022",
+            "score": 7372,
+            "max_tile": 512,
+            "step": 515
+          },
+          "tile": {
+            "id": "g010-game00034",
+            "generation": 10,
+            "individual_id": "g010-i008",
+            "score": 5284,
+            "max_tile": 512,
+            "tile_reached": 512,
+            "step": 305
+          }
+        }
+      },
+      "final_diversity": {
+        "generation": 99,
+        "control": {
+          "mean_score": 2288.09375,
+          "best_score": 6640,
+          "max_tile": 512,
+          "mean_l2": 3.0627615337325524,
+          "action_disagreement": 0.09262333965844402,
+          "max_founder_share": 0.9375,
+          "founder_count": 3,
+          "unique_weights": 32,
+          "founder_sizes": {
+            "g000-i026": 30,
+            "g099-i030": 1,
+            "g099-i031": 1
+          },
+          "mutation_children_by_founder": {
+            "g000-i026": 29
+          }
+        },
+        "capped": {
+          "mean_score": 2024,
+          "best_score": 5528,
+          "max_tile": 512,
+          "mean_l2": 10.542179837517882,
+          "action_disagreement": 0.3989563567362429,
+          "max_founder_share": 0.53125,
+          "founder_count": 4,
+          "unique_weights": 32,
+          "founder_sizes": {
+            "g000-i026": 13,
+            "g020-i031": 17,
+            "g099-i030": 1,
+            "g099-i031": 1
+          },
+          "mutation_children_by_founder": {
+            "founder:g000-i026": 13,
+            "founder:g020-i031": 16
+          },
+          "founder_by_individual": {
+            "g099-i000": "founder:g020-i031",
+            "g099-i001": "founder:g000-i026",
+            "g099-i002": "founder:g020-i031",
+            "g099-i003": "founder:g020-i031",
+            "g099-i004": "founder:g020-i031",
+            "g099-i005": "founder:g020-i031",
+            "g099-i006": "founder:g000-i026",
+            "g099-i007": "founder:g020-i031",
+            "g099-i008": "founder:g000-i026",
+            "g099-i009": "founder:g020-i031",
+            "g099-i010": "founder:g000-i026",
+            "g099-i011": "founder:g020-i031",
+            "g099-i012": "founder:g000-i026",
+            "g099-i013": "founder:g020-i031",
+            "g099-i014": "founder:g020-i031",
+            "g099-i015": "founder:g020-i031",
+            "g099-i016": "founder:g020-i031",
+            "g099-i017": "founder:g020-i031",
+            "g099-i018": "founder:g020-i031",
+            "g099-i019": "founder:g000-i026",
+            "g099-i020": "founder:g020-i031",
+            "g099-i021": "founder:g000-i026",
+            "g099-i022": "founder:g020-i031",
+            "g099-i023": "founder:g020-i031",
+            "g099-i024": "founder:g000-i026",
+            "g099-i025": "founder:g000-i026",
+            "g099-i026": "founder:g000-i026",
+            "g099-i027": "founder:g000-i026",
+            "g099-i028": "founder:g000-i026",
+            "g099-i029": "founder:g000-i026",
+            "g099-i030": "founder:g099-i030",
+            "g099-i031": "founder:g099-i031"
+          }
+        }
+      },
+      "action_difference": 0.3063330170777989,
+      "cap_audit": {
+        "transitions_with_founder_at_cap": 79,
+        "restricted_tournaments": 449,
+        "short_tournaments": 0,
+        "mutation_children": 2871,
+        "max_mutation_children_from_one_founder": 16,
+        "max_founder_size": 17
+      },
+      "first_divergence": {
+        "population": 6,
+        "rng": null
+      }
+    },
+    {
+      "run_id": "phase77-lineage-cap-c",
+      "control_id": "phase76-evolution-c",
+      "score": {
+        "pairs": 200,
+        "mean_difference": -337.18,
+        "interval_95": [
+          -515.524,
+          -160.33800000000016
+        ],
+        "positive": 82,
+        "ties": 0,
+        "negative": 118
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": -0.20077677686574544,
+        "interval_95": [
+          -0.3043330946885153,
+          -0.09644541131485831
+        ],
+        "positive": 82,
+        "ties": 0,
+        "negative": 118
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": -25.71,
+        "interval_95": [
+          -37.385,
+          -14.069625000000032
+        ],
+        "positive": 80,
+        "ties": 0,
+        "negative": 120
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": -0.07,
+        "interval_95": [
+          -0.16,
+          0.02
+        ],
+        "positive": 38,
+        "ties": 110,
+        "negative": 52
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": -0.015,
+        "interval_95": [
+          -0.04,
+          0.01
+        ],
+        "positive": 2,
+        "ties": 193,
+        "negative": 5
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "relative_improvement": -0.1722908065241385,
+      "means": {
+        "initial": 907.46,
+        "control": 1957.04,
+        "capped": 1619.86
+      },
+      "training_games": 12800,
+      "transitions": 99,
+      "independent_games": 600,
+      "training_steps": 1752379,
+      "independent_steps": 88782,
+      "training_records": {
+        "control": {
+          "score": {
+            "id": "g076-game00054",
+            "generation": 76,
+            "individual_id": "g076-i013",
+            "score": 6464,
+            "max_tile": 512,
+            "step": 440
+          },
+          "tile": {
+            "id": "g006-game00105",
+            "generation": 6,
+            "individual_id": "g006-i026",
+            "score": 6192,
+            "max_tile": 512,
+            "tile_reached": 512,
+            "step": 320
+          }
+        },
+        "capped": {
+          "score": {
+            "id": "g096-game00086",
+            "generation": 96,
+            "individual_id": "g096-i021",
+            "score": 6292,
+            "max_tile": 512,
+            "step": 439
+          },
+          "tile": {
+            "id": "g006-game00105",
+            "generation": 6,
+            "individual_id": "g006-i026",
+            "score": 6192,
+            "max_tile": 512,
+            "tile_reached": 512,
+            "step": 320
+          }
+        }
+      },
+      "final_diversity": {
+        "generation": 99,
+        "control": {
+          "mean_score": 1725.40625,
+          "best_score": 3664,
+          "max_tile": 256,
+          "mean_l2": 3.3157522053924824,
+          "action_disagreement": 0.11491935483870967,
+          "max_founder_share": 0.9375,
+          "founder_count": 3,
+          "unique_weights": 32,
+          "founder_sizes": {
+            "g000-i020": 30,
+            "g099-i030": 1,
+            "g099-i031": 1
+          },
+          "mutation_children_by_founder": {
+            "g000-i020": 29
+          }
+        },
+        "capped": {
+          "mean_score": 1615.03125,
+          "best_score": 3424,
+          "max_tile": 256,
+          "mean_l2": 10.60014062249913,
+          "action_disagreement": 0.42635199240986715,
+          "max_founder_share": 0.53125,
+          "founder_count": 4,
+          "unique_weights": 32,
+          "founder_sizes": {
+            "g000-i020": 17,
+            "g029-i030": 13,
+            "g099-i030": 1,
+            "g099-i031": 1
+          },
+          "mutation_children_by_founder": {
+            "founder:g000-i020": 16,
+            "founder:g029-i030": 13
+          },
+          "founder_by_individual": {
+            "g099-i000": "founder:g000-i020",
+            "g099-i001": "founder:g000-i020",
+            "g099-i002": "founder:g000-i020",
+            "g099-i003": "founder:g029-i030",
+            "g099-i004": "founder:g029-i030",
+            "g099-i005": "founder:g000-i020",
+            "g099-i006": "founder:g029-i030",
+            "g099-i007": "founder:g029-i030",
+            "g099-i008": "founder:g029-i030",
+            "g099-i009": "founder:g000-i020",
+            "g099-i010": "founder:g000-i020",
+            "g099-i011": "founder:g000-i020",
+            "g099-i012": "founder:g000-i020",
+            "g099-i013": "founder:g000-i020",
+            "g099-i014": "founder:g000-i020",
+            "g099-i015": "founder:g000-i020",
+            "g099-i016": "founder:g000-i020",
+            "g099-i017": "founder:g000-i020",
+            "g099-i018": "founder:g029-i030",
+            "g099-i019": "founder:g029-i030",
+            "g099-i020": "founder:g000-i020",
+            "g099-i021": "founder:g000-i020",
+            "g099-i022": "founder:g029-i030",
+            "g099-i023": "founder:g029-i030",
+            "g099-i024": "founder:g000-i020",
+            "g099-i025": "founder:g000-i020",
+            "g099-i026": "founder:g029-i030",
+            "g099-i027": "founder:g029-i030",
+            "g099-i028": "founder:g029-i030",
+            "g099-i029": "founder:g029-i030",
+            "g099-i030": "founder:g099-i030",
+            "g099-i031": "founder:g099-i031"
+          }
+        }
+      },
+      "action_difference": 0.31143263757115747,
+      "cap_audit": {
+        "transitions_with_founder_at_cap": 83,
+        "restricted_tournaments": 460,
+        "short_tournaments": 0,
+        "mutation_children": 2871,
+        "max_mutation_children_from_one_founder": 16,
+        "max_founder_size": 17
+      },
+      "first_divergence": {
+        "population": 6,
+        "rng": null
+      }
+    }
+  ],
+  "summary": {
+    "lineages": 3,
+    "positive": 0,
+    "negative": 3,
+    "zero": 0,
+    "intervals_entirely_positive": 0,
+    "intervals_entirely_negative": 1,
+    "mean_difference": -198.5,
+    "median_difference": -153.8,
+    "difference_range": [
+      -337.18,
+      -104.52
+    ],
+    "lineage_sd": 122.6019428883572,
+    "mean_relative_improvement": -0.10205243059512191,
+    "game_seeds_per_lineage": 200
+  },
+  "shared_seed_initial_boards_verified": 200,
+  "fixed_probe_count": 17
+}
