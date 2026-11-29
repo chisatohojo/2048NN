@@ -1,0 +1,974 @@
+{
+  "schema_version": 1,
+  "lineages": [
+    {
+      "run_id": "phase76-evolution-a",
+      "initial": 917.48,
+      "final": 1880.72,
+      "relative_improvement": 1.0498757466102804,
+      "generation_minus_0": 99,
+      "primary": true,
+      "score": {
+        "pairs": 200,
+        "mean_difference": 963.24,
+        "interval_95": [
+          818.0355,
+          1109.061
+        ],
+        "positive": 167,
+        "ties": 0,
+        "negative": 33
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": 0.7208587299934596,
+        "interval_95": [
+          0.61224237527587,
+          0.8296427400743526
+        ],
+        "positive": 167,
+        "ties": 0,
+        "negative": 33
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": 67.4,
+        "interval_95": [
+          57.36,
+          77.385
+        ],
+        "positive": 165,
+        "ties": 0,
+        "negative": 35
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": 0.31,
+        "interval_95": [
+          0.245,
+          0.38
+        ],
+        "positive": 65,
+        "ties": 132,
+        "negative": 3
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": 0.015,
+        "interval_95": [
+          0.0,
+          0.035
+        ],
+        "positive": 3,
+        "ties": 197,
+        "negative": 0
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "training_games": 12800,
+      "training_steps": 1979548,
+      "transitions": 99,
+      "training_natural_ends": 12800,
+      "training_caps": 0,
+      "independent_games": 1000,
+      "independent_steps": 153779,
+      "training_best_record": {
+        "id": "g087-game00115",
+        "generation": 87,
+        "individual_id": "g087-i028",
+        "score": 7992,
+        "max_tile": 512,
+        "step": 558
+      },
+      "training_top_tile_record": {
+        "id": "g016-game00020",
+        "generation": 16,
+        "individual_id": "g016-i005",
+        "score": 4904,
+        "max_tile": 512,
+        "tile_reached": 512,
+        "step": 298
+      },
+      "highest_independent_score": 6088,
+      "highest_independent_tile": 512,
+      "diversity": {
+        "early_10_mean_score": 1016.4875,
+        "late_10_mean_score": 1894.9625,
+        "largest_generation_mean": [
+          2099,
+          64
+        ],
+        "early_10_mean_moves": 114.43203125,
+        "late_10_mean_moves": 175.38984375,
+        "action_disagreement": [
+          0.7189278937381404,
+          0.1880929791271347
+        ],
+        "mean_l2": [
+          17.566529006084366,
+          3.655188494780334
+        ],
+        "final_unique_weights": 32,
+        "minimum_unique_weights": 32,
+        "final_founder_counts": {
+          "g012-i031": 30,
+          "g099-i030": 1,
+          "g099-i031": 1
+        },
+        "final_founder_share": 0.9375,
+        "final_hhi": 0.880859375,
+        "final_elite": {
+          "id": "g099-i000",
+          "parent": "g098-i000",
+          "founder": "g012-i031"
+        },
+        "distinct_parent_range": [
+          11,
+          19
+        ],
+        "average_selection_scores_by_role": {
+          "elite": 1692.080808080808,
+          "mutation": 1639.0724486241727,
+          "immigrant": 933.2777777777778
+        },
+        "exploratory_rank_correlation_score_vs_action": -0.22282228763837789,
+        "exploratory_rank_correlation_score_vs_founder": 0.7082442061724752
+      }
+    },
+    {
+      "run_id": "phase76-evolution-b",
+      "initial": 1367.12,
+      "final": 2152.92,
+      "relative_improvement": 0.5747849493826438,
+      "generation_minus_0": 99,
+      "primary": true,
+      "score": {
+        "pairs": 200,
+        "mean_difference": 785.8,
+        "interval_95": [
+          586.1195,
+          990.6829999999997
+        ],
+        "positive": 141,
+        "ties": 0,
+        "negative": 59
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": 0.44358305230368317,
+        "interval_95": [
+          0.3358776570951722,
+          0.5520958299102718
+        ],
+        "positive": 141,
+        "ties": 0,
+        "negative": 59
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": 55.895,
+        "interval_95": [
+          42.899875,
+          69.025
+        ],
+        "positive": 146,
+        "ties": 0,
+        "negative": 54
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": 0.195,
+        "interval_95": [
+          0.11,
+          0.275
+        ],
+        "positive": 58,
+        "ties": 123,
+        "negative": 19
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": 0.05,
+        "interval_95": [
+          0.02,
+          0.085
+        ],
+        "positive": 11,
+        "ties": 188,
+        "negative": 1
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "training_games": 12800,
+      "training_steps": 2003264,
+      "transitions": 99,
+      "training_natural_ends": 12800,
+      "training_caps": 0,
+      "independent_games": 1000,
+      "independent_steps": 166927,
+      "training_best_record": {
+        "id": "g089-game00072",
+        "generation": 89,
+        "individual_id": "g089-i018",
+        "score": 11412,
+        "max_tile": 1024,
+        "step": 667
+      },
+      "training_top_tile_record": {
+        "id": "g089-game00072",
+        "generation": 89,
+        "individual_id": "g089-i018",
+        "score": 11412,
+        "max_tile": 1024,
+        "tile_reached": 1024,
+        "step": 520
+      },
+      "highest_independent_score": 7572,
+      "highest_independent_tile": 512,
+      "diversity": {
+        "early_10_mean_score": 1103.025,
+        "late_10_mean_score": 2021.7125,
+        "largest_generation_mean": [
+          2288.09375,
+          99
+        ],
+        "early_10_mean_moves": 121.171875,
+        "late_10_mean_moves": 186.06875,
+        "action_disagreement": [
+          0.7138282732447818,
+          0.09262333965844402
+        ],
+        "mean_l2": [
+          17.572140175705247,
+          3.0627615337325524
+        ],
+        "final_unique_weights": 32,
+        "minimum_unique_weights": 32,
+        "final_founder_counts": {
+          "g000-i026": 30,
+          "g099-i030": 1,
+          "g099-i031": 1
+        },
+        "final_founder_share": 0.9375,
+        "final_hhi": 0.880859375,
+        "final_elite": {
+          "id": "g099-i000",
+          "parent": "g098-i010",
+          "founder": "g000-i026"
+        },
+        "distinct_parent_range": [
+          11,
+          19
+        ],
+        "average_selection_scores_by_role": {
+          "elite": 1650.6565656565656,
+          "mutation": 1629.9421804249391,
+          "immigrant": 953.4949494949495
+        },
+        "exploratory_rank_correlation_score_vs_action": -0.5963047308323176,
+        "exploratory_rank_correlation_score_vs_founder": 0.41626033346325914
+      }
+    },
+    {
+      "run_id": "phase76-evolution-c",
+      "initial": 947,
+      "final": 1832.12,
+      "relative_improvement": 0.9346568109820486,
+      "generation_minus_0": 99,
+      "primary": true,
+      "score": {
+        "pairs": 200,
+        "mean_difference": 885.12,
+        "interval_95": [
+          749.64,
+          1029.5404999999998
+        ],
+        "positive": 173,
+        "ties": 0,
+        "negative": 27
+      },
+      "log1p_score": {
+        "pairs": 200,
+        "mean_difference": 0.7035742441470889,
+        "interval_95": [
+          0.6075734666053166,
+          0.7992410082832606
+        ],
+        "positive": 173,
+        "ties": 0,
+        "negative": 27
+      },
+      "moves": {
+        "pairs": 200,
+        "mean_difference": 65.455,
+        "interval_95": [
+          56.255,
+          74.95012499999999
+        ],
+        "positive": 173,
+        "ties": 0,
+        "negative": 27
+      },
+      "reach_256": {
+        "pairs": 200,
+        "mean_difference": 0.205,
+        "interval_95": [
+          0.14,
+          0.27
+        ],
+        "positive": 47,
+        "ties": 147,
+        "negative": 6
+      },
+      "reach_512": {
+        "pairs": 200,
+        "mean_difference": 0.015,
+        "interval_95": [
+          0.0,
+          0.035
+        ],
+        "positive": 3,
+        "ties": 197,
+        "negative": 0
+      },
+      "reach_1024": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "reach_2048": {
+        "pairs": 200,
+        "mean_difference": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "ties": 200,
+        "negative": 0
+      },
+      "training_games": 12800,
+      "training_steps": 1885215,
+      "transitions": 99,
+      "training_natural_ends": 12800,
+      "training_caps": 0,
+      "independent_games": 1000,
+      "independent_steps": 149773,
+      "training_best_record": {
+        "id": "g076-game00054",
+        "generation": 76,
+        "individual_id": "g076-i013",
+        "score": 6464,
+        "max_tile": 512,
+        "step": 440
+      },
+      "training_top_tile_record": {
+        "id": "g006-game00105",
+        "generation": 6,
+        "individual_id": "g006-i026",
+        "score": 6192,
+        "max_tile": 512,
+        "tile_reached": 512,
+        "step": 320
+      },
+      "highest_independent_score": 6732,
+      "highest_independent_tile": 512,
+      "diversity": {
+        "early_10_mean_score": 1088.740625,
+        "late_10_mean_score": 1754.50625,
+        "largest_generation_mean": [
+          1912.4375,
+          98
+        ],
+        "early_10_mean_moves": 120.0171875,
+        "late_10_mean_moves": 168.44609375,
+        "action_disagreement": [
+          0.709084440227704,
+          0.11491935483870967
+        ],
+        "mean_l2": [
+          17.584005339774336,
+          3.3157522053924824
+        ],
+        "final_unique_weights": 32,
+        "minimum_unique_weights": 32,
+        "final_founder_counts": {
+          "g000-i020": 30,
+          "g099-i030": 1,
+          "g099-i031": 1
+        },
+        "final_founder_share": 0.9375,
+        "final_hhi": 0.880859375,
+        "final_elite": {
+          "id": "g099-i000",
+          "parent": "g098-i020",
+          "founder": "g000-i020"
+        },
+        "distinct_parent_range": [
+          12,
+          19
+        ],
+        "average_selection_scores_by_role": {
+          "elite": 1512.090909090909,
+          "mutation": 1505.460815047022,
+          "immigrant": 946.8787878787879
+        },
+        "exploratory_rank_correlation_score_vs_action": -0.6555074168778922,
+        "exploratory_rank_correlation_score_vs_founder": 0.5583314912458174
+      }
+    }
+  ],
+  "summary": {
+    "lineages": 3,
+    "positive": 3,
+    "negative": 0,
+    "zero": 0,
+    "intervals_entirely_positive": 3,
+    "intervals_entirely_negative": 0,
+    "mean_difference": 878.0533333333333,
+    "median_difference": 885.12,
+    "difference_range": [
+      785.8,
+      963.24
+    ],
+    "lineage_sd": 88.93082555184866,
+    "mean_relative_improvement": 0.8531058356583242,
+    "game_seeds_per_lineage": 200
+  },
+  "shared_seed_initial_boards_verified": 200,
+  "probe_mask_export_corrections": [
+    {
+      "step": 24,
+      "exported": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recomputed": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "step": 28,
+      "exported": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recomputed": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "step": 32,
+      "exported": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recomputed": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "step": 40,
+      "exported": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recomputed": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "step": 48,
+      "exported": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recomputed": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "step": 52,
+      "exported": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "recomputed": [
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "unique_individual_rng_seeds": 9303,
+  "shared_probe_directions": {
+    "phase76-evolution-a": {
+      "0": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        1
+      ],
+      "24": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        0,
+        1
+      ],
+      "49": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        0,
+        1
+      ],
+      "74": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        0,
+        1
+      ],
+      "99": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        0,
+        1
+      ]
+    },
+    "phase76-evolution-b": {
+      "0": [
+        3,
+        0,
+        3,
+        2,
+        0,
+        1,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        2,
+        3,
+        0,
+        3,
+        1
+      ],
+      "24": [
+        3,
+        0,
+        3,
+        2,
+        2,
+        1,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        1
+      ],
+      "49": [
+        3,
+        0,
+        3,
+        2,
+        0,
+        1,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3
+      ],
+      "74": [
+        3,
+        0,
+        3,
+        2,
+        0,
+        1,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "99": [
+        3,
+        0,
+        3,
+        3,
+        0,
+        1,
+        3,
+        3,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        3
+      ]
+    },
+    "phase76-evolution-c": {
+      "0": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        3
+      ],
+      "24": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        3,
+        2,
+        3
+      ],
+      "49": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        0,
+        3,
+        3,
+        2,
+        3
+      ],
+      "74": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "99": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ]
+    }
+  },
+  "inter_lineage_probe_action_disagreement": [
+    {
+      "left": "phase76-evolution-a",
+      "right": "phase76-evolution-b",
+      "initial": 0.7058823529411765,
+      "final": 0.7647058823529411
+    },
+    {
+      "left": "phase76-evolution-a",
+      "right": "phase76-evolution-c",
+      "initial": 0.5882352941176471,
+      "final": 0.9411764705882353
+    },
+    {
+      "left": "phase76-evolution-b",
+      "right": "phase76-evolution-c",
+      "initial": 0.5882352941176471,
+      "final": 0.47058823529411764
+    }
+  ],
+  "phase75_reference": {
+    "initial": 1397.3,
+    "final": 2061.74,
+    "generation_minus_0": 99,
+    "primary": true,
+    "score": {
+      "pairs": 200,
+      "mean_difference": 664.44,
+      "interval_95": [
+        494.858,
+        835.7459999999995
+      ],
+      "positive": 144,
+      "ties": 0,
+      "negative": 56
+    },
+    "log1p_score": {
+      "pairs": 200,
+      "mean_difference": 0.3835277415925167,
+      "interval_95": [
+        0.28295419410530437,
+        0.4826194044841953
+      ],
+      "positive": 144,
+      "ties": 0,
+      "negative": 56
+    },
+    "moves": {
+      "pairs": 200,
+      "mean_difference": 46.615,
+      "interval_95": [
+        35.324625000000005,
+        57.87
+      ],
+      "positive": 145,
+      "ties": 0,
+      "negative": 55
+    },
+    "reach_256": {
+      "pairs": 200,
+      "mean_difference": 0.22,
+      "interval_95": [
+        0.135,
+        0.305
+      ],
+      "positive": 62,
+      "ties": 120,
+      "negative": 18
+    },
+    "reach_512": {
+      "pairs": 200,
+      "mean_difference": 0.035,
+      "interval_95": [
+        0.01,
+        0.06
+      ],
+      "positive": 7,
+      "ties": 193,
+      "negative": 0
+    },
+    "reach_1024": {
+      "pairs": 200,
+      "mean_difference": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "ties": 200,
+      "negative": 0
+    },
+    "reach_2048": {
+      "pairs": 200,
+      "mean_difference": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "ties": 200,
+      "negative": 0
+    }
+  }
+}

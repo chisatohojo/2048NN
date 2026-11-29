@@ -1,0 +1,20 @@
+[
+  {
+    "run_id": "phase76-evolution-a",
+    "cli_verified": true,
+    "generations": 100,
+    "shared_seeds": 200
+  },
+  {
+    "run_id": "phase76-evolution-b",
+    "cli_verified": true,
+    "generations": 100,
+    "shared_seeds": 200
+  },
+  {
+    "run_id": "phase76-evolution-c",
+    "cli_verified": true,
+    "generations": 100,
+    "shared_seeds": 200
+  }
+]

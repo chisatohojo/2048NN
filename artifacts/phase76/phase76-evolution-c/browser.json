@@ -1,0 +1,37 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "generations_available": 100,
+  "training_initial_boards_compared": 13,
+  "training_progressed_boards_compared": 13,
+  "training_final_boards_compared": 1,
+  "training_zoom_and_restore": true,
+  "generation_comparison": [
+    99,
+    0
+  ],
+  "median_switch_to_eight_boards_ms": 115.73270009830594,
+  "independent_seed_choices": 200,
+  "independent_final_boards_compared": 2,
+  "playback_and_seed_switch_verified": true,
+  "independent_champion_switch_verified": true,
+  "historical_record_games": [
+    "g076-game00054",
+    "g006-game00105"
+  ],
+  "video_seed_slot": 0,
+  "video_seed": "324518553658426726783156020622256",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "seconds": 12.84,
+    "frames": 321,
+    "verified": true,
+    "codec": "VP8",
+    "sha256": "15f3b46d23519bdc7861ae558f0dba4b57fac1d4785c2a6aea382807440773a4"
+  },
+  "archive_inventory_unchanged": true,
+  "read_only_http": true
+}

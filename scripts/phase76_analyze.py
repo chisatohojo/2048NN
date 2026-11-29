@@ -32,15 +32,24 @@ def read_probes():
     frames = decode_game(prior["game"], 12000)
     require([x["step"] for x in data["probes"]] == list(range(0, 65, 4)), "Invalid probe schedule")
     probes = []
+    corrections = []
     for item in data["probes"]:
         board = tuple(item["board"])
         legal = [move(board, action)[2] for action in range(4)]
         require(
-            frames[item["step"]]["board"] == list(board) and any(legal) and legal == item["legal"],
-            "Probe board or legal move mask mismatch",
+            frames[item["step"]]["board"] == list(board) and any(legal),
+            "Probe board does not match its recorded game",
         )
+        if legal != item["legal"]:
+            # The export passed a JSON list into rules.move(), which compares its
+            # tuple output against the input to decide if a move changed the board.
+            exported = [move(item["board"], action)[2] for action in range(4)]
+            require(item["legal"] == exported, "Unexpected probe mask discrepancy")
+            corrections.append(
+                {"step": item["step"], "exported": item["legal"], "recomputed": legal}
+            )
         probes.append((board, legal))
-    return probes
+    return probes, corrections
 
 
 def action_profile(person, probes):
@@ -157,7 +166,8 @@ def main():
     final = pair(ROOT / "study-final", 0, 0)
     frozen = pair(ROOT / "all-champions", 0, 0)
     require(final is not None and frozen is not None, "Study is incomplete")
-    probes = read_probes()
+    probes, corrections = read_probes()
+    print(f"Validated {len(probes)} fixed boards; corrected {len(corrections)} masks", flush=True)
     comparisons, profiles = [], {}
     initial_boards = None
     all_policy_seeds = set()
@@ -227,6 +237,7 @@ def main():
             "lineages": comparisons,
             "summary": compare_summary(comparisons),
             "shared_seed_initial_boards_verified": len(initial_boards),
+            "probe_mask_export_corrections": corrections,
             "unique_individual_rng_seeds": len(all_policy_seeds),
             "shared_probe_directions": profiles,
             "inter_lineage_probe_action_disagreement": inter_lineage_actions,
