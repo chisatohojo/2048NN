@@ -1,0 +1,72 @@
+{
+  "baseline_commit": "403a018923d945d98817b3a85d131fc035b59b80",
+  "source_commit": "dfeb53f147ecb6b5cee7b9c198258eae6a967dc4",
+  "complete": true,
+  "archive": {
+    "evaluation_games": 3000,
+    "id": "study-final",
+    "models": {
+      "ga-899": "ee2bcac38f9d00604948b7e1b196370ee741a9ce8b4affa7758727a14c50ab98",
+      "legacy-0": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+      "legacy-1": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+      "legacy-2": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+      "legacy-3": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+      "legacy-4": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9",
+      "neural-1-final-1": "d80d9f3be8fc968d9b9e35bfbfbeb1a48005c885d764317f9100c78ea1fb6da1",
+      "neural-1-final-2": "d80d9f3be8fc968d9b9e35bfbfbeb1a48005c885d764317f9100c78ea1fb6da1",
+      "neural-1-initial-1": "d40e1a08094f9b1420882f216061a0a6f38ed9a2eb1d7b50d63fc966576e6641",
+      "neural-2-final-1": "a92cca2a0facd1443f1a4751f2ca740d46a154481fb089d23e84a554f244d2e7",
+      "neural-2-final-2": "a92cca2a0facd1443f1a4751f2ca740d46a154481fb089d23e84a554f244d2e7",
+      "neural-2-initial-1": "e9bcac3466b11b35fa5be09e4f609521e4179a919f6b460eb98a33487b0e36b5",
+      "neural-3-final-1": "0a8b808ca77654edb174888ee63dcee7f15e91aa8c042599b6d163ee13f6c177",
+      "neural-3-final-2": "0a8b808ca77654edb174888ee63dcee7f15e91aa8c042599b6d163ee13f6c177",
+      "neural-3-initial-1": "bcd55060b1900cf77a68cfd8f2b7d12c35cecb14a8d12507fcb6993ef2affaad"
+    },
+    "plan": "7ae448afdfd5660ed0f4127dcde9dea11c71d2559476b633173c7738c12fb7c8",
+    "source": "dfeb53f147ecb6b5cee7b9c198258eae6a967dc4",
+    "technical_seconds": 50.454999999608845,
+    "train_games": 3000
+  },
+  "protected": {
+    "legacy": 130902,
+    "phase70_to_78": 335835,
+    "phase79": 110722,
+    "protected": 577459,
+    "prior_manifest_sha256": "9312aec704c6808bf4a46c53c46c0d518b79b33b8fedc87bff4125c18be4689f",
+    "phase79_manifest_sha256": "09946589f94bdc74da7e71394943096d14ec9280ad4792d4527352a5dd9ab178",
+    "unchanged": true
+  },
+  "readme_prefix_unchanged": true,
+  "baseline_tests": {
+    "tests": 620,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 63,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "final_tests": {
+    "tests": 628,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 64,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "verified_training_games": 3000,
+  "verified_evaluation_games": 3000,
+  "phase_total_seconds_at_audit": 3485.5505645275116,
+  "artifacts_bytes_at_audit": 251175612,
+  "original_phase_epoch": 1796039604.9846761,
+  "prior_active_window_seconds": 3235,
+  "resumed_audit_seconds": 250.5505645275116,
+  "wall_seconds_from_original_epoch": 36892.96774840355,
+  "active_technical_and_study_seconds": 417.8459999996703,
+  "report_links_verified": 25
+}

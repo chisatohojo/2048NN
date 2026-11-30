@@ -1,0 +1,11 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "conditions": 15,
+  "seeds": 200,
+  "boards_compared": 8,
+  "paired_training_depth_ga_and_records": true,
+  "read_only": true
+}

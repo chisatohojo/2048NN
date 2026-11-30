@@ -1,0 +1,9 @@
+{
+  "legacy": 130902,
+  "phase70_to_78": 335835,
+  "phase79": 110722,
+  "protected": 577459,
+  "prior_manifest_sha256": "9312aec704c6808bf4a46c53c46c0d518b79b33b8fedc87bff4125c18be4689f",
+  "phase79_manifest_sha256": "09946589f94bdc74da7e71394943096d14ec9280ad4792d4527352a5dd9ab178",
+  "unchanged": true
+}

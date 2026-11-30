@@ -1696,3 +1696,16 @@ Phase 7.6、7.8、7.9のアーカイブを読み取り専用でつなぎます�
 「歴代記録」から最高得点と1024以上の到達ゲームを、「独立評価」から保存済み代表個体の
 共通seed比較を開けます。起動には3つのrunの保存データと集計結果が必要です。
 [Phase 7.9 報告書](docs/phase79-report.md)
+
+## Phase 7.10のAfterstate TDを観戦する
+
+リポジトリ直下で起動し、[ローカルのEVOLUTION ARENA](http://127.0.0.1:18764/)を
+開きます。Phase 7.10の照合済み記録を読み込みます。
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.phase710_view --port 18764
+```
+
+学習曲線、学習途中と最高記録、未学習・学習済みの1手、同じ重みでの1手・2手、
+GAおよび第一世代の共通seedリプレイを確認できます。
+[Phase 7.10 報告書](docs/phase710-report.md)
