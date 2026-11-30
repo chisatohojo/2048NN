@@ -122,7 +122,8 @@ def diagnose(plan, growth, evaluation):
     for start in range(0, len(rows), 100):
         cohort = rows[start : start + 100]
         games = sum(row["games"] for row in cohort)
-        high = {str(t): sum(row["reached"][str(t)] for row in cohort) for t in (1024, 2048)}
+        reach = [{int(tile): n for tile, n in row["reached"].items()} for row in cohort]
+        high = {str(t): sum(counts[t] for counts in reach) for t in (1024, 2048)}
         blocks.append(
             {
                 "first_generation": start,

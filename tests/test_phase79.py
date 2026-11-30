@@ -57,6 +57,7 @@ def test_partial_block_uses_observed_denominator_and_founders_span_archives():
         }
         for g in range(102)
     ]
+    rows[-1]["reached"] = {1024: 0, 2048: 0}
     ancestry = [
         {"id": "g099-i001", "parent_id": None},
         {"id": "g100-i000", "parent_id": "g099-i001"},

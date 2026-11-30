@@ -1,0 +1,25 @@
+{
+  "registered_source_commit": "991754a145b984243da9a95892e8314c2b87a445",
+  "parent_source_commit": "7bdc18eb042811cccb138b0ad394d7a2a38d33f3",
+  "parent_id": "phase78-evolution-b-500g",
+  "parent_boundary_games_replayed": 128,
+  "checkpoint_hashes": {
+    "population_sha256": "a76bacc321c376a5f1be49f58c2fffa323480239615f186de847cac93df6f5c6",
+    "result_sha256": "67db23a531e695b4e0c22a97dd56764a311aa647962ec180964983c63a327fd3",
+    "final_sha256": "daa4d229c95dd8fa32ceafff54e7f3a37708ab54f694031ead4ee4939d7d1f50",
+    "study_final_sha256": "1e2fab5101a27bc353b00d82997f3b8d86713d0ad95120fb16a70fac4cddb2c3"
+  },
+  "parent_completed_before_reproduction": true,
+  "parent_founder_counts": {
+    "founder:g000-i026": 30,
+    "founder:g499-i030": 1,
+    "founder:g499-i031": 1
+  },
+  "initial_child_population_sha256": "8147b76256ca7516dc36eecf06355ede0e955cd18aff9abe11cbb985971ca6a1",
+  "initial_child_rng_sha256": "65e7bfbac3e7c8962245ffc802dce26ffaba808e7875e577da21c2004a61835a",
+  "parent_unchanged": true,
+  "uninterrupted_equals_resumed": true,
+  "technical_games_compared": 64,
+  "technical_games_executed": 128,
+  "committed_files_preserved_on_resume": 80
+}

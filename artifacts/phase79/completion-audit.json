@@ -1,0 +1,91 @@
+{
+  "baseline_commit": "db5db7f2d27479357c3cd6887ed1a54782a6cb72",
+  "preregistered_commit": "991754a145b984243da9a95892e8314c2b87a445",
+  "complete": true,
+  "completed_generation": 899,
+  "archive": {
+    "champions_sha256": "97e7870bf64d8219bc0103da87cb838250d7083ded5f70ba0616edce5a6bbbe9",
+    "first_generation": 500,
+    "id": "study-final",
+    "independent_games": 1600,
+    "independent_sha256": "5a44eb6d2e2c51f6949889be64dd33944325b4932dd87804df37ab5849de023d",
+    "last_generation": 899,
+    "parent_checkpoint": {
+      "final_sha256": "daa4d229c95dd8fa32ceafff54e7f3a37708ab54f694031ead4ee4939d7d1f50",
+      "population_sha256": "a76bacc321c376a5f1be49f58c2fffa323480239615f186de847cac93df6f5c6",
+      "result_sha256": "67db23a531e695b4e0c22a97dd56764a311aa647962ec180964983c63a327fd3",
+      "study_final_sha256": "1e2fab5101a27bc353b00d82997f3b8d86713d0ad95120fb16a70fac4cddb2c3"
+    },
+    "parent_id": "phase78-evolution-b-500g",
+    "plan_sha256": "5befdf7267686e3f5fa9c8e78509f65c65ba1af3117be383029d8f2c309430c9",
+    "run_id": "phase79-evolution-b-900g",
+    "schema_version": 1,
+    "source_commit": "991754a145b984243da9a95892e8314c2b87a445",
+    "training_games": 51200,
+    "training_sha256": "10feac4d4da690ea646098d91b553599807dafd71c0250c740443140c7186fb8"
+  },
+  "completed_training_games_total": 115200,
+  "baseline_tests": {
+    "tests": 617,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 62,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "final_tests": {
+    "tests": 620,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 63,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "resources": [
+    {
+      "epoch_elapsed_seconds": 1486.4007346630096,
+      "evaluation_seconds": 42.27356919995509,
+      "independent": {
+        "commits": 1600,
+        "encode_ns": 44340900,
+        "game_compute_ns": 13752453600,
+        "hash_ns": 18393900,
+        "index_ns": 0,
+        "inference_ns": 4873399300,
+        "trace_encode_ns": 0,
+        "write_verify_ns": 27899835000
+      },
+      "python_sampled_peak_rss": 69156864,
+      "status": "complete",
+      "training": {
+        "commits": 52401,
+        "encode_ns": 5619570700,
+        "game_compute_ns": 486020146700,
+        "hash_ns": 1308030200,
+        "index_ns": 7112630600,
+        "inference_ns": 172744168900,
+        "trace_encode_ns": 0,
+        "write_verify_ns": 916637023300
+      },
+      "training_seconds": 1443.9480164998677
+    }
+  ],
+  "new_files_bytes_at_audit": 1797350601,
+  "phase_cumulative_seconds_at_audit": 5651.014403104782,
+  "protection": {
+    "legacy_files": 130902,
+    "phase70_to_78_files": 335835,
+    "phase78_files": 108484,
+    "unchanged": true,
+    "manifest_sha256": "9312aec704c6808bf4a46c53c46c0d518b79b33b8fedc87bff4125c18be4689f"
+  },
+  "readme_prefix_unchanged": true,
+  "report_links_verified": 29,
+  "verified_clips": 4
+}

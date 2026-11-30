@@ -46,7 +46,7 @@ def main():
             color=c,
             label=f"{tile}+",
         )
-    axes[3].legend(frameon=False)
+    axes[3].legend(loc="upper left", frameon=False)
     for idx, key, color in (
         (4, "fixed_board_action_disagreement", GREEN),
         (5, "mean_l2_distance", BLUE),

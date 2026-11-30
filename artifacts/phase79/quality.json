@@ -1,0 +1,13 @@
+{
+  "baseline_tests": 617,
+  "lint": true,
+  "changed_python_files": 12,
+  "legacy_format_findings": 67,
+  "all_legacy_findings_unchanged_from_base": true,
+  "new_format_findings": 0,
+  "wheel_path": "runs/phase79/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_bytes": 615274,
+  "wheel_sha256": "c6e871bf50cf0c898872c875dc93101a7c748953e91c97c93ee095410d238453",
+  "wheel_shared_lineage_asset_verified": true,
+  "baseline_wheel_verified": true
+}

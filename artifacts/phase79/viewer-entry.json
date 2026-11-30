@@ -1,0 +1,10 @@
+{
+  "cli_verified": true,
+  "run_id": "phase79-evolution-b-900g",
+  "generations": 900,
+  "independent_champions": 8,
+  "launch_seconds": 0.43963759997859597,
+  "full_catalog_ms": 12.03400013037026,
+  "partial_catalog_ms": 1.158999977633357,
+  "detail_ms": 1.6876000445336103
+}
