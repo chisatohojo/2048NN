@@ -1,0 +1,15 @@
+{
+  "plan_sha256": "7ae448afdfd5660ed0f4127dcde9dea11c71d2559476b633173c7738c12fb7c8",
+  "source_sha256": {
+    "src/learning_2048/afterstate/__init__.py": "14893788b0b840c2e4a9e6c6f42371cef20107301e346e1657d1dc58ea9e0f76",
+    "src/learning_2048/afterstate/game.py": "a25244f44baf847db9a0485274019a6e75b1b4b1065c007ff8b7f04c94e5b106",
+    "src/learning_2048/afterstate/search.py": "f7eb7ac33bcf60572180c780bd59fcd3f3fd858868c0a068071a8be910fabc9c",
+    "src/learning_2048/afterstate/training.py": "a8df67357e8db9cb4075da11af583a8938ef458ccc52c3516bfed639074077b0",
+    "src/learning_2048/afterstate/value.py": "b746caf71b02e27b323bff9f4afca6be62d5dc6b5841542b892a2354f30ebc49",
+    "scripts/phase710_config.py": "befc00364e128d8326b3e449a1e0d13dc9728c68986df105a242686dc264432a",
+    "scripts/phase710_experiment.py": "d802fef23159d460d94746a2282324b96e0610f09e3b0e47e15fb1bd764befc9",
+    "scripts/phase710_monitor.py": "b843835e52d745e1462a6b2270287f0b5254ebdbbdce8bec0b509051696cfccf",
+    "scripts/phase710_run.py": "dc678be90385c6611c2b5e82fb19ac70fac719a74091ee5ffb597115f79080d8",
+    "tests/test_phase710.py": "775b3859adfc35ce9f6a3f0cee2710f79e216c4592d07888c02ac8ac9a6f7982"
+  }
+}
