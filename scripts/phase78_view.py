@@ -81,6 +81,12 @@ def study_server(plan, port):
     )
     combined = CombinedArchive(PARENT, RUN, old, plan, 499)
     independent = IndependentArchive(RUN, plan, selection)
+    return archived_server(RUN, plan, combined, independent, growth, ARTIFACTS, "7.8", port)
+
+
+def archived_server(run, plan, combined, independent, growth, artifacts, phase, port):
+    count = combined.last + 1
+    games = sum(row["games"] for row in growth["generations"])
     records = growth["score_and_tile_records"]
     highs = growth["high_tile_games"]
     known_highs = {r["id"] for r in records["tile"]}
@@ -107,17 +113,23 @@ def study_server(plan, port):
             "founders": item["diversity"]["founder_descendants"],
             "max_founder_share": item["diversity"]["max_founder_share"],
             "disagreement": item["diversity"]["fixed_board_action_disagreement"],
+            **(
+                {"archive_label": combined.select(item["generation"]).root.name}
+                if phase != "7.8"
+                else {}
+            ),
         }
         for item in growth["generations"]
     ]
     del growth
-    live = SweepLive(RUN_ID, 32, 1)
-    live.data.update(finished=True, completed_games=64000, completed_generations=500)
-    server = make_server(RUN, plan, live, None, port)
+    live = SweepLive(run.name, 32, 1)
+    live.data.update(finished=True, completed_games=games, completed_generations=count)
+    server = make_server(run, plan, live, None, port)
+    independent_link = '<a href="/independent">独立評価</a>' if independent else ""
     nav = (
-        '<nav class="study-links"><a href="/">Phase 7.8 概要</a>'
-        '<a href="/records">歴代記録・1024以上</a><a href="/independent">独立評価</a>'
-        '<a href="/growth-chart">500世代の成長曲線</a></nav>'
+        f'<nav class="study-links"><a href="/">Phase {phase} 概要</a>'
+        f'<a href="/records">歴代記録・1024以上</a>{independent_link}'
+        f'<a href="/growth-chart">{count}世代の成長曲線</a></nav>'
     ).encode()
 
     class Handler(server.RequestHandlerClass):
@@ -130,12 +142,27 @@ def study_server(plan, port):
             route = parts.path
             try:
                 if route in ("/", "/records", "/independent"):
+                    if route == "/independent" and independent is None:
+                        raise KeyError("Independent evaluation is incomplete")
                     body = (STATIC / "study.html").read_text(encoding="utf-8")
-                    body = body.replace("PHASE 7.5", "PHASE 7.8").replace("Phase 7.5", "Phase 7.8")
-                    body = body.replace("100世代", "500世代").replace("12,800", "64,000")
-                    body = body.replace("5世代の代表個体", "6世代の代表個体").replace(
-                        "1,000", "1,200"
+                    body = body.replace("PHASE 7.5", f"PHASE {phase}").replace(
+                        "Phase 7.5", f"Phase {phase}"
                     )
+                    body = body.replace("100世代", f"{count}世代").replace("12,800", f"{games:,}")
+                    if independent is not None:
+                        models = len(independent.people)
+                        body = body.replace("5世代の代表個体", f"{models}世代の代表個体").replace(
+                            "1,000", f"{models * len(plan['independent_seeds']):,}"
+                        )
+                    else:
+                        body = body.replace('<a href="/independent">独立評価</a>', "")
+                        body = body.replace(
+                            'href="/independent"><h3>独立評価</h3>',
+                            'hidden href="/independent"><h3>独立評価</h3>',
+                        ).replace(
+                            "独立評価は5世代の代表個体、共通200 seed、1,000ゲーム。",
+                            "独立評価は未完了です。",
+                        )
                     body = body.replace("歴代記録</h3>", "歴代記録と1024以上</h3>")
                     self.send(200, "text/html; charset=utf-8", body.encode())
                 elif route == "/replay":
@@ -150,7 +177,10 @@ def study_server(plan, port):
                     )
                     body = body.replace(
                         b"</head>",
-                        b'<script src="/phase78-lineage.js" defer></script></head>',
+                        (
+                            f'<script src="/phase78-lineage.js" data-generations="{count}" '
+                            "defer></script></head>"
+                        ).encode(),
                         1,
                     )
                     self.send(200, "text/html; charset=utf-8", body)
@@ -173,13 +203,13 @@ def study_server(plan, port):
                 elif route == "/study.js":
                     self.send(200, "text/javascript; charset=utf-8", replay_js())
                 elif route == "/growth-chart":
-                    self.send(200, "image/png", (ARTIFACTS / "growth.png").read_bytes())
+                    self.send(200, "image/png", (artifacts / "growth.png").read_bytes())
                 elif route in ("/api/catalog", "/api/latest"):
                     if route.endswith("latest"):
-                        self.json(combined.catalog(499, 1))
+                        self.json(combined.catalog(combined.last, 1))
                     else:
                         offset = max(0, int(args.get("offset", ["0"])[0]))
-                        limit = max(1, min(500, int(args.get("limit", ["500"])[0])))
+                        limit = max(1, min(count, int(args.get("limit", [str(count)])[0])))
                         self.json(combined.catalog(offset, limit))
                 elif route.startswith("/api/generation/"):
                     number = int(route.rsplit("/", 1)[1])
@@ -191,8 +221,12 @@ def study_server(plan, port):
                     combined.select(number)
                     self.json({"schema_version": 1, **compact[number], "people": ancestry[number]})
                 elif route == "/api/independent/catalog":
+                    if independent is None:
+                        raise KeyError("Independent evaluation is incomplete")
                     self.json(independent.catalog())
                 elif route == "/api/independent/game":
+                    if independent is None:
+                        raise KeyError("Independent evaluation is incomplete")
                     self.json(independent.game(int(args["generation"][0]), int(args["slot"][0])))
                 elif route == "/api/study/records":
                     self.json({"schema_version": 1, "seed_role": "selection", **records})

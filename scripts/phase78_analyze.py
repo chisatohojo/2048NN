@@ -73,47 +73,57 @@ def high_tilegames(rows, cap):
     return selected
 
 
-def extend_summary(plan, parent, old, probes):
-    keys = layout(RUN, "results")
-    last = FIRST + len(keys) - 1
-    require(keys == [(g, 0) for g in range(FIRST, last + 1)], "Continuation generation gap")
-    population, roots, rng = parent_transition(*parent)
-    previous_records = parent[0]["population"]
-    reference = old["generations"]
+def summarize_parent(old, cap):
+    if "founder_history" in old:
+        return old["founder_history"], old["high_tile_games"]
     inherited_history = {}
     old_people = {}
     for p in old["ancestry"]:
         parent_id = p["parent_id"]
         old_people[p["id"]] = old_people[parent_id] if parent_id else f"founder:{p['id']}"
     previous = []
-    for r in reference:
+    for r in old["generations"]:
         g = r["generation"]
         people = [p for p in old["ancestry"] if p["generation"] == g]
         mapping = {p["id"]: old_people[p["id"]] for p in people}
         note_founders(mapping, g, inherited_history)
         r["elite"] = elite_history(previous, people, mapping)
         previous = people
-    founders = inherited_history
-    running = {
-        "score": old["score_and_tile_records"]["score"][-1]["score"],
-        "tile": old["score_and_tile_records"]["tile"][-1]["tile_reached"],
-    }
     high_tiles = []
-    for row in reference:
+    for row in old["generations"]:
         if row["reached"]["1024"]:
             g = row["generation"]
             high_tiles.extend(
                 high_tilegames(
                     [pair(game_folder(PARENT, g), g, s) for s in range(128)],
-                    plan["step_cap"],
+                    cap,
                 )
             )
+    return inherited_history, high_tiles
+
+
+def extend_summary(plan, parent, old, probes, *, root=RUN, parent_id=PARENT.name, first=FIRST):
+    keys = layout(root, "results")
+    last = first + len(keys) - 1
+    require(keys == [(g, 0) for g in range(first, last + 1)], "Continuation generation gap")
+    population, roots, rng = parent_transition(*parent)
+    previous_records = parent[0]["population"]
+    reference = old["generations"]
+    require(
+        len(reference) == first and reference[-1]["generation"] == first - 1,
+        "Parent summaries do not end at the continuation boundary",
+    )
+    founders, high_tiles = summarize_parent(old, plan["step_cap"])
     record_log = old["score_and_tile_records"]
+    running = {
+        "score": record_log["score"][-1]["score"],
+        "tile": record_log["tile"][-1]["tile_reached"],
+    }
     digest = sha256()
     new, ancestry = [], old["ancestry"]
     for g, _ in keys:
-        saved = pair(RUN / "populations", g, 0)
-        result = pair(RUN / "results", g, 0)
+        saved = pair(root / "populations", g, 0)
+        result = pair(root / "results", g, 0)
         expected = [p.record() for p in population]
         expected_events = [event("generation_transition", generation=g), *lineage(population)]
         require(
@@ -126,8 +136,8 @@ def extend_summary(plan, parent, old, probes):
             "Continuation ancestry, genome, event or RNG mismatch",
         )
         digest.update(encode({k: saved[k] for k in ("population", "rng", "events", "founders")}))
-        path = game_folder(RUN, g)
-        seeds = plan["generation_seeds"][g - FIRST]
+        path = game_folder(root, g)
+        seeds = plan["generation_seeds"][g - first]
         slots = [(g, n) for n in range(128)]
         require(layout(path.parent, path.name) == slots, "Continuation tape gap")
         rows = []
@@ -154,7 +164,7 @@ def extend_summary(plan, parent, old, probes):
         }
         require(semantic_result(result) == semantic_result(expected_result), "Generation summary")
         require(
-            pair(RUN / "index", g, 0) == generation_index(saved, result, rows, seeds),
+            pair(root / "index", g, 0) == generation_index(saved, result, rows, seeds),
             "Replay index mismatch",
         )
         digest.update(encode(semantic_result(result)))
@@ -181,7 +191,7 @@ def extend_summary(plan, parent, old, probes):
         fitness = [p["fitness"] for p in assessments.values()]
         sizes = {
             category: sum(
-                (RUN / category / f"{g:05d}-00000.{suffix}").stat().st_size
+                (root / category / f"{g:05d}-00000.{suffix}").stat().st_size
                 for suffix in ("data", "commit")
             )
             for category in ("populations", "results", "index")
@@ -208,7 +218,7 @@ def extend_summary(plan, parent, old, probes):
             population, roots = advance(population, assessments, rng, roots)
         if (g + 1) % 10 == 0:
             print(f"Audited through generation {g}", flush=True)
-    final = pair(RUN / "final", 0, 0)
+    final = pair(root / "final", 0, 0)
     if final is not None:
         require(
             final["last_generation"] == last
@@ -220,9 +230,9 @@ def extend_summary(plan, parent, old, probes):
         )
     return {
         "schema_version": 1,
-        "parent_id": PARENT.name,
+        "parent_id": parent_id,
         "generations": reference + new,
-        "first_new_generation": FIRST,
+        "first_new_generation": first,
         "last_verified_generation": last,
         "new_transitions_verified": len(new),
         "training_sha256": digest.hexdigest(),
@@ -233,9 +243,18 @@ def extend_summary(plan, parent, old, probes):
     }
 
 
-def independent(plan, final):
-    selection, _ = champions(plan)
-    require(pair(RUN / "champions", 0, 0) == selection, "Frozen independent selection mismatch")
+def independent(
+    plan,
+    final,
+    *,
+    root=RUN,
+    select=champions,
+    primary=(99, 499),
+    comparisons=((0, 499), (0, 99), *((99, g) for g in GENERATIONS[2:-1])),
+    tiles=(512, 1024, 2048),
+):
+    selection, _ = select(plan)
+    require(pair(root / "champions", 0, 0) == selection, "Frozen independent selection mismatch")
     seeds = plan["independent_seeds"]
     indices = new_rng(plan["bootstrap_seed"]).integers(
         0, len(seeds), size=(plan["bootstrap_replicates"], len(seeds))
@@ -247,12 +266,12 @@ def independent(plan, final):
         g = info["generation"]
         name = f"{g:05d}"
         require(
-            layout(RUN / "independent", name) == [(g, slot) for slot in range(len(seeds))],
+            layout(root / "independent", name) == [(g, slot) for slot in range(len(seeds))],
             "Independent comparison game gap",
         )
         games, boards = [], []
         for slot, seed in enumerate(seeds):
-            row = pair(RUN / "independent" / name, g, slot)
+            row = pair(root / "independent" / name, g, slot)
             check_evaluation(row, info, slot, seed)
             game = row["game"]
             boards.append(decode_game(game, plan["step_cap"])[0]["board"])
@@ -262,15 +281,12 @@ def independent(plan, final):
             reference = boards
         else:
             require(boards == reference, "Independent starting boards differ")
-        evaluation.append({**info, **summary(games, (512, 1024, 2048))})
+        evaluation.append({**info, **summary(games, tiles)})
         metrics[g] = {
             "score": [r["score"] for r in games],
             "log1p_score": [math.log1p(r["score"]) for r in games],
             "moves": [r["step_count"] for r in games],
-            **{
-                f"reach_{tile}": [r["max_tile"] >= tile for r in games]
-                for tile in (512, 1024, 2048)
-            },
+            **{f"reach_{tile}": [r["max_tile"] >= tile for r in games] for tile in tiles},
         }
     require(
         final["independent_sha256"] == digest.hexdigest()
@@ -278,7 +294,7 @@ def independent(plan, final):
         "Independent evaluation digest differs",
     )
     differences = {}
-    for left, right in ((99, 499), (0, 499), (0, 99), *((99, g) for g in GENERATIONS[2:-1])):
+    for left, right in (primary, *comparisons):
         delta = {
             name: paired_delta(values, metrics[right][name], indices)
             for name, values in metrics[left].items()
@@ -287,7 +303,7 @@ def independent(plan, final):
             **delta,
             "relative_improvement": delta["score"]["mean_difference"]
             / mean(metrics[left]["score"]),
-            "primary": (left, right) == (99, 499),
+            "primary": (left, right) == primary,
         }
     return {
         "schema_version": 1,
@@ -300,17 +316,17 @@ def independent(plan, final):
     }
 
 
-def verify_partial(plan, growth):
+def verify_partial(plan, growth, *, root=RUN, first=FIRST, last=LAST, select=champions):
     """Verify sealed games if a budget stops the study before the final marker."""
     verified = growth["last_verified_generation"]
     pending = verified + 1
     count = 0
-    if pending <= LAST:
-        path = game_folder(RUN, pending)
+    if pending <= last:
+        path = game_folder(root, pending)
         keys = layout(path.parent, path.name)
         if keys:
-            state = pair(RUN / "populations", pending, 0)
-            seeds = plan["generation_seeds"][pending - FIRST]
+            state = pair(root / "populations", pending, 0)
+            seeds = plan["generation_seeds"][pending - first]
             require(keys == [(pending, slot) for slot in range(len(keys))], "Partial game gap")
             for g, slot in keys:
                 row = pair(path, g, slot)
@@ -325,24 +341,24 @@ def verify_partial(plan, growth):
                 )
                 decode_game(game, plan["step_cap"])
                 count += 1
-    expected = pair(RUN / "champions", 0, 0)
+    expected = pair(root / "champions", 0, 0)
     evaluations = {}
     if expected is not None:
-        reference, _ = champions(plan)
+        reference, _ = select(plan)
         require(reference == expected, "Partial evaluation selection differs")
         for info in expected["champions"]:
             g = info["generation"]
             folder = f"{g:05d}"
-            keys = layout(RUN / "independent", folder)
+            keys = layout(root / "independent", folder)
             require(keys == [(g, slot) for slot in range(len(keys))], "Partial evaluation gap")
             for _, slot in keys:
-                row = pair(RUN / "independent" / folder, g, slot)
+                row = pair(root / "independent" / folder, g, slot)
                 check_evaluation(row, info, slot, plan["independent_seeds"][slot])
                 decode_game(row["game"], plan["step_cap"])
             evaluations[str(g)] = len(keys)
     return {
         "last_completed_generation": verified,
-        "completed_continuation_games": 128 * max(0, verified - FIRST + 1),
+        "completed_continuation_games": 128 * max(0, verified - first + 1),
         "next_generation_verified_games": count,
         "independent_games_by_generation": evaluations,
         "registered_primary_reported": False,

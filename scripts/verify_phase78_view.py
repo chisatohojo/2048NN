@@ -91,7 +91,7 @@ def independent(page, url):
     page.screenshot(path=ARTIFACTS / "arena-independent.png")
 
 
-def record_check(page, url, high):
+def record_check(page, url, high, *, artifacts=ARTIFACTS):
     page.goto(url + "/records")
     page.wait_for_selector("#study-boards .card")
     ident = high["id"]
@@ -108,20 +108,31 @@ def record_check(page, url, high):
     ui.same_board(page, card + " .tile", high["before"]["board"])
     page.click("#study-next")
     ui.same_board(page, card + " .tile", high["after"]["board"])
-    page.screenshot(path=ARTIFACTS / "arena-high-tile.png")
+    page.screenshot(path=artifacts / "arena-high-tile.png")
 
 
-def clip(browser, url, name, *, left=None, record=None, start=None):
+def clip(
+    browser,
+    url,
+    name,
+    *,
+    left=None,
+    record=None,
+    start=None,
+    right=499,
+    root=ROOT,
+    artifacts=ARTIFACTS,
+):
     context = browser.new_context(
         viewport=ui.VIEW,
-        record_video_dir=ROOT / "video",
+        record_video_dir=root / "video",
         record_video_size={"width": 1280, "height": 720},
     )
     page = context.new_page()
     try:
         if left is not None:
             page.goto(url + "/independent")
-            page.wait_for_selector('[data-game-id="g499-eval00000"]')
+            page.wait_for_selector(f'[data-game-id="g{right:03d}-eval00000"]')
             page.select_option("#study-left", str(left))
             page.wait_for_selector(f'[data-game-id="g{left:03d}-eval00000"]')
         else:
@@ -138,7 +149,7 @@ def clip(browser, url, name, *, left=None, record=None, start=None):
         context.close()
     raw = Path(recording.path()).read_bytes()
     assert b"V_VP8" in raw[:8192]
-    with (ARTIFACTS / f"{name}.webm").open("xb") as handle:
+    with (artifacts / f"{name}.webm").open("xb") as handle:
         handle.write(raw)
     view = browser.new_page()
     try:

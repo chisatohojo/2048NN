@@ -13,7 +13,7 @@
   const ancestry = document.createElement("p");
   const chart = document.createElement("a");
   chart.href = "/growth-chart";
-  chart.textContent = "500世代の成長曲線";
+  chart.textContent = `${document.currentScript.dataset.generations ?? "500"}世代の成長曲線`;
   section.append(heading, stats, ancestry, chart);
   document.querySelector("main").append(section);
   let record;
@@ -22,7 +22,8 @@
   const paint = () => {
     if (!record || record.generation !== Number(generation.value)) return;
     const g = record.generation;
-    heading.textContent = `第${g}世代の創始系譜 · ${g < 100 ? "親run" : "継続run"}`;
+    const archive = record.archive_label ?? (g < 100 ? "親run" : "継続run");
+    heading.textContent = `第${g}世代の創始系譜 · ${archive}`;
     const share = (100 * record.max_founder_share).toFixed(2);
     const variance = (100 * record.disagreement).toFixed(2);
     stats.textContent = `最大系譜占有率 ${share}% · 固定17盤面の行動不一致率 ${variance}%`;
