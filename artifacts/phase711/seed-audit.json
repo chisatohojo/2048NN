@@ -1,0 +1,9 @@
+{
+  "legacy_intervals": 9109,
+  "legacy_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "prior_seeds": 9236,
+  "new_training_seeds": 15000,
+  "new_evaluation_seeds": 200,
+  "all_unique": 15410,
+  "overlap": 0
+}
