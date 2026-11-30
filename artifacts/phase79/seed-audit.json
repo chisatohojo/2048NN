@@ -1,0 +1,42 @@
+{
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "prior_registered_configs": {
+    "phase71-plan.json": 47,
+    "phase73-gate.json": 13,
+    "phase73-pilot.json": 81,
+    "phase74-benchmark.json": 41,
+    "phase74-ui.json": 9,
+    "phase75-plan.json": 602,
+    "phase76-plan.json": 1404,
+    "phase77-plan.json": 201,
+    "phase78-plan.json": 1803
+  },
+  "archived_run_plans": {
+    "gate-a": 13,
+    "gate-b": 13,
+    "gate-c": 13,
+    "pilot": 81,
+    "compare-1-1": 41,
+    "compare-1-4": 41,
+    "compare-1-8": 41,
+    "compare-2-1": 41,
+    "compare-2-4": 41,
+    "compare-2-8": 41,
+    "watch": 9,
+    "phase75-evolution-100g": 602,
+    "phase76-evolution-a": 602,
+    "phase76-evolution-b": 602,
+    "phase76-evolution-c": 602,
+    "phase77-lineage-cap-a": 602,
+    "phase77-lineage-cap-b": 602,
+    "phase77-lineage-cap-c": 602
+  },
+  "prior_distinct_registered_seeds": 4192,
+  "overlap": 0,
+  "training": 1600,
+  "independent": 200,
+  "technical": 2,
+  "bootstrap": 1,
+  "seed_schedule_sha256": "671898e05eb63d766b6c2d7702e9be96f84f15f8a0315e09960de0aca3283dc6"
+}
