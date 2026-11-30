@@ -1,0 +1,10 @@
+{
+  "previous_registered_configs": 10,
+  "previous_distinct_seeds": 5995,
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "new_training_seeds": 3000,
+  "new_shared_evaluation_seeds": 200,
+  "overlap": 0,
+  "including_separate_exploration_sampling_initialization_and_legacy_tie_stream": 3445
+}
