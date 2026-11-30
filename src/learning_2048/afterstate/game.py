@@ -5,6 +5,7 @@ import time
 import zlib
 
 import numpy as np
+from numba import njit
 
 from learning_2048.afterstate.search import choose, greedy, two_move
 from learning_2048.afterstate.value import tiles
@@ -22,6 +23,20 @@ def binary(raw):
 
 def unbinary(data):
     return base64.b64decode(data, validate=True)
+
+
+@njit(cache=True)
+def spawn_entry(afterstate, action, uniform_tile, uniform_cell):
+    board = spawn(afterstate, uniform_tile, uniform_cell)
+    index = -1
+    for cell in range(16):
+        if board[cell] != afterstate[cell]:
+            if index != -1:
+                raise ValueError("Multiple spawned tiles")
+            index = cell
+    if index < 0:
+        raise ValueError("Missing spawned tile")
+    return board, action | (index << 2) | ((board[index] == 2) << 6), np.max(board)
 
 
 class Game:
@@ -43,24 +58,19 @@ class Game:
     def done(self):
         return self.terminal or len(self.tape) == self.cap
 
-    def apply(self, action, choices):
+    def apply(self, action, choices, enumerate_next=candidates):
         after, rewards, legal = choices
         if self.done or action is None or not 0 <= action < 4 or not legal[action]:
             raise ValueError("Invalid recorded action")
         following = after[action]
-        board = spawn(following, *self.rng.random(2))
-        cells = np.flatnonzero(board != following)
-        if len(cells) != 1:
-            raise ValueError("Invalid spawn")
-        cell = int(cells[0])
-        self.tape.append(action | (cell << 2) | ((int(board[cell]) == 2) << 6))
+        board, packed, top = spawn_entry(following, action, *self.rng.random(2))
+        self.tape.append(packed)
         self.board = board
         self.score += int(rewards[action])
-        top = int(board.max())
         if top > self.maximum:
             self.milestones.append(event("tile_reached", step=len(self.tape), tile=1 << top))
             self.maximum = top
-        next_choices = candidates(board)
+        next_choices = enumerate_next(board)
         self.terminal = not next_choices[2].any()
         return following, next_choices
 
@@ -129,10 +139,16 @@ def genetic(genome):
     return decide
 
 
+@njit(cache=True)
+def legacy_pick(weights, board, uniform):
+    q, mask, nodes = action_values2(weights, board, 0, np.max(board) >= 11)
+    return choose_legacy(q, mask, uniform), nodes
+
+
 def legacy(weights):
     def decide(board, _choices, tie_rng):
-        q, mask, nodes = action_values2(weights, board, 0, int(board.max()) >= 11)
-        return choose_legacy(q, mask, tie_rng.random()), nodes, None
+        action, nodes = legacy_pick(weights, board, tie_rng.random())
+        return action, nodes, None
 
     return decide
 
@@ -141,16 +157,25 @@ def evaluate_game(game, name, slot, decide, guard):
     timings = []
     leaves = nodes = 0
     tie_rng = np.random.default_rng(game.seed + 2**40)
+    choice_ns = 0
+
+    def timed_choices(board):
+        nonlocal choice_ns
+        started = time.perf_counter_ns()
+        result = candidates(board)
+        choice_ns = time.perf_counter_ns() - started
+        return result
+
+    choices = timed_choices(game.board)
     while not game.done:
         if len(game.tape) % 128 == 0:
             guard()
         started = time.perf_counter_ns()
-        choices = candidates(game.board)
         action, n, count = decide(game.board, choices, tie_rng)
-        timings.append(time.perf_counter_ns() - started)
+        timings.append(choice_ns + time.perf_counter_ns() - started)
         nodes += n
         leaves = None if count is None else leaves + count
-        game.apply(action, choices)
+        _, choices = game.apply(action, choices, timed_choices)
     return {
         "game": game.record(name, slot),
         "nodes": nodes,

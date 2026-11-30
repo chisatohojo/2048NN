@@ -23,12 +23,17 @@ def phase_start():
     return record["start_epoch"]
 
 
+def preflight_cost():
+    unit = json.loads((ARTIFACTS / "unit-gate.json").read_bytes())["seconds"]
+    earlier = json.loads((ARTIFACTS / "earlier-technical-cost.json").read_bytes())["seconds"]
+    return unit + earlier
+
+
 def monitor(label, command):
     if label not in {"technical", "study"}:
         raise ValueError("Unknown monitored execution stage")
     limits = json.loads(Path("configs/phase710-plan.json").read_bytes())["limits"]
-    unit = json.loads((ARTIFACTS / "unit-gate.json").read_bytes())["seconds"]
-    charged = unit
+    charged = preflight_cost()
     if label == "study":
         charged += json.loads((ARTIFACTS / "technical-resources.json").read_bytes())["seconds"]
     clock = ROOT / ("technical-clock.json" if label == "technical" else "registration.json")

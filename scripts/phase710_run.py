@@ -12,7 +12,7 @@ from learning_2048.gen2.game import replay
 from learning_2048.gen2.live_archive import pair
 from scripts.phase71_trial import exclusive_run
 from scripts.phase76_run import registration
-from scripts.phase613r_store import encode, sha, write_exclusive
+from scripts.phase613r_store import Store, encode, sha, write_exclusive
 from scripts.phase710_config import (
     ARTIFACTS,
     ROOT,
@@ -32,6 +32,7 @@ from scripts.phase710_experiment import (
     seal,
     train,
 )
+from scripts.phase710_monitor import preflight_cost
 
 
 def technical_projection(plan, training, results):
@@ -52,11 +53,29 @@ def technical_projection(plan, training, results):
     return train_seconds, projected
 
 
+def compare_technical_runs(spec, tables, seeds):
+    initial = ROOT / "first-attempt" / "technical"
+
+    def training_archive(root):
+        return [
+            (row["games"], row["updates"], row["learner"])
+            for _, row in Store(root / spec["id"] / "checkpoints").iter_records()
+        ]
+
+    require(training_archive(initial) == training_archive(TECH), "Technical training changed")
+    for name in tables:
+        for slot in range(len(seeds)):
+            old, current = (pair(root / "evaluation" / name, slot, 0) for root in (initial, TECH))
+            for key in ("game", "nodes", "leaves", "tie_rng_final", "model_sha256"):
+                require(old[key] == current[key], f"Optimized replay differs: {name}/{slot}/{key}")
+    return 24 + len(tables) * len(seeds)
+
+
 def tech(plan, source):
     stamp = registration(
         ROOT / "technical-clock.json", {"source": source, "plan": sha(encode(plan))}
     )
-    budget = Budget(plan, stamp["epoch"])
+    budget = Budget(plan, stamp["epoch"], preflight_cost())
     spec = plan["technical_lineage"]
     with exclusive_run(ROOT / "technical.lock"):
         measured = train(TECH / spec["id"], plan, spec, source, budget)
@@ -71,6 +90,7 @@ def tech(plan, source):
             warm=True,
         )
         require(len(tables) == 9, "Technical controls are incomplete")
+        equivalent_games = compare_technical_runs(spec, tables, seeds)
         identity = checkpoint_identity(plan, spec, source)
         for _, record in checkpoint_rows(TECH / spec["id"], identity):
             for row in record["games"]:
@@ -104,6 +124,7 @@ def tech(plan, source):
                     "technical_seconds": budget.elapsed,
                     "peak_python_rss_sample": budget.peak,
                     "replays_verified": 24 + len(tables) * len(seeds),
+                    "unchanged_games_after_runtime_optimization": equivalent_games,
                 }
             ),
         )
@@ -119,10 +140,11 @@ def run(plan, source):
     monitor = json.loads((ARTIFACTS / "technical-resources.json").read_bytes())
     historical = json.loads((ARTIFACTS / "protection-before.json").read_bytes())
     checks = json.loads((ARTIFACTS / "unit-gate.json").read_bytes())
-    charged = monitor["seconds"] + checks["seconds"]
+    charged = monitor["seconds"] + monitor["prior_seconds_charged"]
     require(
         proof["commit"] == source
         and proof["passed"]
+        and proof["unchanged_games_after_runtime_optimization"] == 60
         and monitor["returncode"] == 0
         and charged < plan["limits"]["tech_soft"]
         and proof["projected_total_seconds"] + charged - proof["technical_seconds"]
