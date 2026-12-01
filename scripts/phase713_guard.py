@@ -1,4 +1,4 @@
-"""Run Phase 7.12 commands under a persistent time and processor budget."""
+"""Run Phase 7.13 commands under a persistent time and processor budget."""
 
 import json
 import sys
@@ -15,7 +15,7 @@ RUN = Path("runs/phase713")
 
 
 def cumulative_budget(label, phase_budget):
-    if label == "study":
+    if label == "study" or label.startswith("study-resume-"):
 
         def study_limit():
             clock = RUN / "registration.json"

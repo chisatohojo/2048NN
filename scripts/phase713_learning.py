@@ -63,6 +63,7 @@ def train_behavior(root, plan, spec, source, guard, *, hook=None):
     game = None
     games, updates = [], []
     started = time.perf_counter()
+    carried_seconds = 0.0
     seal(root / "models", 0, model_record(learner.initial, spec["id"], "initial", identity))
     previous = None
     for ref, row in checkpoint_rows(root, identity):
@@ -73,6 +74,7 @@ def train_behavior(root, plan, spec, source, guard, *, hook=None):
         learner.restore(previous["learner"])
         learner.replay.load_counters(previous["batch_tiles"])
         completed = previous["complete_games"]
+        carried_seconds = previous["cumulative_train_seconds"]
         action_ns, active_ns, save_ns = (
             previous[k] for k in ("action_ns", "active_action_ns", "save_ns")
         )
@@ -101,6 +103,7 @@ def train_behavior(root, plan, spec, source, guard, *, hook=None):
                 "action_ns": action_ns,
                 "active_action_ns": active_ns,
                 "save_ns": save_ns,
+                "cumulative_train_seconds": carried_seconds + time.perf_counter() - started,
             },
         )
         save_ns += time.perf_counter_ns() - before
@@ -162,7 +165,7 @@ def train_behavior(root, plan, spec, source, guard, *, hook=None):
         "updates": learner.updates,
         "syncs": learner.syncs,
         "random_actions": learner.random_actions,
-        "seconds": time.perf_counter() - started,
+        "seconds": carried_seconds + time.perf_counter() - started,
         "action_seconds": action_ns / 1e9,
         "checkpoint_seconds_measured": save_ns / 1e9,
         "bytes": sum(p.stat().st_size for p in Path(root).rglob("*") if p.is_file()),

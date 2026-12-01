@@ -202,12 +202,19 @@ def run_technical(plan, source, budget):
         if learner.updates >= 2 and len(game.tape) >= 7:
             raise StopRequested("Technical interruption")
 
-    try:
-        train_behavior(partial, plan, resumable, source, budget, hook=interrupt)
-        raise RuntimeError("Technical interruption missed")
-    except StopRequested as error:
-        if str(error) != "Technical interruption":
-            raise
+    interrupted = pair(partial / "checkpoints", 0, 0)
+    if interrupted is None:
+        try:
+            train_behavior(partial, plan, resumable, source, budget, hook=interrupt)
+            raise RuntimeError("Technical interruption missed")
+        except StopRequested as error:
+            if str(error) != "Technical interruption":
+                raise
+    interrupted = pair(partial / "checkpoints", 0, 0)
+    require(
+        interrupted["active"] is not None and interrupted["learner"]["updates"] >= 2,
+        "Technical checkpoint did not preserve a mid-game trained state",
+    )
     train_behavior(partial, plan, resumable, source, budget)
     x, y, last_x = deterministic_archive(full, plan["step_cap"])
     u, v, last_y = deterministic_archive(partial, plan["step_cap"])
@@ -374,7 +381,7 @@ def main():
             if not read(ARTIFACTS / "technical-gate.json")["passed"]:
                 status = "HOLD"
                 return
-            budget.stage = "train"
+            budget.stage = "evaluation" if pair(RUN / "selected", 0, 0) else "train"
             budget()
             run_study(plan, source, budget)
             status = "complete"
