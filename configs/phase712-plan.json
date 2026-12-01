@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "base": "51b84d24161bbf19926f33a079813193d9ee0a2f",
+  "archive_root": "runs/phase711/phase711-neural-scale",
+  "training_games": 15000,
+  "neural_evaluation_games": 2400,
+  "eval_slots_per_condition": 200,
+  "reward_scale": 1024,
+  "model_hashes": {
+    "phase711-neural-a": {
+      "1000": "4c830e67437107bd48e19d05da93ac2bfdf419f826ae0c2320b5442a18690f36",
+      "2000": "ae410a8c2731f3a794092b6dad4497c44bf3971308cd8b77f952676397fbe657",
+      "3000": "c7a4d66c32bfbc683235205d60024eb5b98d9b8314db3fe8b6aa57e804b299f0",
+      "4000": "b7cbc2d93b8e2bd73ac76fdb45afec55fa3900648a5262855273b18bb2c626c0",
+      "5000": "546e4fb550c6d1f28d74eb3080b713396cdb10b8cbe5682ffc5c121645faaeb8"
+    },
+    "phase711-neural-b": {
+      "1000": "19565f45611cb720ac42f9880686caca8a8c58acfa995bcc6781adeb910eaed3",
+      "2000": "d5673deaad746443d1de6b80f719821e3643a88e52bc26d87359637ba86f7b22",
+      "3000": "025e14bd5cf7b835c5238d63592a6b12297948d01f44b788bcaf4ec6958ec82d",
+      "4000": "4744e2df8692689fdab2fb7b9c3fe3ec0a404d10aa28a38dfd39cb918c0af184",
+      "5000": "3175979c99762e34f3daa43bb4e33a320d2a39e5bd9f025a92b6534179444cdb"
+    },
+    "phase711-neural-c": {
+      "1000": "f6dc66fa517deaf8617a8b89e9f7db10329127f30dabf0da42ea3cda88d94588",
+      "2000": "352ee80c35fd1b152eb362642f976089bd5f35706e0594cf2995288234b38436",
+      "3000": "a1d08d536ccb0f73c9a707fed29bbab3c38e04f1751395ea8890695be5c792ba",
+      "4000": "043a96525f236cb9746f11ca910fd25601a491f615c49042c392d9418787e8ec",
+      "5000": "d65d7f39042b8d59efff456c74fe7a86d261eb65909d96650fcd20be0ad9110f"
+    }
+  },
+  "controls": {
+    "ga-899": "ee2bcac38f9d00604948b7e1b196370ee741a9ce8b4affa7758727a14c50ab98",
+    "legacy-0": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+    "legacy-1": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+    "legacy-2": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+    "legacy-3": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+    "legacy-4": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+  },
+  "archive_evidence_sha256": "e8a842e4bab1fdcadb0c84ff4ece0dd40412a818ee4d3579b7d83ef072701655",
+  "sampling_seed": 7121069,
+  "bootstrap_seed": 7122079,
+  "bootstrap_draws": 4000,
+  "max_tile_bucket_edges_in_rank": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "stratum_games": [
+    32,
+    32,
+    32,
+    48,
+    64
+  ],
+  "positions_per_game": [
+    2,
+    2,
+    2,
+    4,
+    4
+  ],
+  "low_training_count_max": 4,
+  "end_near_steps": 10,
+  "diagnosis_soft_seconds": 1770,
+  "phase_soft_seconds": 6900,
+  "rss_bytes": 1073741824,
+  "artifact_soft_bytes": 1900000000,
+  "cpu_max": 2,
+  "new_games": 0
+}
