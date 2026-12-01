@@ -19,6 +19,7 @@
   "potential_bound": 10000,
   "gradient_bound": 10000,
   "archive_schema": 1,
+  "paired_td_validation_updates": 3,
   "baseline": "efb13ec482d49f2f9308af78e2cb01f933e2c4c4",
   "pairs": [
     {

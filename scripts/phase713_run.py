@@ -26,6 +26,7 @@ from scripts.phase613r_store import Store, encode, sha
 from scripts.phase710_config import StopRequested, frozen, require
 from scripts.phase710_experiment import evaluate, seal, train
 from scripts.phase711_run import registered as prior_registration
+from scripts.phase712_replay import replay as restore_tape
 from scripts.phase713_learning import BehaviorLearner, final_parameters, train_behavior
 
 BASE = "efb13ec482d49f2f9308af78e2cb01f933e2c4c4"
@@ -168,6 +169,26 @@ def check_actions(plan, template):
     return comparisons
 
 
+def check_identical_td(plan, template, archive):
+    a, b = [BehaviorLearner(spec_for(template, d), plan) for d in (1, 2)]
+    identical = 0
+    for _, checkpoint in Store(archive / "checkpoints").iter_records():
+        for row in checkpoint["games"]:
+            pre, after, _, _, _ = restore_tape(row["game"], plan["step_cap"])
+            for previous, spawned in zip(after, pre[1:], strict=True):
+                left, right = a.observe(previous, spawned), b.observe(previous, spawned)
+                require(left == right, "Same observed transitions yielded different updates")
+                if left is not None:
+                    identical += 1
+                    if identical == plan["paired_td_validation_updates"]:
+                        require(a.snapshot() == b.snapshot(), "A/B TD state differs")
+                        require(
+                            a.replay.counters() == b.replay.counters(), "Sampled replay differs"
+                        )
+                        return identical
+    raise RuntimeError("Insufficient real technical transitions to compare A/B TD")
+
+
 def run_technical(plan, source, budget):
     template = plan["technical"]
     comparisons = check_actions(plan, template)
@@ -193,6 +214,7 @@ def run_technical(plan, source, budget):
         "Technical initial weights differ",
     )
     require(all(m["updates"] > 0 for m in measured.values()), "Technical updates missing")
+    same_transition_updates = check_identical_td(plan, template, at)
 
     resumable = {**b, "game_seeds": b["game_seeds"][:24]}
     full, partial = TECH / "uninterrupted-check", TECH / "resume-check"
@@ -263,6 +285,7 @@ def run_technical(plan, source, budget):
             "technical_replayed_training": sum(evaluations) + 96,
             "technical_replayed_evaluation": len(timed) * len(plan["technical_evaluation_seeds"]),
             "terminal_td": 0,
+            "identical_A_B_TD_updates": same_transition_updates,
         },
     )
     print("Technical gate:", gate, flush=True)
