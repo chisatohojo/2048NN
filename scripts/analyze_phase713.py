@@ -168,7 +168,7 @@ def train_records(plan, spec, source):
     ring = Replay(plan["capacity"])
     ring.restore(last["learner"]["replay"])
     ranks = ring.data[: ring.size, 0].max(axis=1)
-    high = [p for p in pointers if p["max_tile"] >= 2048]
+    high = [p for p in pointers if p["max_tile"] >= 1024]
     peaks = max(p["max_tile"] for p in pointers)
     representative = {
         "early": max(pointers[:100], key=lambda r: r["score"]),
@@ -201,6 +201,7 @@ def train_records(plan, spec, source):
         "high_tiles": high,
         "representative": representative,
         "training_checkpoints": ref["index"] + 1,
+        "training_index": [[p["checkpoint"], p["offset"]] for p in pointers],
     }
     return results, lookup, samples, weights, target
 
@@ -278,14 +279,14 @@ def evaluation(plan, name, model, idx, lookups, starts, stream):
 def contrast(plan, series, games):
     rng = np.random.default_rng(plan["bootstrap_seed"])
     indices = rng.integers(games, size=(plan["bootstrap_draws"], games))
-    left, right = zip(*series, strict=True)
+    shared = np.mean([np.asarray(b) - np.asarray(a) for a, b in series], axis=0)
     effects = [paired_delta(a, b, indices) for a, b in series]
     differences = np.array([row["mean_difference"] for row in effects])
     mid = differences.mean()
     radius = 4.302652729911275 * differences.std(ddof=1) / np.sqrt(len(effects))
     return {
         "by_pair": effects,
-        "paired_shared_seed": paired_delta(np.mean(left, axis=0), np.mean(right, axis=0), indices),
+        "paired_shared_seed": paired_delta(np.zeros(games), shared, indices),
         "independent_three_pairs_t95": [float(mid - radius), float(mid + radius)],
     }
 
