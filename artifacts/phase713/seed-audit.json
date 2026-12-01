@@ -1,0 +1,12 @@
+{
+  "legacy_intervals": 9109,
+  "legacy_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "historical_config_or_diagnosis_seeds": 24648,
+  "new_unique": 3495,
+  "formal_training_unique": 3000,
+  "formal_training_paired_uses": 6000,
+  "formal_evaluation_unique": 200,
+  "formal_evaluation_paired_uses": 1200,
+  "previous_diagnostic_evaluation_seeds_excluded": 200,
+  "overlap": 0
+}
