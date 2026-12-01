@@ -15,6 +15,20 @@ RUN = Path("runs/phase713")
 
 
 def cumulative_budget(label, phase_budget):
+    if label == "study":
+
+        def study_limit():
+            clock = RUN / "registration.json"
+            if clock.is_file():
+                try:
+                    epoch = json.loads(clock.read_bytes())["epoch"]
+                except json.JSONDecodeError:
+                    return phase_budget()
+                if time.time() - epoch >= 1800:
+                    raise RuntimeError("Hard cumulative 1800-second study stop")
+            return phase_budget()
+
+        return study_limit
     if not label.startswith("diagnosis"):
         return phase_budget
     spent = 0.0
