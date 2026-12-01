@@ -1,0 +1,45 @@
+{
+  "baseline": "51b84d24161bbf19926f33a079813193d9ee0a2f",
+  "protected_files": 595821,
+  "existing_tracked_edits": 0,
+  "training_games": 15000,
+  "evaluation_games": 2400,
+  "new_learning_games": 0,
+  "new_evaluation_games": 0,
+  "positions_by_stage": {
+    "pre": 4693100,
+    "after": 4693100,
+    "post": 4693100
+  },
+  "sample_positions": 6572,
+  "saved_eval_action_matches": 3568,
+  "test_count": 634,
+  "legacy_timed_attempts": [
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "diagnostic_seconds": 53.125,
+  "phase_seconds_at_audit": 3329.893465280533,
+  "peak_tree_rss_bytes_all_verification": 697659392,
+  "artifact_bytes_at_audit": 61331948,
+  "links_verified": 15,
+  "sha256": {
+    "artifacts/phase712/diagnosis.json": "ca732c3c03b1da1cf5f73c2eec31af0747025bcc0253a727da27c4f4a588fabf",
+    "artifacts/phase712/positions.jsonl.gz": "b13c7077786216611a4c3b707d479af7528cab4a9932373e8ea1c54c61c982e0",
+    "artifacts/phase712/seed-use.json": "87c3849afe31db0fcdc5b3ea2e293aca5b5d2f121d002955cc0ec36522edbf7a",
+    "artifacts/phase712/value-diagnosis.png": "b5ebc513ea3b766e51ea63db5cf534f4d1e47c0f8d2fdb2cdca65cac71bed9f3",
+    "artifacts/phase712/visits-coverage.png": "949d58c2fb71ccab8ebe050c2eca0dd2d4f9a560cf444d1a90c1b11e356bb709",
+    "scripts/analyze_phase712.py": "26105760e24b0d3f4038932df2e39017ac0b3007231905ab686730607c317c06",
+    "scripts/phase712_guard.py": "f3460a7e112a962fd06d2cc0604d54eb2f56c2a3e5426a07eeb7da40dc662033",
+    "scripts/phase712_protection.py": "9f466441c7028b34163099e8791b4d20f5c7f355342330e8b94f4f5b9d93955c",
+    "scripts/phase712_replay.py": "13749ad3b478c4f2890b12aa2d18e4dc68e1a7c0465646f098044fa512d580b0",
+    "scripts/phase712_values.py": "96fd0843d17225e0c9d4468760b4a2e900e5ca205b9ac9e75b7f3371f4a2202a",
+    "scripts/plot_phase712.py": "42d122e564639fe04902c392b26e8ab0c3a6205979ea1a4572f13a8bd78e2e26",
+    "tests/test_phase712.py": "bd0190abba420172275e7a31689427c31468526a4bdba0ab8412b415576d51ce"
+  }
+}

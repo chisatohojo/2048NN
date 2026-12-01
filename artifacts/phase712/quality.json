@@ -1,0 +1,18 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase712.py",
+    "scripts/phase712_guard.py",
+    "scripts/phase712_protection.py",
+    "scripts/phase712_replay.py",
+    "scripts/phase712_values.py",
+    "scripts/plot_phase712.py",
+    "tests/test_phase712.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase712/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "4d7451b61c4accde09c3366d654fd8fd0d0a65bf248a12e0657901db4f5b22cb",
+  "wheel_size": 623147,
+  "package_and_replay_bytes_verified": true
+}
