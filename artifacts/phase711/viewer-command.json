@@ -1,0 +1,17 @@
+{
+  "cli_verified": true,
+  "conditions": 18,
+  "seeds": 200,
+  "high_tile_examples": [
+    {
+      "id": "phase711-neural-a-5000-2-high-0",
+      "target": 2048,
+      "verified_reach_step": 936
+    },
+    {
+      "id": "legacy-0-high-1",
+      "target": 4096,
+      "verified_reach_step": 2056
+    }
+  ]
+}

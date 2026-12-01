@@ -1,0 +1,85 @@
+{
+  "complete": true,
+  "source": "02cb7d057976d3ea9a298b8c21b6f0910224574f",
+  "baseline": "55f70d016711ae81fcfdc24bc2d227e361083ee8",
+  "archive": {
+    "evaluation_games": 3600,
+    "id": "study-final",
+    "models": {
+      "ga-899": "ee2bcac38f9d00604948b7e1b196370ee741a9ce8b4affa7758727a14c50ab98",
+      "legacy-0": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+      "legacy-1": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+      "legacy-2": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+      "legacy-3": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+      "legacy-4": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9",
+      "phase711-neural-a-1000-1": "4c830e67437107bd48e19d05da93ac2bfdf419f826ae0c2320b5442a18690f36",
+      "phase711-neural-a-1000-2": "4c830e67437107bd48e19d05da93ac2bfdf419f826ae0c2320b5442a18690f36",
+      "phase711-neural-a-5000-1": "546e4fb550c6d1f28d74eb3080b713396cdb10b8cbe5682ffc5c121645faaeb8",
+      "phase711-neural-a-5000-2": "546e4fb550c6d1f28d74eb3080b713396cdb10b8cbe5682ffc5c121645faaeb8",
+      "phase711-neural-b-1000-1": "19565f45611cb720ac42f9880686caca8a8c58acfa995bcc6781adeb910eaed3",
+      "phase711-neural-b-1000-2": "19565f45611cb720ac42f9880686caca8a8c58acfa995bcc6781adeb910eaed3",
+      "phase711-neural-b-5000-1": "3175979c99762e34f3daa43bb4e33a320d2a39e5bd9f025a92b6534179444cdb",
+      "phase711-neural-b-5000-2": "3175979c99762e34f3daa43bb4e33a320d2a39e5bd9f025a92b6534179444cdb",
+      "phase711-neural-c-1000-1": "f6dc66fa517deaf8617a8b89e9f7db10329127f30dabf0da42ea3cda88d94588",
+      "phase711-neural-c-1000-2": "f6dc66fa517deaf8617a8b89e9f7db10329127f30dabf0da42ea3cda88d94588",
+      "phase711-neural-c-5000-1": "d65d7f39042b8d59efff456c74fe7a86d261eb65909d96650fcd20be0ad9110f",
+      "phase711-neural-c-5000-2": "d65d7f39042b8d59efff456c74fe7a86d261eb65909d96650fcd20be0ad9110f"
+    },
+    "plan": "911d45a2bbb840df138bb836342ed806ff34e0c18048bb8ef915e5c1fb2d7d6a",
+    "source": "02cb7d057976d3ea9a298b8c21b6f0910224574f",
+    "train_games": 15000
+  },
+  "protected": {
+    "legacy": 130902,
+    "phase70_to_78": 335835,
+    "phase79": 110722,
+    "phase710": 8175,
+    "protected": 585634,
+    "prior_manifest_sha256": "9312aec704c6808bf4a46c53c46c0d518b79b33b8fedc87bff4125c18be4689f",
+    "phase710_manifest_sha256": "59e83a2e252593a562837ca2d3bc0d619fcc44449525cc76352c46f8eeea2f98",
+    "unchanged": true
+  },
+  "milestone_weights": {
+    "phase711-neural-a": {
+      "1000": "4c830e67437107bd48e19d05da93ac2bfdf419f826ae0c2320b5442a18690f36",
+      "2000": "ae410a8c2731f3a794092b6dad4497c44bf3971308cd8b77f952676397fbe657",
+      "3000": "c7a4d66c32bfbc683235205d60024eb5b98d9b8314db3fe8b6aa57e804b299f0",
+      "4000": "b7cbc2d93b8e2bd73ac76fdb45afec55fa3900648a5262855273b18bb2c626c0",
+      "5000": "546e4fb550c6d1f28d74eb3080b713396cdb10b8cbe5682ffc5c121645faaeb8"
+    },
+    "phase711-neural-b": {
+      "1000": "19565f45611cb720ac42f9880686caca8a8c58acfa995bcc6781adeb910eaed3",
+      "2000": "d5673deaad746443d1de6b80f719821e3643a88e52bc26d87359637ba86f7b22",
+      "3000": "025e14bd5cf7b835c5238d63592a6b12297948d01f44b788bcaf4ec6958ec82d",
+      "4000": "4744e2df8692689fdab2fb7b9c3fe3ec0a404d10aa28a38dfd39cb918c0af184",
+      "5000": "3175979c99762e34f3daa43bb4e33a320d2a39e5bd9f025a92b6534179444cdb"
+    },
+    "phase711-neural-c": {
+      "1000": "f6dc66fa517deaf8617a8b89e9f7db10329127f30dabf0da42ea3cda88d94588",
+      "2000": "352ee80c35fd1b152eb362642f976089bd5f35706e0594cf2995288234b38436",
+      "3000": "a1d08d536ccb0f73c9a707fed29bbab3c38e04f1751395ea8890695be5c792ba",
+      "4000": "043a96525f236cb9746f11ca910fd25601a491f615c49042c392d9418787e8ec",
+      "5000": "d65d7f39042b8d59efff456c74fe7a86d261eb65909d96650fcd20be0ad9110f"
+    }
+  },
+  "tests": {
+    "tests": 630,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "files": 65,
+    "collected_nodeids_exact_match": true,
+    "omitted_nodeids": 0,
+    "duplicate_nodeids": 0,
+    "legacy_timed_file_run_in_isolation": true
+  },
+  "phase_elapsed_seconds_at_audit": 4305.532839536667,
+  "wall_elapsed_seconds_including_suspension": 48330.0377497673,
+  "resume_seconds_reserved": 180,
+  "study_and_gate_seconds": 963.0770000000002,
+  "artifact_bytes_at_audit": 815554563,
+  "run_bytes": 727336764,
+  "verified_training_games": 15000,
+  "verified_evaluation_games": 3600,
+  "links_checked": 23
+}
