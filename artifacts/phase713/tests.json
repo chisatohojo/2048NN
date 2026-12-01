@@ -1,0 +1,628 @@
+{
+  "baseline": 634,
+  "tests": 638,
+  "files": 67,
+  "new_nodeids": [
+    "tests/test_phase713.py::test_behavior_switch_leaves_epsilon_and_td_inherited",
+    "tests/test_phase713.py::test_measurement_does_not_change_sample_or_rng_and_uses_afterstate",
+    "tests/test_phase713.py::test_pairing_bootstrap_and_projection_guard",
+    "tests/test_phase713.py::test_replay_adapter_uses_shared_renderer_and_explicit_depths"
+  ],
+  "collected_nodeids_exact_match": true,
+  "omitted": 0,
+  "duplicate": 0,
+  "legacy_timed_attempts": [
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "suites": {
+    "tests/test_phase52.py": [
+      {
+        "returncode": 0,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_dqn.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_env.py": [
+      {
+        "returncode": 0,
+        "tests": 20,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_evaluation.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_original_parity.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase11_audit.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase11_diagnostics.py": [
+      {
+        "returncode": 0,
+        "tests": 6,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase11_masked.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase12.py": [
+      {
+        "returncode": 0,
+        "tests": 18,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase13.py": [
+      {
+        "returncode": 0,
+        "tests": 19,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase14.py": [
+      {
+        "returncode": 0,
+        "tests": 31,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase2.py": [
+      {
+        "returncode": 0,
+        "tests": 29,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3a.py": [
+      {
+        "returncode": 0,
+        "tests": 22,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3b.py": [
+      {
+        "returncode": 0,
+        "tests": 23,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3c.py": [
+      {
+        "returncode": 0,
+        "tests": 37,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3d.py": [
+      {
+        "returncode": 0,
+        "tests": 26,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3e.py": [
+      {
+        "returncode": 0,
+        "tests": 18,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3f.py": [
+      {
+        "returncode": 0,
+        "tests": 19,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3g.py": [
+      {
+        "returncode": 0,
+        "tests": 15,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase4.py": [
+      {
+        "returncode": 0,
+        "tests": 12,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase5.py": [
+      {
+        "returncode": 0,
+        "tests": 12,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase51.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase6.py": [
+      {
+        "returncode": 0,
+        "tests": 17,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase61.py": [
+      {
+        "returncode": 0,
+        "tests": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase610.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase610_resume.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase611.py": [
+      {
+        "returncode": 0,
+        "tests": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase611_post.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase612_arena.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase612_resume.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase613.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase613r.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase614.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase615.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase616.py": [
+      {
+        "returncode": 0,
+        "tests": 9,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase616r.py": [
+      {
+        "returncode": 0,
+        "tests": 11,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase617.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase618.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase618_portable.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase619.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase62.py": [
+      {
+        "returncode": 0,
+        "tests": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase620.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase621.py": [
+      {
+        "returncode": 0,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase63.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase64.py": [
+      {
+        "returncode": 0,
+        "tests": 9,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase65.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase66.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase67.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase68.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase68_analysis.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase68_compatibility.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase69.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase71.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase710.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase711.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase712.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase713.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase72.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase73.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase74.py": [
+      {
+        "returncode": 0,
+        "tests": 6,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase75.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase76.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase77.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase78.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase79.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_rules.py": [
+      {
+        "returncode": 0,
+        "tests": 15,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_training_wrapper.py": [
+      {
+        "returncode": 0,
+        "tests": 34,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ]
+  }
+}

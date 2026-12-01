@@ -1,0 +1,26 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "evaluation_conditions": 6,
+  "seeds": 200,
+  "eval_boards_compared": 13,
+  "training_boards_compared": 2,
+  "high_tile_verified": 2048,
+  "read_only": true,
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "seconds": 13.4,
+    "frames": 335,
+    "verified": true,
+    "codec": "VP8",
+    "seed_slot": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "baseline": "efb13ec482d49f2f9308af78e2cb01f933e2c4c4",
+  "registered_source": "8f26b0182bc763e070ceecd7e6110882fd255863",
+  "protected_files": 596811,
+  "existing_tracked_edits": 0,
+  "formal_training_games": 6000,
+  "formal_evaluation_games": 1200,
+  "replays_verified": 7200,
+  "sampled_diagnostic_positions": 2237,
+  "saved_eval_action_matches": 871,
+  "paired_initial_sha256": [
+    "6290750000e68d1f6626c041d8cadeb8c47918e05101bdf7fbc6cc6b43422d69",
+    "741767934d0549ef9a9aff7ab70c3a844849416fde4d2594e04708a62973cc5c",
+    "92426ba7bf275bc2a11267ae001fa5a0a64972a7f38b3b70df16106bfbf73915"
+  ],
+  "test_count": 638,
+  "legacy_timed_attempts": [
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "study_seconds_including_technical": 524.4718894958496,
+  "maximum_process_tree_rss_bytes": 894455808,
+  "artifact_bytes_at_audit": 339777715,
+  "phase_seconds_at_audit": 4195.733638286591,
+  "verified_report_links": 21
+}

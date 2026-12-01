@@ -51,7 +51,7 @@ def training(page, url, data, cap):
     page.goto(url + "/training")
     page.wait_for_selector('[data-game-id="phase713-depth2-a-train-0"]')
     page.select_option("#study-training-pair", "c")
-    page.select_option("#study-training-game", "999")
+    assert page.select_option("#study-training-game", label="#1000") == ["999"]
     for depth in (1, 2):
         name = f"phase713-depth{depth}-c"
         page.wait_for_selector(f'[data-game-id="{name}-train-999"]')

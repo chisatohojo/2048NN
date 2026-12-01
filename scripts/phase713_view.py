@@ -88,7 +88,7 @@ async function training() {
   const choices = select("系統", "study-training-pair",
     ["a","b","c"].map(n => [n, n.toUpperCase()]));
   const games = select("学習ゲーム", "study-training-game",
-    Array.from({length: 1000}, (_, i) => [i, String(i + 1)]));
+    Array.from({length: 1000}, (_, i) => [i, "#" + (i + 1)]));
   element("study-heading").textContent = "同じ学習seedの記録";
   element("study-note").textContent =
     "Aは探索深さ1、Bは探索深さ2。両条件の学習にはepsilon-greedyを使用。";
