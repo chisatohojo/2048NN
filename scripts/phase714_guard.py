@@ -21,7 +21,8 @@ def cumulative_budget(label, phase_budget):
             clock = RUN / "registration.json"
             if clock.is_file():
                 try:
-                    epoch = json.loads(clock.read_bytes())["epoch"]
+                    record = json.loads(clock.read_bytes())
+                    epoch = record["epoch"] - record.get("prior_technical_seconds", 0)
                 except json.JSONDecodeError:
                     return phase_budget()
                 if time.time() - epoch >= 1800:
@@ -31,7 +32,8 @@ def cumulative_budget(label, phase_budget):
         return study_limit
     if not label.startswith("diagnosis"):
         return phase_budget
-    spent = 0.0
+    segments = [json.loads(p.read_bytes()) for p in ROOT.glob("segment-*.json")]
+    spent = max((r["cumulative_seconds"] for r in segments), default=0.0)
     started = time.time()
     for path in RUN.glob("diagnosis*.started"):
         evidence = ROOT / f"{path.stem}-resources.json"

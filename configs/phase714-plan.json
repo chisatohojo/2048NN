@@ -1790,6 +1790,7 @@
   "bootstrap_seed": 20769187434139310514121985330883385,
   "bench_seed": 20769187434139310514121985330883386,
   "reference_seed": 20769187434139310514121985330883387,
+  "count_targeted_tests_in_budget": true,
   "bootstrap_draws": 20000,
   "diag_inputs": {
     "artifacts/phase712/positions.jsonl.gz": "b13c7077786216611a4c3b707d479af7528cab4a9932373e8ea1c54c61c982e0",

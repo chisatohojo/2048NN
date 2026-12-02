@@ -124,10 +124,14 @@ def main():
     with exclusive_run(ROOT / "study.lock"):
         if pair(RUN / "final", 0, 0):
             return
-        epoch = registration(
-            ROOT / "registration.json", {"source": source, "plan": sha(encode(plan))}
-        )["epoch"]
-        budget = Budget(plan, epoch)
+        targeted = read(ARTIFACTS / "targeted-resources.json")
+        require(targeted["returncode"] == 0, "Targeted tests did not pass")
+        charged = targeted["seconds"]
+        clock = registration(
+            ROOT / "registration.json",
+            {"source": source, "plan": sha(encode(plan)), "prior_technical_seconds": charged},
+        )
+        budget = Budget(plan, clock["epoch"] - charged)
         signal.signal(signal.SIGINT, budget.interrupt)
         if hasattr(signal, "SIGBREAK"):
             signal.signal(signal.SIGBREAK, budget.interrupt)
