@@ -1,0 +1,30 @@
+{
+  "baseline": "25b549751c0fff675695ee6088cb0fffd41126d6",
+  "registered_source": "44a9717a7a5c9fb4bf0152b8cde9bb1c9807b6bb",
+  "decision": "HOLD",
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "technical_games": 8,
+  "diagnostic_positions": {
+    "712": 343,
+    "713": 1298
+  },
+  "protected_files": 600874,
+  "existing_tracked_edits": 0,
+  "tests": 641,
+  "legacy_timed_attempts": [
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "active_diagnosis_and_technical_seconds": 45.84299999999348,
+  "experimental_projection_seconds": 2147.769209506794,
+  "artifact_bytes_at_audit": 69557606,
+  "phase_seconds_at_audit": 3330.2412230968475,
+  "peak_tree_rss_bytes": 698085376,
+  "checked_report_links": 11
+}
