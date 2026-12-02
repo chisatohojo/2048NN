@@ -1,0 +1,9 @@
+{
+  "previous": 27723,
+  "legacy_intervals": 9109,
+  "new_unique": 1908,
+  "overlap": 0,
+  "formal_training_unique": 1500,
+  "evaluation_unique": 200,
+  "past_diagnostic_seeds_excluded": 400
+}
