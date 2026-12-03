@@ -1,0 +1,10 @@
+{
+  "reuse_of_unused_phase714_formal_reservation": true,
+  "phase714_formal_games": 0,
+  "training_unique": 1500,
+  "evaluation_unique": 200,
+  "new_technical_unique": 4,
+  "new_streams_with_historical_overlap": 0,
+  "legacy_intervals": 9109,
+  "historical_entries": 29431
+}
