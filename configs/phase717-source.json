@@ -1,0 +1,23 @@
+{
+  "plan_sha256": "baac7a01532194b2b41d653e3eef40b2733287d0fa79c3f860e7197c812d7483",
+  "phase716_plan_sha256": "4b4e73771d5acee1a6a6cd0f2fa8440b88dc300509ebd19b542e642d948d473b",
+  "source_sha256": {
+    "scripts/phase717_config.py": "22870f9bbb4d8d0813033ae5d26738d57888732474ca03f3bc4ee97c480fd1e0",
+    "scripts/phase717_guard.py": "950359cd197ccc2f0dbcef762ff4c42a8b27136b61c140a83069066862b76078",
+    "scripts/phase717_learning.py": "429f4048a8f528f26eb16c3c69044e888d246f4eef30e97219fe290d17b8c892",
+    "scripts/phase717_protection.py": "c8347ffe5510872daaf950e31451a0edcc9c34454fefd1b971aa8de5ffb51c26",
+    "scripts/phase717_run.py": "637bfddd926eb178572b819175eb7d04ff683f034cef629f6e9329617345ae35",
+    "scripts/phase717_statistics.py": "8a80082f791c452f2f1cbf3b1eaa51fbffad5a92fae9600f3984986bd724bb98",
+    "scripts/phase717_technical.py": "b296300d31617bfcbfc012b20e72b869d9db4c6ab77ac5037c5eb5c958e93791",
+    "tests/test_phase717.py": "f6203420a50794b7e107f840eff375f6c50d31d4bea3428224c568a32dd29f54",
+    "scripts/phase716_learning.py": "8a0cb1123a2a0553c91eda28a584977515747456ee561a3875bd8e9bb043a5aa",
+    "scripts/phase710_experiment.py": "d802fef23159d460d94746a2282324b96e0610f09e3b0e47e15fb1bd764befc9",
+    "scripts/phase613r_store.py": "f6aed6842dc89a5114adf81324bf46bdcec0fba1f899b1633aeb30d1b1b5a5c9",
+    "src/learning_2048/afterstate/value.py": "b746caf71b02e27b323bff9f4afca6be62d5dc6b5841542b892a2354f30ebc49",
+    "src/learning_2048/afterstate/local_value.py": "123a26ab0dd3e1c17dae943c9b5359fe7e7c5234685bd48c3aa5294700f3ee4c",
+    "src/learning_2048/afterstate/training.py": "a8df67357e8db9cb4075da11af583a8938ef458ccc52c3516bfed639074077b0",
+    "src/learning_2048/afterstate/search.py": "f7eb7ac33bcf60572180c780bd59fcd3f3fd858868c0a068071a8be910fabc9c",
+    "src/learning_2048/afterstate/game.py": "134432a88e232353f6c6fba6ae8a7afd4d094ab9ccdc552f6ddc512bd532a2cb",
+    "artifacts/phase716/results.json": "4d445074906788f7f59feac89938a090f24b681ad88851c6557118a009bc0650"
+  }
+}

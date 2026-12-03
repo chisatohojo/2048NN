@@ -1,0 +1,11 @@
+{
+  "new_stream_values": 112481,
+  "legacy_intervals": 9109,
+  "historical_explicit_or_generated": 36900,
+  "phase716_generated": 3456,
+  "compared_files": 78,
+  "overlap": 0,
+  "formal_training_prefixes": 6,
+  "formal_training_seed_capacity_per_pair": 16000,
+  "formal_evaluation_seeds": 200
+}

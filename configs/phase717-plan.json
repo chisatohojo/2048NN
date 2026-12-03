@@ -1,0 +1,47 @@
+{
+  "baseline": "36108e1ea3671da042d3f0de8a8e7e49d0c244d1",
+  "cpu_seconds": 60,
+  "overrun_fraction": 0.05,
+  "paired_cpu_gap_seconds": 3,
+  "training_seed_prefix_capacity": 16000,
+  "pairs": [
+    {"id": 1, "seed_base": 10633823966279326983230456482242757632, "order": ["mlp", "local"]},
+    {"id": 2, "seed_base": 10633823966279326983230456482242857632, "order": ["local", "mlp"]},
+    {"id": 3, "seed_base": 10633823966279326983230456482242957632, "order": ["mlp", "local"]},
+    {"id": 4, "seed_base": 10633823966279326983230456482243057632, "order": ["local", "mlp"]},
+    {"id": 5, "seed_base": 10633823966279326983230456482243157632, "order": ["mlp", "local"]},
+    {"id": 6, "seed_base": 10633823966279326983230456482243257632, "order": ["local", "mlp"]}
+  ],
+  "evaluation_seed_start": 10633823966279326983230456482243357632,
+  "evaluation_games": 200,
+  "evaluation_depth": 2,
+  "technical_seed_base": 10633823966279326983230456482243457632,
+  "technical_fixed_games": 24,
+  "technical_cpu_seconds": 2.5,
+  "technical_evaluation_games": 12,
+  "bootstrap_seed": 10633823966279326983230456482243557632,
+  "bootstrap_draws": 20000,
+  "limits": {
+    "technical_soft_seconds": 160,
+    "study_soft_seconds": 1750,
+    "study_hard_seconds": 1800,
+    "phase_soft_seconds": 6900,
+    "rss_soft_bytes": 950000000,
+    "artifact_soft_bytes": 1900000000,
+    "evaluation_reserve_bytes": 200000000
+  },
+  "projection": {
+    "training_wall_ratio_floor": 1.12,
+    "training_ratio_margin": 1.1,
+    "training_excluded_wall_seconds_per_model": 1.5,
+    "evaluation_moves_floor": 850,
+    "prior_moves_multiplier": 1.08,
+    "technical_moves_multiplier": 1.35,
+    "evaluation_time_multiplier": 1.12,
+    "reserve_seconds": 150,
+    "postflight_factor": 1.4,
+    "postflight_extra_seconds": 550,
+    "artifact_peak_ceiling": 1450000000,
+    "artifact_safety_multiplier": 1.3
+  }
+}
