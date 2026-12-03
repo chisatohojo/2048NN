@@ -4,7 +4,8 @@ from functools import lru_cache
 
 import numpy as np
 import torch
-from numba import njit
+from numba import njit, types
+from numba.typed import Dict
 
 from learning_2048.afterstate.search import SCALE, spawn_tree
 from learning_2048.afterstate.training import check_values
@@ -13,6 +14,8 @@ from learning_2048_phase6.kernel import candidates
 from learning_2048_phase14.mechanics import LINES
 from scripts.phase714_td import expand as reference_expand
 from scripts.phase714_td import reduce
+
+KEY_TYPE = types.UniTuple(types.int64, 2)
 
 
 @njit(cache=True)
@@ -117,7 +120,7 @@ def fused_expand(boards, packed_lines, line_rewards):
 def unique_inputs(leaves):
     # The encoder saturates exponents at 17. Two 40-bit words encode every cell exactly.
     # Dictionary hashing may collide, but equality compares both complete words.
-    lookup = {}
+    lookup = Dict.empty(KEY_TYPE, types.int64)
     unique = np.empty((len(leaves), 16), np.int8)
     inverse = np.empty(len(leaves), np.int64)
     count = 0

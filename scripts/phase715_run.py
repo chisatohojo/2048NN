@@ -124,9 +124,12 @@ def main():
     with exclusive_run(ROOT / "study.lock"):
         if pair(RUN / "final", 0, 0):
             return
-        targeted = read(ARTIFACTS / "targeted-resources.json")
-        require(targeted["returncode"] == 0, "Targeted tests did not pass")
-        charged = targeted["seconds"]
+        targeted = [read(path) for path in ARTIFACTS.glob("targeted*-resources.json")]
+        require(
+            len(targeted) == 2 and all(r["returncode"] == 0 for r in targeted),
+            "Targeted tests did not pass",
+        )
+        charged = sum(r["seconds"] for r in targeted)
         clock = registration(
             ROOT / "registration.json",
             {"source": source, "plan": sha(encode(plan)), "prior_technical_seconds": charged},
