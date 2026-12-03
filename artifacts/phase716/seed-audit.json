@@ -1,0 +1,10 @@
+{
+  "unique_new_seeds_and_substreams": 3457,
+  "legacy_intervals": 9109,
+  "legacy_ledger_sha256": "ce890f7b75ecee833ab45ee4159f5bc5478242d3de244dcf0a609a1e4159565b",
+  "files_checked": 75,
+  "explicit_historical_seed_values": 33437,
+  "overlap": 0,
+  "formal_training_unique": 3000,
+  "formal_evaluation_unique": 200
+}

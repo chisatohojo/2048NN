@@ -1,0 +1,19 @@
+{
+  "plan_sha256": "4b4e73771d5acee1a6a6cd0f2fa8440b88dc300509ebd19b542e642d948d473b",
+  "source_sha256": {
+    "src/learning_2048/afterstate/local_value.py": "123a26ab0dd3e1c17dae943c9b5359fe7e7c5234685bd48c3aa5294700f3ee4c",
+    "scripts/phase716_config.py": "6d44c8e511155aec95386c030f4226b4cd6b5f0ea0fd957e3b6cc2fe6dfaf84d",
+    "scripts/phase716_guard.py": "7c8a53d04971e48ed346585639c431b09cd80d328fff348918171db993522240",
+    "scripts/phase716_learning.py": "8a0cb1123a2a0553c91eda28a584977515747456ee561a3875bd8e9bb043a5aa",
+    "scripts/phase716_protection.py": "d20e841945742d6b77a49a7885ec0fb5c53c36ad49105d189ffd4e2e1c96a0cf",
+    "scripts/phase716_run.py": "87c86032418d67844d5ab7d19912fff20056af5aa4d737a96489198bc63e8769",
+    "scripts/phase716_technical.py": "a2909f422dfdfe86e42e74487549e034b72f2012d57369b05e3e28907b4b80ba",
+    "tests/test_phase716.py": "51b662b7a1a0e16cc726b44e12ce2da29eb102eb89d925ace4167d1d275b1994",
+    "src/learning_2048/afterstate/value.py": "b746caf71b02e27b323bff9f4afca6be62d5dc6b5841542b892a2354f30ebc49",
+    "src/learning_2048/afterstate/search.py": "f7eb7ac33bcf60572180c780bd59fcd3f3fd858868c0a068071a8be910fabc9c",
+    "src/learning_2048/afterstate/training.py": "a8df67357e8db9cb4075da11af583a8938ef458ccc52c3516bfed639074077b0",
+    "src/learning_2048/afterstate/game.py": "134432a88e232353f6c6fba6ae8a7afd4d094ab9ccdc552f6ddc512bd532a2cb",
+    "scripts/phase710_experiment.py": "d802fef23159d460d94746a2282324b96e0610f09e3b0e47e15fb1bd764befc9",
+    "scripts/phase613r_store.py": "f6aed6842dc89a5114adf81324bf46bdcec0fba1f899b1633aeb30d1b1b5a5c9"
+  }
+}
