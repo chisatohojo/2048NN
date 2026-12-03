@@ -1,0 +1,24 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase716.py",
+    "scripts/finish_phase716.py",
+    "scripts/phase716_config.py",
+    "scripts/phase716_guard.py",
+    "scripts/phase716_learning.py",
+    "scripts/phase716_protection.py",
+    "scripts/phase716_run.py",
+    "scripts/phase716_technical.py",
+    "scripts/phase716_view.py",
+    "scripts/verify_phase716.py",
+    "scripts/verify_phase716_view.py",
+    "src/learning_2048/afterstate/local_value.py",
+    "tests/test_phase716.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase716/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "9fbea648f5d4afbfe0c5a9e9c90072d696b08230137a49edcd2d608ad9f4dd64",
+  "wheel_size": 624473,
+  "package_and_replay_bytes_verified": true
+}

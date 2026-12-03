@@ -1,0 +1,30 @@
+{
+  "baseline": "dbe08fba35710b25fddc39e83162d512b736d87a",
+  "registered_source": "a31c8385a1c721df0b93cb97d0becdae989f8cde",
+  "decision": "complete",
+  "formal": {
+    "training_games": 6000,
+    "evaluation_games": 2400,
+    "replays": 8400,
+    "common_starts": 3200,
+    "checkpoints": 240
+  },
+  "technical_games": 120,
+  "protected_files": 608051,
+  "tests": 649,
+  "legacy_attempts": [
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "checked_links": 13,
+  "charged_research_seconds": 480.36000000001513,
+  "phase_seconds": 3389.114186525345,
+  "study_python_peak_rss": 367685632,
+  "max_tree_rss": 697540608,
+  "artifact_bytes": 320289813
+}

@@ -1,0 +1,158 @@
+{
+  "models": {
+    "mlp": {
+      "games": 24,
+      "steps": 2471,
+      "updates": 91,
+      "syncs": 0,
+      "random_actions": 257,
+      "seconds": 0.4083227999799419,
+      "action_seconds": 0.0540597,
+      "update_seconds": 0.2108079,
+      "initial_sha256": "97fb1ed1e801c0dceb266010435f163f7569584efe7d137ec0d69cdb09346dcb",
+      "final_sha256": "7d77593e22772851312c4037b068e3c9bb6636b3fb9db3637eec193fb22ccc77",
+      "median_p95_single_value_ms": [
+        0.008,
+        0.008714999999999999
+      ],
+      "median_p95_128_value_ms": [
+        0.038,
+        0.04149
+      ],
+      "median_p95_decision_ms": {
+        "1": [
+          0.011084375,
+          0.01188625
+        ],
+        "2": [
+          0.126671875,
+          0.14949125
+        ]
+      },
+      "td_update_ms": [
+        1.8341,
+        1.9449,
+        2.76125
+      ],
+      "late_mean_train_moves": 94.66666666666667,
+      "mean_train_moves": 102.95833333333333,
+      "mean_train_seconds": 0.017013449999164248,
+      "checkpoint_max_bytes": 531849,
+      "checkpoint_tree_bytes": 532010,
+      "evaluation": {
+        "1": {
+          "games": 8,
+          "average_moves": 79.375,
+          "p75_seconds_per_step": 3.050304199490002e-05,
+          "average_inference_ms": 0.024341417322834645,
+          "p95_inference_ms": 0.034359999999999995,
+          "max_saved_bytes": 1780
+        },
+        "2": {
+          "games": 8,
+          "average_moves": 186.625,
+          "p75_seconds_per_step": 9.934547570260191e-05,
+          "average_inference_ms": 0.09149966510381781,
+          "p95_inference_ms": 0.2199999999999998,
+          "max_saved_bytes": 3250
+        }
+      }
+    },
+    "local": {
+      "games": 24,
+      "steps": 2310,
+      "updates": 81,
+      "syncs": 0,
+      "random_actions": 235,
+      "seconds": 0.4390943000034895,
+      "action_seconds": 0.0743969,
+      "update_seconds": 0.2845854,
+      "initial_sha256": "8b96542b5d559e2b083b93a0fac922e3d569fe40bf25cee365e1396632f9048c",
+      "final_sha256": "1b9b5d3f5ca564141a4ca101ec69a50176883fbf7866f3a08b40bd5fd91f2aaf",
+      "median_p95_single_value_ms": [
+        0.0093,
+        0.011929999999999998
+      ],
+      "median_p95_128_value_ms": [
+        0.13665,
+        0.14898999999999998
+      ],
+      "median_p95_decision_ms": {
+        "1": [
+          0.0152625,
+          0.027583124999999997
+        ],
+        "2": [
+          0.27275625000000003,
+          0.3496240625
+        ]
+      },
+      "td_update_ms": [
+        3.0714,
+        3.2809,
+        3.665
+      ],
+      "late_mean_train_moves": 101.08333333333333,
+      "mean_train_moves": 96.25,
+      "mean_train_seconds": 0.01829559583347873,
+      "checkpoint_max_bytes": 486091,
+      "checkpoint_tree_bytes": 486254,
+      "evaluation": {
+        "1": {
+          "games": 8,
+          "average_moves": 73.875,
+          "p75_seconds_per_step": 4.227630344495292e-05,
+          "average_inference_ms": 0.036178003384094756,
+          "p95_inference_ms": 0.05355,
+          "max_saved_bytes": 1912
+        },
+        "2": {
+          "games": 8,
+          "average_moves": 126.25,
+          "p75_seconds_per_step": 0.00022931657907513748,
+          "average_inference_ms": 0.18481574257425742,
+          "p95_inference_ms": 0.5285599999999996,
+          "max_saved_bytes": 3145
+        }
+      }
+    }
+  },
+  "compatibility": [
+    {
+      "structure": "mlp",
+      "games": [
+        24,
+        8,
+        8
+      ],
+      "exact": true
+    },
+    {
+      "structure": "local",
+      "games": [
+        24,
+        24
+      ],
+      "exact": true
+    }
+  ],
+  "technical_games": 120,
+  "training_seconds": {
+    "mlp": 315.1303076786745,
+    "local": 406.4384127292305
+  },
+  "evaluation_seconds": {
+    "mlp-1": 21.781095118164004,
+    "mlp-2": 46.56437125293668,
+    "local-1": 26.01946924018305,
+    "local-2": 93.3539684670495
+  },
+  "forecast_research_seconds": 1082.0138238747422,
+  "forecast_phase_seconds": 5250.041886456758,
+  "estimated_artifact_bytes": 575804160,
+  "technical_seconds": 22.72619938850403,
+  "peak_python_rss_bytes": 365187072,
+  "passed": true,
+  "source": "a31c8385a1c721df0b93cb97d0becdae989f8cde",
+  "unit_tests": 5
+}
