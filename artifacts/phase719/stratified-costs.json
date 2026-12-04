@@ -1,0 +1,402 @@
+{
+  "input_sha256": "4c35e7bb35f5dd88fd7276809c70baacb86e9c66301d5a8c81c459ddaf752629",
+  "strata": {
+    "low": {
+      "boards": 8,
+      "max_ranks": [
+        6,
+        6,
+        4,
+        7,
+        3,
+        5,
+        7,
+        7
+      ],
+      "empty_cells": [
+        0,
+        1,
+        9,
+        5,
+        9,
+        4,
+        3,
+        2
+      ],
+      "rounds": [
+        {
+          "old": {
+            "1": {
+              "median_ns": 388550.0,
+              "p75_ns": 411050.0,
+              "p95_ns": 739999.9999999997,
+              "total_ns": 27209200,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 3241050.0,
+              "p75_ns": 3559325.0,
+              "p95_ns": 5724784.999999998,
+              "total_ns": 224184200,
+              "repeats": 64
+            }
+          },
+          "optimized": {
+            "1": {
+              "median_ns": 305100.0,
+              "p75_ns": 325250.0,
+              "p95_ns": 367120.0,
+              "total_ns": 17762900,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 3368300.0,
+              "p75_ns": 4723375.0,
+              "p95_ns": 6163699.999999998,
+              "total_ns": 250647000,
+              "repeats": 64
+            }
+          }
+        },
+        {
+          "optimized": {
+            "1": {
+              "median_ns": 332350.0,
+              "p75_ns": 459250.0,
+              "p95_ns": 2288654.999999999,
+              "total_ns": 40475600,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 3100050.0,
+              "p75_ns": 3947325.0,
+              "p95_ns": 5365574.999999997,
+              "total_ns": 213721800,
+              "repeats": 64
+            }
+          },
+          "old": {
+            "1": {
+              "median_ns": 189600.0,
+              "p75_ns": 334100.0,
+              "p95_ns": 603719.9999999991,
+              "total_ns": 18046900,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 4218000.0,
+              "p75_ns": 5177700.0,
+              "p95_ns": 8095639.999999999,
+              "total_ns": 293988000,
+              "repeats": 64
+            }
+          }
+        },
+        {
+          "old": {
+            "1": {
+              "median_ns": 296700.0,
+              "p75_ns": 372775.0,
+              "p95_ns": 533289.9999999998,
+              "total_ns": 21559900,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 3945400.0,
+              "p75_ns": 6129725.0,
+              "p95_ns": 9144995.0,
+              "total_ns": 310159100,
+              "repeats": 64
+            }
+          },
+          "optimized": {
+            "1": {
+              "median_ns": 245050.0,
+              "p75_ns": 392875.0,
+              "p95_ns": 703824.9999999988,
+              "total_ns": 21603500,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 3384800.0,
+              "p75_ns": 3927150.0,
+              "p95_ns": 5580225.0,
+              "total_ns": 236231600,
+              "repeats": 64
+            }
+          }
+        }
+      ],
+      "leaf_boards": 1262,
+      "unique_encoded_leaf_boards": 608,
+      "duplicate_fraction": 0.5182250396196513
+    },
+    "high": {
+      "boards": 8,
+      "max_ranks": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "empty_cells": [
+        6,
+        3,
+        4,
+        0,
+        4,
+        4,
+        4,
+        0
+      ],
+      "rounds": [
+        {
+          "old": {
+            "1": {
+              "median_ns": 226950.0,
+              "p75_ns": 248025.0,
+              "p95_ns": 602299.9999999999,
+              "total_ns": 17883900,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 2274550.0,
+              "p75_ns": 2750050.0,
+              "p95_ns": 3979694.9999999995,
+              "total_ns": 156189500,
+              "repeats": 64
+            }
+          },
+          "optimized": {
+            "1": {
+              "median_ns": 307650.0,
+              "p75_ns": 337600.0,
+              "p95_ns": 394310.0,
+              "total_ns": 19546100,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1790400.0,
+              "p75_ns": 2123075.0,
+              "p95_ns": 2584019.9999999995,
+              "total_ns": 115333800,
+              "repeats": 64
+            }
+          }
+        },
+        {
+          "optimized": {
+            "1": {
+              "median_ns": 191450.0,
+              "p75_ns": 310250.0,
+              "p95_ns": 378954.9999999999,
+              "total_ns": 16284400,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1901500.0,
+              "p75_ns": 2795225.0,
+              "p95_ns": 6374214.999999994,
+              "total_ns": 159553600,
+              "repeats": 64
+            }
+          },
+          "old": {
+            "1": {
+              "median_ns": 316150.0,
+              "p75_ns": 328700.0,
+              "p95_ns": 432294.9999999998,
+              "total_ns": 19909200,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 2181100.0,
+              "p75_ns": 2849500.0,
+              "p95_ns": 4936334.9999999935,
+              "total_ns": 157349800,
+              "repeats": 64
+            }
+          }
+        },
+        {
+          "old": {
+            "1": {
+              "median_ns": 261050.0,
+              "p75_ns": 325625.0,
+              "p95_ns": 1117379.999999996,
+              "total_ns": 21445500,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 2026600.0,
+              "p75_ns": 2298850.0,
+              "p95_ns": 3892084.999999999,
+              "total_ns": 141831500,
+              "repeats": 64
+            }
+          },
+          "optimized": {
+            "1": {
+              "median_ns": 301600.0,
+              "p75_ns": 322800.0,
+              "p95_ns": 452204.9999999994,
+              "total_ns": 20261600,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 2086550.0,
+              "p75_ns": 3136075.0,
+              "p95_ns": 4749509.999999999,
+              "total_ns": 173477200,
+              "repeats": 64
+            }
+          }
+        }
+      ],
+      "leaf_boards": 727,
+      "unique_encoded_leaf_boards": 399,
+      "duplicate_fraction": 0.4511691884456671
+    },
+    "crowded": {
+      "boards": 8,
+      "max_ranks": [
+        6,
+        6,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "empty_cells": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rounds": [
+        {
+          "old": {
+            "1": {
+              "median_ns": 296850.0,
+              "p75_ns": 306800.0,
+              "p95_ns": 329370.0,
+              "total_ns": 19257900,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1150350.0,
+              "p75_ns": 1388625.0,
+              "p95_ns": 2525234.9999999995,
+              "total_ns": 84375000,
+              "repeats": 64
+            }
+          },
+          "optimized": {
+            "1": {
+              "median_ns": 310550.0,
+              "p75_ns": 324675.0,
+              "p95_ns": 540809.9999999994,
+              "total_ns": 20461600,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 995850.0,
+              "p75_ns": 1149825.0,
+              "p95_ns": 2103790.0,
+              "total_ns": 68164400,
+              "repeats": 64
+            }
+          }
+        },
+        {
+          "optimized": {
+            "1": {
+              "median_ns": 232000.0,
+              "p75_ns": 321925.0,
+              "p95_ns": 815404.9999999999,
+              "total_ns": 20994600,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1088250.0,
+              "p75_ns": 1143300.0,
+              "p95_ns": 2378104.9999999995,
+              "total_ns": 81166400,
+              "repeats": 64
+            }
+          },
+          "old": {
+            "1": {
+              "median_ns": 311150.0,
+              "p75_ns": 333150.0,
+              "p95_ns": 416734.9999999998,
+              "total_ns": 20728700,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1186350.0,
+              "p75_ns": 1242700.0,
+              "p95_ns": 2414354.999999993,
+              "total_ns": 87185300,
+              "repeats": 64
+            }
+          }
+        },
+        {
+          "old": {
+            "1": {
+              "median_ns": 312600.0,
+              "p75_ns": 344700.0,
+              "p95_ns": 433484.99999999994,
+              "total_ns": 23530800,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1073200.0,
+              "p75_ns": 1308975.0,
+              "p95_ns": 3332470.0,
+              "total_ns": 92855800,
+              "repeats": 64
+            }
+          },
+          "optimized": {
+            "1": {
+              "median_ns": 304150.0,
+              "p75_ns": 316725.0,
+              "p95_ns": 381070.0,
+              "total_ns": 20976000,
+              "repeats": 64
+            },
+            "2": {
+              "median_ns": 1196650.0,
+              "p75_ns": 1737325.0,
+              "p95_ns": 2461829.9999999995,
+              "total_ns": 91255000,
+              "repeats": 64
+            }
+          }
+        }
+      ],
+      "leaf_boards": 301,
+      "unique_encoded_leaf_boards": 231,
+      "duplicate_fraction": 0.2325581395348837
+    }
+  },
+  "purpose": "coverage diagnostics; the preregistered primary ratio is unchanged",
+  "phase715_reuse": {
+    "encoder_compatible": true,
+    "implemented": false,
+    "reason": "changing GEMM batch shape needs separate bitwise and gradient validation; two registered implementation candidates are complete",
+    "cache_scope_if_used": "one call or fixed-weight TD batch only"
+  }
+}

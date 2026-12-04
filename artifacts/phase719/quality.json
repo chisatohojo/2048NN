@@ -1,0 +1,23 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/phase719_compare.py",
+    "scripts/phase719_coverage.py",
+    "scripts/phase719_gate.py",
+    "scripts/phase719_guard.py",
+    "scripts/phase719_learning.py",
+    "scripts/phase719_profile.py",
+    "scripts/phase719_protection.py",
+    "scripts/phase719_sources.py",
+    "scripts/phase719_technical.py",
+    "scripts/verify_phase719.py",
+    "src/learning_2048/afterstate/local_fast.py",
+    "tests/test_phase719.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase719/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true
+}

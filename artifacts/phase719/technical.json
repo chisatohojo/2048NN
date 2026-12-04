@@ -1,0 +1,216 @@
+{
+  "source": "c236130f197785aa738f2f34a5602ae563afce4a",
+  "calibration": {
+    "idle": {
+      "cpu_ns": 0,
+      "wall_ns": 120104100
+    },
+    "busy": {
+      "cpu_ns": 156250000,
+      "wall_ns": 180008700
+    },
+    "os_cpu_ns": 156250000,
+    "clock_resolution_ns": 100.0,
+    "affinity": [
+      0,
+      1
+    ],
+    "torch_threads": 1
+  },
+  "numerical": {
+    "bitwise": true,
+    "weight_sets": 3,
+    "boards": 128,
+    "search_comparisons": 768,
+    "action_changes": 0,
+    "checks": [
+      "pattern_ids",
+      "local_preactivation",
+      "local_output",
+      "concatenated",
+      "afterstate_values",
+      "all_q_values",
+      "neural1",
+      "neural2",
+      "td_target",
+      "loss",
+      "gradients",
+      "updated_weights",
+      "adam"
+    ],
+    "tolerance_used_for_old_new": 0
+  },
+  "exact_training_and_resume": true,
+  "technical_games": 72,
+  "games_per_run": 24,
+  "updates_each": 86,
+  "block_costs_seconds": {
+    "old": [
+      0.8795471999999962,
+      0.3110610999999962,
+      0.2972879999999962
+    ],
+    "continuous": [
+      0.10053366666667994,
+      0.3100647666666799,
+      0.29183986666667994
+    ]
+  },
+  "training_new_old_ratios": [
+    0.11430161640748827,
+    0.996796985115412,
+    0.9816738874985995
+  ],
+  "training_ratio": 0.996796985115412,
+  "runs": {
+    "old": {
+      "receipt": {
+        "id": "phase719-technical-local-cpu-end-0",
+        "identity": "c27b1b931c99ab406ad15368e5aca51a89c86d6bacadbbe1475f2073ed2f85aa",
+        "status": "complete",
+        "reason": null,
+        "cpu_ns": 1062500000,
+        "wall_ns": 1377334800,
+        "previous_game_boundary_cpu_ns": 1062500000,
+        "games": 24,
+        "steps": 2398,
+        "updates": 86,
+        "syncs": 0,
+        "afterstates_ge1024": 0,
+        "peak_rss_bytes": 354947072,
+        "checkpoint_sha256": "0c56bc57b336a0e9cfdeb049c8e2ef3190ba1fcf9bd2761cfa8d5b3b78c24420",
+        "final_sha256": "d36937e1a9d284c274a4eba410629d144f5d8517625f6f034e3c82eff58dc62d",
+        "final_checkpoint_and_digest": {
+          "cpu_ns": 0,
+          "wall_ns": 24339700
+        }
+      },
+      "seconds_including_save": 1.4878962999999885,
+      "game_ns": [
+        790646400,
+        4846500,
+        7336000,
+        9505700,
+        6036100,
+        7876600,
+        4512800,
+        5719200,
+        29043800,
+        20049600,
+        39846800,
+        23970000,
+        36922200,
+        56903900,
+        40044500,
+        21212400,
+        22901800,
+        22719800,
+        31868200,
+        28944100,
+        51912600,
+        33516500,
+        51129500,
+        11227600
+      ]
+    },
+    "continuous": {
+      "receipt": {
+        "id": "phase719-technical-local-cpu-end-0",
+        "identity": "c27b1b931c99ab406ad15368e5aca51a89c86d6bacadbbe1475f2073ed2f85aa",
+        "status": "complete",
+        "reason": null,
+        "cpu_ns": 546875000,
+        "wall_ns": 596744700,
+        "previous_game_boundary_cpu_ns": 546875000,
+        "games": 24,
+        "steps": 2398,
+        "updates": 86,
+        "syncs": 0,
+        "afterstates_ge1024": 0,
+        "peak_rss_bytes": 355172352,
+        "checkpoint_sha256": "dab8c7dade8d78c7dd18380d2aae193cfd5a6eafc5210a3913d2a63f66bc6bd7",
+        "final_sha256": "d36937e1a9d284c274a4eba410629d144f5d8517625f6f034e3c82eff58dc62d",
+        "final_checkpoint_and_digest": {
+          "cpu_ns": 15625000,
+          "wall_ns": 27495500
+        }
+      },
+      "seconds_including_save": 0.7024383000000398,
+      "game_ns": [
+        17661400,
+        5435300,
+        5196900,
+        5955100,
+        5320800,
+        7406300,
+        5493300,
+        5768900,
+        33330000,
+        27269100,
+        44345200,
+        21814300,
+        32042500,
+        50211300,
+        35125600,
+        23631100,
+        22738000,
+        25996800,
+        33002100,
+        31271000,
+        43641700,
+        24495100,
+        56557800,
+        11841700
+      ]
+    }
+  },
+  "resumed": {
+    "receipt": {
+      "id": "phase719-technical-local-cpu-end-1",
+      "identity": "c27b1b931c99ab406ad15368e5aca51a89c86d6bacadbbe1475f2073ed2f85aa",
+      "status": "complete",
+      "reason": null,
+      "cpu_ns": 421875000,
+      "wall_ns": 608979200,
+      "previous_game_boundary_cpu_ns": 421875000,
+      "games": 24,
+      "steps": 2398,
+      "updates": 86,
+      "syncs": 0,
+      "afterstates_ge1024": 0,
+      "peak_rss_bytes": 355528704,
+      "checkpoint_sha256": "a084704bbf03e96f2fcefff7fde2a03ce907bd2207ae74f304aadc676aab606c",
+      "final_sha256": "d36937e1a9d284c274a4eba410629d144f5d8517625f6f034e3c82eff58dc62d",
+      "final_checkpoint_and_digest": {
+        "cpu_ns": 15625000,
+        "wall_ns": 25833300
+      }
+    },
+    "seconds_including_save": 0.5307079000000385,
+    "game_ns": [
+      31450800,
+      50059600,
+      35410700,
+      27400900,
+      28470900,
+      30103400,
+      29346800,
+      32517600,
+      49436000,
+      25061300,
+      46874400,
+      13059100
+    ]
+  },
+  "paused_cpu_ns": 140625000,
+  "paused_wall_ns": 188707900,
+  "games_per_second": 34.16670190107607,
+  "moves_per_second": 3413.8229649491836,
+  "updates_per_second": 122.43068181218923,
+  "steps_each": 2398,
+  "cpu_time_carried_exact": true,
+  "rss_bytes": 352370688,
+  "technical_2048": 0,
+  "technical_4096": 0,
+  "all_72_replayed": true
+}

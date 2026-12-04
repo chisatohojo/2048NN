@@ -1,0 +1,11 @@
+{
+  "bitwise": true,
+  "tensor_comparisons": 36,
+  "includes_signed_zero": true,
+  "runs": [
+    "old",
+    "continuous",
+    "split"
+  ],
+  "serialization_container_ignored": true
+}

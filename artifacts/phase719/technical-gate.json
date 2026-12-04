@@ -1,0 +1,33 @@
+{
+  "passed": false,
+  "conditions": {
+    "technical_equivalence": true,
+    "research_forecast": false,
+    "phase_forecast": false,
+    "python_rss": true,
+    "artifact_forecast": true
+  },
+  "training_seconds": 1179.560872440637,
+  "local_evaluation_seconds": 487.8665160215394,
+  "first_generation_seconds": 180.35336970000026,
+  "technical_seconds": 69.98400000000015,
+  "reserve_seconds": 120,
+  "forecast_seconds": 2037.7647581621768,
+  "whole_phase_forecast_seconds": 7148.685337327062,
+  "phase_elapsed_at_gate_seconds": 1934.4821791648865,
+  "phase_start_reserve_seconds": 180,
+  "postflight_hash_reserve_seconds": 2346.4223999999995,
+  "test_build_replay_audit_reserve_seconds": 900,
+  "forecast_artifact_bytes": 962113029,
+  "technical_peak_python_rss_bytes": 434966528,
+  "training_ratio": 0.996796985115412,
+  "evaluation_ratio": 1.2366460265079233,
+  "baseline_local_training_evaluation_seconds": 1577.8589741221417,
+  "optimized_local_training_evaluation_seconds": 1667.4273884621764,
+  "formal_training_games": 15000,
+  "formal_evaluation_games": 2800,
+  "formal_training_games_executed": 0,
+  "formal_evaluation_games_executed": 0,
+  "seed_plan_unchanged": true,
+  "projection_rule": "maximum paired ratio, including slowdowns; no post-hoc cap"
+}

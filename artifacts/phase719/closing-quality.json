@@ -1,0 +1,20 @@
+{
+  "lint": true,
+  "format": true,
+  "wheel_still_matches_package": true,
+  "source_sha256": {
+    "scripts/phase719_audit.py": "66d14e687a0135f6dbce230044cc77781dea9f4e98fa3c69e1166a8d15fcaf77",
+    "scripts/phase719_compare.py": "3ea85a56476cf8ba88c4042e13ee45155c33c0c9253b0503bba3313d5a9f06a3",
+    "scripts/phase719_coverage.py": "362ac1f2125bd1d65d75e4ee008771a8e080e498d35eefcbeb53a3b0cc54378c",
+    "scripts/phase719_gate.py": "b0686eab266f5a4ae0ba2767503a80690b4a86f325223d084060af3e933fa559",
+    "scripts/phase719_guard.py": "ba85916825e5cd15ecc558dedf05630c7af792cf2fd3ae3695d0a140f0c281b0",
+    "scripts/phase719_learning.py": "50ff03dd795ebdfa770f8942d52f8635bc8cadb1bb0ce943fb6c29b7362a405b",
+    "scripts/phase719_profile.py": "d5428af1bb85cb6c71807f22c5efd14b724ebb0a490de7461fac064e72264acb",
+    "scripts/phase719_protection.py": "29c3cd8d651c5350f9535288e986e0b1ed9f56d049435b4da7748438bbf9fae6",
+    "scripts/phase719_sources.py": "5ab6f6fe3f3bebb857e11010f38d4f1fde9858926c072c75c1b10c4371cf5b0c",
+    "scripts/phase719_technical.py": "222caca685840cc3f07e87d564bbcde3869621ce304243cbb642d67bbd710dae",
+    "scripts/verify_phase719.py": "9955fd01f357af5b7ae4322cd3657fe8849052b26f2ef6ce8c4bf95348bb65a4",
+    "src/learning_2048/afterstate/local_fast.py": "7774f7ef32c50634ab3f4fd13df585bb82a7ea811d729723fee778d2a55d3260",
+    "tests/test_phase719.py": "f4f9794cf4378547cce17c7614bc2f256e4ab61eb1ad9ea10f6446c66ec8771d"
+  }
+}

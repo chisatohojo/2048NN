@@ -1,0 +1,10 @@
+{
+  "id": "phase719-ordered-local-v1",
+  "source": "c236130f197785aa738f2f34a5602ae563afce4a",
+  "files": {
+    "src/learning_2048/afterstate/local_fast.py": "7774f7ef32c50634ab3f4fd13df585bb82a7ea811d729723fee778d2a55d3260",
+    "scripts/phase719_learning.py": "50ff03dd795ebdfa770f8942d52f8635bc8cadb1bb0ce943fb6c29b7362a405b"
+  },
+  "old_model_schema_unchanged": true,
+  "default_unchanged": true
+}
