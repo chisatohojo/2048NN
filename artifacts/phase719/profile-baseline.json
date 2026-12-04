@@ -1,0 +1,374 @@
+{
+  "mode": "baseline",
+  "input_sha256": "4c35e7bb35f5dd88fd7276809c70baacb86e9c66301d5a8c81c459ddaf752629",
+  "rounds": [
+    {
+      "encoding_128": {
+        "median_ns": 1300.0,
+        "p75_ns": 1300.0,
+        "p95_ns": 1784.9999999999995,
+        "total_ns": 87100,
+        "repeats": 64
+      },
+      "pattern_ids_128": {
+        "median_ns": 65600.0,
+        "p75_ns": 69275.0,
+        "p95_ns": 78574.99999999997,
+        "total_ns": 4047900,
+        "repeats": 64
+      },
+      "local_torch_128": {
+        "median_ns": 633000.0,
+        "p75_ns": 647825.0,
+        "p95_ns": 1585800.0,
+        "total_ns": 46900700,
+        "repeats": 64
+      },
+      "local_numpy_128": {
+        "median_ns": 50500.0,
+        "p75_ns": 52125.0,
+        "p95_ns": 61759.99999999998,
+        "total_ns": 5288300,
+        "repeats": 64
+      },
+      "concatenation_128": {
+        "median_ns": 400.0,
+        "p75_ns": 400.0,
+        "p95_ns": 500.0,
+        "total_ns": 24700,
+        "repeats": 64
+      },
+      "global_128": {
+        "median_ns": 74950.0,
+        "p75_ns": 78000.0,
+        "p95_ns": 249299.99999999985,
+        "total_ns": 9047300,
+        "repeats": 64
+      },
+      "global_last_128": {
+        "median_ns": 3200.0,
+        "p75_ns": 3300.0,
+        "p95_ns": 3500.0,
+        "total_ns": 204300,
+        "repeats": 64
+      },
+      "copy_128": {
+        "median_ns": 700.0,
+        "p75_ns": 700.0,
+        "p95_ns": 800.0,
+        "total_ns": 46000,
+        "repeats": 64
+      },
+      "allocate_128": {
+        "median_ns": 800.0,
+        "p75_ns": 800.0,
+        "p95_ns": 900.0,
+        "total_ns": 50000,
+        "repeats": 64
+      },
+      "gather_128": {
+        "median_ns": 225700.0,
+        "p75_ns": 231900.0,
+        "p95_ns": 241150.0,
+        "total_ns": 14028100,
+        "repeats": 64
+      },
+      "value_1": {
+        "median_ns": 16300.0,
+        "p75_ns": 16825.0,
+        "p95_ns": 21979.999999999996,
+        "total_ns": 1074500,
+        "repeats": 64
+      },
+      "value_128": {
+        "median_ns": 197500.0,
+        "p75_ns": 204800.0,
+        "p95_ns": 351659.9999999994,
+        "total_ns": 14526100,
+        "repeats": 64
+      },
+      "neural1_16": {
+        "median_ns": 369800.0,
+        "p75_ns": 706550.0,
+        "p95_ns": 1270464.9999999993,
+        "total_ns": 36173000,
+        "repeats": 64
+      },
+      "neural2_16": {
+        "median_ns": 7493750.0,
+        "p75_ns": 8794425.0,
+        "p95_ns": 11126770.0,
+        "total_ns": 501685900,
+        "repeats": 64
+      },
+      "td_target_128": {
+        "median_ns": 1946250.0,
+        "p75_ns": 2882200.0,
+        "p95_ns": 4024874.999999999,
+        "total_ns": 146257700,
+        "repeats": 64
+      },
+      "td_update_128": {
+        "median_ns": 6095800.0,
+        "p75_ns": 8379375.0,
+        "p95_ns": 11693805.0,
+        "total_ns": 455710300,
+        "repeats": 64
+      },
+      "checkpoint": {
+        "median_ns": 21178600.0,
+        "p75_ns": 22859400.0,
+        "p95_ns": 24204040.0,
+        "total_ns": 66703900,
+        "repeats": 3
+      }
+    },
+    {
+      "encoding_128": {
+        "median_ns": 2300.0,
+        "p75_ns": 2500.0,
+        "p95_ns": 2784.9999999999995,
+        "total_ns": 151000,
+        "repeats": 64
+      },
+      "pattern_ids_128": {
+        "median_ns": 43600.0,
+        "p75_ns": 64075.0,
+        "p95_ns": 121084.9999999999,
+        "total_ns": 4196000,
+        "repeats": 64
+      },
+      "local_torch_128": {
+        "median_ns": 609250.0,
+        "p75_ns": 653950.0,
+        "p95_ns": 779329.9999999997,
+        "total_ns": 37047200,
+        "repeats": 64
+      },
+      "local_numpy_128": {
+        "median_ns": 47200.0,
+        "p75_ns": 50775.0,
+        "p95_ns": 61734.999999999985,
+        "total_ns": 3266300,
+        "repeats": 64
+      },
+      "concatenation_128": {
+        "median_ns": 300.0,
+        "p75_ns": 400.0,
+        "p95_ns": 500.0,
+        "total_ns": 20800,
+        "repeats": 64
+      },
+      "global_128": {
+        "median_ns": 73000.0,
+        "p75_ns": 76550.0,
+        "p95_ns": 99089.99999999997,
+        "total_ns": 6180700,
+        "repeats": 64
+      },
+      "global_last_128": {
+        "median_ns": 1800.0,
+        "p75_ns": 1800.0,
+        "p95_ns": 1900.0,
+        "total_ns": 115200,
+        "repeats": 64
+      },
+      "copy_128": {
+        "median_ns": 600.0,
+        "p75_ns": 700.0,
+        "p95_ns": 900.0,
+        "total_ns": 42000,
+        "repeats": 64
+      },
+      "allocate_128": {
+        "median_ns": 700.0,
+        "p75_ns": 700.0,
+        "p95_ns": 1100.0,
+        "total_ns": 46800,
+        "repeats": 64
+      },
+      "gather_128": {
+        "median_ns": 201500.0,
+        "p75_ns": 223100.0,
+        "p95_ns": 328699.99999999977,
+        "total_ns": 14805200,
+        "repeats": 64
+      },
+      "value_1": {
+        "median_ns": 15200.0,
+        "p75_ns": 15925.0,
+        "p95_ns": 21794.999999999996,
+        "total_ns": 917100,
+        "repeats": 64
+      },
+      "value_128": {
+        "median_ns": 144450.0,
+        "p75_ns": 163375.0,
+        "p95_ns": 242574.99999999983,
+        "total_ns": 11698500,
+        "repeats": 64
+      },
+      "neural1_16": {
+        "median_ns": 348000.0,
+        "p75_ns": 363825.0,
+        "p95_ns": 419919.99999999994,
+        "total_ns": 22511000,
+        "repeats": 64
+      },
+      "neural2_16": {
+        "median_ns": 9701250.0,
+        "p75_ns": 11184450.0,
+        "p95_ns": 13707899.999999998,
+        "total_ns": 620686200,
+        "repeats": 64
+      },
+      "td_target_128": {
+        "median_ns": 3707600.0,
+        "p75_ns": 5111675.0,
+        "p95_ns": 6836979.999999999,
+        "total_ns": 252130600,
+        "repeats": 64
+      },
+      "td_update_128": {
+        "median_ns": 6233400.0,
+        "p75_ns": 7578550.0,
+        "p95_ns": 13486629.999999996,
+        "total_ns": 476763300,
+        "repeats": 64
+      },
+      "checkpoint": {
+        "median_ns": 23410600.0,
+        "p75_ns": 23566300.0,
+        "p95_ns": 23690860.0,
+        "total_ns": 69679700,
+        "repeats": 3
+      }
+    },
+    {
+      "encoding_128": {
+        "median_ns": 2300.0,
+        "p75_ns": 2500.0,
+        "p95_ns": 3084.9999999999995,
+        "total_ns": 165000,
+        "repeats": 64
+      },
+      "pattern_ids_128": {
+        "median_ns": 66800.0,
+        "p75_ns": 69875.0,
+        "p95_ns": 74354.99999999999,
+        "total_ns": 4324000,
+        "repeats": 64
+      },
+      "local_torch_128": {
+        "median_ns": 714750.0,
+        "p75_ns": 795375.0,
+        "p95_ns": 981754.9999999999,
+        "total_ns": 52655100,
+        "repeats": 64
+      },
+      "local_numpy_128": {
+        "median_ns": 94750.0,
+        "p75_ns": 95400.0,
+        "p95_ns": 101195.0,
+        "total_ns": 5162500,
+        "repeats": 64
+      },
+      "concatenation_128": {
+        "median_ns": 400.0,
+        "p75_ns": 400.0,
+        "p95_ns": 484.99999999999943,
+        "total_ns": 24700,
+        "repeats": 64
+      },
+      "global_128": {
+        "median_ns": 72700.0,
+        "p75_ns": 86500.0,
+        "p95_ns": 156109.99999999997,
+        "total_ns": 6080000,
+        "repeats": 64
+      },
+      "global_last_128": {
+        "median_ns": 2900.0,
+        "p75_ns": 3100.0,
+        "p95_ns": 3300.0,
+        "total_ns": 185100,
+        "repeats": 64
+      },
+      "copy_128": {
+        "median_ns": 600.0,
+        "p75_ns": 700.0,
+        "p95_ns": 1000.0,
+        "total_ns": 40900,
+        "repeats": 64
+      },
+      "allocate_128": {
+        "median_ns": 600.0,
+        "p75_ns": 700.0,
+        "p95_ns": 1000.0,
+        "total_ns": 42500,
+        "repeats": 64
+      },
+      "gather_128": {
+        "median_ns": 215300.0,
+        "p75_ns": 243975.0,
+        "p95_ns": 255400.0,
+        "total_ns": 22194100,
+        "repeats": 64
+      },
+      "value_1": {
+        "median_ns": 19100.0,
+        "p75_ns": 19825.0,
+        "p95_ns": 27459.999999999978,
+        "total_ns": 1365400,
+        "repeats": 64
+      },
+      "value_128": {
+        "median_ns": 240050.0,
+        "p75_ns": 284825.0,
+        "p95_ns": 526269.9999999998,
+        "total_ns": 19163800,
+        "repeats": 64
+      },
+      "neural1_16": {
+        "median_ns": 348150.0,
+        "p75_ns": 374850.0,
+        "p95_ns": 751609.9999999991,
+        "total_ns": 26772900,
+        "repeats": 64
+      },
+      "neural2_16": {
+        "median_ns": 6789150.0,
+        "p75_ns": 7581675.0,
+        "p95_ns": 9197184.999999994,
+        "total_ns": 450165300,
+        "repeats": 64
+      },
+      "td_target_128": {
+        "median_ns": 1694700.0,
+        "p75_ns": 2449725.0,
+        "p95_ns": 2913775.0,
+        "total_ns": 130667900,
+        "repeats": 64
+      },
+      "td_update_128": {
+        "median_ns": 4439050.0,
+        "p75_ns": 5017850.0,
+        "p95_ns": 6378339.999999998,
+        "total_ns": 301583000,
+        "repeats": 64
+      },
+      "checkpoint": {
+        "median_ns": 21278000.0,
+        "p75_ns": 22021200.0,
+        "p95_ns": 22615760.0,
+        "total_ns": 64654000,
+        "repeats": 3
+      }
+    }
+  ],
+  "seconds": 4.124815599999977,
+  "rss_bytes": 430571520,
+  "local_concat_shares_memory": true,
+  "old_torch_indices_equal": true,
+  "interpretation": "component times overlap; use full-workload ratios for projection"
+}

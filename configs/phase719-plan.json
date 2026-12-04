@@ -1,0 +1,35 @@
+{
+  "baseline": "3fa0c94b9f259406e2a2357e74fea3bb88a64c6b",
+  "formal_plan": "configs/phase718-plan.json",
+  "technical_seed_base": 85070591730234615865843651857942760000,
+  "technical_games_per_run": 24,
+  "technical_interrupt": [12, 7],
+  "max_candidates": 2,
+  "technical_wall_limit_seconds": 240,
+  "profile_repeats": 64,
+  "profile_rounds": 3,
+  "batch_sizes": [1, 128],
+  "equivalence": {
+    "required": "bitwise for old/optimized outputs, choices, TD, gradients, weights, Adam and complete training state",
+    "mathematical_reference_atol": 0.000002,
+    "mathematical_reference_rtol": 0.00001,
+    "tolerance_source": "tests/test_phase716.py",
+    "changed_training_or_choice": "reject; do not loosen tolerances"
+  },
+  "projection": {
+    "ratio_statistic": "maximum of the three paired full-workload new/old ratios",
+    "postflight_factor": 1.4,
+    "postflight_and_close_extra_seconds": 900,
+    "reserve_seconds": 120
+  },
+  "limits": {
+    "research_seconds": 1800,
+    "research_start_seconds": 1750,
+    "phase_seconds": 7200,
+    "phase_start_seconds": 6900,
+    "python_rss_bytes": 1073741824,
+    "artifact_bytes": 2147483648,
+    "logical_cpus": 2,
+    "numeric_threads": 1
+  }
+}
