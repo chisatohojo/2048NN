@@ -1,0 +1,18 @@
+{
+  "scripts/phase718_guard.py": "39ff508f418de98f5db23ead144e63f7fcecca92d92b9e30dd38c3ac17a02946",
+  "scripts/phase718_protection.py": "4bab3c32d42d25cf89ebb57fe8d53383912f03bddaa2fb85b2adb4585e55353d",
+  "scripts/phase718_study.py": "fa6ce9e56befb147617c965b143c66e39bc804da3a3baa83a6748fc0167995bd",
+  "configs/phase718-plan.json": "4cd9c66e2325e0d062273403e0883ed8b2bf0b2df85d1e2d9507caca88af191b",
+  "configs/phase716-plan.json": "4b4e73771d5acee1a6a6cd0f2fa8440b88dc300509ebd19b542e642d948d473b",
+  "configs/phase717-plan.json": "baac7a01532194b2b41d653e3eef40b2733287d0fa79c3f860e7197c812d7483",
+  "configs/phase710-plan.json": "7d69aad3f0ca0634c91c81fbf027d6230f8e4be20ed26d436537af7396cad40d",
+  "artifacts/phase711/results.json": "e8a842e4bab1fdcadb0c84ff4ece0dd40412a818ee4d3579b7d83ef072701655",
+  "artifacts/phase717/results.json": "315399cd4c2b47e70e0891d6157b150082ccb9190a0cab8ecdc3fa240337eeaf",
+  "scripts/phase716_learning.py": "8a0cb1123a2a0553c91eda28a584977515747456ee561a3875bd8e9bb043a5aa",
+  "scripts/phase717_learning.py": "429f4048a8f528f26eb16c3c69044e888d246f4eef30e97219fe290d17b8c892",
+  "scripts/phase717_technical.py": "b296300d31617bfcbfc012b20e72b869d9db4c6ab77ac5037c5eb5c958e93791",
+  "src/learning_2048/afterstate/local_value.py": "123a26ab0dd3e1c17dae943c9b5359fe7e7c5234685bd48c3aa5294700f3ee4c",
+  "src/learning_2048/afterstate/game.py": "134432a88e232353f6c6fba6ae8a7afd4d094ab9ccdc552f6ddc512bd532a2cb",
+  "src/learning_2048/afterstate/search.py": "f7eb7ac33bcf60572180c780bd59fcd3f3fd858868c0a068071a8be910fabc9c",
+  "src/learning_2048/afterstate/training.py": "a8df67357e8db9cb4075da11af583a8938ef458ccc52c3516bfed639074077b0"
+}

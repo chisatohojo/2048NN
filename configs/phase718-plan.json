@@ -1,0 +1,35 @@
+{
+  "baseline": "c11dde7028dd945703f4111caa57f50511d922e0",
+  "lineages": [
+    {"id": "phase718-local-a", "seed_base": 85070591730234615865843651857942160000},
+    {"id": "phase718-local-b", "seed_base": 85070591730234615865843651857942260000},
+    {"id": "phase718-local-c", "seed_base": 85070591730234615865843651857942360000}
+  ],
+  "games_per_lineage": 5000,
+  "save_games": [0, 1000, 2000, 3000, 4000, 5000],
+  "evaluation_games": 200,
+  "evaluation_seed_start": 85070591730234615865843651857942460000,
+  "evaluated_milestones": [1000, 3000, 5000],
+  "evaluation_depth": 2,
+  "technical_seed_base": 85070591730234615865843651857942560000,
+  "technical_games_per_run": 24,
+  "technical_interrupt": [12, 7],
+  "bootstrap_seed": 85070591730234615865843651857942660000,
+  "bootstrap_draws": 20000,
+  "limits": {
+    "forecast_seconds": 1750,
+    "research_seconds": 1800,
+    "phase_soft_seconds": 6900,
+    "phase_hard_seconds": 7200,
+    "python_rss_bytes": 1073741824,
+    "artifact_bytes": 2147483648
+  },
+  "projection": {
+    "late_training_complete_blocks": 3,
+    "eval_moves_growth_factor": 1.10,
+    "new_artifact_margin": 1.25,
+    "reserve_seconds": 120,
+    "postflight_factor": 1.4,
+    "postflight_and_close_extra_seconds": 360
+  }
+}

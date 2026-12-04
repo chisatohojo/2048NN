@@ -1,0 +1,9 @@
+{
+  "overlap": 0,
+  "history_values": 149389,
+  "history_files": 81,
+  "legacy_intervals": 9109,
+  "registered_values": 15437,
+  "training_seeds": 15000,
+  "evaluation_seeds": 200
+}
