@@ -1,0 +1,16 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/finish_phase718.py",
+    "scripts/phase718_guard.py",
+    "scripts/phase718_protection.py",
+    "scripts/phase718_study.py",
+    "scripts/verify_phase718.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase718/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "9fbea648f5d4afbfe0c5a9e9c90072d696b08230137a49edcd2d608ad9f4dd64",
+  "wheel_size": 624473,
+  "package_and_replay_bytes_verified": true
+}

@@ -1,0 +1,164 @@
+{
+  "passed": false,
+  "conditions": {
+    "research_forecast": false,
+    "phase_forecast": false,
+    "artifact_forecast": true,
+    "python_rss": true
+  },
+  "training_seconds": 1183.3511638320856,
+  "training_cpu_seconds": 1059.7581020829987,
+  "training_moves": 4027634,
+  "training_updates_approx": 251727,
+  "local_evaluation_seconds": 394.507810290056,
+  "first_generation_seconds": 180.35336970000026,
+  "forecast_seconds": 1889.9856091839279,
+  "whole_phase_forecast_seconds": 6942.233650432249,
+  "reserve_seconds": 120,
+  "technical_seconds": 11.773265361785889,
+  "forecast_artifact_bytes": 894961521,
+  "technical_peak_python_rss_bytes": 338296832,
+  "source_training_games": 6467,
+  "source_training_wall_seconds": 402.1241612,
+  "source_training_cpu_seconds": 360.125,
+  "source_training_moves": 1368663,
+  "late_training_mean_moves": 282.7266666666667,
+  "old_evaluation_wall_seconds": 239.0956426000339,
+  "legacy_archive_bytes": 12516599,
+  "source": "814d92fba43d23a7f75e9cfb41ee3a7eb58d29f7",
+  "clock_calibration": {
+    "idle": {
+      "cpu_ns": 0,
+      "wall_ns": 120210600
+    },
+    "busy": {
+      "cpu_ns": 171875000,
+      "wall_ns": 180015900
+    },
+    "os_cpu_ns": 171875000,
+    "clock_resolution_ns": 100.0,
+    "affinity": [
+      0,
+      1
+    ],
+    "torch_threads": 1
+  },
+  "compatibility": {
+    "games_verified": 72,
+    "updates_each": 87,
+    "clock_continuous": {
+      "id": "phase718-technical-local-cpu-end-0",
+      "identity": "4eccda64fcd050bd076b92e8fe1105e21f5f83c0875497a93b1398a3b4d425f8",
+      "status": "complete",
+      "reason": null,
+      "cpu_ns": 421875000,
+      "wall_ns": 529184500,
+      "previous_game_boundary_cpu_ns": 421875000,
+      "games": 24,
+      "steps": 2409,
+      "updates": 87,
+      "syncs": 0,
+      "afterstates_ge1024": 0,
+      "peak_rss_bytes": 336744448,
+      "checkpoint_sha256": "fc8f0fd379a48e8edbd0c964d74cffb82cca27131456798119a5388effe77061",
+      "final_sha256": "0e2a9f4c176e24e3bb35611bcc5ddf96532817d0d8c6733e9f652eaed12ea00c",
+      "final_checkpoint_and_digest": {
+        "cpu_ns": 0,
+        "wall_ns": 40324900
+      }
+    },
+    "clock_resumed": {
+      "id": "phase718-technical-local-cpu-end-1",
+      "identity": "4eccda64fcd050bd076b92e8fe1105e21f5f83c0875497a93b1398a3b4d425f8",
+      "status": "complete",
+      "reason": null,
+      "cpu_ns": 437500000,
+      "wall_ns": 546416900,
+      "previous_game_boundary_cpu_ns": 437500000,
+      "games": 24,
+      "steps": 2409,
+      "updates": 87,
+      "syncs": 0,
+      "afterstates_ge1024": 0,
+      "peak_rss_bytes": 338305024,
+      "checkpoint_sha256": "ac63851cfbfbdf071531b534879511aef095eb29381bbc21a505b46bb374171e",
+      "final_sha256": "0e2a9f4c176e24e3bb35611bcc5ddf96532817d0d8c6733e9f652eaed12ea00c",
+      "final_checkpoint_and_digest": {
+        "cpu_ns": 15625000,
+        "wall_ns": 25352200
+      }
+    },
+    "paused_cpu_ns": 78125000,
+    "paused_wall_ns": 125540500,
+    "final_local_diagnostics": {
+      "parameter_l2": [
+        0.21084391422795268,
+        0.030594642854727804,
+        0.5048046112479072,
+        0.02298220710533159,
+        0.06357114650724043,
+        0.0025925603695213795
+      ],
+      "sample_boards": 512,
+      "activation_distribution": [
+        0.005083112511783838,
+        0.2736707627773285,
+        -0.7567380666732788,
+        0.7401761412620544
+      ],
+      "saturated_abs_ge_0_95": 0.0,
+      "saturation_by_pattern": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "exact_state_and_replay": true
+  },
+  "controls": {
+    "legacy-0": {
+      "games": 200,
+      "model_sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6",
+      "seconds": 34.296214599999985,
+      "steps": 455469
+    },
+    "legacy-1": {
+      "games": 200,
+      "model_sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895",
+      "seconds": 36.59869819999949,
+      "steps": 492582
+    },
+    "legacy-2": {
+      "games": 200,
+      "model_sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638",
+      "seconds": 35.593231100000594,
+      "steps": 478107
+    },
+    "legacy-3": {
+      "games": 200,
+      "model_sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1",
+      "seconds": 37.30532940000012,
+      "steps": 501885
+    },
+    "legacy-4": {
+      "games": 200,
+      "model_sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9",
+      "seconds": 36.55989640000007,
+      "steps": 477914
+    }
+  }
+}

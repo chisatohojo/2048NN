@@ -1,0 +1,23 @@
+{
+  "decision": "technical-only",
+  "baseline": "c11dde7028dd945703f4111caa57f50511d922e0",
+  "source": "814d92fba43d23a7f75e9cfb41ee3a7eb58d29f7",
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "technical_games": 72,
+  "protected_files": 621988,
+  "tests": 653,
+  "legacy_attempts": [
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "research_seconds": 12.375,
+  "phase_seconds": 3952.9725379943848,
+  "artifact_bytes": 56623626,
+  "max_tree_rss_bytes": 696385536
+}
