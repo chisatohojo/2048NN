@@ -1,0 +1,21 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "evaluation_compared_boards": 13,
+  "training_compared_boards": 2,
+  "evaluation_conditions": 12,
+  "common_seeds": 200,
+  "high_tile_verified": 2048,
+  "graphs": [
+    "CPU",
+    "games"
+  ],
+  "read_only": true
+}

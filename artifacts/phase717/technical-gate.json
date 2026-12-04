@@ -1,0 +1,119 @@
+{
+  "calibration": {
+    "idle": {
+      "cpu_ns": 0,
+      "wall_ns": 120318600
+    },
+    "busy": {
+      "cpu_ns": 171875000,
+      "wall_ns": 180008100
+    },
+    "os_cpu_ns": 171875000,
+    "clock_resolution_ns": 100.0,
+    "affinity": [
+      0,
+      1
+    ],
+    "torch_threads": 1
+  },
+  "models": {
+    "mlp": {
+      "fixed": {
+        "games_per_mode": 24,
+        "updates_per_mode": 89,
+        "equal": true,
+        "paused_cpu_ns": 78125000,
+        "resumed_cpu_ns": 296875000,
+        "paused_wall_ns": 112837100,
+        "resumed_wall_ns": 376131500
+      },
+      "timed": {
+        "id": "phase717-mlp-00-cpu-end-0",
+        "identity": "9960b13f08b12dc3d18eca683b6c68dd6c7ea4860ead4aed3ca4f4dfb0f8e28d",
+        "status": "complete",
+        "reason": null,
+        "cpu_ns": 2515625000,
+        "wall_ns": 2769830200,
+        "previous_game_boundary_cpu_ns": 2484375000,
+        "games": 138,
+        "steps": 15463,
+        "updates": 903,
+        "syncs": 1,
+        "afterstates_ge1024": 0,
+        "peak_rss_bytes": 365441024,
+        "checkpoint_sha256": "580e1aeca4bfe51b421c288a41279cd33a80ab0c2272d37f7d6234b4d23349d4",
+        "final_sha256": "dfd3783f636ce006ad348aab5a0e64902780e095ed17fac95c74a1a64eee4a46",
+        "final_checkpoint_and_digest": {
+          "cpu_ns": 0,
+          "wall_ns": 30732400
+        }
+      },
+      "evaluation": {
+        "games": 12,
+        "mean_steps": 220.08333333333334,
+        "game_wall_p75_s_per_move": 0.00012890955846417431,
+        "inference_mean_ms": 0.11243983339644073,
+        "inference_p95_ms": 0.2466,
+        "max_game_bytes": 3597
+      },
+      "game_bytes": 1184.3260869565217,
+      "budget_overrun_ns": 15625000
+    },
+    "local": {
+      "fixed": {
+        "games_per_mode": 24,
+        "updates_per_mode": 99,
+        "equal": true,
+        "paused_cpu_ns": 156250000,
+        "resumed_cpu_ns": 468750000,
+        "paused_wall_ns": 199403600,
+        "resumed_wall_ns": 532034000
+      },
+      "timed": {
+        "id": "phase717-local-00-cpu-end-0",
+        "identity": "240a41532639c08e65381c61f486aebc1b44898c041388a130e53aa7d78337ce",
+        "status": "complete",
+        "reason": null,
+        "cpu_ns": 2500000000,
+        "wall_ns": 2734548900,
+        "previous_game_boundary_cpu_ns": 2468750000,
+        "games": 82,
+        "steps": 9836,
+        "updates": 551,
+        "syncs": 1,
+        "afterstates_ge1024": 0,
+        "peak_rss_bytes": 368287744,
+        "checkpoint_sha256": "b1e9fa39c0f995d40d4b4550ac6e697f106076d4e651c87f07ea4a8031ac9d47",
+        "final_sha256": "ed0e1d6773c9e93c95b8bbd56deb6f4172542e485e6b532eaf1b0b05e365a04e",
+        "final_checkpoint_and_digest": {
+          "cpu_ns": 0,
+          "wall_ns": 26553800
+        }
+      },
+      "evaluation": {
+        "games": 12,
+        "mean_steps": 249.41666666666666,
+        "game_wall_p75_s_per_move": 0.0002653260921820503,
+        "inference_mean_ms": 0.21236184430337454,
+        "inference_p95_ms": 0.4787800000000001,
+        "max_game_bytes": 4901
+      },
+      "game_bytes": 1207.3170731707316,
+      "budget_overrun_ns": 0
+    }
+  },
+  "technical_games_verified": 388,
+  "passed": true,
+  "training_seconds": 933.6336076800002,
+  "training_wall_cpu_ratio": 1.2111555657142858,
+  "evaluation_seconds": {
+    "mlp": 170.4016069814075,
+    "local": 310.83144771617964
+  },
+  "forecast_research_seconds": 1586.7953101341639,
+  "forecast_phase_seconds": 6138.886377879759,
+  "forecast_artifact_bytes": 1422721995,
+  "technical_seconds": 21.928647756576538,
+  "technical_python_peak_rss": 368287744,
+  "source": "ba4668e217e66e74de4d797b4f4b104a40bc51fe"
+}
