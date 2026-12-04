@@ -1,0 +1,18 @@
+{
+  "implementation_commit": "6b50a2d29f9b1dd7e158adb02c18f798a32f0828",
+  "live_phase_processes": [],
+  "all_research_intervals_sealed": true,
+  "readme_full_sha256": "3bd93003ac2193e9947115ba31482e3e1b5af0d04313d05c052c7624174a9ad8",
+  "protected_files": 623268,
+  "resource_records": 24,
+  "research_seconds": 69.98400000000015,
+  "phase_seconds": 3540.6166183948517,
+  "artifact_bytes": 67261764,
+  "peak_tree_rss_bytes": 697122816,
+  "final_report_sha256": "baac4bc8ef05552a42ad10d41a8a6ed09620490336c7182deb147544602ee5d9",
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "phase_complete": true,
+  "push_performed": false,
+  "next_phase_started": false
+}

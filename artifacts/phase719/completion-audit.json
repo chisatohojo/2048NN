@@ -1,0 +1,33 @@
+{
+  "baseline": "3fa0c94b9f259406e2a2357e74fea3bb88a64c6b",
+  "preregistration": "c236130f197785aa738f2f34a5602ae563afce4a",
+  "decision": "technical-only",
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "technical_games": 72,
+  "technical_replays": 72,
+  "bitwise_equivalence": true,
+  "technical_2048_each": 0,
+  "technical_4096_each": 0,
+  "protected_files": 623268,
+  "tests": 661,
+  "gate_conditions": {
+    "technical_equivalence": true,
+    "research_forecast": false,
+    "phase_forecast": false,
+    "python_rss": true,
+    "artifact_forecast": true
+  },
+  "recorded_setup_failures": [
+    "protection-before"
+  ],
+  "phase_start_preparation_reserve_seconds": 180,
+  "research_seconds": 69.98400000000015,
+  "phase_seconds": 3509.8561408519745,
+  "artifact_bytes": 67249940,
+  "additional_source_bytes": 79251,
+  "max_tree_rss_bytes": 697122816,
+  "report_sha256": "baac4bc8ef05552a42ad10d41a8a6ed09620490336c7182deb147544602ee5d9",
+  "push_permitted": false,
+  "stop_after_phase": true
+}

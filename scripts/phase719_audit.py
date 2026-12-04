@@ -78,7 +78,7 @@ def closing_quality():
         for path in Path("src/learning_2048/afterstate").glob("*.py"):
             assert built.read(path.relative_to("src").as_posix()) == path.read_bytes()
     write_json(
-        ROOT / "closing-quality-release.json",
+        ROOT / "closing-quality-corrected.json",
         {
             "lint": True,
             "format": True,
@@ -192,7 +192,9 @@ def report(gate, technical, protected, resources):
     yield ""
     yield "3種類の重み×128盤面、Neural-1/2計768比較で、抽出、局所出力、連結、価値、"
     yield "全合法手Q値、最良手がビット一致した。TD目標、loss、勾配、更新重み、Adamも一致。"
-    yield "旧/新に許容誤差は使わず、既存数学参照のatol=2e-6、rtol=1e-5は変更していない。"
+    yield "旧/新に許容誤差は使わず、既存数学参照のatol=2e-6、rtol=1e-7も変更していない。"
+    yield "登録原本の数学参照rtolには1e-5との誤記があった。原本を残して訂正記録を追加した。"
+    yield "その欄は旧/新の合否判定には使用しておらず、許容差の事後緩和は行っていない。"
     yield ""
     yield "新規技術seedで旧版・高速版・途中再開の各24ゲーム、計72ゲームを再生照合した。"
     yield (
@@ -343,7 +345,7 @@ def finish():
     assert read("tests")["tests"] == 661 and read("tests")["baseline_preserved"]
     assert read("adam-bits")["bitwise"] and technical["all_72_replayed"]
     assert read("quality")["new_format_findings"] == 0
-    for path, expected in read("closing-quality-release")["source_sha256"].items():
+    for path, expected in read("closing-quality-corrected")["source_sha256"].items():
         assert sha(Path(path).read_bytes()) == expected, path
     assert not (RUN / "study").exists()
     changed_old = subprocess.check_output(

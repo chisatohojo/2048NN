@@ -1,0 +1,10 @@
+{
+  "numpy_version": "2.3.4",
+  "assert_allclose_signature": "(actual, desired, rtol=1e-07, atol=0, equal_nan=True, err_msg='', verbose=True, *, strict=False)",
+  "existing_rtol": 1e-07,
+  "existing_atol": 2e-06,
+  "registered_reference_rtol_misprint": 1e-05,
+  "old_new_acceptance": "bitwise",
+  "relaxed": false,
+  "baseline_tests_unchanged": true
+}
