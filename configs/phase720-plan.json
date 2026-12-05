@@ -1,0 +1,156 @@
+{
+  "baseline": "9323a06f5a8593a99bdd41498fdb33f1233f5ebb",
+  "phase": "7.20",
+  "purpose": "training-only",
+  "implementation": "phase719-ordered-local-v1",
+  "network": [
+    288,
+    64,
+    32,
+    1
+  ],
+  "parameters": 20609,
+  "local_widths": [
+    [
+      72,
+      16
+    ],
+    [
+      272,
+      64
+    ],
+    [
+      64,
+      1
+    ]
+  ],
+  "local_parameters": 18705,
+  "reward_scale": 1024,
+  "discount": 1.0,
+  "step_cap": 12000,
+  "epsilon": 0.1,
+  "learning_rate": 0.001,
+  "batch": 128,
+  "capacity": 50000,
+  "warmup": 1024,
+  "update_every": 16,
+  "sync_every": 500,
+  "checkpoint_games": 25,
+  "potential_bound": 10000,
+  "gradient_bound": 10000,
+  "games_per_lineage": 3000,
+  "save_games": [
+    0,
+    1000,
+    2000,
+    3000
+  ],
+  "lineages": [
+    {
+      "id": "phase720-local-a",
+      "seed_base": 170141183460469231731687303716604105728
+    },
+    {
+      "id": "phase720-local-b",
+      "seed_base": 170141183460469231731687303716605105728
+    },
+    {
+      "id": "phase720-local-c",
+      "seed_base": 170141183460469231731687303716606105728
+    }
+  ],
+  "reserved_seed_capacity_per_lineage": 5000,
+  "technical_seed_base": 170141183460469231731687303716609105728,
+  "technical_games": 24,
+  "technical_interrupt": [
+    12,
+    7
+  ],
+  "technical_save_games": [
+    0,
+    24
+  ],
+  "technical_max_seconds": 120,
+  "evaluation": {
+    "phase": "7.21",
+    "not_executed_in_phase720": true,
+    "seed_start": 170141183460469231731687303716608105728,
+    "games_per_condition": 200,
+    "local_milestones": [
+      1000,
+      2000,
+      3000
+    ],
+    "local_conditions": 9,
+    "first_generation_conditions": 5,
+    "total_conditions": 14,
+    "total_evaluation_games": 2800,
+    "depth": 2,
+    "epsilon": 0,
+    "weight_updates": false,
+    "step_cap": 12000,
+    "primary": "within-lineage paired score difference: 3000 minus 1000",
+    "secondary": [
+      "2048_count_and_rate",
+      "4096_count_and_rate",
+      "inference_mean",
+      "inference_p95"
+    ],
+    "reference": [
+      "2000 minus 1000",
+      "3000 minus 2000",
+      "first-generation same-seed differences"
+    ],
+    "bootstrap_seed": 170141183460469231731687303716610105728,
+    "bootstrap_draws": 20000,
+    "uncertainty": "paired common-seed percentile bootstrap; separate df=2 lineage t interval",
+    "first_generation_controls": [
+      {
+        "path": "runs/phase63-main/model-0/A/checkpoint-1000000.npz",
+        "sha256": "91d80e9c0e0bf34eb5f687cf8066964c299ed1d792597b6fe97897c0019bf6e6"
+      },
+      {
+        "path": "runs/phase63-main/model-1/A/checkpoint-1000000.npz",
+        "sha256": "c6f04e5546f6637b41f7cb89f39da0d950656ca2f6a9f08a7fdfa97a81603895"
+      },
+      {
+        "path": "runs/phase63-main/model-2/A/checkpoint-1000000.npz",
+        "sha256": "581ef35bbebfb0d145dc905e851ada2f3e213f3e9462b82c98dc57ed82c75638"
+      },
+      {
+        "path": "runs/phase63-main/model-3/A/checkpoint-1000000.npz",
+        "sha256": "2a9e128138ac25cf928ff23d95b2f8ff2b4089af3c8f09d383237896f177b9b1"
+      },
+      {
+        "path": "runs/phase63-main/model-4/A/checkpoint-1000000.npz",
+        "sha256": "b6408b054555dfc4811219acc5c1a6b2facaebeb8125281923a10fd9db2c58f9"
+      }
+    ]
+  },
+  "projection": {
+    "late_complete_blocks_per_lineage": 3,
+    "move_growth_factor": 1.25,
+    "time_overhead_factor": 1.1,
+    "diagnostics_milestones_seconds": 60,
+    "replay_seconds": 90,
+    "safe_stop_seconds": 120,
+    "postflight_factor": 1.4,
+    "test_build_view_final_audit_seconds": 900,
+    "artifact_margin": 1.25,
+    "artifact_audit_bytes": 134217728
+  },
+  "limits": {
+    "research_start_seconds": 1750,
+    "research_hard_seconds": 1800,
+    "research_safe_seconds": 1680,
+    "phase_start_seconds": 6900,
+    "phase_hard_seconds": 7200,
+    "phase_safe_seconds": 6750,
+    "python_rss_bytes": 1073741824,
+    "rss_safe_bytes": 950000000,
+    "artifact_bytes": 2147483648,
+    "artifact_safe_bytes": 1800000000,
+    "logical_cpus": 2,
+    "numeric_threads": 1
+  }
+}
