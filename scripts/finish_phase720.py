@@ -88,6 +88,16 @@ def report(plan, source, gate, results, protection, resources):
             values = " | ".join(f"{row['blocks'][i]['mean_score']:,.2f}" for i in (0, 9, 19, 29))
             yield f"| {name[-1].upper()} | {values} | {row['nonfinite']} |"
         yield ""
+        yield "| 系統 | 学習最大RSS MiB | 保存容量 MiB | 局所W1変化L2 | 全体W2/W3変化L2 |"
+        yield "|---|---:|---:|---:|---:|"
+        for name, row in results["training"].items():
+            norms = row["diagnostics"][-1]["local"]["parameter_l2"]
+            global_change = (norms[2] ** 2 + norms[4] ** 2) ** 0.5
+            yield (
+                f"| {name[-1].upper()} | {row['peak_rss_bytes'] / 1024**2:.2f} | "
+                f"{row['bytes'] / 1024**2:.2f} | {norms[0]:.4f} | {global_change:.4f} |"
+            )
+        yield ""
         yield "学習曲線はゲーム数基準と累積CPU基準をPNG・SVG・PDFで保存した。"
         yield (
             "[ゲーム数別曲線](../artifacts/phase720/growth-games.png) / "
@@ -109,6 +119,7 @@ def report(plan, source, gate, results, protection, resources):
         yield ""
         yield "既存EVOLUTION ARENAの盤面・再生部品を再利用し、保存済み学習ゲームだけを観戦する。"
         yield "初期・中期・後期・最高得点・高タイルを選択でき、1・4・8面を実画面で照合した。"
+        yield "観戦確認は選択肢の待機条件を修正して再試行し、保存済み13盤面が一致した。"
         yield r"起動: `.\.venv\Scripts\python.exe -m scripts.phase720_view --port 18780`"
         yield "観戦用の追加ゲームは実行していない。"
     yield ""
@@ -170,15 +181,23 @@ def main():
             == read(ROOT / "seed-audit.json")["evaluation_seeds_sha256"]
         )
         assert read(ROOT / "view-audit.json")["new_games_played"] == 0
+        assert read(ROOT / "complete-checkpoint-audit.json")["all_state_bitwise"]
+        assert not (STUDY / "evaluation").exists()
     else:
         assert not STUDY.exists()
     assert read(ROOT / "tests.json")["tests"] == 666
     assert read(ROOT / "quality.json")["new_format_findings"] == 0
+    for path, expected in read(ROOT / "closing-quality-final.json")["source_sha256"].items():
+        assert sha(Path(path).read_bytes()) == expected, path
     old = subprocess.check_output(["git", "diff", "--name-only", "--diff-filter=CDMRTUXB", BASE])
     assert not old.strip()
     resources = [read(p) for p in ROOT.glob("*-resources.json")]
     failures = [p.name for p in ROOT.glob("*-resources.json") if read(p)["returncode"]]
-    assert set(failures) == {"seed-audit-resources.json", "research-technical-resources.json"}
+    assert set(failures) == {
+        "seed-audit-resources.json",
+        "research-technical-resources.json",
+        "view-resources.json",
+    }
     total = {
         "research_seconds": research_seconds(),
         "phase_seconds": phase_seconds(),

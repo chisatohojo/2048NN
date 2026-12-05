@@ -34,7 +34,7 @@ def main():
                 page = browser.new_page(viewport=ui.VIEW)
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto(url + "/training")
-                page.wait_for_selector("#study-game option")
+                page.wait_for_selector("#study-game option", state="attached")
                 assert page.locator("#study-lineage option").count() == 3
                 assert page.locator("#study-game option").count() == 3000
                 for count in (1, 4, 8):
@@ -62,7 +62,7 @@ def main():
                     page.screenshot(path=ROOT / f"arena-{count}.png")
                 page.select_option("#study-lineage", "phase720-local-c")
                 page.select_option("#study-mode", "late")
-                page.wait_for_selector('#study-game option[value="2000"]')
+                page.wait_for_selector('#study-game option[value="2000"]', state="attached")
                 assert page.locator("#study-game option").count() == 1000
                 for mode in ("middle", "early", "best", "high"):
                     page.select_option("#study-mode", mode)

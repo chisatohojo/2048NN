@@ -1,0 +1,18 @@
+{
+  "lint": true,
+  "format": true,
+  "wheel_matches_frozen_package": true,
+  "source_sha256": {
+    "scripts/analyze_phase720.py": "02ec2d3e2cd04d0b72a6af4728b24a0588558a65181fb592b0666c9ae620445c",
+    "scripts/finish_phase720.py": "45bb72ac8250cdc20003d9bcbafa8aeb3f83831cf57a59d8d406469350263630",
+    "scripts/phase720_config.py": "45906975bcd988b667b8cc29653c0b5bb608ecd3cb4a708576f1dfd644bf9d49",
+    "scripts/phase720_guard.py": "0b45f624c8c286c2146475a5f0aa3cfae2d0dde65146952a34687b67ba911718",
+    "scripts/phase720_learning.py": "c25081b62c563e137aba774c45a4aebe6bc429fa02d0e735cc6642addbff3815",
+    "scripts/phase720_protection.py": "8aad625d86592660be826e32a573b89694a4004d76c2ced0743daca6dbc14f1a",
+    "scripts/phase720_run.py": "2746a16a72e900c53c532f9736c5b75b264a22fa30a7796ee2fa033f0fb4dcdc",
+    "scripts/phase720_view.py": "85f4cbafb6defbc7a65775f5278679e4da48213ac6d00409fc1206ede9bf0779",
+    "scripts/verify_phase720.py": "9a6447ea083002e622b28327497df8e9258883000d8f724045cd9ec736d90247",
+    "scripts/verify_phase720_view.py": "85f95694de1fc6894b4e49eb3ebb679d389aff877037acfd260f280e9209b2fd",
+    "tests/test_phase720.py": "c708c36f7c76b5d257f2b676069f8204c46129e79cdd827bbdac065d8fa0fe20"
+  }
+}

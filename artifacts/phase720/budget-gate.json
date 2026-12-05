@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "conditions": {
+    "research_forecast": true,
+    "phase_forecast": true,
+    "rss": true,
+    "artifact_forecast": true
+  },
+  "training_seconds": 941.8021209711139,
+  "training_cpu_seconds": 843.4372304379765,
+  "training_moves": 2914093,
+  "gradient_updates_approx": 182131,
+  "late_mean_moves": 282.7266666666667,
+  "research_forecast_seconds": 1236.5681209711136,
+  "phase_forecast_seconds": 6095.351078178221,
+  "technical_seconds": 24.76599999999962,
+  "diagnostics_milestones_seconds": 60,
+  "replay_seconds": 90,
+  "safe_stop_seconds": 120,
+  "postflight_hash_seconds": 2193.6473999999994,
+  "final_audit_reserve_seconds": 900,
+  "artifact_forecast_bytes": 693988697,
+  "peak_python_rss_bytes": 413388800,
+  "source_games": 6467,
+  "source_steps": 1368663,
+  "source_wall_seconds": 402.1241612,
+  "source_cpu_seconds": 360.125,
+  "training_ratio_used": 1.0,
+  "formal_training_games": 9000,
+  "independent_evaluation_games": 0,
+  "source": "d14e882e39ca216b0283f12e3ce2be35c9173789"
+}

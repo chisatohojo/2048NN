@@ -1,0 +1,29 @@
+{
+  "source": "d14e882e39ca216b0283f12e3ce2be35c9173789",
+  "lineages": [
+    {
+      "id": "phase720-local-a",
+      "games": 3000,
+      "checkpoint_index": 119,
+      "next_game_seed": 170141183460469231731687303716604108828,
+      "state_exact": true
+    },
+    {
+      "id": "phase720-local-b",
+      "games": 3000,
+      "checkpoint_index": 119,
+      "next_game_seed": 170141183460469231731687303716605108828,
+      "state_exact": true
+    },
+    {
+      "id": "phase720-local-c",
+      "games": 3000,
+      "checkpoint_index": 119,
+      "next_game_seed": 170141183460469231731687303716606108828,
+      "state_exact": true
+    }
+  ],
+  "all_state_bitwise": true,
+  "adam_tensor_byte_comparisons": 54,
+  "new_games_played": 0
+}
