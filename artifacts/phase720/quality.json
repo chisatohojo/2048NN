@@ -1,0 +1,22 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase720.py",
+    "scripts/finish_phase720.py",
+    "scripts/phase720_config.py",
+    "scripts/phase720_guard.py",
+    "scripts/phase720_learning.py",
+    "scripts/phase720_protection.py",
+    "scripts/phase720_run.py",
+    "scripts/phase720_view.py",
+    "scripts/verify_phase720.py",
+    "scripts/verify_phase720_view.py",
+    "tests/test_phase720.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase720/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true
+}

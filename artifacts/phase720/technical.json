@@ -1,0 +1,91 @@
+{
+  "source": "d14e882e39ca216b0283f12e3ce2be35c9173789",
+  "implementation": "phase719-ordered-local-v1",
+  "bitwise_learner_and_game_match": true,
+  "technical_games": 72,
+  "updates_each": 113,
+  "clock_carried_exactly": true,
+  "old": {
+    "id": "phase720-technical-local-cpu-end-0",
+    "identity": "0c79691e4eacc23858b44ffaa450b079a8ff9b0610a839d331083bb0418c28fd",
+    "status": "complete",
+    "reason": null,
+    "cpu_ns": 6687500000,
+    "wall_ns": 8631511300,
+    "previous_game_boundary_cpu_ns": 6687500000,
+    "games": 24,
+    "steps": 2827,
+    "updates": 113,
+    "syncs": 0,
+    "afterstates_ge1024": 0,
+    "peak_rss_bytes": 409636864,
+    "checkpoint_sha256": "93e7c2f3a2c455fb32bda441796478e7ddc84b84ee2062badc11abd30f6c0095",
+    "final_sha256": "9ce0a02a6e95458a0be145b209e7a78f21155c0f10e3af29a174bc99a1c167db",
+    "final_checkpoint_and_digest": {
+      "cpu_ns": 15625000,
+      "wall_ns": 31154300
+    }
+  },
+  "continuous": {
+    "id": "phase720-technical-local-cpu-end-0",
+    "identity": "0c79691e4eacc23858b44ffaa450b079a8ff9b0610a839d331083bb0418c28fd",
+    "status": "complete",
+    "reason": null,
+    "cpu_ns": 843750000,
+    "wall_ns": 983968900,
+    "previous_game_boundary_cpu_ns": 843750000,
+    "games": 24,
+    "steps": 2827,
+    "updates": 113,
+    "syncs": 0,
+    "afterstates_ge1024": 0,
+    "peak_rss_bytes": 412897280,
+    "checkpoint_sha256": "21be04420925cb26445d2e6dde5bcb6735f7e9e60837e92b83ca0473917d9f80",
+    "final_sha256": "9ce0a02a6e95458a0be145b209e7a78f21155c0f10e3af29a174bc99a1c167db",
+    "final_checkpoint_and_digest": {
+      "cpu_ns": 296875000,
+      "wall_ns": 421798200
+    }
+  },
+  "resumed": {
+    "id": "phase720-technical-local-cpu-end-1",
+    "identity": "0c79691e4eacc23858b44ffaa450b079a8ff9b0610a839d331083bb0418c28fd",
+    "status": "complete",
+    "reason": null,
+    "cpu_ns": 906250000,
+    "wall_ns": 1118455300,
+    "previous_game_boundary_cpu_ns": 906250000,
+    "games": 24,
+    "steps": 2827,
+    "updates": 113,
+    "syncs": 0,
+    "afterstates_ge1024": 0,
+    "peak_rss_bytes": 413921280,
+    "checkpoint_sha256": "f61c2de5460436f17ab3784159780cd7bebbe412f93564c5b477c399e7fbab8b",
+    "final_sha256": "9ce0a02a6e95458a0be145b209e7a78f21155c0f10e3af29a174bc99a1c167db",
+    "final_checkpoint_and_digest": {
+      "cpu_ns": 46875000,
+      "wall_ns": 66146800
+    }
+  },
+  "complete_checkpoint_restored": true,
+  "all_72_replayed": true,
+  "clock_calibration": {
+    "idle": {
+      "cpu_ns": 0,
+      "wall_ns": 126242400
+    },
+    "busy": {
+      "cpu_ns": 140625000,
+      "wall_ns": 180013000
+    },
+    "os_cpu_ns": 140625000,
+    "clock_resolution_ns": 100.0,
+    "affinity": [
+      0,
+      1
+    ],
+    "torch_threads": 1
+  },
+  "peak_rss_bytes": 413388800
+}

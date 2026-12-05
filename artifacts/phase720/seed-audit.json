@@ -1,0 +1,12 @@
+{
+  "overlap": 0,
+  "historical_values": 448748,
+  "files": 86,
+  "legacy_intervals": 9109,
+  "reserved_values": 15437,
+  "formal_training_seeds": 9000,
+  "future_continuation_seeds_reserved": 6000,
+  "future_evaluation_seeds": 200,
+  "formal_evaluation_games_executed": 0,
+  "evaluation_seeds_sha256": "0f74577af8ce0a322bd705ce5763c7f2323ef829cef76d16b6a3b53f0c297718"
+}
