@@ -1,0 +1,26 @@
+{
+  "baseline": "9323a06f5a8593a99bdd41498fdb33f1233f5ebb",
+  "source": "d14e882e39ca216b0283f12e3ce2be35c9173789",
+  "gate_passed": true,
+  "formal_training_games": 9000,
+  "formal_evaluation_games": 0,
+  "technical_games": 72,
+  "replays_verified": 9000,
+  "milestone_models": 12,
+  "complete_final_checkpoints": 3,
+  "phase721_started": false,
+  "protected_files": 624450,
+  "tests": 666,
+  "recorded_setup_failures": [
+    "research-technical-resources.json",
+    "seed-audit-resources.json",
+    "view-resources.json"
+  ],
+  "research_seconds": 683.3759999999984,
+  "phase_seconds": 4037.5116255283356,
+  "artifact_bytes": 465047005,
+  "max_tree_rss_bytes": 696340480,
+  "report_sha256": "f0a6ffbcf69be2c6d151f4caf54110943538becc1eb6317685d648fa3aeccc75",
+  "push_permitted": false,
+  "stop_after_phase": true
+}
