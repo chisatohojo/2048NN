@@ -32,6 +32,20 @@ def verify():
     assert not handoff["evaluation_started"] and handoff["evaluation_games_executed"] == 0
     assert len(handoff["local_models"]) == 9 and len(handoff["evaluation_seeds"]) == 200
     assert len(handoff["fixed_first_generation_models"]) == 5
+    config = handoff["evaluation_conditions"]
+    assert all(
+        config[key] == value
+        for key, value in {
+            "games_per_condition": 200,
+            "total_conditions": 14,
+            "total_evaluation_games": 2800,
+            "depth": 2,
+            "epsilon": 0,
+            "weight_updates": False,
+            "step_cap": 12000,
+            "bootstrap_draws": 20000,
+        }.items()
+    )
     for model in handoff["all_twelve_models"]:
         raw = Path(model["path"]).read_bytes()
         assert sha(raw) == model["container_sha256"]
@@ -63,15 +77,26 @@ def conditions(handoff):
 
 
 def gate(handoff):
+    assert read(ROOT / "protection-before.json")["unchanged"]
+    assert read(ROOT / "phase720-before.json")["unchanged"]
     prior = read("artifacts/phase719/technical-gate.json")
     local = prior["local_evaluation_seconds"] * 1.25
     first = prior["first_generation_seconds"] * 1.25
     reserve = 180
-    post = read(ROOT / "protection-before-retry-resources.json")["seconds"] * 1.4
+    post = (
+        sum(
+            read(ROOT / name)["seconds"]
+            for name in ("protection-before-retry-resources.json", "phase720-before-resources.json")
+        )
+        * 1.4
+    )
     research = research_seconds() + local + first + reserve
     whole = phase_seconds() + local + first + reserve + post + 900
     result = {
-        "passed": research <= 1750 and whole <= 6900,
+        "passed": research <= 1750
+        and whole <= 6900
+        and 700_000_000 <= 1024**3
+        and 400_000_000 <= 2 * 1024**3,
         "local_seconds": local,
         "first_generation_seconds": first,
         "research_forecast_seconds": research,

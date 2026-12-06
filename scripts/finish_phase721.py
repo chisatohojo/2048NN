@@ -35,6 +35,12 @@ def main():
         "combined_phase_seconds": prior["phase_seconds"] + phase_seconds(),
         "combined_artifact_bytes": prior["artifact_bytes"] + bytes_used(ROOT, RUN),
         "training_cpu_seconds": prior["training_cpu_seconds"],
+        "phase720_training_games": 9000,
+        "phase720_gradient_updates": 143660,
+        "phase720_training_wall_seconds": prior["training_wall_seconds"],
+        "phase720_research_seconds": prior["research_seconds"],
+        "phase720_phase_seconds": prior["phase_seconds"],
+        "phase720_artifact_bytes": prior["artifact_bytes"],
         "evaluation_cpu_seconds": list(Store(RUN / "evaluation-clock").iter_records())[-1][1][
             "cpu_ns"
         ]
@@ -62,12 +68,15 @@ def main():
         "固定2手、局所epsilon=0、更新なし、上限12,000手。全ゲームの初期盤面一致と操作・出現・最終状態を照合した。",
         "第一世代は固定5モデルの同一seed比較であり、学習・推論CPU予算を揃えた比較ではない。",
         "",
-        "| 条件 | 平均/中央値/最高得点 | 最大タイル | 512/1024/2048/4096/8192件（各/200） | "
+        "| 条件 | 平均/中央値/最高得点 | 最大タイル | 512/1024/2048/4096/8192 件/分母（率） | "
         "平均手数 | 自然/打切り | 推論平均/P95 ms | 節点数 |",
         "|---|---:|---:|---|---:|---|---:|---:|",
     ]
     for name, r in result["conditions"].items():
-        counts = "/".join(str(r["arrivals"][str(t)]) for t in (512, 1024, 2048, 4096, 8192))
+        counts = "・".join(
+            f"{r['arrivals'][str(t)]}/200 ({r['arrivals'][str(t)] / 2:.1f}%)"
+            for t in (512, 1024, 2048, 4096, 8192)
+        )
         lines.append(
             f"| {name} | {r['mean_score']:.2f}/{r['median_score']:.2f}/{r['best_score']} | "
             f"{r['maximum_tile']} | {counts} | {r['mean_moves']:.2f} | "
@@ -83,6 +92,22 @@ def main():
         "主要比較は3,000−1,000。共通seedを3系統同時に20,000回bootstrapした百分位95%区間と、3独立系統単位の自由度2のt参考区間を区別する。600ゲームを600独立学習実験として扱わない。",
         "",
     ]
+    lines += [
+        "| 系統 | 1,000平均 | 2,000平均 | 3,000平均 | 主比較 3,000−1,000 | seed bootstrap 95% |",
+        "|---|---:|---:|---:|---:|---|",
+    ]
+    for lineage in "abc":
+        scores = [
+            result["conditions"][f"phase720-local-{lineage}-games-{n}"]["mean_score"]
+            for n in (1000, 2000, 3000)
+        ]
+        delta = result["contrasts"]["1000-3000"]["scores"]["by_lineage"][lineage]
+        lines.append(
+            f"| {lineage.upper()} | "
+            + " | ".join(f"{score:.2f}" for score in scores)
+            + f" | {scores[2] - scores[0]:.2f} | {delta['interval_95']} |"
+        )
+    lines.append("")
     for key, metrics in result["contrasts"].items():
         lines += [
             f"### {key}",
