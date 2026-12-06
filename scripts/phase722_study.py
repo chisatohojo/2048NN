@@ -402,6 +402,10 @@ def compare():
             initial = np.frombuffer(unbinary(read(initial_model["path"])["weights"]), np.float32)
             current = np.concatenate([a.ravel() for a in params])
             models[name]["weight_change_from_initial_l2"] = float(np.linalg.norm(current - initial))
+            embedding_change = params[0].reshape(4, 18, 16) - initial[:1152].reshape(4, 18, 16)
+            models[name]["first_layer_change_by_rank_l2"] = np.sqrt(
+                np.sum(embedding_change.astype(float) ** 2, axis=(0, 2))
+            ).tolist()
             for i in range(len(flat) - 1):
                 if distances[i] < 0.1 and not np.array_equal(
                     after[i // 17, PATTERNS[i % 17]], after[(i + 1) // 17, PATTERNS[(i + 1) % 17]]
