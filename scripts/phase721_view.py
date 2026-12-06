@@ -35,6 +35,11 @@ def archive_server(port):
         .decode()
         .split("\nasync function training() {")[0]
         .replace("学習 #${game.generation}", "評価 #${game.generation}")
+        .replace("${game.individual_id}", "${game.label}")
+        .replace(
+            "article.append(head, board, metrics);",
+            "article.append(head, board, metrics, node('p', game.architecture, 'lineage'));",
+        )
         + """
 async function independent() {
  const data=await read('/api/catalog');
@@ -102,6 +107,12 @@ independent().catch(fail);
                     self.json({"error": "Unknown record"}, 404)
                     return
                 game = pair(EVALUATION / name, slot, 0)["game"]
+                local = not name.startswith("legacy")
+                label = (
+                    f"局所 {name.split('-')[2].upper()} · {int(name.rsplit('-', 1)[1]):,}ゲーム"
+                    if local
+                    else f"第一世代 {int(name.rsplit('-', 1)[1]) + 1}"
+                )
                 self.json(
                     {
                         "schema_version": 1,
@@ -110,6 +121,10 @@ independent().catch(fail);
                         "seed": str(game["seed"]),
                         "generation": slot + 1,
                         "individual_id": name,
+                        "label": label,
+                        "architecture": "17局所 · 12→16共有 · 272→64→1 · 18,705パラメータ"
+                        if local
+                        else "第一世代評価器 · 高速2手Expectimax",
                         "end_reason": game["end_reason"],
                         "frames": decode_game(game, 12000),
                     }
