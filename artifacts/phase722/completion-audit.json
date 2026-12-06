@@ -1,0 +1,26 @@
+{
+  "baseline": "f63d1ff7db53cf71e46c56df06e23cd7e968cc21",
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "replayed_training_games": 9000,
+  "replayed_evaluation_games": 2800,
+  "research_seconds": 71.38570632741903,
+  "phase_seconds": 3853.000269651413,
+  "artifact_bytes": 60189062,
+  "peak_rss_bytes": 697548800,
+  "tests": 666,
+  "protection": {
+    "unique_files": 633047,
+    "additional_files": 6685,
+    "manifest_sha256": "96c54735b8708a36681659b5d6829ac37f445473297731262ee843dc08639964",
+    "unchanged": true
+  },
+  "recorded_recovered_failures": [
+    "quality-resources.json",
+    "tests-resources.json"
+  ],
+  "push_performed": false,
+  "phase723_started": false,
+  "stop_after_phase": true,
+  "report_sha256": "3f351585747795fb9a2908547be044be42bf271a2e0eae8b9402f1439bedc4c7"
+}

@@ -1,0 +1,17 @@
+{
+  "baseline": "f63d1ff7db53cf71e46c56df06e23cd7e968cc21",
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "phase_complete": true,
+  "all_research_intervals_sealed": true,
+  "live_phase_processes": [],
+  "tests": 666,
+  "research_seconds": 71.85999999998603,
+  "phase_seconds": 4201.969167947769,
+  "artifact_bytes": 60190117,
+  "peak_rss_bytes": 697548800,
+  "report_sha256": "3f351585747795fb9a2908547be044be42bf271a2e0eae8b9402f1439bedc4c7",
+  "push_performed": false,
+  "phase723_started": false,
+  "stop_after_phase": true
+}

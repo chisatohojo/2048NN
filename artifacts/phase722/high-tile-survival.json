@@ -1,0 +1,58 @@
+{
+  "phase720-local-a-games-1000": {
+    "games": 4,
+    "mean_survival_moves": 423.75
+  },
+  "phase720-local-b-games-1000": {
+    "games": 3,
+    "mean_survival_moves": 363.3333333333333
+  },
+  "legacy-3": {
+    "games": 190,
+    "mean_survival_moves": 1456.7526315789473
+  },
+  "phase720-local-c-games-2000": {
+    "games": 1,
+    "mean_survival_moves": 165.0
+  },
+  "legacy-2": {
+    "games": 189,
+    "mean_survival_moves": 1350.6613756613756
+  },
+  "phase720-local-c-games-3000": {
+    "games": 1,
+    "mean_survival_moves": 353.0
+  },
+  "legacy-4": {
+    "games": 192,
+    "mean_survival_moves": 1567.453125
+  },
+  "phase720-local-b-games-2000": {
+    "games": 8,
+    "mean_survival_moves": 370.625
+  },
+  "phase720-local-b-games-3000": {
+    "games": 18,
+    "mean_survival_moves": 296.3333333333333
+  },
+  "legacy-0": {
+    "games": 184,
+    "mean_survival_moves": 1315.7717391304348
+  },
+  "legacy-1": {
+    "games": 193,
+    "mean_survival_moves": 1543.0
+  },
+  "phase720-local-a-games-2000": {
+    "games": 2,
+    "mean_survival_moves": 191.0
+  },
+  "phase720-local-a-games-3000": {
+    "games": 2,
+    "mean_survival_moves": 343.0
+  },
+  "phase720-local-c-games-1000": {
+    "games": 1,
+    "mean_survival_moves": 132.0
+  }
+}
