@@ -25,6 +25,39 @@ def main():
     sample = read(ROOT / "samples.json")["boards"]
     models = comparison["models"]
     actions = comparison["actions"]
+    diagnosis = {}
+    for source in ("training", "evaluation"):
+        groups = [g for k, g in exp["groups"].items() if k.startswith(source + "/")]
+        hist = np.sum([g["max_rank"] for g in groups], axis=0)
+        diagnosis[source] = {
+            "visits": int(hist.sum()),
+            "ge1024": int(hist[10:].sum()),
+            "ge2048": int(hist[11:].sum()),
+        }
+    diagnosis["lineages"] = {
+        c: {
+            str(n): {
+                "mae": models[f"phase720-local-{c}-games-{n}"]["error"]["mae"],
+                "bias": models[f"phase720-local-{c}-games-{n}"]["error"]["bias"],
+                "saturation": models[f"phase720-local-{c}-games-{n}"]["saturation_abs_gt_099"],
+                "td_abs_mean": models[f"phase720-local-{c}-games-{n}"]["frozen_sample_td"][
+                    "absolute_error"
+                ]["mean"],
+                "spearman": models[f"phase720-local-{c}-games-{n}"]["continuation_spearman"],
+                "two_ns": models[f"phase720-local-{c}-games-{n}"]["timing_ns"]["two"],
+            }
+            for n in (0, 1000, 2000, 3000)
+        }
+        for c in "abc"
+    }
+    diagnosis["sample_max_rank_counts"] = {
+        str(k): sum(r["max_rank"] == k for r in sample)
+        for k in sorted({r["max_rank"] for r in sample})
+    }
+    diagnosis["all_local_sample_values_finite"] = all(
+        m["finite"] for n, m in models.items() if n.startswith("phase720")
+    )
+    write_json(ROOT / "diagnosis-summary.json", diagnosis)
     examples = [
         "# 保存盤面の比較例",
         "",
@@ -293,6 +326,9 @@ def main():
         "",
         "## 系統差・支持範囲と限界",
         "",
+        f"学習Afterstate全{diagnosis['training']['visits']:,}件中、1024以上は{diagnosis['training']['ge1024']:,}件、2048以上は{diagnosis['training']['ge2048']:,}件だった。"
+        "この観測は高タイルでの経験不足を支持するが、報酬・目標・容量・既学習量が同時に異なる第一世代との差の単独原因は同定しない。",
+        f"全12局所凍結モデルの固定標本値が有限であることは{diagnosis['all_local_sample_values_finite']}。有限性だけで正しい価値推定とは判断しない。",
         "Bの2048到達増加はPhase7.21の観測であり、学習訪問・実バッチ・TD・表現指標をA/Cと同じ規則で報告した。"
         "3系統しかなく、結果判明後の比較なのでBの特性を原因として特定できない。Bの選抜・追加学習は行わない。"
         "学習分布と2手評価分布のずれ、未訪問パターン、構造・学習目標・既学習規模の交絡が診断対象。"
