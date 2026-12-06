@@ -29,6 +29,10 @@ def main():
             row = pair(EVALUATION / name, slot, 0)
             assert row["model_sha256"] == checksum
             game = row["game"]
+            if not name.startswith("legacy"):
+                assert (
+                    row["tie_rng_final"] == np.random.default_rng(seed + 2**40).bit_generator.state
+                )
             pre, after, _, _, _ = verified_replay(game, {"step_cap": 12000}, name, slot, seed)
             assert starts.setdefault(seed, game["start"]["board"]) == game["start"]["board"]
             games.append(game)
@@ -167,6 +171,14 @@ def main():
             "common_start_boards": len(starts),
             "training_games": 0,
             "first_generation_model_mean_scores": [r["mean_score"] for r in controls],
+            "first_generation_summary": {
+                "mean": float(np.mean([r["mean_score"] for r in controls])),
+                "sd_across_fixed_five_models": float(np.std([r["mean_score"] for r in controls])),
+                "range": [
+                    min(r["mean_score"] for r in controls),
+                    max(r["mean_score"] for r in controls),
+                ],
+            },
             "uncertainty_units": "shared 200 seeds; separate three independent training lineages",
             "comparison_budget": (
                 "fixed two-step common-seed comparison; training and inference budgets differ"

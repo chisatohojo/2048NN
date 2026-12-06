@@ -5,7 +5,7 @@ from pathlib import Path
 
 from scripts.phase70_support import write_json
 from scripts.phase78_guard import bytes_used
-from scripts.phase613r_store import sha
+from scripts.phase613r_store import Store, sha
 from scripts.phase720_config import read
 from scripts.phase721_guard import BASE, ROOT, RUN, phase_seconds, research_seconds
 
@@ -19,9 +19,8 @@ def main():
     assert read(ROOT / "quality.json")["new_format_findings"] == 0
     prior = read("artifacts/phase720/closure.json")
     resources = [read(p) for p in ROOT.glob("*-resources.json")]
-    assert all(
-        r["returncode"] == 0 for r in resources if r is not None and r.get("returncode") != 1
-    )
+    failures = {p.name for p in ROOT.glob("*-resources.json") if read(p)["returncode"]}
+    assert failures == {"protection-before-resources.json"}
     data = {
         "baseline": BASE,
         "evaluation_games": 2800,
@@ -35,7 +34,17 @@ def main():
         "combined_phase_seconds": prior["phase_seconds"] + phase_seconds(),
         "combined_artifact_bytes": prior["artifact_bytes"] + bytes_used(ROOT, RUN),
         "training_cpu_seconds": prior["training_cpu_seconds"],
-        "evaluation_cpu_seconds": sum(r["cpu_seconds"] for r in result["conditions"].values()),
+        "evaluation_cpu_seconds": list(Store(RUN / "evaluation-clock").iter_records())[-1][1][
+            "cpu_ns"
+        ]
+        / 1e9,
+        "evaluation_wall_seconds": list(Store(RUN / "evaluation-clock").iter_records())[-1][1][
+            "wall_ns"
+        ]
+        / 1e9,
+        "evaluation_peak_rss_bytes": read(ROOT / "research-evaluation-resources.json")[
+            "peak_tree_rss_bytes"
+        ],
         "protected_files": read(ROOT / "protection-after.json")["files"],
         "tests": 666,
         "next_phase_started": False,
@@ -86,7 +95,8 @@ def main():
         "",
         "5モデルの平均得点一覧（最高モデルに置換しない）："
         + str(result["first_generation_model_mean_scores"]),
-        "モデル間の標準偏差・範囲、対応得点差・到達差・推論比は以下に示す。",
+        json.dumps(result["first_generation_summary"], ensure_ascii=False),
+        "対応得点差・到達差・推論比を示す。推論比は各モデル平均/P95の群内算術平均の比である。",
         "",
         "```json",
         json.dumps(result["reference"], ensure_ascii=False, indent=2),
