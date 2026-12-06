@@ -12,6 +12,7 @@ from scripts.phase721_guard import BASE, ROOT, RUN, phase_seconds, research_seco
 
 def main():
     assert read(ROOT / "protection-before.json") == read(ROOT / "protection-after.json")
+    assert read(ROOT / "phase720-before.json") == read(ROOT / "phase720-after.json")
     result = read(ROOT / "results.json")
     assert result["replays_verified"] == 2800 and result["training_games"] == 0
     assert read(ROOT / "view-audit.json")["new_games"] == 0
@@ -45,7 +46,8 @@ def main():
         "evaluation_peak_rss_bytes": read(ROOT / "research-evaluation-resources.json")[
             "peak_tree_rss_bytes"
         ],
-        "protected_files": read(ROOT / "protection-after.json")["files"],
+        "protected_files": read(ROOT / "protection-after.json")["files"]
+        + read(ROOT / "phase720-after.json")["files"],
         "tests": 666,
         "next_phase_started": False,
         "push_performed": False,

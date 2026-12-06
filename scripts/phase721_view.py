@@ -23,11 +23,18 @@ def archive_server(port):
         .replace("7.20", "7.21")
         .replace("TRAINING ONLY", "INDEPENDENT EVALUATION")
     )
-    content = content.replace("/growth-games", "/performance").replace(
-        "/growth-cpu", "/performance"
+    content = (
+        content.replace("/growth-games", "/performance")
+        .replace('<a href="/growth-cpu">CPU時間別曲線</a>', "")
+        .replace("ゲーム数別曲線", "学習時点別性能")
+        .replace("学習ゲーム", "独立評価")
+        .replace("歴代記録", "高タイル到達")
     )
     logic = (
-        shared_js().decode().split("\nasync function training() {")[0]
+        shared_js()
+        .decode()
+        .split("\nasync function training() {")[0]
+        .replace("学習 #${game.generation}", "評価 #${game.generation}")
         + """
 async function independent() {
  const data=await read('/api/catalog');
@@ -77,6 +84,13 @@ independent().catch(fail);
                 self.send(200, "text/javascript; charset=utf-8", logic.encode())
             elif address.path == "/study.css":
                 self.send(200, "text/css", (STATIC / "study.css").read_bytes() + STYLE.encode())
+            elif address.path == "/arena.css":
+                self.send(
+                    200,
+                    "text/css",
+                    (STATIC / "arena.css").read_bytes()
+                    + b".board{grid-template-rows:repeat(4,minmax(0,1fr))}",
+                )
             elif address.path == "/performance":
                 self.send(200, "image/png", (ROOT / "performance.png").read_bytes())
             elif address.path == "/api/catalog":

@@ -42,6 +42,8 @@ def main():
                         "cs=>cs.map(c=>c.dataset.gameId)"
                     )
                     assert len(ids) == count
+                    assert ui.equal_tiles(page, "#study-boards .board")
+                    assert ui.viewport_fits(page, "#study-boards .card")
                     for identity in ids:
                         name, slot = identity.rsplit("-", 1)
                         game = pair(EVALUATION / name, int(slot), 0)["game"]
