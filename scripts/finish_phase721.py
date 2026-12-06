@@ -17,7 +17,9 @@ def main():
     assert result["replays_verified"] == 2800 and result["training_games"] == 0
     assert read(ROOT / "view-audit.json")["new_games"] == 0
     assert read(ROOT / "tests.json")["tests"] == 666
-    assert read(ROOT / "quality.json")["new_format_findings"] == 0
+    assert read(ROOT / "quality-final.json")["new_format_findings"] == 0
+    for name, checksum in read(ROOT / "quality-final.json")["source_sha256"].items():
+        assert sha(Path(name).read_bytes()) == checksum
     prior = read("artifacts/phase720/closure.json")
     resources = [read(p) for p in ROOT.glob("*-resources.json")]
     failures = {p.name for p in ROOT.glob("*-resources.json") if read(p)["returncode"]}
@@ -145,6 +147,8 @@ def main():
         "",
         "Phase 7.20は9,000学習・143,660更新。育成と評価の費用は上記で分離した。"
         "pytest666件、lint、変更Python書式、wheel成功。旧資産は全件SHA-256一致。",
+        "事前監査の初回起動は補助コマンドの構文エラーで終了し、修正後の全照合が成功した。"
+        "失敗した起動の時間・ログも保存し、累積予算をリセットしていない。",
         "",
         "## 残課題と次の候補",
         "",

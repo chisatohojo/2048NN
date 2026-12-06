@@ -89,7 +89,7 @@ def tests():
     )
 
 
-def quality():
+def quality(tag=""):
     ruff = Path(sys.executable).with_name("ruff.exe")
     subprocess.run([ruff, "check", "."], check=True)
     changed = sorted(
@@ -109,8 +109,8 @@ def quality():
     for name in findings:
         path = Path(name)
         assert path.read_bytes().replace(b"\r\n", b"\n") == git("show", f"{BASE}:{path.as_posix()}")
-    target = RUN / "wheel"
-    tmp = RUN / "wheel-temp"
+    target = RUN / f"wheel{tag}"
+    tmp = RUN / f"wheel-temp{tag}"
     tmp.mkdir()
     subprocess.run(
         [".tools/bootstrap/bin/uv.exe", "build", "--offline", "--wheel", "--out-dir", target],
@@ -124,7 +124,7 @@ def quality():
         replay = "learning_2048/gen2/replay_static/study.js"
         assert built.read(replay) == (Path("src") / replay).read_bytes()
     write_json(
-        ROOT / "quality.json",
+        ROOT / f"quality{tag}.json",
         {
             "lint": True,
             "changed_python": changed,
@@ -134,9 +134,12 @@ def quality():
             "wheel_sha256": sha(wheel.read_bytes()),
             "wheel_size": wheel.stat().st_size,
             "package_and_replay_bytes_verified": True,
+            "source_sha256": {name: sha(Path(name).read_bytes()) for name in changed},
         },
     )
 
 
 if __name__ == "__main__":
-    {"tests": tests, "quality": quality}[sys.argv[1]]()
+    {"tests": tests, "quality": quality, "closing-quality": lambda: quality("-final")}[
+        sys.argv[1]
+    ]()
