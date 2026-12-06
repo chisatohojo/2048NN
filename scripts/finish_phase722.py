@@ -25,7 +25,55 @@ def main():
     sample = read(ROOT / "samples.json")["boards"]
     models = comparison["models"]
     actions = comparison["actions"]
+    examples = [
+        "# 保存盤面の比較例",
+        "",
+        "方向indexは上0・右1・下2・左3。値の単位が異なるため順位だけを横断比較する。",
+    ]
+    for label, predicate in (
+        ("学習由来", lambda r: r["source"] == "training"),
+        (
+            "局所型評価由来",
+            lambda r: r["source"] == "evaluation" and r["model"].startswith("phase720"),
+        ),
+        ("第一世代評価由来", lambda r: r["model"].startswith("legacy")),
+    ):
+        i, row = max(
+            ((i, r) for i, r in enumerate(sample) if predicate(r)),
+            key=lambda item: item[1]["max_rank"],
+        )
+        examples += [
+            f"## {label}",
+            "",
+            f"sample={i}, model={row['model']}, seed={row['seed']}, step={row['step']} (0-based)",
+            "",
+            "```text",
+        ]
+        tiles = [0 if x == 0 else 2**x for x in row["board"]]
+        examples += [str(tiles[j : j + 4]) for j in (0, 4, 8, 12)] + [
+            "```",
+            "",
+            "| モデル | 1手順位 | 2手順位 | 2手最良と次点差（モデル固有単位） |",
+            "|---|---|---|---:|",
+        ]
+        for name in models:
+            if name.startswith("phase720") and not name.endswith("-3000"):
+                continue
+            a = actions[name][i]
+            examples.append(f"| {name} | {a['rank_one']} | {a['rank_two']} | {a['best_gap']} |")
+    Path("docs/phase722-examples.md").write_text("\n".join(examples) + "\n", encoding="utf-8")
     controls = [n for n in models if not n.startswith("phase720")]
+    high = read("artifacts/phase721/high-tiles.json")["records"]
+    survival = {
+        name: {"games": len(values), "mean_survival_moves": float(np.mean(values))}
+        for name in {r["model_id"] for r in high}
+        if (
+            values := [
+                r["survival_moves"] for r in high if r["model_id"] == name and r["tile"] == 2048
+            ]
+        )
+    }
+    write_json(ROOT / "high-tile-survival.json", survival)
     consensus = []
     for i in range(len(sample)):
         votes = [actions[n][i]["rank_two"][0] for n in controls]
@@ -203,6 +251,7 @@ def main():
         f"固定層別標本{len(sample)}盤面。由来、系統、学習時点、最大タイル、空き数、合法手数、seed、手番号と全合法手を保存。無条件の全訪問割合ではない。",
         "実測継続得点=最終得点−当該Afterstateを生成した直後の累積得点。即時合体報酬は二重加算しない。"
         "実現方策・乱数に依存し、最適価値・反実仮想行動価値とは扱わない。",
+        "固定標本の最大指数分類は操作前盤面に基づく。行動順位の同点は比較用に方向indexの小さい順であり、第一世代の実ゲームでの同点乱択とは区別する。",
         "| 凍結モデル | 継続MAE | RMSE | bias | Spearman | 飽和率 | 初期重みからL2 | 1/2手不一致 |",
         "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
@@ -248,6 +297,7 @@ def main():
         "3系統しかなく、結果判明後の比較なのでBの特性を原因として特定できない。Bの選抜・追加学習は行わない。"
         "学習分布と2手評価分布のずれ、未訪問パターン、構造・学習目標・既学習規模の交絡が診断対象。"
         "表現の類似だけで性能差の原因と断定せず、既存7.12のMLP診断を局所型へ自動外挿しない。",
+        "2048到達後の生存手数は保存済み初回到達から集計しhigh-tile-survival.jsonに保存。件数が異なる条件付き統計であり、到達しなかったゲームの反実仮想生存を示さない。",
         "",
         "## Phase7.23設計（提案のみ）",
         "",
