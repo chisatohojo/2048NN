@@ -9,7 +9,6 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 
 from learning_2048.afterstate.local_value import PATTERNS
-
 from scripts.phase70_support import write_json
 from scripts.phase78_guard import bytes_used
 from scripts.phase613r_store import sha
