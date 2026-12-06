@@ -1,0 +1,1286 @@
+{
+  "phase720-local-a-games-0": {
+    "global_tanh64": {
+      "mean": -0.0024233227599533193,
+      "p95": 0.5041596323251722,
+      "min": -0.921164333820343,
+      "max": 0.8870854377746582
+    },
+    "global_saturation_abs_gt_099": 0.0,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.5115947127342224,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "sample_indices": [
+          188,
+          189
+        ]
+      },
+      {
+        "distance": 0.5115947127342224,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          177,
+          177
+        ]
+      },
+      {
+        "distance": 0.5115947127342224,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "sample_indices": [
+          118,
+          118
+        ]
+      },
+      {
+        "distance": 0.5115947127342224,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "sample_indices": [
+          233,
+          233
+        ]
+      },
+      {
+        "distance": 0.5115947127342224,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "sample_indices": [
+          142,
+          142
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-a-games-1000": {
+    "global_tanh64": {
+      "mean": -0.05145767555946357,
+      "p95": 0.9999657332897186,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.29473876953125,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.31291019916534424,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "sample_indices": [
+          53,
+          53
+        ]
+      },
+      {
+        "distance": 0.31291019916534424,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "sample_indices": [
+          77,
+          77
+        ]
+      },
+      {
+        "distance": 0.31291019916534424,
+        "pattern_a": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          4,
+          4
+        ]
+      },
+      {
+        "distance": 0.31291019916534424,
+        "pattern_a": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          168,
+          168
+        ]
+      },
+      {
+        "distance": 0.31291019916534424,
+        "pattern_a": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          252,
+          252
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-a-games-2000": {
+    "global_tanh64": {
+      "mean": -0.06760837901109618,
+      "p95": 1.0,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.41131591796875,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.2760891914367676,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "sample_indices": [
+          125,
+          125
+        ]
+      },
+      {
+        "distance": 0.2760891914367676,
+        "pattern_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          30,
+          30
+        ]
+      },
+      {
+        "distance": 0.2760891914367676,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "sample_indices": [
+          242,
+          242
+        ]
+      },
+      {
+        "distance": 0.2760891914367676,
+        "pattern_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          242,
+          242
+        ]
+      },
+      {
+        "distance": 0.2760891914367676,
+        "pattern_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          232,
+          232
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-a-games-3000": {
+    "global_tanh64": {
+      "mean": -0.019788731128567605,
+      "p95": 1.0,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.482421875,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.21232792735099792,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "sample_indices": [
+          0,
+          0
+        ]
+      },
+      {
+        "distance": 0.21232792735099792,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "distance": 0.21232792735099792,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          174,
+          174
+        ]
+      },
+      {
+        "distance": 0.21232792735099792,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          173,
+          173
+        ]
+      },
+      {
+        "distance": 0.21232792735099792,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "sample_indices": [
+          114,
+          114
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-b-games-0": {
+    "global_tanh64": {
+      "mean": -0.04520452303599232,
+      "p95": 0.4743680283427237,
+      "min": -0.8802667856216431,
+      "max": 0.8794772624969482
+    },
+    "global_saturation_abs_gt_099": 0.0,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.4716680645942688,
+        "pattern_a": [
+          5,
+          3,
+          1,
+          5
+        ],
+        "pattern_b": [
+          2,
+          3,
+          1,
+          5
+        ],
+        "sample_indices": [
+          165,
+          165
+        ]
+      },
+      {
+        "distance": 0.4784940779209137,
+        "pattern_a": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          243,
+          243
+        ]
+      },
+      {
+        "distance": 0.4784940779209137,
+        "pattern_a": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          27,
+          27
+        ]
+      },
+      {
+        "distance": 0.4784940779209137,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "sample_indices": [
+          90,
+          90
+        ]
+      },
+      {
+        "distance": 0.4784940779209137,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "sample_indices": [
+          52,
+          52
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-b-games-1000": {
+    "global_tanh64": {
+      "mean": -0.11398731358856828,
+      "p95": 0.9673657119274137,
+      "min": -1.0,
+      "max": 0.9999997615814209
+    },
+    "global_saturation_abs_gt_099": 0.11541748046875,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.3125240206718445,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          102,
+          102
+        ]
+      },
+      {
+        "distance": 0.3125240206718445,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "sample_indices": [
+          102,
+          102
+        ]
+      },
+      {
+        "distance": 0.3125240206718445,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          26,
+          26
+        ]
+      },
+      {
+        "distance": 0.3125240206718445,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "sample_indices": [
+          0,
+          0
+        ]
+      },
+      {
+        "distance": 0.3125240206718445,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          65,
+          65
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-b-games-2000": {
+    "global_tanh64": {
+      "mean": -0.10844870682794294,
+      "p95": 0.999980491399765,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.3017578125,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.1688293218612671,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "sample_indices": [
+          173,
+          173
+        ]
+      },
+      {
+        "distance": 0.1688293218612671,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          173,
+          173
+        ]
+      },
+      {
+        "distance": 0.1688293218612671,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          173,
+          173
+        ]
+      },
+      {
+        "distance": 0.1688293218612671,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          39,
+          39
+        ]
+      },
+      {
+        "distance": 0.1688293218612671,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          42,
+          42
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-b-games-3000": {
+    "global_tanh64": {
+      "mean": -0.13267281967891797,
+      "p95": 0.9999997019767761,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.325927734375,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.21178075671195984,
+        "pattern_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          232,
+          232
+        ]
+      },
+      {
+        "distance": 0.21178075671195984,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "sample_indices": [
+          242,
+          242
+        ]
+      },
+      {
+        "distance": 0.21178075671195984,
+        "pattern_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          242,
+          242
+        ]
+      },
+      {
+        "distance": 0.21178075671195984,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "sample_indices": [
+          125,
+          125
+        ]
+      },
+      {
+        "distance": 0.21178075671195984,
+        "pattern_a": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          125,
+          125
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-c-games-0": {
+    "global_tanh64": {
+      "mean": 0.0005348150784503236,
+      "p95": 0.5128272056579589,
+      "min": -0.9033312797546387,
+      "max": 0.9122987985610962
+    },
+    "global_saturation_abs_gt_099": 0.0,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.497527539730072,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "sample_indices": [
+          104,
+          104
+        ]
+      },
+      {
+        "distance": 0.497527539730072,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "sample_indices": [
+          206,
+          206
+        ]
+      },
+      {
+        "distance": 0.497527539730072,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          5
+        ],
+        "sample_indices": [
+          104,
+          104
+        ]
+      },
+      {
+        "distance": 0.5151333212852478,
+        "pattern_a": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "sample_indices": [
+          168,
+          168
+        ]
+      },
+      {
+        "distance": 0.5151333212852478,
+        "pattern_a": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pattern_b": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "sample_indices": [
+          26,
+          26
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-c-games-1000": {
+    "global_tanh64": {
+      "mean": 0.0008836769900888441,
+      "p95": 0.9968988686800002,
+      "min": -0.9999999403953552,
+      "max": 0.9999999403953552
+    },
+    "global_saturation_abs_gt_099": 0.136962890625,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.2994576096534729,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          221,
+          221
+        ]
+      },
+      {
+        "distance": 0.2994576096534729,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          151,
+          151
+        ]
+      },
+      {
+        "distance": 0.2994576096534729,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          117,
+          117
+        ]
+      },
+      {
+        "distance": 0.2994576096534729,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          221,
+          221
+        ]
+      },
+      {
+        "distance": 0.2994576096534729,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          161,
+          161
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-c-games-2000": {
+    "global_tanh64": {
+      "mean": -0.015289413009764274,
+      "p95": 0.9999995231628418,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.287109375,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.2962571084499359,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          254,
+          254
+        ]
+      },
+      {
+        "distance": 0.2962571084499359,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          254,
+          254
+        ]
+      },
+      {
+        "distance": 0.2962571084499359,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          221,
+          221
+        ]
+      },
+      {
+        "distance": 0.2962571084499359,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          161,
+          161
+        ]
+      },
+      {
+        "distance": 0.2962571084499359,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          161,
+          161
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  },
+  "phase720-local-c-games-3000": {
+    "global_tanh64": {
+      "mean": -0.012802421747412751,
+      "p95": 1.0,
+      "min": -1.0,
+      "max": 1.0
+    },
+    "global_saturation_abs_gt_099": 0.3668212890625,
+    "closest_nonidentical_adjacent_examples": [
+      {
+        "distance": 0.34825605154037476,
+        "pattern_a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          254,
+          254
+        ]
+      },
+      {
+        "distance": 0.34825605154037476,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          254,
+          254
+        ]
+      },
+      {
+        "distance": 0.34825605154037476,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          79,
+          79
+        ]
+      },
+      {
+        "distance": 0.34825605154037476,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          151,
+          151
+        ]
+      },
+      {
+        "distance": 0.34825605154037476,
+        "pattern_a": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "pattern_b": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sample_indices": [
+          242,
+          243
+        ]
+      }
+    ],
+    "search_population": "adjacent sample-pattern rows only; not global nearest neighbors"
+  }
+}

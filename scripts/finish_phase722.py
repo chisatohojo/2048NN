@@ -8,6 +8,8 @@ import numpy as np
 from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 
+from learning_2048.afterstate.local_value import PATTERNS
+
 from scripts.phase70_support import write_json
 from scripts.phase78_guard import bytes_used
 from scripts.phase613r_store import sha
@@ -25,6 +27,10 @@ def main():
     sample = read(ROOT / "samples.json")["boards"]
     models = comparison["models"]
     actions = comparison["actions"]
+    stages = read(ROOT / "stage-experience.json")
+    representations = read(ROOT / "global-representation.json")
+    tuples = np.array([r["after"] for r in sample])[:, PATTERNS].reshape(-1, 4)
+    distinct_pairs = int(np.sum(np.any(tuples[1:] != tuples[:-1], axis=1)))
     diagnosis = {}
     for source in ("training", "evaluation"):
         groups = [g for k, g in exp["groups"].items() if k.startswith(source + "/")]
@@ -57,6 +63,8 @@ def main():
     diagnosis["all_local_sample_values_finite"] = all(
         m["finite"] for n, m in models.items() if n.startswith("phase720")
     )
+    diagnosis["nonidentical_adjacent_pair_denominator_all_models"] = distinct_pairs * 12
+    diagnosis["near_feature_pair_count"] = comparison["near_feature_pair_count"]
     write_json(ROOT / "diagnosis-summary.json", diagnosis)
     examples = [
         "# 保存盤面の比較例",
@@ -307,6 +315,22 @@ def main():
         "保存TDのHuber loss・TD絶対誤差・予測・target・勾配ノルムは系統×1,000ゲーム区間ごとにexperience.json、"
         "凍結onlineと同期時点targetによる固定標本のTD差はcomparison.jsonに別保存。"
         "TDへの適合、実現継続得点への適合、攻略性能の三つは別物である。",
+        f"異なる局所配置の隣接標本対は全12モデル合計{distinct_pairs * 12}対。距離<0.1は{comparison['near_feature_pair_count']}対だった。全配置対の衝突検査ではない。"
+        "global-representation.jsonには各モデルの近い異配置5例と64次元全体層の出力・飽和率を保存した。",
+        "| モデル | 全体tanh64の強い飽和率 |",
+        "|---|---:|",
+    ]
+    for name, r in representations.items():
+        lines.append(f"| {name} | {r['global_saturation_abs_gt_099']:.3%} |")
+    lines += [
+        "",
+        "| 系統/完了ゲーム | 当該1000ゲームのTDバッチ1024件数/全件 | 時点FIFOの1024件数/全件 |",
+        "|---|---:|---:|",
+    ]
+    for name, r in stages.items():
+        a, b = r["batch"]["max_rank"], r["buffer"]["max_rank"]
+        lines.append(f"| {name} | {sum(a[10:])}/{sum(a)} | {sum(b[10:])}/{sum(b)} |")
+    lines += [
         "",
         "![継続価値誤差](../artifacts/phase722/value-errors.png)",
         "",
@@ -336,6 +360,14 @@ def main():
         f"学習Afterstate全{diagnosis['training']['visits']:,}件中、1024以上は{diagnosis['training']['ge1024']:,}件、2048以上は{diagnosis['training']['ge2048']:,}件だった。"
         "この観測は高タイルでの経験不足を支持するが、報酬・目標・容量・既学習量が同時に異なる第一世代との差の単独原因は同定しない。",
         f"全12局所凍結モデルの固定標本値が有限であることは{diagnosis['all_local_sample_values_finite']}。有限性だけで正しい価値推定とは判断しない。",
+        "1024訪問はA3,526件・B9,151件・C1,270件。実TDバッチではA27,248件・B72,169件・C9,959件。"
+        "Bには高タイル経験が多いという関連がある一方、更新回数もA49,400・B50,056・C44,204と異なる。"
+        "3,000時点の全体層飽和率はA48.24%・B32.59%・C36.68%。共有局所層の飽和は2.76%・3.78%・2.96%で、共有局所層の全面的な崩壊は今回の標本では支持されない。",
+        "指数11〜17の第一層埋込みは全系統・全学習時点で初期値との差0。学習Afterstateにも実バッチにも2048以上がないことと一致する。"
+        "ただし共有bias・後段層は変わるため、高タイルでの最終価値が未学習初期値のままという意味ではない。",
+        "3,000時点の固定標本TD絶対誤差平均はA0.399・B0.324・C0.358（得点/1024）。"
+        "実現継続得点とのbiasは学習由来で約+1.1〜+1.25、局所評価由来で約-3.28〜-3.47、第一世代評価由来で約-16.43〜-16.47。"
+        "Bの全体MAEはA/Cと大差がなく、TD適合が良いだけで攻略性能差を説明できない。",
         "Bの2048到達増加はPhase7.21の観測であり、学習訪問・実バッチ・TD・表現指標をA/Cと同じ規則で報告した。"
         "3系統しかなく、結果判明後の比較なのでBの特性を原因として特定できない。Bの選抜・追加学習は行わない。"
         "学習分布と2手評価分布のずれ、未訪問パターン、構造・学習目標・既学習規模の交絡が診断対象。"
