@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "research_forecast_seconds": 1500.0,
+  "phase_forecast_seconds": 6807.908765696688,
+  "postflight_hash_reserve_seconds": 2630.8841999999713,
+  "final_audit_reserve_seconds": 600,
+  "rss_forecast_bytes": 850000000,
+  "artifact_forecast_bytes": 200000000,
+  "new_training_games": 0,
+  "new_evaluation_games": 0
+}
