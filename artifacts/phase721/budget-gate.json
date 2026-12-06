@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "local_seconds": 609.8331450269243,
+  "first_generation_seconds": 225.44171212500032,
+  "research_forecast_seconds": 1015.2748571519246,
+  "phase_forecast_seconds": 6204.593219622571,
+  "replay_and_safe_stop_seconds": 180,
+  "postflight_hash_seconds": 2370.0460000000194,
+  "final_audit_seconds": 900,
+  "rss_forecast_bytes": 700000000,
+  "artifact_forecast_bytes": 400000000,
+  "handoff_sha256": "056e3c57f1badb44605c1a5d4912d8b16fc09c4382409eeae8b3a42f37857c03",
+  "baseline": "64a389bf33f12be399122fbab1fbd6c461e9a36e",
+  "conditions": 14,
+  "evaluation_games": 2800,
+  "training_games": 0
+}
