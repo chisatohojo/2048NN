@@ -255,6 +255,7 @@ def main():
         "",
         "## 訪問・経験",
         "",
+        "![最大タイル別訪問分布](../artifacts/phase722/visit-distribution.png)",
         "Afterstate全訪問をゲーム単位で順に復元し、全盤面一括展開なし。最大指数別、空き数、合法手数、タイル個数、17パターン頻度・カバー率をexperience.jsonに保存。",
         "| 記録群 | games | Afterstate数 | ≥1024盤面 | ≥2048盤面 | 平均パターンカバー率 |",
         "|---|---:|---:|---:|---:|---:|",
@@ -306,6 +307,7 @@ def main():
         "",
         "## 同一盤面の行動・費用",
         "",
+        "![同一盤面の行動不一致](../artifacts/phase722/action-disagreement.png)",
         "comparison.jsonのactionsには即時報酬、全合法手の1手・2手評価、順位、最良手と次点差を保存。"
         "action-disagreement.jsonは最大指数別に第一世代5モデルのpluralityとの差を記録。第一世代を真の最適方策とは扱わない。",
         "| モデル | encode μs | 価値 μs | 枝生成 μs | 葉評価 μs | 集約 μs | 1手平均/P95 μs | 2手平均/P95 μs |",
@@ -377,7 +379,7 @@ def main():
         "```",
     ]
     report = Path("docs/phase722-report.md")
-    report.write_text("\n\n".join(lines) + "\n", encoding="utf-8")
+    report.write_text("\n".join(lines) + "\n", encoding="utf-8")
     write_json(ROOT / "completion-audit.json", {**total, "report_sha256": sha(report.read_bytes())})
 
 
