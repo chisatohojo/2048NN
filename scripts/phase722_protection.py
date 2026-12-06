@@ -52,6 +52,13 @@ def main(stage):
                 == json.loads((ROOT / "protection-before.json").read_bytes())["manifest_sha256"]
             )
             verify(pool, manifest, len(paths))
+    full_readme = digest(Path("README.md"))
+    assert (
+        full_readme
+        == json.loads(Path("artifacts/phase721/protection-before.json").read_bytes())[
+            "readme_full_sha256"
+        ]
+    )
     write_json(
         ROOT / f"protection-{stage}.json",
         {

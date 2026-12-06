@@ -18,6 +18,7 @@ from learning_2048.afterstate.search import next_choices, spawn_tree
 from learning_2048.afterstate.training import Replay
 from learning_2048.gen2.live_archive import pair
 from learning_2048_phase6.kernel import candidates
+from learning_2048_phase61.kernel import addresses
 from learning_2048_phase61.model import load_checkpoint
 from learning_2048_phase610.expectimax_fast import action_values2, value_no_indices
 from scripts.phase70_support import write_json
@@ -387,9 +388,10 @@ def compare():
                         }
                     )
         else:
-            params, _ = load_checkpoint(model["path"])
+            params, info = load_checkpoint(model["path"])
             pred = np.array([value_no_indices(params, b) for b in after])
             models[name] = {
+                "checkpoint_metadata": info,
                 "parameters": int(params.size),
                 "bytes": int(params.nbytes),
                 "nonzero_parameters": int(np.count_nonzero(params)),
@@ -409,7 +411,7 @@ def compare():
             q1 = q2 = None
             for _repeat in range(3):
                 t = time.perf_counter_ns()
-                fast.pattern_ids(b[None]) if local else candidates(b)
+                fast.pattern_ids(b[None]) if local else addresses(b)
                 timings["encode"].append(time.perf_counter_ns() - t)
                 t = time.perf_counter_ns()
                 fast.predict(ch[0][ch[2]], params) if local else [
