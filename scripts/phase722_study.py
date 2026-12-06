@@ -374,6 +374,28 @@ def compare():
             models[name]["continuation_spearman"] = float(
                 np.corrcoef(ranks(pred), ranks(realized))[0, 1]
             )
+            models[name]["error_by_origin"] = {
+                origin: {
+                    "boards": len(ids),
+                    "bias": float(np.mean((pred - realized)[ids])),
+                    "mae": float(np.mean(abs(pred - realized)[ids])),
+                }
+                for origin in ("training", "local-evaluation", "legacy-evaluation")
+                if (
+                    ids := [
+                        i
+                        for i, r in enumerate(sample)
+                        if (
+                            "training"
+                            if r["source"] == "training"
+                            else "legacy-evaluation"
+                            if r["model"].startswith("legacy")
+                            else "local-evaluation"
+                        )
+                        == origin
+                    ]
+                )
+            }
             initial_model = next(
                 m for m in handoff["all_twelve_models"] if m["id"] == name.rsplit("-", 1)[0] + "-0"
             )
