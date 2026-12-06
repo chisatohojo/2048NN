@@ -24,7 +24,7 @@ def main():
     assert len(read(ROOT / "comparison.json")["models"]) == 17
     assert read(ROOT / "protection-before.json") == read(ROOT / "protection-after.json")
     assert sha(Path("docs/phase722-report.md").read_bytes()) == audit["report_sha256"]
-    for name, checksum in read(ROOT / "quality.json")["source_sha256"].items():
+    for name, checksum in read(ROOT / "quality-reviewed.json")["source_sha256"].items():
         assert sha(Path(name).read_bytes()) == checksum
     assert all((ROOT / f"{p.stem}-resources.json").exists() for p in RUN.glob("research-*.started"))
     assert all(

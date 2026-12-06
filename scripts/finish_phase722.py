@@ -19,7 +19,7 @@ from scripts.phase722_guard import BASE, ROOT, RUN, phase_seconds, research_seco
 def main():
     assert read(ROOT / "protection-before.json") == read(ROOT / "protection-after.json")
     assert read(ROOT / "tests.json")["tests"] == 666
-    quality = read(ROOT / "quality.json")
+    quality = read(ROOT / "quality-reviewed.json")
     assert quality["lint"] and quality["new_format_findings"] == 0
     exp = read(ROOT / "experience.json")
     comparison = read(ROOT / "comparison.json")
@@ -137,7 +137,25 @@ def main():
         }
     write_json(
         ROOT / "action-disagreement.json",
-        {"reference": "fixed-five plurality, not optimal policy", "by_max_rank": agreements},
+        {
+            "reference": "fixed-five plurality, not optimal policy",
+            "by_max_rank": agreements,
+            "one_two_disagreement_by_max_rank": {
+                name: {
+                    str(rank): float(
+                        np.mean(
+                            [
+                                rows[i]["rank_one"][0] != rows[i]["rank_two"][0]
+                                for i, r in enumerate(sample)
+                                if r["max_rank"] == rank
+                            ]
+                        )
+                    )
+                    for rank in sorted({r["max_rank"] for r in sample})
+                }
+                for name, rows in actions.items()
+            },
+        },
     )
     fig = Figure(figsize=(12, 5), layout="constrained")
     FigureCanvasAgg(fig)
@@ -243,6 +261,8 @@ def main():
             "local_weights_bytes": 74820,
             "factorized_candidate_C_4x18x16_plus17x16x64_bytes": 74240,
         },
+        "storage_design": "retain full learner snapshots at250 and500 games per cell plus emergency safe-stop snapshot; immutable per-game journals; verify exact recovery in technical gate. Do not inherit25-game full-table snapshot cadence",
+        "storage_estimate_bytes": 600000000,
         "cost_estimate": "current local replay anchor ~212s for3000 games; other cells online costs unknown. Conditional envelope 900-1700 research seconds, not a measured guarantee",
         "technical_gate": "first profile 512 frozen transitions, both algorithms and representations, no evaluation seeds; verify scalar reference TD, address bounds, reward/terminal conventions, no trained weights, checkpoint exact resume",
         "start_gate": "conservative measured extrapolation all6000 training+2400 evaluation+replay+reserve <=1750s research and <=6900s whole, RSS<=1GiB artifacts<=2GiB; otherwise HOLD without reducing registered counts",
@@ -255,6 +275,7 @@ def main():
         "",
         f"基準 `{BASE}`。新規学習0・新規ゲーム評価0。保存9,000学習＋2,800評価のみ再生。",
         "結果を知った後の探索的診断。Phase7.21共通200 seedは診断使用済みとregistration.jsonに台帳化し、将来の未使用確認評価に再利用しない。",
+        "[方法と未確認事項](phase722-methods.md) · [具体的な保存盤面](phase722-examples.md) · [実装比較](phase722-implementation.md)",
         "",
         "## 実装・規模",
         "",
