@@ -57,7 +57,8 @@ def main():
     assert not subprocess.check_output(
         ["git", "diff", "--name-only", "--diff-filter=CDMRTUXB", BASE]
     ).strip()
-    quality = read(ROOT / "quality-final.json")
+    assert read(ROOT / "view-late-audit.json")["tile_text_fits"]
+    quality = read(ROOT / "quality-reviewed.json")
     for name, digest in quality["source_sha256"].items():
         assert sha(Path(name).read_bytes()) == digest
     total = {

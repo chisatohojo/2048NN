@@ -140,6 +140,9 @@ def quality(tag=""):
 
 
 if __name__ == "__main__":
-    {"tests": tests, "quality": quality, "closing-quality": lambda: quality("-final")}[
-        sys.argv[1]
-    ]()
+    {
+        "tests": tests,
+        "quality": quality,
+        "closing-quality": lambda: quality("-final"),
+        "reviewed-quality": lambda: quality("-reviewed"),
+    }[sys.argv[1]]()

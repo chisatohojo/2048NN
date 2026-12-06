@@ -17,8 +17,8 @@ def main():
     assert result["replays_verified"] == 2800 and result["training_games"] == 0
     assert read(ROOT / "view-audit.json")["new_games"] == 0
     assert read(ROOT / "tests.json")["tests"] == 666
-    assert read(ROOT / "quality-final.json")["new_format_findings"] == 0
-    for name, checksum in read(ROOT / "quality-final.json")["source_sha256"].items():
+    assert read(ROOT / "quality-reviewed.json")["new_format_findings"] == 0
+    for name, checksum in read(ROOT / "quality-reviewed.json")["source_sha256"].items():
         assert sha(Path(name).read_bytes()) == checksum
     prior = read("artifacts/phase720/closure.json")
     resources = [read(p) for p in ROOT.glob("*-resources.json")]
@@ -91,6 +91,7 @@ def main():
         "",
         "## 学習時点の対応比較と不確実性",
         "",
+        "到達率差のJSONは0〜1単位であり、0.01は1パーセントポイントに相当する。",
         "主要比較は3,000−1,000。共通seedを3系統同時に20,000回bootstrapした百分位95%区間と、3独立系統単位の自由度2のt参考区間を区別する。600ゲームを600独立学習実験として扱わない。",
         "",
     ]

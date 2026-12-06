@@ -88,7 +88,18 @@ independent().catch(fail);
             elif address.path == "/study.js":
                 self.send(200, "text/javascript; charset=utf-8", logic.encode())
             elif address.path == "/study.css":
-                self.send(200, "text/css", (STATIC / "study.css").read_bytes() + STYLE.encode())
+                compact = ".study-replay .boards:is([data-mode='4'],[data-mode='8']) .tile"
+                fonts = (
+                    compact
+                    + "{font-size:21px}"
+                    + compact
+                    + "[data-digits='3']{font-size:17px}"
+                    + compact
+                    + "[data-digits='4']{font-size:13px}"
+                )
+                self.send(
+                    200, "text/css", (STATIC / "study.css").read_bytes() + (STYLE + fonts).encode()
+                )
             elif address.path == "/arena.css":
                 self.send(
                     200,
