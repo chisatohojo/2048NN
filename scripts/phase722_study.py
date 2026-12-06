@@ -102,6 +102,8 @@ def counts(boards, hist, patterns):
 
 
 def summary(hist, pattern):
+    codes = np.arange(18**4)
+    high = np.any(np.array([(codes // 18**i) % 18 >= 10 for i in range(4)]), axis=0)
     return {
         "max_rank": hist[0].tolist(),
         "empty_count": hist[1].tolist(),
@@ -109,6 +111,11 @@ def summary(hist, pattern):
         "pattern_unique": np.count_nonzero(pattern, axis=1).tolist(),
         "pattern_coverage_denominator": 18**4,
         "pattern_visits": pattern.sum(axis=1).tolist(),
+        "high_rank_ge10_pattern_unique": np.count_nonzero(pattern[:, high], axis=1).tolist(),
+        "high_pattern_denominator": int(high.sum()),
+        "top_pattern_counts": [
+            [[int(k), int(row[k])] for k in np.argsort(row)[-5:][::-1]] for row in pattern
+        ],
     }
 
 
@@ -243,6 +250,23 @@ def stream():
         }
         for k, v in groups.items()
     }
+    unions = {
+        c: sum(groups[f"training/phase720-local-{c}/{b}"]["patterns"] for b in (1, 2, 3))
+        for c in "abc"
+    }
+    for key, group in groups.items():
+        if not key.startswith("evaluation/"):
+            continue
+        name = key.split("/")[1]
+        train = (
+            unions[name.split("-")[2]]
+            if name.startswith("phase720-local")
+            else sum(unions.values())
+        )
+        p = group["patterns"]
+        output[key]["unseen_pattern_visit_fraction_by_window"] = (
+            np.sum(p * (train == 0), axis=1) / p.sum(axis=1)
+        ).tolist()
     write_json(
         ROOT / "experience.json",
         {
