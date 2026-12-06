@@ -308,6 +308,8 @@ def compare():
     handoff = verify()
     sample = read(ROOT / "samples.json")["boards"]
     boards = np.array([r["board"] for r in sample], np.int8)
+    fast.pattern_ids(boards[:1])
+    addresses(boards[0])
     after = np.array([r["after"] for r in sample], np.int8)
     realized = np.array([r["remaining_score"] / 1024 for r in sample])
     models, predictions, choices = {}, {}, {}
