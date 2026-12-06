@@ -17,6 +17,10 @@ from scripts.phase721_study import EVALUATION, HANDOFF, verify
 def main():
     handoff = verify()
     result = read(ROOT / "results.json")
+    assert {p.name for p in EVALUATION.iterdir() if p.is_dir()} == set(result["conditions"])
+    for checkpoint in handoff["final_checkpoints"].values():
+        ref = checkpoint["ref"]
+        assert sha((Path(checkpoint["root"]) / ref["data"]).read_bytes()) == ref["sha256"]
     audit = read(ROOT / "completion-audit.json")
     assert read(ROOT / "budget-gate.json")["passed"]
     assert audit["report_sha256"] == sha(Path("docs/phase721-report.md").read_bytes())
@@ -75,6 +79,8 @@ def main():
             "formal_evaluation_games": 2800,
             "formal_training_games": 0,
             "replays_verified": 2800,
+            "preserved_complete_final_checkpoints": 3,
+            "preserved_milestone_models": 12,
             "evaluation_census": census,
             "protected_files": audit["protected_files"],
             "all_research_intervals_sealed": True,
