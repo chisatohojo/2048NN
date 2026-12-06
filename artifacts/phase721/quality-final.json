@@ -1,0 +1,31 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase721.py",
+    "scripts/close_phase721.py",
+    "scripts/finish_phase721.py",
+    "scripts/phase721_guard.py",
+    "scripts/phase721_protection.py",
+    "scripts/phase721_study.py",
+    "scripts/phase721_view.py",
+    "scripts/verify_phase721.py",
+    "scripts/verify_phase721_view.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase721/wheel-final/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/analyze_phase721.py": "ccbb56112a0f7822ed4f6860754853c8a31e792c467ef37b8e7a1c1ab56e8a8a",
+    "scripts/close_phase721.py": "55c88973c39d9f73d35bf462535fc71a993a8deaba075e58af2952e859fc996d",
+    "scripts/finish_phase721.py": "347141e5f51e76a79ef399a18f3bad42790a7fbed4ca809a5cc8aaee3776f38d",
+    "scripts/phase721_guard.py": "f99b6a236ddcac00f821fdd8eafde01b9e7526966b4fac4cd7b21c8c338c6e9d",
+    "scripts/phase721_protection.py": "ad0b4096ce32a611471d00b7918c83112be7e6e8274db147d272dc7cdb3e6e10",
+    "scripts/phase721_study.py": "2a45cbd05aa5500a0bd6797c81260dff4d143e62c609c592173357d9853a2d37",
+    "scripts/phase721_view.py": "a91678cf210ea406a232058e1557a310bcd2b8c6067da98aa890f0016d695ece",
+    "scripts/verify_phase721.py": "d4b6636a73c771ac224b9aa83739c2379818229bcf3952c177a12a951804c818",
+    "scripts/verify_phase721_view.py": "d83b8eeb342f8b9360813f9cd7e1344edc9ec935f20a463a02534ed71e32a732"
+  }
+}

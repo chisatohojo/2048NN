@@ -1,0 +1,86 @@
+"""Manual-check equivalent for first-generation and mixed archived UI panels."""
+
+import os
+from pathlib import Path
+from threading import Thread
+
+from playwright.sync_api import sync_playwright
+
+from learning_2048.gen2.live_archive import pair
+from learning_2048.gen2.replay import decode_game
+from scripts import verify_phase75_view as ui
+from scripts.phase70_support import write_json
+from scripts.phase613r_store import sha
+from scripts.phase720_config import read
+from scripts.phase721_guard import ROOT
+from scripts.phase721_study import EVALUATION
+from scripts.phase721_view import archive_server
+
+os.environ["PLAYWRIGHT_BROWSERS_PATH"] = str(Path(".tools/playwright").resolve())
+checked = 0
+errors = []
+with archive_server(0) as http, sync_playwright() as pw:
+    thread = Thread(target=http.serve_forever)
+    thread.start()
+    try:
+        browser = pw.chromium.launch(headless=True, args=["--disable-background-networking"])
+        try:
+            page = browser.new_page(viewport=ui.VIEW)
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.goto(f"http://127.0.0.1:{http.server_port}")
+            page.wait_for_selector("#study-model option", state="attached")
+            page.select_option("#study-model", "legacy-0")
+            for count in (1, 4, 8):
+                page.select_option("#study-count", str(count))
+                page.wait_for_function(
+                    "n=>document.querySelector('#study-boards').dataset.mode===String(n) && "
+                    "document.querySelector('#study-boards .card').dataset.gameId==='legacy-0-0'",
+                    arg=count,
+                )
+                page.locator("#study-seek").evaluate(
+                    "e=>{e.value='40';e.dispatchEvent(new Event('input'));}"
+                )
+                ids = page.locator("#study-boards .card").evaluate_all(
+                    "cs=>cs.map(c=>c.dataset.gameId)"
+                )
+                assert len(ids) == count
+                assert ui.equal_tiles(page, "#study-boards .board")
+                assert ui.viewport_fits(page, "#study-boards .card")
+                for identity in ids:
+                    name, slot = identity.rsplit("-", 1)
+                    game = pair(EVALUATION / name, int(slot), 0)["game"]
+                    ui.same_board(
+                        page,
+                        f'[data-game-id="{identity}"] .tile',
+                        decode_game(game, 12000)[40]["board"],
+                    )
+                    checked += 1
+                assert "第一世代 1" in page.locator("#study-boards .card").first.inner_text()
+                page.screenshot(path=ROOT / f"arena-reference-{count}.png")
+            high = read(ROOT / "high-tiles.json")["records"]
+            index, record = next(
+                (i, r) for i, r in enumerate(high) if r["role"] == "first-generation" and r["tile"] == 8192
+            )
+            page.select_option("#study-high", str(index))
+            page.wait_for_function(
+                "n=>document.querySelector('#study-seek').value===String(n)",
+                arg=record["step"] - 1,
+            )
+            ui.same_board(page, "#study-boards .tile", record["before_board"])
+            assert not errors, errors
+        finally:
+            browser.close()
+    finally:
+        http.shutdown()
+        thread.join()
+write_json(
+    ROOT / "view-reference-audit.json",
+    {
+        "saved_boards_checked": checked,
+        "modes": [1, 4, 8],
+        "first_generation_8192_prearrival_board_verified": True,
+        "new_games": 0,
+        "page_errors": errors,
+        "verification_source_sha256": sha(Path(__file__).read_bytes()),
+    },
+)
