@@ -268,6 +268,14 @@ def stream():
         output[key]["unseen_pattern_visit_fraction_by_window"] = (
             np.sum(p * (train == 0), axis=1) / p.sum(axis=1)
         ).tolist()
+        codes = np.arange(18**4)
+        high = np.any(np.array([(codes // 18**i) % 18 >= 10 for i in range(4)]), axis=0)
+        den = p[:, high].sum(axis=1)
+        numerator = np.sum(p[:, high] * (train[:, high] == 0), axis=1)
+        output[key]["high_pattern_visit_denominators"] = den.tolist()
+        output[key]["unseen_high_pattern_visit_fraction_by_window"] = np.divide(
+            numerator, den, out=np.zeros(17, dtype=float), where=den > 0
+        ).tolist()
     write_json(
         ROOT / "experience.json",
         {
