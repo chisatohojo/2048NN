@@ -1,0 +1,32 @@
+{
+  "baseline": "2e37bacb4f53ee8fb47fc0d5f9968b5ec5ac1887",
+  "status": "COMPLETE",
+  "phase_complete": true,
+  "research_seconds": 357.1249999999709,
+  "phase_seconds": 4239.22918176651,
+  "recorded_cpu_seconds": 274.734375,
+  "cpu_scope": "Evaluation process interval and analysis through statistics; other validation CPU not recorded",
+  "max_rss_bytes": 696504320,
+  "artifact_bytes": 70415966,
+  "technical_games": 0,
+  "formal_training_games": 0,
+  "formal_evaluation_games": 2400,
+  "models": 12,
+  "replays_verified": 2400,
+  "all_research_intervals_sealed": true,
+  "tests": 666,
+  "old_assets": {
+    "unique_files": 648924,
+    "additional_files": 13343,
+    "manifest_sha256": "8daa29322b42fa259831cccfb4b59141dedd739bfb1799800be919de3969d66f",
+    "unchanged": true
+  },
+  "frozen_training_state_unchanged": true,
+  "push_performed": false,
+  "phase726_started": false,
+  "stop_after_phase": true,
+  "preliminary_quality_failures": [],
+  "preliminary_view_failures": [
+    "view-resources.json"
+  ]
+}
