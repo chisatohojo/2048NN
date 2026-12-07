@@ -201,7 +201,7 @@ def main():
         weights = learner.raw()
         assert np.isfinite(np.frombuffer(weights, np.float32)).all()
         # Fixed saved technical boards, no extra gameplay, same pure2-step implementation.
-        for after, post in transitions[:32]:
+        for _after, post in transitions[:32]:
             ch = candidates(post)
             if not ch[2].any():
                 continue
@@ -211,6 +211,18 @@ def main():
             timings.append(time.perf_counter() - t)
             assert np.isfinite(q[ch[2]]).all()
         snap = learner.snapshot()
+        invalid = np.frombuffer(weights, np.float32).copy()
+        invalid.fill(np.nan)
+        try:
+            predict(
+                np.array([transitions[0][0]]),
+                invalid.reshape(17, 65536) if s["table"] else invalid.tobytes(),
+                s["table"],
+            )
+        except FloatingPointError:
+            checks["nonfinite_detected"] = True
+        else:
+            raise AssertionError("Nonfinite prediction accepted")
         report[s["cell"]] = {
             "games": 12,
             "moves": learner.steps,
