@@ -15,7 +15,11 @@ def main():
     before, after = (read(ROOT / f"protection-{stage}.json") for stage in ("before", "after"))
     assert before == after and after["unchanged"]
     assert read(ROOT / "tests.json")["tests"] == 666
-    quality = read(ROOT / "quality.json")
+    quality = next(
+        read(ROOT / name)
+        for name in ("quality-reviewed.json", "quality-final.json", "quality.json")
+        if (ROOT / name).exists()
+    )
     for name, checksum in quality["source_sha256"].items():
         assert sha(Path(name).read_bytes()) == checksum
     for marker in RUN.glob("research-*.started"):

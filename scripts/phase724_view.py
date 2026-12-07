@@ -52,9 +52,9 @@ async function training() {
   const count = select('表示面数', 'study-count', [[1,'1面'], [4,'4面'], [8,'8面']]);
   const game = select('保存済みゲーム', 'study-game', []);
   if (location.pathname === '/records') mode.value = 'best';
-  element('study-heading').textContent = '局所特徴型の学習ゲーム';
+  element('study-heading').textContent = 'Four conditions: saved training games';
   element('study-note').textContent =
-    '学習 Neural-1＋epsilon=0.1 の保存記録です。独立攻略性能は未測定です。';
+    'Training only, epsilon=0.1, one-step collection. Independent performance unmeasured.';
   const selected = () => data.lineages.find(p => p.name === lineage.value);
   const update = async () => {
     const row = selected();

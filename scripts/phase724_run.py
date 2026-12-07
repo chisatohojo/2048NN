@@ -128,6 +128,8 @@ def fit(s, plan):
         if "torch_rng" in prior:
             torch.set_rng_state(torch.tensor(prior["torch_rng"], dtype=torch.uint8))
             random.setstate(_tuple(prior["python_rng"]))
+            state = prior["numpy_global_rng"]
+            np.random.set_state((state[0], np.array(state[1], dtype=np.uint32), *state[2:]))
         cpu_base, wall_base = last["cpu_seconds"], last["wall_seconds"]
     clock.save(
         len(records),
@@ -167,6 +169,8 @@ def fit(s, plan):
 
     def snapshot(index, active=None):
         state = learner.snapshot()
+        global_numpy = list(np.random.get_state())
+        global_numpy[1] = global_numpy[1].tolist()
         Store(folder / "checkpoints").save(
             index,
             0,
@@ -181,7 +185,7 @@ def fit(s, plan):
                 "last_game_rng": last_game_rng,
                 "torch_rng": torch.get_rng_state().tolist(),
                 "python_rng": random.getstate(),
-                "unused_global_numpy_rng": "Learning uses only the saved explicit Generator states",
+                "numpy_global_rng": global_numpy,
                 "batch_max_rank_counts": batches.tolist(),
                 "architecture": "tuple16" if s["table"] else "local72-16-272-64-1",
                 "learning_method": "replay-dense-adam" if s["replay"] else "normalized-online-TD",
