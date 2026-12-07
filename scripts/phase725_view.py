@@ -17,7 +17,7 @@ from scripts.phase725_study import EVALUATION
 def html():
     text = training_html().decode().replace("7.24", "7.25").replace("TRAINING ONLY", "INDEPENDENT")
     text = re.sub(
-        r"<nav>.*?</nav>",
+        r"<nav\b[^>]*>.*?</nav>",
         '<nav><a href="/">Independent evaluation</a> '
         '<a href="/performance">Performance by block</a></nav>',
         text,
