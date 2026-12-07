@@ -1,0 +1,29 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase725.py",
+    "scripts/close_phase725.py",
+    "scripts/phase725_guard.py",
+    "scripts/phase725_protection.py",
+    "scripts/phase725_study.py",
+    "scripts/phase725_view.py",
+    "scripts/verify_phase725.py",
+    "scripts/verify_phase725_view.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase725/wheel-final/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/analyze_phase725.py": "fa433fc7ff46fda05e39b2382d4217e23bfa5883f9cb8aae5a7c59ca233df78b",
+    "scripts/close_phase725.py": "647b6e542d815a3314b3cd829bd942e4ba59537ecb1e34acbe213b11e33fca6b",
+    "scripts/phase725_guard.py": "4e4fe72e380054da5f560a2be170d56ccf182e36e513be6b3d10b92b30b9997a",
+    "scripts/phase725_protection.py": "21a5f85ed8619c85a809949141ddf4bfe521d82d6e804be233be519ec2261867",
+    "scripts/phase725_study.py": "b3a79fe53a676890bcf4273ddfb09b124a389b9d61a5d792796a9914671f93f6",
+    "scripts/phase725_view.py": "7e31c36f10a372cd3593c91b310d480feca9f4404a2cee89b4ca6aa708bf5c8a",
+    "scripts/verify_phase725.py": "62cbe1686320fbbf56365f55414e8a4e01a874cefd127a7116487e54351b9e0e",
+    "scripts/verify_phase725_view.py": "bc01d872dcd899b3f5b56fd834cfd172bc70cc7e7c83e8285b50848b7f3b905f"
+  }
+}

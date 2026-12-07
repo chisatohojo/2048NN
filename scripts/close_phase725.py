@@ -38,6 +38,11 @@ def main():
     else:
         assert not (RUN / "evaluation").exists()
     old23, old24 = read("artifacts/phase723/closure.json"), read("artifacts/phase724/closure.json")
+    terminal24 = Path("runs/phase724/terminal-proof.json")
+    if terminal24.exists():
+        final24 = read(terminal24)
+        old24["phase_seconds"] = final24["phase_seconds"]
+        old24["artifact_bytes"] = final24["artifact_bytes"]
     tech = read("artifacts/phase723/technical.json")
     train = read("artifacts/phase724/results.json")["training"]
     clock = Store(RUN / "clock").load()[-1][1] if measured else {"cpu_seconds": 0}
@@ -181,13 +186,21 @@ Phase7.24の全12モデル・完全checkpointのSHA-256、500ゲーム終了時�
 """
         for cell, r in data["cells"].items():
             text += f"|{cell}|1500|{r['training_cpu_seconds']:.2f}|{r['training_wall_seconds']:.2f}|{r['training_moves']:,}|{r['training_updates']:,}|{r['model_bytes_per_model']:,}|{r['optimizer_bytes_per_model']:,}|{r['mean_inference_ms']:.4f}/{r['p95_inference_ms']:.4f}|\n"
-        candidate = max(data["cells"], key=lambda c: data["cells"][c]["mean_score"])
+        candidate = max(
+            data["cells"],
+            key=lambda c: (
+                data["cells"][c]["mean_score"],
+                -data["cells"][c]["training_cpu_seconds"],
+                -data["cells"][c]["mean_inference_ms"],
+            ),
+        )
+        cr = data["cells"][candidate]
         text += f"""
 同一500学習ゲーム数と固定2手での比較であり、同一学習CPU・同一推論CPU予算での優劣ではない。Replayの1更新は128経験のバッチであり、オンライン1更新との単純比で学習効率を評価しない。
 
 ## 次の主研究候補と残課題
 
-条件平均得点で最も高い **{candidate}** を次の主研究候補とする。3組すべてを平均した結果で選び、最良の単一モデルは方式全体の代表にしない。上記の到達率、学習費用、推論費用、調整区間と単純比較を併せて解釈する暫定候補であり、確定的な一般優位性の宣言ではない。
+条件平均得点で最も高い **{candidate}** を次の主研究候補とする。平均 {cr["mean_score"]:.2f}点、3モデル学習CPU {cr["training_cpu_seconds"]:.2f}秒、推論平均 {cr["mean_inference_ms"]:.4f}ms、モデル重み {cr["model_bytes_per_model"]:,} bytesであり、上表の他方式の費用・容量との取引を明示した候補である。3組すべてを平均した結果で選び、最良の単一モデルは方式全体の代表にしない。上記の到達率、学習費用、推論費用、調整区間と単純比較を併せて解釈する暫定候補であり、確定的な一般優位性の宣言ではない。
 
 次は候補方式の既存3完全checkpointをすべて維持した追加育成案と、学習ゲーム数・CPU時間に対する成長曲線、第一世代固定モデルとの別途登録比較を提案する。500ゲームの短期学習・3反復・高タイルの希少性・方式パッケージ内の要因未分離が残る。区間が0を含む差は優位性確定とせず、独立反復の追加検証を検討する。追加育成も追加評価も今回は行わない。
 
