@@ -27,7 +27,9 @@ def main():
     resources = {p.name: read(p) for p in ROOT.glob("*-resources.json")}
     assert all(not r["stop_reason"] for r in resources.values())
     assert all(
-        r["returncode"] == 0 for name, r in resources.items() if not name.startswith("quality")
+        r["returncode"] == 0
+        for name, r in resources.items()
+        if not name.startswith(("quality", "view"))
     )
     gate = read(ROOT / "budget-gate.json")
     measured = gate["passed"]
@@ -120,6 +122,9 @@ def main():
         "preliminary_quality_failures": [
             n for n, r in resources.items() if n.startswith("quality") and r["returncode"]
         ],
+        "preliminary_view_failures": [
+            n for n, r in resources.items() if n.startswith("view") and r["returncode"]
+        ],
     }
     assert (
         current["research_seconds"] < 1800
@@ -171,12 +176,16 @@ Phase7.24の全12モデル・完全checkpointのSHA-256、500ゲーム終了時�
         for name, r in data["contrasts"].items():
             z = r["bonferroni98_333333"] if r["primary"] else r["descriptive95"]
             by = "|".join(f"{v:.2f}" for v in z["by_block"])
-            text += f"|{name}|{by}|{z['mean']:.2f}|{z['shared_seed_bootstrap']}|{z['three_blocks_t_df2']}|{'98.333333%主要調整済' if r['primary'] else '95%副次未調整'}|\n"
+            seed_ci = "[" + ", ".join(f"{x:.2f}" for x in z["shared_seed_bootstrap"]) + "]"
+            block_ci = "[" + ", ".join(f"{x:.2f}" for x in z["three_blocks_t_df2"]) + "]"
+            text += f"|{name}|{by}|{z['mean']:.2f}|{seed_ci}|{block_ci}|{'98.333333%主要調整済' if r['primary'] else '95%副次未調整'}|\n"
         text += "\n主要比較の調整後判定（区間が0を除外）：\n\n"
         for name in ("representation", "learning", "interaction"):
             r = data["contrasts"][name]
             text += f"- {name}: 共通seed {r['adjusted_shared_seed_excludes_zero']}、独立3組 {r['adjusted_three_block_excludes_zero']}。\n"
-        text += """
+        text += f"""
+今回の単純比較では、Replay内の表現差C−Aは {data["contrasts"]["C-A"]["descriptive95"]["mean"]:.2f}点、オンラインTD内の表現差D−Bは {data["contrasts"]["D-B"]["descriptive95"]["mean"]:.2f}点と符号が逆である。交互作用 {data["contrasts"]["interaction"]["descriptive95"]["mean"]:.2f}点は大きく、価値表現だけの一般的な優劣とは解釈しない。表現主効果は共通seed区間で0を除外する一方、独立3対応組の調整区間では0を含む。学習方式主効果と交互作用は、両方の単位の調整区間で0を除外した。
+
 独立学習反復は3組であり、2,400ゲームを2,400回の独立学習実験とは扱わない。共通seed区間はこれらの凍結モデルを条件とした評価seedの不確実性、3組区間は学習初期化間の変動に関する小標本参考値である。交互作用が大きい場合は単純比較を併せて読み、主効果だけで優劣を決めない。学習方式差にはoptimizer・更新頻度・target生成等も含まれ、Replayの有無だけには帰属できない。
 
 ## 学習・推論費用
@@ -203,6 +212,8 @@ Phase7.24の全12モデル・完全checkpointのSHA-256、500ゲーム終了時�
 条件平均得点で最も高い **{candidate}** を次の主研究候補とする。平均 {cr["mean_score"]:.2f}点、3モデル学習CPU {cr["training_cpu_seconds"]:.2f}秒、推論平均 {cr["mean_inference_ms"]:.4f}ms、モデル重み {cr["model_bytes_per_model"]:,} bytesであり、上表の他方式の費用・容量との取引を明示した候補である。3組すべてを平均した結果で選び、最良の単一モデルは方式全体の代表にしない。上記の到達率、学習費用、推論費用、調整区間と単純比較を併せて解釈する暫定候補であり、確定的な一般優位性の宣言ではない。
 
 次は候補方式の既存3完全checkpointをすべて維持した追加育成案と、学習ゲーム数・CPU時間に対する成長曲線、第一世代固定モデルとの別途登録比較を提案する。500ゲームの短期学習・3反復・高タイルの希少性・方式パッケージ内の要因未分離が残る。区間が0を含む差は優位性確定とせず、独立反復の追加検証を検討する。追加育成も追加評価も今回は行わない。
+
+具体案は既存3組を500→1,000→2,000→3,000ゲームまで継続し、全組・全節目を保存する案（追加計7,500学習ゲーム）である。学習と独立評価は別Phaseの予算ゲートで判定し、今回使用済み200seedとは別の新規共通seedを登録する。optimizer・更新式・報酬を維持した成長検証を先に行い、高タイル表現・段階別価値関数は将来の別要因検証案とする。この提案は実行していない。
 
 ![独立性能](../artifacts/phase725/performance.png)
 

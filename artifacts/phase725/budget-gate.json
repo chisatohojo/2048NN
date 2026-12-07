@@ -1,0 +1,35 @@
+{
+  "baseline": "2e37bacb4f53ee8fb47fc0d5f9968b5ec5ac1887",
+  "passed": true,
+  "checks": {
+    "research": true,
+    "phase": true,
+    "rss": true,
+    "artifacts": true
+  },
+  "evaluation_seconds_by_cell": {
+    "A": 162.64879664668115,
+    "B": 172.44175202058614,
+    "C": 53.91475009264468,
+    "D": 81.71632229818897
+  },
+  "local_1200_seconds": 335.0905486672673,
+  "tuple_1200_seconds": 135.63107239083365,
+  "research_forecast_seconds": 806.2836210581063,
+  "phase_forecast_seconds": 6220.670508067903,
+  "reserves_seconds": {
+    "journals": 60,
+    "statistics": 60,
+    "replays": 90,
+    "safe_stop": 120
+  },
+  "postflight_hash_seconds": 2682.1801999999907,
+  "test_build_final_audit_seconds": 600,
+  "rss_forecast_bytes": 700000000,
+  "artifact_forecast_bytes": 200000000,
+  "replay_storage_forecast_bytes": 100000000,
+  "evaluation_games": 2400,
+  "training_games": 0,
+  "reference_moves_per_game": 731.5,
+  "reference": "Phase723 two-step calibration; all12 frozen models; no technical games"
+}

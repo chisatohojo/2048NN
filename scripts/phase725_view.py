@@ -41,6 +41,10 @@ def javascript():
         "article.append(head, board, metrics);",
         'article.append(head, node("p", game.detail, "card-meta"), board, metrics);',
     )
+    prefix = prefix.replace("games.some(game =>", "games.some((game, index) =>")
+    prefix = prefix.replace(
+        "game.seed !== games[0].seed", "game.seed !== games[Math.floor(index / 4) * 4].seed"
+    )
     return (
         prefix
         + """
