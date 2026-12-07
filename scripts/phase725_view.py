@@ -61,6 +61,7 @@ async function factorial() {
     if(n===8) requests.push(...names.map(c=>'/api/game?name='+c+'-'+b+'&slot='+((slot+1)%200)));
     element('study-note').textContent='Block '+b+
       '; 500 training games; epsilon0; fixed2-step; seed '+data.seeds[slot];
+    if(n===8) element('study-note').textContent+='; second row seed '+data.seeds[(slot+1)%200];
     await mount(requests,'independent');
     boardContainer.dataset.mode=String(n);
   };
@@ -143,7 +144,7 @@ def archive_server(port):
                             {
                                 "schema_version": 1,
                                 "id": f"{name}-{slot}",
-                                "label": name + " / block" + name[-1],
+                                "label": name + " / block" + name[-1] + " / #" + str(slot + 1),
                                 "detail": detail + " / trained500",
                                 "seed_role": "independent",
                                 "seed": str(g["seed"]),
