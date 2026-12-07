@@ -1,0 +1,10 @@
+{
+  "matched": true,
+  "models": 12,
+  "checkpoints": 12,
+  "evaluation_seeds": 200,
+  "previous_evaluation_games": 0,
+  "additional_training_games": 0,
+  "handoff_sha256": "a8473292b5dd874db9e595615aace416e5d2ff481a6d4ef36a2bdec9810e6c06",
+  "baseline": "2e37bacb4f53ee8fb47fc0d5f9968b5ec5ac1887"
+}
