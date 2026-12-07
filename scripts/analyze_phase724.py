@@ -62,6 +62,7 @@ def main():
         )
         results[s["id"]] = {
             **summary,
+            "bytes": sum(p.stat().st_size for p in folder.rglob("*") if p.is_file()),
             **summarize_games(games),
             "maximum_tile": max(g["max_tile"] for g in games),
             "blocks": [summarize_games(games[i : i + 100]) for i in range(0, 500, 100)],

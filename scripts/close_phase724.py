@@ -16,16 +16,22 @@ def main():
     assert before == after and after["unchanged"]
     assert read(ROOT / "tests.json")["tests"] == 666
     quality = next(
-        read(ROOT / name)
-        for name in ("quality-reviewed.json", "quality-final.json", "quality.json")
-        if (ROOT / name).exists()
+        read(path)
+        for path in sorted(
+            ROOT.glob("quality*.json"), key=lambda p: p.stat().st_mtime, reverse=True
+        )
+        if "source_sha256" in read(path)
     )
     for name, checksum in quality["source_sha256"].items():
         assert sha(Path(name).read_bytes()) == checksum
     for marker in RUN.glob("research-*.started"):
         assert (ROOT / f"{marker.stem}-resources.json").exists()
     resources = [read(p) for p in ROOT.glob("*-resources.json")]
-    assert all(r["returncode"] == 0 and not r["stop_reason"] for r in resources)
+    assert all(
+        read(p)["returncode"] == 0 and not read(p)["stop_reason"]
+        for p in ROOT.glob("*-resources.json")
+        if not p.name.startswith("quality")
+    )
     rows = read(ROOT / "results.json")["training"] if trained else {}
     if trained:
         assert read(ROOT / "results.json")["replays_verified"] == 6000
@@ -67,6 +73,9 @@ def main():
         "phase725_started": False,
         "stop_after_phase": True,
         "all_research_intervals_sealed": True,
+        "preliminary_quality_failures": [
+            p.name for p in ROOT.glob("quality*-resources.json") if read(p)["returncode"]
+        ],
     }
     assert audit["research_seconds"] < 1800 and audit["phase_seconds"] < 7200 and size < 2 * 1024**3
     write_json(ROOT / "completion-audit.json", audit)

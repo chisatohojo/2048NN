@@ -1,0 +1,33 @@
+{
+  "phase723": {
+    "technical_sealed_games": 124,
+    "discarded_unsealed_attempts": 1,
+    "research_actual_seconds": 97.2039999999688,
+    "phase_actual_seconds": 3808.6769206523895,
+    "artifact_bytes": 72498476,
+    "source": "artifacts/phase723/closure.json"
+  },
+  "phase724": {
+    "formal_training_games": 6000,
+    "formal_evaluation_games": 0,
+    "training_actual_cpu_seconds": 462.765625,
+    "training_actual_wall_seconds": 599.0929999999935,
+    "replay_and_freeze_wall_seconds": 10.60899999999674,
+    "research_actual_seconds": 609.7019999999902,
+    "final_phase_accounting_source": "artifacts/phase724/closure.json"
+  },
+  "experiment_research_actual_seconds": 706.905999999959,
+  "phase725_reference_only": {
+    "evaluation_games_executed": 0,
+    "evaluation_game_budget": 2400,
+    "core_wall_forecast_seconds_by_cell": {
+      "A": 162.64879664668115,
+      "B": 172.44175202058614,
+      "C": 53.91475009264468,
+      "D": 81.71632229818897
+    },
+    "total_core_wall_forecast_seconds": 470.72162105810094,
+    "audit_and_phase_overhead": "Separate next-phase gate required; not executed"
+  },
+  "rule": "Actual and forecast are separate; same-phase budgets never reset; future phase costs not counted as actual"
+}

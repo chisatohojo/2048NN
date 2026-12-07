@@ -1,0 +1,12 @@
+{
+  "formal_unique_seeds": 1500,
+  "paired_conditions_per_seed": 4,
+  "formal_games_completed": 6000,
+  "technical_and_discarded_seeds_disjoint": true,
+  "evaluation_seeds_unused": true,
+  "evaluation_games_executed": 0,
+  "phase723_ledger_sha256": "1507fa619f1cb932de1546a5ae42e8a1ec77d7ecb9cce8a5dcf975bcd0cc2cd8",
+  "source_history": "Phase723 reserved, zero formal games; consumed only in Phase724",
+  "initial_weights_pairing": "Verified A/B and C/D per block; different representations retain separate initial weights per723 registration",
+  "completed_game_reexecution": false
+}

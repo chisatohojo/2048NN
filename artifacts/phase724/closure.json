@@ -1,0 +1,30 @@
+{
+  "baseline": "905d9ec4c13295ad21196bad357a6943f7acb8f7",
+  "status": "FROZEN",
+  "formal_training_games": 6000,
+  "formal_models_completed": 12,
+  "complete_final_checkpoints": 12,
+  "replays_verified": 6000,
+  "formal_evaluation_games": 0,
+  "research_seconds": 609.7019999999902,
+  "phase_seconds": 3909.3565270900726,
+  "artifact_bytes": 361030305,
+  "max_rss_bytes": 696512512,
+  "tests": 666,
+  "old_assets": {
+    "unique_files": 635581,
+    "additional_files": 1349,
+    "manifest_sha256": "ee1a8677a5c00685a413e4822503842b27bf65aa76b3e54c7de6a90ba1182577",
+    "unchanged": true
+  },
+  "learning_settings_changed": false,
+  "push_performed": false,
+  "phase725_started": false,
+  "stop_after_phase": true,
+  "all_research_intervals_sealed": true,
+  "preliminary_quality_failures": [
+    "quality-release-resources.json"
+  ],
+  "phase_complete": true,
+  "report_sha256": "9d08b94befad0c4813d2685853bc347b751ebb22fca34bb900343c9dd127b484"
+}

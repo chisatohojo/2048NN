@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "checks": {
+    "research": true,
+    "whole_phase": true,
+    "rss": true,
+    "artifacts": true
+  },
+  "research_forecast_seconds": 1481.0651500325184,
+  "phase_forecast_seconds": 6095.451157294545,
+  "training_seconds": {
+    "A": 185.0174999999581,
+    "B": 443.80365003598854,
+    "C": 496.79160000232514,
+    "D": 45.45239999424666
+  },
+  "training_cpu_seconds": {
+    "A": 142.18684196807763,
+    "B": 344.6592738089256,
+    "C": 401.76094626989516,
+    "D": 35.83384820043613
+  },
+  "update_count_reference": {
+    "A": 12387.09677419355,
+    "B": 292258.06451612903,
+    "C": 22354.83870967742,
+    "D": 551516.1290322581
+  },
+  "optimizer_bytes_per_model": {
+    "A": 149664,
+    "B": 0,
+    "C": 8912900,
+    "D": 0
+  },
+  "checkpoint_reference_bytes_per_model": {
+    "A": 404862,
+    "B": 95955,
+    "C": 11382547,
+    "D": 5508927
+  },
+  "replay_capacity_bytes_per_model": {
+    "A": 1600000,
+    "B": 0,
+    "C": 1600000,
+    "D": 0
+  },
+  "reference_rule": "Phase723 P75 game CPU/wall with trajectory-growth factor2; full immutable journals included in reserve",
+  "cpu_reference": "Phase723 technical CPU and core wall, not equal-CPU comparison",
+  "checkpoint_seconds": 30,
+  "journal_seconds": 100,
+  "replay_statistics_safe_stop_seconds": 180,
+  "postflight_hash_seconds": 2231.8407999999877,
+  "final_audit_seconds": 600,
+  "artifact_forecast_bytes": 800000000,
+  "rss_forecast_bytes": 696373248,
+  "phase725_evaluation_reference_seconds": {
+    "A": 162.64879664668115,
+    "B": 172.44175202058614,
+    "C": 53.91475009264468,
+    "D": 81.71632229818897
+  },
+  "evaluation_games_executed": 0
+}
