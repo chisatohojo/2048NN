@@ -1,0 +1,12 @@
+{
+  "discarded_unsealed_seeds": [
+    170141183460469231731687304438984105854
+  ],
+  "reason": "technical assertion compared replay batch mean with individual terminal target",
+  "sealed_completed_A_games": 26,
+  "reexecute_completed_games": false,
+  "restore": "deterministic saved tape transitions, including exploration and sampling consumption; no Game starts",
+  "new_common_technical_games_per_cell": 31,
+  "unsealed_consumed_attempts": 1,
+  "formal_conditions_and_counts_unchanged": true
+}

@@ -12,10 +12,13 @@ from learning_2048_phase6.kernel import candidates
 from learning_2048_phase14.mechanics import PATTERNS
 from scripts.phase70_support import write_json
 from scripts.phase613r_store import Store
+from scripts.phase712_replay import replay
 from scripts.phase719_learning import FastLocalLearner
 from scripts.phase720_config import read
 from scripts.phase723_guard import ROOT, RUN, phase_seconds, research_seconds
-from scripts.phase723_learning import Learner, search
+from scripts.phase723_learning import Learner, predict, search
+
+ACTIVE = {}
 
 
 def guard():
@@ -79,6 +82,7 @@ def main():
     # Small analytic normalized-semigradient example: value=2*x+y, TD=3.
     assert np.allclose(0.1 * 3 * np.array([2.0, 1.0]) / 5, [0.12, 0.06])
     for s in plan["technical_specs"]:
+        s = {**s, "game_seeds": read(ROOT / "technical-amendment.json")["game_seeds"]}
         learner = Learner(s, plan)
         initial = learner.raw()
         paired = {
@@ -110,8 +114,30 @@ def main():
         }
         resumed = None
         resume_done = False
+        old_records = list(Store(RUN / "technical" / s["id"] / "games").iter_records())
+        for record_index, (_, saved) in enumerate(old_records):
+            assert saved["game"]["seed"] == s["game_seeds"][record_index]
+            pre, after, _, tape, _ = replay(saved["game"], 12000)
+            for i, (a, post) in enumerate(zip(after, pre[1:], strict=True)):
+                assert learner.act(candidates(pre[i])) == int(tape[i] & 3)
+                t = time.perf_counter()
+                row = learner.observe(a, post)
+                if row is not None:
+                    update_times.append(time.perf_counter() - t)
+                if ref is not None and checks["A_reference_updates"] < 3:
+                    rr = ref.observe(a, post)
+                    if rr is not None:
+                        assert ref.online.weights() == learner.raw()
+                        checks["A_reference_updates"] += 1
+                if len(transitions) < 1100:
+                    transitions.append((a.copy(), post.copy()))
         for slot, seed in enumerate(s["game_seeds"]):
+            if slot < len(old_records):
+                continue
+            if seed in read(ROOT / "technical-recovery-policy.json")["discarded_unsealed_seeds"]:
+                continue
             game = Game(seed, 12000)
+            ACTIVE.update(learner=learner, game=game, spec=s, slot=slot)
             before = time.perf_counter()
             while not game.done:
                 guard()
@@ -144,7 +170,10 @@ def main():
                 if row is not None:
                     update_times.append(elapsed)
                     if not candidates(post)[2].any():
-                        assert row["target"] == 0
+                        if s["replay"]:
+                            assert float(learner.targets(learner.target, post[None])[0]) == 0
+                        else:
+                            assert row["target"] == 0
                         checks["terminal_targets"] += 1
                 if ref is not None and checks["A_reference_updates"] < 3:
                     old = ref.observe(after, post)
@@ -224,7 +253,7 @@ def main():
         else:
             raise AssertionError("Nonfinite prediction accepted")
         report[s["cell"]] = {
-            "games": 12,
+            "games": len(list(Store(RUN / "technical" / s["id"] / "games").iter_records())),
             "moves": learner.steps,
             "updates": learner.updates,
             "cpu_seconds": time.process_time() - cpu,
@@ -251,4 +280,22 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except BaseException as exc:
+        if ACTIVE:
+            store = Store(RUN / "technical-recovery")
+            n = len(list(store.iter_records()))
+            store.save(
+                n,
+                0,
+                {
+                    "id": f"recovery-{n}",
+                    "error": repr(exc),
+                    "learner": ACTIVE["learner"].snapshot(),
+                    "game": ACTIVE["game"].snapshot(),
+                    "spec": ACTIVE["spec"],
+                    "slot": ACTIVE["slot"],
+                },
+            )
+        raise
