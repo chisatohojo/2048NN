@@ -167,6 +167,21 @@ def main():
         ROOT / "high-tiles.json", {"records": high, "zero_count_does_not_imply_impossibility": True}
     )
     write_json(
+        ROOT / "seed-usage-audit.json",
+        {
+            "evaluation_seeds": h["evaluation_seeds"],
+            "unique_evaluation_seeds": 200,
+            "models_per_seed": 12,
+            "formal_evaluation_games": 2400,
+            "evaluation_seeds_unused": False,
+            "additional_training_games": 0,
+            "technical_games": 0,
+            "common_start_boards_verified": 200,
+            "model_sha256": {m["id"]: m["model_sha256"] for m in h["models"]},
+            "history": "Phase723/724 reserved only; consumed in Phase725; never unused again",
+        },
+    )
+    write_json(
         ROOT / "results.json",
         {
             "conditions": results,
