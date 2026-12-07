@@ -1,0 +1,9 @@
+{
+  "technical_seed_reservations": 32,
+  "historical_overlap": 0,
+  "historical_values": 497316,
+  "phase721_diagnostic_seeds_excluded": true,
+  "legacy_intervals_verified": true,
+  "new_games": 0,
+  "source_sha256": "a2caa1e93738e40dbf7bf81cd2b1764e510ba25b280fb8a5f1aaa28d9c061886"
+}

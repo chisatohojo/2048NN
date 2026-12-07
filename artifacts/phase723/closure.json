@@ -1,0 +1,22 @@
+{
+  "baseline": "d8b59f7ec470d39711555b1f63114239516c071a",
+  "status": "HOLD",
+  "phase_complete": true,
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "formal_models_completed": 0,
+  "sealed_technical_games": 124,
+  "discarded_unsealed_attempts": 1,
+  "technical_replays_verified": 124,
+  "all_research_intervals_sealed": true,
+  "live_phase_processes": [],
+  "tests": 666,
+  "research_seconds": 97.2039999999688,
+  "phase_seconds": 3808.6769206523895,
+  "artifact_bytes": 72498476,
+  "max_rss_bytes": 696373248,
+  "report_sha256": "74753de68c8f5fe4abccf23435923647913f32368d9f9574f25cfdecebdd9440",
+  "push_performed": false,
+  "phase724_started": false,
+  "stop_after_phase": true
+}

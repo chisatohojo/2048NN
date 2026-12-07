@@ -1,0 +1,40 @@
+"""Read-only historical audit of all amended technical seed reservations."""
+
+from pathlib import Path
+from bisect import bisect_left
+
+from scripts.phase70_support import write_json
+from scripts.phase613r_store import sha
+from scripts.phase716_config import nested_seeds
+from scripts.phase717_config import prior_generated_seeds
+from scripts.phase720_config import read
+from scripts.phase723_guard import ROOT
+
+history=set(prior_generated_seeds(read("configs/phase716-plan.json")))
+files=list(Path("configs").glob("*.json"))
+files+=list(Path("artifacts").rglob("*seed*.json"))
+files+=list(Path("artifacts").rglob("registration.json"))
+for p in files:
+    if ROOT not in p.parents:
+        history.update(nested_seeds(read(p)))
+for phase in (717,718,719,720):
+    plan=read(f"configs/phase{phase}-plan.json")
+    history.update(range(plan["technical_seed_base"],plan["technical_seed_base"]+100000))
+    for row in plan.get("lineages",[]):
+        history.update(range(row["seed_base"],row["seed_base"]+10000))
+seeds=read("artifacts/phase720/phase721-handoff.json")["evaluation_seeds"]
+history.update(seeds)
+history.update(s+2**40 for s in seeds)
+new=sorted(read(ROOT/"technical-amendment.json")["game_seeds"])
+assert len(new)==len(set(new))==32 and not set(new).intersection(history)
+for row in read("artifacts/phase70/legacy-seed-ledger.json")["entries"]:
+    for lo,hi in row["exact_recorded_intervals_inclusive"]:
+        i=bisect_left(new,lo)
+        assert i==len(new) or new[i]>hi
+source=Path(__file__).read_bytes()
+(ROOT/"seed-extension-audit-source.txt").write_bytes(source)
+write_json(ROOT/"seed-extension-audit.json",{
+    "technical_seed_reservations":32,"historical_overlap":0,"historical_values":len(history),
+    "phase721_diagnostic_seeds_excluded":True,"legacy_intervals_verified":True,
+    "new_games":0,"source_sha256":sha(source),
+})
