@@ -13,7 +13,7 @@ from scripts.phase712_replay import replay
 from scripts.phase720_config import read
 from scripts.phase723_guard import ROOT, RUN
 from scripts.phase723_learning import Learner, search
-from scripts.phase723_technical import same, guard
+from scripts.phase723_technical import guard, same
 
 
 def main():

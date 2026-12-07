@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "block": 0,
+      "local_sha256": "465f7451162e44a848f4404ff27c6768d05600762315a871c4a82c87c483e5d2",
+      "table_sha256": "f110119a98e68b6e69e292b1d60fdd8a3702c680bbe20cacf29968be8b98a34d",
+      "paired_initial_bytes_exact": true,
+      "table_addresses_match_legacy": true,
+      "table_values_match_legacy": true,
+      "local_static_initial_values": [
+        -0.047459594905376434,
+        0.4822861850261688,
+        -0.8595216274261475,
+        0.6236655712127686
+      ],
+      "table_static_initial_values": [
+        -0.00016990512292459748,
+        0.00260217126679014,
+        -0.004434234244399704,
+        0.004667936809710227
+      ]
+    },
+    {
+      "block": 1,
+      "local_sha256": "766baa44a30b7f661351a05a63e4cc995a60d84fdc562e8e17b68c4705f2d79b",
+      "table_sha256": "51707c7f36305040fb6631ed671c20979b3b2a30a5c857b4906f5fa150a9c1f1",
+      "paired_initial_bytes_exact": true,
+      "table_addresses_match_legacy": true,
+      "table_values_match_legacy": true,
+      "local_static_initial_values": [
+        0.11030440032482147,
+        0.3946124315261841,
+        -0.5843956470489502,
+        0.7815337777137756
+      ],
+      "table_static_initial_values": [
+        -0.0008394858841206264,
+        0.0025668436409184456,
+        -0.004936884834023658,
+        0.0072104008722817525
+      ]
+    },
+    {
+      "block": 2,
+      "local_sha256": "92947ef8b81c1f7cfbece7890cc8b6dae9fd4d60c322571022af82877f539bf7",
+      "table_sha256": "50a3534e3207d56080b069583d53fde0be63abf906cfb0dcdfb0575d944264e4",
+      "paired_initial_bytes_exact": true,
+      "table_addresses_match_legacy": true,
+      "table_values_match_legacy": true,
+      "local_static_initial_values": [
+        -0.12785130739212036,
+        0.4341171979904175,
+        -1.5228712558746338,
+        0.5774621963500977
+      ],
+      "table_static_initial_values": [
+        0.00015240682149750582,
+        0.0022916459335668702,
+        -0.0033926277683349326,
+        0.00566840891042375
+      ]
+    }
+  ],
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "boards": "static technical rank patterns, not gameplay"
+}
