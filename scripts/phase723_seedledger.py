@@ -18,6 +18,6 @@ write_json(
         "discarded_unsealed_seed": read(ROOT / "technical-recovery-policy.json")[
             "discarded_unsealed_seeds"
         ][0],
-        "technical_status": "31 completed paired games/cell plus one discarded A attempt; used, never unused again",
+        "technical_status": "31 completed games/cell, one discarded A attempt; used",
     },
 )

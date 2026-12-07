@@ -1,0 +1,36 @@
+{
+  "passed": false,
+  "checks": {
+    "research": false,
+    "whole_phase": false,
+    "rss": true,
+    "artifacts": true
+  },
+  "research_forecast_seconds": 2038.1477710905947,
+  "phase_forecast_seconds": 7161.037033064954,
+  "training_seconds": {
+    "A": 185.0174999999581,
+    "B": 443.80365003598854,
+    "C": 496.79160000232514,
+    "D": 45.45239999424666
+  },
+  "evaluation_seconds": {
+    "A": 162.64879664668115,
+    "B": 172.44175202058614,
+    "C": 53.91475009264468,
+    "D": 81.71632229818897
+  },
+  "evaluation_moves_per_game_reference": 731.5,
+  "trajectory_growth_factor": 2,
+  "checkpoint_reserve_seconds": 30.0,
+  "journal_reserve_seconds": 100.0,
+  "replay_statistics_safe_stop_seconds": 180.0,
+  "hash_reserve_seconds": 2542.575,
+  "final_audit_reserve_seconds": 600,
+  "peak_measured_rss_bytes": 696373248,
+  "artifact_forecast_bytes": 304354166,
+  "formal_training_games": 6000,
+  "formal_evaluation_games": 2400,
+  "rule": "P75 core training x2 growth; mean2-step cost x historical local-Neural2 maximum mean moves; full counts, same optimizer",
+  "scope": "Cost extrapolation, not performance prediction; validation overhead excluded from core game costs"
+}

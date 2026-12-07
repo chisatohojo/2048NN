@@ -1,0 +1,197 @@
+{
+  "cells": {
+    "A": {
+      "games": 31,
+      "mean_score": 814.1935483870968,
+      "median_score": 692,
+      "best_score": 1544,
+      "mean_log1p_score": 6.578562644347544,
+      "max_tile": 128,
+      "max_tile_distribution": {
+        "16": 1,
+        "32": 4,
+        "64": 17,
+        "128": 9
+      },
+      "reached": {
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "reach_rate": {
+        "512": 0.0,
+        "1024": 0.0,
+        "2048": 0.0,
+        "4096": 0.0,
+        "8192": 0.0
+      },
+      "mean_moves": 99,
+      "steps": 3069,
+      "natural_ends": 31,
+      "step_caps": 0,
+      "maximum_tile": 128,
+      "arrivals": {
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "parameter_change_l2": 0.7168049656212437,
+      "cumulative_changed_parameter_fraction": 0.9657845495856723,
+      "updates": 128,
+      "moves": 3069,
+      "nonfinite_parameters": 0,
+      "scope": "one technical initialization; not500-game independent performance"
+    },
+    "B": {
+      "games": 31,
+      "mean_score": 779.2258064516129,
+      "median_score": 736,
+      "best_score": 1424,
+      "mean_log1p_score": 6.600604714644628,
+      "max_tile": 128,
+      "max_tile_distribution": {
+        "32": 3,
+        "64": 21,
+        "128": 7
+      },
+      "reached": {
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "reach_rate": {
+        "512": 0.0,
+        "1024": 0.0,
+        "2048": 0.0,
+        "4096": 0.0,
+        "8192": 0.0
+      },
+      "mean_moves": 97.41935483870968,
+      "steps": 3020,
+      "natural_ends": 31,
+      "step_caps": 0,
+      "maximum_tile": 128,
+      "arrivals": {
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "parameter_change_l2": 0.3873164620939918,
+      "cumulative_changed_parameter_fraction": 0.9657845495856723,
+      "updates": 3020,
+      "moves": 3020,
+      "nonfinite_parameters": 0,
+      "scope": "one technical initialization; not500-game independent performance"
+    },
+    "C": {
+      "games": 31,
+      "mean_score": 1594.967741935484,
+      "median_score": 1380,
+      "best_score": 3152,
+      "mean_log1p_score": 7.274481336628293,
+      "max_tile": 256,
+      "max_tile_distribution": {
+        "64": 5,
+        "128": 15,
+        "256": 11
+      },
+      "reached": {
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "reach_rate": {
+        "512": 0.0,
+        "1024": 0.0,
+        "2048": 0.0,
+        "4096": 0.0,
+        "8192": 0.0
+      },
+      "mean_moves": 151.74193548387098,
+      "steps": 4704,
+      "natural_ends": 31,
+      "step_caps": 0,
+      "maximum_tile": 256,
+      "arrivals": {
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "parameter_change_l2": 0.7354798901763688,
+      "cumulative_changed_parameter_fraction": 0.014317232019761029,
+      "updates": 231,
+      "moves": 4704,
+      "nonfinite_parameters": 0,
+      "scope": "one technical initialization; not500-game independent performance"
+    },
+    "D": {
+      "games": 31,
+      "mean_score": 2015.3548387096773,
+      "median_score": 1760,
+      "best_score": 5016,
+      "mean_log1p_score": 7.494561133698778,
+      "max_tile": 512,
+      "max_tile_distribution": {
+        "32": 1,
+        "64": 3,
+        "128": 15,
+        "256": 11,
+        "512": 1
+      },
+      "reached": {
+        "512": 1,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "reach_rate": {
+        "512": 0.03225806451612903,
+        "1024": 0.0,
+        "2048": 0.0,
+        "4096": 0.0,
+        "8192": 0.0
+      },
+      "mean_moves": 183.83870967741936,
+      "steps": 5699,
+      "natural_ends": 31,
+      "step_caps": 0,
+      "maximum_tile": 512,
+      "arrivals": {
+        "512": 1,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0,
+        "8192": 0
+      },
+      "parameter_change_l2": 0.20841343669662418,
+      "cumulative_changed_parameter_fraction": 0.012558880974264705,
+      "updates": 5699,
+      "moves": 5699,
+      "nonfinite_parameters": 0,
+      "scope": "one technical initialization; not500-game independent performance"
+    }
+  },
+  "replays_verified": 124,
+  "common_start_boards": 31,
+  "sealed_technical_games": 124,
+  "discarded_unsealed_attempts": 1,
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "formal_performance": null,
+  "main_effects": null,
+  "interaction": null,
+  "statistical_intervals": null
+}

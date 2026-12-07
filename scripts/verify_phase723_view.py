@@ -32,7 +32,12 @@ def main():
                 assert page.locator("#study-seed option").count() == 31
                 for count in (1, 4, 8):
                     page.select_option("#study-count", str(count))
-                    page.wait_for_selector(f'#study-boards[data-mode="{count}"]')
+                    page.wait_for_function(
+                        "n=>document.querySelector('#study-boards').dataset.mode===String(n) && "
+                        "document.querySelectorAll('#study-boards .card').length===n && "
+                        "document.querySelector('#study-replay').getAttribute('aria-busy')==='false'",
+                        arg=count,
+                    )
                     page.locator("#study-seek").evaluate(
                         "e=>{e.value='40';e.dispatchEvent(new Event('input'));}"
                     )
@@ -50,8 +55,27 @@ def main():
                         )
                         checked += 1
                     assert ui.equal_tiles(page, "#study-boards .board")
-                    assert ui.viewport_fits(page, "#study-boards .card")
+                    assert ui.viewport_fits(page, "#study-boards .card, #study-boards .tile")
                     page.screenshot(path=ROOT / f"arena-technical-{count}.png")
+                catalog = page.request.get(
+                    f"http://127.0.0.1:{http.server_port}/api/catalog"
+                ).json()
+                high = catalog["high"]
+                if high:
+                    r = high[0]
+                    page.select_option("#study-high", "0")
+                    page.wait_for_function(
+                        "n=>document.querySelector('#study-seek').value===String(n)",
+                        arg=r["step"] - 1,
+                    )
+                    game = pair(RUN / "technical" / f"{r['cell']}-0" / "games", r["slot"], 0)[
+                        "game"
+                    ]
+                    ui.same_board(
+                        page,
+                        "#study-boards .tile",
+                        decode_game(game, 12000)[r["step"] - 1]["board"],
+                    )
                 assert not errors, errors
             finally:
                 browser.close()
@@ -66,6 +90,7 @@ def main():
             "new_games": 0,
             "scope": "technical only; no formal evaluation",
             "page_errors": errors,
+            "high_tile_seek": bool(high),
         },
     )
 
