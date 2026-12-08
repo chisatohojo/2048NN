@@ -1,0 +1,59 @@
+{
+  "phase723": {
+    "research_seconds": 97.2039999999688,
+    "phase_seconds": 3808.6769206523895,
+    "recorded_cpu_seconds": 24.875,
+    "cpu_scope": "Sealed technical loops only; unsealed attempt and other validation CPU unrecorded",
+    "max_rss_bytes": 696373248,
+    "artifact_bytes": 72498476,
+    "technical_games": 124,
+    "discarded_unsealed_attempts": 1,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 0
+  },
+  "phase724": {
+    "research_seconds": 609.7019999999902,
+    "phase_seconds": 3936.5387415885925,
+    "recorded_cpu_seconds": 462.765625,
+    "cpu_scope": "Formal model training intervals; other validation CPU unrecorded",
+    "max_rss_bytes": 696512512,
+    "artifact_bytes": 361032340,
+    "technical_games": 0,
+    "formal_training_games": 6000,
+    "formal_evaluation_games": 0
+  },
+  "phase725": {
+    "research_seconds": 357.1249999999709,
+    "phase_seconds": 4321.522103071213,
+    "recorded_cpu_seconds": 274.734375,
+    "cpu_scope": "Evaluation process interval and analysis through statistics; other validation CPU not recorded",
+    "max_rss_bytes": 696504320,
+    "artifact_bytes": 70419965,
+    "technical_games": 0,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 2400
+  },
+  "phase726": {
+    "research_seconds": 442.68700000003446,
+    "phase_seconds": 4114.6975021362305,
+    "recorded_cpu_seconds": 226.875,
+    "cpu_scope": "Recorded formal continuation and analysis; other validation/registration CPU not recorded",
+    "max_rss_bytes": 696668160,
+    "artifact_bytes": 562100748,
+    "technical_games": 0,
+    "formal_training_games": 7500,
+    "formal_evaluation_games": 0
+  },
+  "total": {
+    "research_seconds": 1506.7179999999644,
+    "phase_seconds": 16181.435267448425,
+    "recorded_cpu_seconds": 989.25,
+    "artifact_bytes": 1066051529,
+    "technical_games": 124,
+    "formal_training_games": 13500,
+    "formal_evaluation_games": 2400,
+    "max_rss_bytes": 696668160,
+    "cpu_is_recorded_component_lower_bound": true,
+    "discarded_unsealed_attempts": 1
+  }
+}

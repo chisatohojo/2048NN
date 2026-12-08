@@ -1,0 +1,33 @@
+{
+  "baseline": "8cbde9d508f6cf1b60631e5e222fffa4c9dd59a7",
+  "status": "FROZEN",
+  "phase_complete": true,
+  "research_seconds": 442.68700000003446,
+  "phase_seconds": 4114.6975021362305,
+  "recorded_cpu_seconds": 226.875,
+  "cpu_scope": "Recorded formal continuation and analysis; other validation/registration CPU not recorded",
+  "max_rss_bytes": 696668160,
+  "artifact_bytes": 562100748,
+  "technical_games": 0,
+  "formal_training_games": 7500,
+  "formal_evaluation_games": 0,
+  "new_models": 9,
+  "new_full_final_checkpoints": 3,
+  "replays_verified": 7500,
+  "parent_checkpoints_verified": 3,
+  "parent_replays_audited": 1500,
+  "tests": 666,
+  "old_assets": {
+    "unique_files": 654812,
+    "additional_files": 5888,
+    "manifest_sha256": "4205dc4b35ca4b8b2925dbaee22cc2ab7874b4a3806decdc1c57991ba96307fd",
+    "unchanged": true
+  },
+  "learning_settings_changed": false,
+  "phase727_started": false,
+  "push_performed": false,
+  "stop_after_phase": true,
+  "all_research_intervals_sealed": true,
+  "preliminary_validation_failures": [],
+  "report_sha256": "1a19084144ccb9663cd360e77f3994c9f29ad5a20c880ae71bc04d70a18eb58b"
+}
