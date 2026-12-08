@@ -1,0 +1,51 @@
+{
+  "mode": "HOLD",
+  "passed": false,
+  "estimates": {
+    "A": {
+      "technical_games": 3,
+      "observed_mean_steps": 375.6666666666667,
+      "observed_max_steps": 407.0,
+      "forecast_steps_per_game": 814,
+      "forecast_operations": 2442000,
+      "behavior_seconds_per_step": 5.0338329910527924e-05,
+      "TD_seconds_per_step": 4.19204958781481e-05,
+      "steady_wall_seconds_per_step": 0.00019486131323807226,
+      "training_wall_seconds": 475.85132692737244,
+      "training_cpu_upper_bound_seconds": 475.85132692737244,
+      "cpu_note": "Conservative upper bound from measured operation wall time; CPU measured per technical game is separately recorded, at Windows timer resolution"
+    },
+    "B": {
+      "technical_games": 3,
+      "observed_mean_steps": 648.3333333333334,
+      "observed_max_steps": 942.0,
+      "forecast_steps_per_game": 1884,
+      "forecast_operations": 5652000,
+      "behavior_seconds_per_step": 0.00017520704361727427,
+      "TD_seconds_per_step": 5.212221118073269e-05,
+      "steady_wall_seconds_per_step": 0.0002712169151865712,
+      "training_wall_seconds": 1532.9180046345002,
+      "training_cpu_upper_bound_seconds": 1532.9180046345002,
+      "cpu_note": "Conservative upper bound from measured operation wall time; CPU measured per technical game is separately recorded, at Windows timer resolution"
+    }
+  },
+  "growth_rule": "Twice maximum observed game length per arm; post-tests measured complete training-loop wall time per operation; no independent-reference or compatibility checks in measured training loop",
+  "prior_research_seconds": 42.45299999997951,
+  "training_only_research_forecast_seconds": 2501.222331561852,
+  "full_research_forecast_seconds": 3037.6155735589596,
+  "training_only_phase_forecast_seconds": 7590.884596914175,
+  "full_phase_forecast_seconds": 8127.277838911282,
+  "evaluation1800_forecast_seconds": 416.3932419971074,
+  "postflight_hash_seconds": 2367.582000000053,
+  "test_build_final_audit_seconds": 600,
+  "reserves_seconds": {
+    "instrumentation_checkpoint": 120,
+    "replay_high_tile_statistics": 180,
+    "safe_stop": 150
+  },
+  "rss_forecast_bytes": 750000000,
+  "artifact_forecast_bytes": 700000000,
+  "formal_training_games_executed": 0,
+  "formal_evaluation_games_executed": 0,
+  "training_results_seen_before_mode_selection": false
+}

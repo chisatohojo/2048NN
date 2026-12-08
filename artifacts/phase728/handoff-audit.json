@@ -1,0 +1,31 @@
+{
+  "parents": [
+    {
+      "lineage": 0,
+      "complete_games": 3000,
+      "steps": 840144,
+      "checkpoint_sha256": "5f00767170ed8788e38b37eaaad5bbed34daf63baae0982706896f7fa4aa67db",
+      "all_rng_states_restorable": true,
+      "model_sha256": "eaca6e3e79d33e17a6dd130782333b30e8f741ac55a5a0ad5cddb6abc53f2d99"
+    },
+    {
+      "lineage": 1,
+      "complete_games": 3000,
+      "steps": 847411,
+      "checkpoint_sha256": "428e8be8fd0b15af9a8d4c583a80aa2379bff30e70745bfeaa3f853a52068b2c",
+      "all_rng_states_restorable": true,
+      "model_sha256": "e657708f2f7e6c37ef1b5461f496401e619a12baf0db8da6e09a5127864ce9c5"
+    },
+    {
+      "lineage": 2,
+      "complete_games": 3000,
+      "steps": 860184,
+      "checkpoint_sha256": "3ae93c262784188e6efaf103f0aae02d99bfb071bf1b5005a224ccba049fc24f",
+      "all_rng_states_restorable": true,
+      "model_sha256": "8b67d62a454e8e48ed450262d8db259cb5727bc9c3d69ec53aa5ba95ab6f94bc"
+    }
+  ],
+  "complete_checkpoints": 3,
+  "source_unchanged": true,
+  "formal_training_games": 0
+}

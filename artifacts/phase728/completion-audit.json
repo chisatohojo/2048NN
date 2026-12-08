@@ -1,0 +1,62 @@
+{
+  "baseline": "3e46b87b10badee38c119d33b539a866bd7f6199",
+  "status": "HOLD",
+  "phase_complete": true,
+  "reason": "Training alone fails conservative fixed budget gate",
+  "parents": 3,
+  "parent_hashes_unchanged": true,
+  "models_trained": 0,
+  "final_checkpoints_created": 0,
+  "formal_replays_verified": 0,
+  "technical_full_replays_verified": 12,
+  "protected_assets": {
+    "unique_files": 678951,
+    "additional_files": 7877,
+    "manifest_sha256": "2f65e782724a0fe0a99e11bccb3be6c1bd74f97c343f4dfdec83671f128643a8",
+    "unchanged": true
+  },
+  "all_research_intervals_sealed": true,
+  "tests": 666,
+  "quality": {
+    "lint": true,
+    "changed_python": [
+      "scripts/close_phase728.py",
+      "scripts/phase728_cost.py",
+      "scripts/phase728_gate.py",
+      "scripts/phase728_guard.py",
+      "scripts/phase728_protection.py",
+      "scripts/phase728_protocol.py",
+      "scripts/phase728_run.py",
+      "scripts/verify_phase728.py"
+    ],
+    "legacy_format_findings": 67,
+    "new_format_findings": 0,
+    "wheel": "runs/phase728/wheel-release/learning_2048-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+    "wheel_size": 625688,
+    "package_and_replay_bytes_verified": true,
+    "source_sha256": {
+      "scripts/close_phase728.py": "69638428d4c8399f006e29aa53d8f64c764f642dfd9860a024897a4b17fa7507",
+      "scripts/phase728_cost.py": "89487547fe9145733d6748db9dd44eb0a9516f51d6472f413c9e7ba5f4e1cdb9",
+      "scripts/phase728_gate.py": "77ee4d2f04eb7befc632f0cae54e13dd9f8b5bfe178cf340a06f25b1376bbc88",
+      "scripts/phase728_guard.py": "54b6b89e9d1950f5f6619411d5087acf08acef1112f0c878ebe97c2184e0b771",
+      "scripts/phase728_protection.py": "5fbb37f409f3b570b3bb6f18ab0c70611c11daac0cd82c8848ae5030204a80e7",
+      "scripts/phase728_protocol.py": "a964212f3147a517b5f59e36fc46ee3d27013009b01fb526e265f3cc9215c676",
+      "scripts/phase728_run.py": "ff257fbc37e9d8281ebf7863909d3096cf9de51cebfae208c06120b79c4c39c2",
+      "scripts/verify_phase728.py": "8f57aaf2319ed8881f75cab8372d569c5fce41da4a55da9d3b26cc961548fdba"
+    }
+  },
+  "preliminary_failure": "research-technical: saved tile values initially cast directly to int8; corrected exponent conversion; completed six technical games reused without replay; remaining checks passed",
+  "phase729_started": false,
+  "push_performed": false,
+  "research_seconds": 42.45299999997951,
+  "phase_seconds": 3781.0295865535736,
+  "recorded_cpu_seconds": 14.109375,
+  "cpu_scope": "Twelve technical full-game intervals only, includes compilation/reference/A-compatibility overhead; partial resume/static checks and validation CPU unknown",
+  "max_rss_bytes": 696709120,
+  "artifact_bytes": 58459169,
+  "technical_games": 12,
+  "technical_partial_resume_pairs": 2,
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0
+}

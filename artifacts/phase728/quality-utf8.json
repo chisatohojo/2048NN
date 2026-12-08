@@ -1,0 +1,31 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/close_phase728.py",
+    "scripts/phase728_cost.py",
+    "scripts/phase728_gate.py",
+    "scripts/phase728_guard.py",
+    "scripts/phase728_protection.py",
+    "scripts/phase728_protocol.py",
+    "scripts/phase728_report.py",
+    "scripts/phase728_run.py",
+    "scripts/verify_phase728.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase728/wheel-utf8/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/close_phase728.py": "6787db50240218303427cad317fe892dd8671053d1c47264672f415c8c4ebe6a",
+    "scripts/phase728_cost.py": "89487547fe9145733d6748db9dd44eb0a9516f51d6472f413c9e7ba5f4e1cdb9",
+    "scripts/phase728_gate.py": "77ee4d2f04eb7befc632f0cae54e13dd9f8b5bfe178cf340a06f25b1376bbc88",
+    "scripts/phase728_guard.py": "54b6b89e9d1950f5f6619411d5087acf08acef1112f0c878ebe97c2184e0b771",
+    "scripts/phase728_protection.py": "5fbb37f409f3b570b3bb6f18ab0c70611c11daac0cd82c8848ae5030204a80e7",
+    "scripts/phase728_protocol.py": "a964212f3147a517b5f59e36fc46ee3d27013009b01fb526e265f3cc9215c676",
+    "scripts/phase728_report.py": "57cf2a2ddcd2971ffb2728ee5e9faa732bcb604099b8eae1d2ce90d53d5b1487",
+    "scripts/phase728_run.py": "ff257fbc37e9d8281ebf7863909d3096cf9de51cebfae208c06120b79c4c39c2",
+    "scripts/verify_phase728.py": "8f57aaf2319ed8881f75cab8372d569c5fce41da4a55da9d3b26cc961548fdba"
+  }
+}

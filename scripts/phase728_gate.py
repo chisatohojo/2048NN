@@ -1,4 +1,4 @@
-"""Conservative gate uses measured steady behavior and TD timing, not compilation probes."""
+"""Conservative gate uses measured full training loops, excluding reference checks."""
 # ruff: noqa: E501 -- exact forecast scope labels.
 
 from scripts.phase70_support import write_json
@@ -7,13 +7,13 @@ from scripts.phase728_guard import ROOT, phase_seconds, research_seconds
 
 
 def main():
-    t = read(ROOT / "technical.json")
-    assert t["passed"]
+    assert read(ROOT / "technical.json")["passed"]
+    t = read(ROOT / "cost-probes.json")
     estimates = {}
     for depth, arm in ((1, "A"), (2, "B")):
         rows = [r for r in t["rows"] if r["depth"] == depth]
         moves = sum(r["steps"] for r in rows)
-        per_step = sum(r["behavior_seconds"] + r["TD_seconds"] for r in rows) / moves
+        per_step = sum(r["wall_seconds"] for r in rows) / moves
         bound = max(r["steps"] for r in rows) * 2
         estimates[arm] = {
             "technical_games": len(rows),
@@ -26,7 +26,7 @@ def main():
             "steady_wall_seconds_per_step": per_step,
             "training_wall_seconds": 3000 * bound * per_step,
             "training_cpu_upper_bound_seconds": 3000 * bound * per_step,
-            "cpu_note": "Conservative upper bound from measured operation wall time; full technical CPU includes compilation, reference and bitwise compatibility checks and is separately recorded",
+            "cpu_note": "Conservative upper bound from measured operation wall time; CPU measured per technical game is separately recorded, at Windows timer resolution",
         }
     training = sum(x["training_wall_seconds"] for x in estimates.values())
     reserves = {
@@ -71,7 +71,7 @@ def main():
             "mode": mode,
             "passed": mode != "HOLD",
             "estimates": estimates,
-            "growth_rule": "Twice maximum observed game length per arm; measured pooled steady behavior+TD per operation; no compilation/reference/compatibility costs extrapolated into formal games",
+            "growth_rule": "Twice maximum observed game length per arm; post-tests measured complete training-loop wall time per operation; no independent-reference or compatibility checks in measured training loop",
             "prior_research_seconds": prior,
             "training_only_research_forecast_seconds": train,
             "full_research_forecast_seconds": full,

@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "id": "cost-0",
+      "depth": 1,
+      "steps": 407,
+      "cpu_seconds": 0.0625,
+      "wall_seconds": 0.1394906000350602,
+      "behavior_seconds": 0.03478409972740337,
+      "TD_seconds": 0.01456509908894077
+    },
+    {
+      "id": "cost-1",
+      "depth": 2,
+      "steps": 444,
+      "cpu_seconds": 0.125,
+      "wall_seconds": 0.16915329999756068,
+      "behavior_seconds": 0.12315329996636137,
+      "TD_seconds": 0.022682400594931096
+    },
+    {
+      "id": "cost-2",
+      "depth": 1,
+      "steps": 314,
+      "cpu_seconds": 0.0,
+      "wall_seconds": 0.03625439997995272,
+      "behavior_seconds": 0.00970059959217906,
+      "TD_seconds": 0.014521499804686755
+    },
+    {
+      "id": "cost-3",
+      "depth": 2,
+      "steps": 942,
+      "cpu_seconds": 0.171875,
+      "wall_seconds": 0.22494710003957152,
+      "behavior_seconds": 0.1340123002883047,
+      "TD_seconds": 0.05158370005665347
+    },
+    {
+      "id": "cost-4",
+      "depth": 1,
+      "steps": 406,
+      "cpu_seconds": 0.046875,
+      "wall_seconds": 0.043863700004294515,
+      "behavior_seconds": 0.012246598489582539,
+      "TD_seconds": 0.018157799961045384
+    },
+    {
+      "id": "cost-5",
+      "depth": 2,
+      "steps": 559,
+      "cpu_seconds": 0.09375,
+      "wall_seconds": 0.13341650000074878,
+      "behavior_seconds": 0.08361209958093241,
+      "TD_seconds": 0.027111600094940513
+    }
+  ],
+  "full_games": 6,
+  "source": "Post-tests, no reference/bitwise comparison in timed loop; inherited behavior/TD plus actual-game instrumentation; parent CP unchanged"
+}

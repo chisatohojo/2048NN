@@ -1,0 +1,16 @@
+{
+  "sample_steps": 3072,
+  "sample_stored_bytes": 545353,
+  "observed_bytes_per_step": 177.52376302083334,
+  "formal_forecast_steps": 8094000,
+  "replay_bytes_with_15pct_margin": 1652408939,
+  "six_models_and_full_checkpoints_reference_bytes": 71607958,
+  "metadata_plots_safety_checkpoint_reserve_bytes": 100000000,
+  "evaluation_replay_bytes_twofold_growth": 31045954,
+  "training_only_artifact_forecast_bytes": 1824016897,
+  "full_artifact_forecast_bytes": 1855062851,
+  "limit_bytes": 2147483648,
+  "training_within_limit": true,
+  "full_within_limit": true,
+  "scope": "Replaces initial coarse700MB with measured per-step stored bytes; no formal games; prior HOLD preserved"
+}
