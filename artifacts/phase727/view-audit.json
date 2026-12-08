@@ -1,0 +1,14 @@
+{
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "saved_boards_checked": 18,
+  "paired_four_stages_same_lineage_and_seed": true,
+  "fixed_legacy_same_seed": true,
+  "high_tile_seek": true,
+  "page_errors": [],
+  "new_games_played": 0,
+  "host_guard": true
+}

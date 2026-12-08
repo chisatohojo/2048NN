@@ -1,0 +1,31 @@
+{
+  "baseline": "7dc68585598feae7476dffccf75b35b0d15b3123",
+  "passed": true,
+  "checks": {
+    "research": true,
+    "phase": true,
+    "rss": true,
+    "artifacts": true
+  },
+  "D2400_seconds": 457.3813029805066,
+  "legacy1000_seconds": 206.99142012500002,
+  "D_reference": "Phase725 per-call cost x twice maximum mean D trajectory; all12 models",
+  "legacy_reference": "Phase721 actual five-model cost x1.25; 12000-step cap retained",
+  "research_forecast_seconds": 1098.575723105486,
+  "phase_forecast_seconds": 5685.7405231417415,
+  "reserves_seconds": {
+    "journals": 60,
+    "replay_coverage_statistics": 220,
+    "safe_stop": 150
+  },
+  "postflight_hash_seconds": 2074.180799999996,
+  "test_build_final_audit_seconds": 600,
+  "rss_forecast_bytes": 750000000,
+  "artifact_forecast_bytes": 500000000,
+  "replay_storage_forecast_bytes": 200000000,
+  "models": 17,
+  "formal_evaluation_games": 3400,
+  "additional_training_games": 0,
+  "technical_games": 0,
+  "handoff_sha256": "35a798f3cfac73511b910a2cd4d0660e248863b0a99e6a9f134a1b03c21bc592"
+}
