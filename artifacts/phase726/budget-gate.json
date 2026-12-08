@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "checks": {
+    "research": true,
+    "phase": true,
+    "rss": true,
+    "artifacts": true
+  },
+  "research_forecast_seconds": 1526.3933540002909,
+  "phase_forecast_seconds": 6256.257015867066,
+  "training_wall_seconds": 1032.8783540002769,
+  "training_cpu_reference_seconds": 506.5625,
+  "forecast_operations": 6795920,
+  "forecast_online_updates": 6795920,
+  "trajectory_growth_factor": 4,
+  "growth_evidence": {
+    "parent_early100_moves": [
+      186.67,
+      187.89,
+      193.19
+    ],
+    "parent_late100_moves": [
+      239.7,
+      250.62,
+      259.41
+    ],
+    "rule": "Fourfold average trajectory growth, not simple game-count scaling"
+  },
+  "reserves_seconds": {
+    "address_instrumentation": 120,
+    "checkpoint": 45,
+    "replay_statistics": 120,
+    "safe_stop": 180
+  },
+  "postflight_hash_seconds": 2163.2256000000284,
+  "hash_reference_rule": "1.2 x maximum(current full preflight, Phase724/725 full postflight); all latest files included",
+  "test_build_final_audit_seconds": 600,
+  "artifact_forecast_bytes": 1726043200,
+  "rss_forecast_bytes": 750000000,
+  "per_update_storage_reference_bytes": 210,
+  "new_training_games": 7500,
+  "formal_evaluation_games": 0,
+  "phase727_reference": {
+    "games": 3400,
+    "D_games": 2400,
+    "legacy_games": 1000,
+    "D_seconds": 457.3813029805066,
+    "D_reference_note": "Current2-step cost; twice maximum mean evaluated D trajectory; reference only",
+    "fixed_controls_seconds": 165.5931361,
+    "evaluation_executed": false
+  },
+  "registration_sha256": "c67b66e2a5116ea3fc9b54a4c1613ab1776a5d52b99fe877d52bf70f5cb606d9"
+}

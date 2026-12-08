@@ -168,7 +168,16 @@ def main():
         for name, r in results.items():
             for tile, v in r["high_tile_updates"].items():
                 text += f"|{name[-1]}|{tile}|{v['additional_board_transitions']:,}|{v['additional_pattern_address_updates']:,}/{v['pattern_update_denominator']:,}|{v['cumulative_distinct_high_rank_addresses']:,}/{v['possible_high_rank_addresses']:,}|\n"
-        text += "\n高タイル到達・遷移・更新はこの学習方策の実経験に限定した結果であり、独立攻略性能や到達可能性の限界を示すものではない。閾値別・17パターン別の集計とTD誤差平均/範囲は [results.json](../artifacts/phase726/results.json)。\n\n![ゲーム数曲線](../artifacts/phase726/growth-games.png)\n\n![CPU曲線](../artifacts/phase726/growth-cpu.png)\n\n"
+        ntrans = sum(r["additional_updates"] for r in results.values())
+        high1024 = sum(
+            r["high_tile_updates"]["1024"]["additional_board_transitions"] for r in results.values()
+        )
+        high2048 = sum(
+            r["high_tile_updates"]["2048"]["additional_board_transitions"] for r in results.values()
+        )
+        arrivals1024 = sum(r["arrivals"]["1024"] for r in results.values())
+        text += f"\n追加7,500ゲーム中1024到達は{arrivals1024}件、1024を含むafterstateは{high1024:,}/{ntrans:,}遷移（{high1024 / ntrans:.4%}）だった。2048以上を含むafterstateは{high2048:,}遷移で、そのパターン更新も0だった。今回のN-Tuple＋オンラインTDでも2048以上の実経験不足は残る。Replayを使用せず全実経験に更新しているため、バッチ選択による欠落ではなく学習方策での到達・露出不足として観測したもので、探索条件等の原因分離は未実施である。\n\n"
+        text += "高タイル到達・遷移・更新はこの学習方策の実経験に限定した結果であり、独立攻略性能や到達可能性の限界を示すものではない。閾値別・17パターン別の集計とTD誤差平均/範囲は [results.json](../artifacts/phase726/results.json)。\n\n![ゲーム数曲線](../artifacts/phase726/growth-games.png)\n\n![CPU曲線](../artifacts/phase726/growth-cpu.png)\n\n"
     else:
         text += "学習専用ゲート未通過のためHOLD。追加学習・新規モデル・新規完全checkpoint・追加リプレイ照合はいずれも0。条件やゲーム数を減らしてゲートを通していない。独立攻略性能は未測定。\n\n"
     text += """## 保存・再開とPhase727引継ぎ
