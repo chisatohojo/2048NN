@@ -1,0 +1,716 @@
+{
+  "passed": true,
+  "full_games": 6,
+  "partial_resume_pairs": 2,
+  "partial_step_cap": 128,
+  "rows": [
+    {
+      "TD_seconds": 0.019084499683231115,
+      "behavior_seconds": 0.024657400033902377,
+      "cpu_seconds": 8.03125,
+      "depth": 1,
+      "game": {
+        "end_reason": "natural_game_over",
+        "finish": {
+          "board": [
+            4,
+            16,
+            4,
+            2,
+            2,
+            8,
+            256,
+            4,
+            128,
+            32,
+            2,
+            16,
+            2,
+            64,
+            8,
+            4
+          ],
+          "schema_version": 1,
+          "type": "game_end"
+        },
+        "generation": 0,
+        "individual_id": "phase728-A-0",
+        "max_tile": 256,
+        "milestones": [
+          {
+            "schema_version": 1,
+            "step": 2,
+            "tile": 4,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 9,
+            "tile": 8,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 12,
+            "tile": 16,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 23,
+            "tile": 32,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 57,
+            "tile": 64,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 73,
+            "tile": 128,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 171,
+            "tile": 256,
+            "type": "tile_reached"
+          }
+        ],
+        "moves_b64": "JyszCRAjJXAeEgkbDgorAi4CEjwCJhU8IjhWCQcoDg9OHg8KFiEKEQIHGgISCQ4hGwkiCQkGGQ4LDg4FGwIeDRINDlkFAgYXKhpLGi8BMQ4GGgIVARIlAQYbClYPERoFFRUBBhUCDhoNIgsSGQNKBSAGEREfBgoSAQEFBgEBAgEPMDBKLw4BCh8FFQ5vEQIOEREKAQoRChIFBQUCChlPDhsKBgkJEgkCBx4LDysaBSUWFxEvHgoOGSI8Ag8VGw4eD14NDxohAh4bEVYKDwoCBhEHDwIbbgseDh4NCiEKAlEGFQpBAhEGClECAjg/Cj8OGgoODwovHzwePA4ePBEPPA4O",
+        "schema_version": 1,
+        "score": 3088,
+        "seed": 170141183460469231731687304444784105728,
+        "spawn_rng_final": {
+          "bit_generator": "PCG64",
+          "has_uint32": 0,
+          "state": {
+            "inc": 207715477117709827082622671862171476759,
+            "state": 129846884088286289866806170704609958846
+          },
+          "uinteger": 0
+        },
+        "start": {
+          "board": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "schema_version": 1,
+          "type": "game_start"
+        },
+        "step_count": 258
+      },
+      "id": "technical-0",
+      "steps": 258,
+      "wall_seconds": 12.198194099997636
+    },
+    {
+      "TD_seconds": 0.08580890006851405,
+      "behavior_seconds": 0.20890949957538396,
+      "cpu_seconds": 0.609375,
+      "depth": 2,
+      "game": {
+        "end_reason": "natural_game_over",
+        "finish": {
+          "board": [
+            4,
+            2,
+            4,
+            2,
+            8,
+            256,
+            16,
+            8,
+            16,
+            64,
+            32,
+            2,
+            2,
+            512,
+            4,
+            8
+          ],
+          "schema_version": 1,
+          "type": "game_end"
+        },
+        "generation": 1,
+        "individual_id": "phase728-B-0",
+        "max_tile": 512,
+        "milestones": [
+          {
+            "schema_version": 1,
+            "step": 2,
+            "tile": 4,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 8,
+            "tile": 8,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 12,
+            "tile": 16,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 17,
+            "tile": 32,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 49,
+            "tile": 64,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 92,
+            "tile": 128,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 137,
+            "tile": 256,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 252,
+            "tile": 512,
+            "type": "tile_reached"
+          }
+        ],
+        "moves_b64": "GSsvBS8LNxweB0tuJT8LKh8hASw2BxwPeyw5OSUWES8BHjEOHg8VDgIBBgkBEhoSDQIfKiELBi5DVhYNCwkCBi8BFgoBFhoVCSIZBhsOLwceBgIfCQ4JDhkfGk8eGwNuLhUJHhkmF28NIiECBz4JSiAWEQ5aKwkeAQJeAwYfDxsePDwOLxsVEg9fAiUaEREeFQ4vVgovHg8pHyUrAlcvKgseBWEiCx4iCw8WAw4GCgUaEg4fCxoWGQIbAhsHLwoWCx4OAgEGEUEWIR4hHxsfAhsaRx4rGVsCDg8eDioVBgIXDhUGAREWAR4FCnwSHwIqAQZLAhkWAxwxVk4fCh8vKgcLGg8XHhsPLgYZTgUeDwtKAi8OH1YvDk4VYgIfWjgKHyViG0IXJx4hEgkOEgkOJlkGBRsGBVIeLwYeTw4WBw4LCgsFIgsGLhsHAhsKCxsWGxFHDhUlFRIXYQpmCSshHw4JDksCBRJfAkkbXgIOCQULBi4hAhEREhcGHw8VAg44EhI0XzQ5UhIfBRIGBx4SAhILAgFwMQYPDwoBCg4vDk8ODw8BAQpB",
+        "schema_version": 1,
+        "score": 6312,
+        "seed": 170141183460469231731687304444784105729,
+        "spawn_rng_final": {
+          "bit_generator": "PCG64",
+          "has_uint32": 0,
+          "state": {
+            "inc": 244653397962440105708814121889496240433,
+            "state": 162394179050220125440970049683662625773
+          },
+          "uinteger": 0
+        },
+        "start": {
+          "board": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "schema_version": 1,
+          "type": "game_start"
+        },
+        "step_count": 423
+      },
+      "id": "technical-1",
+      "steps": 423,
+      "wall_seconds": 1.2151677000219934
+    },
+    {
+      "TD_seconds": 0.077237700286787,
+      "behavior_seconds": 0.11279209930216894,
+      "cpu_seconds": 2.0625,
+      "depth": 1,
+      "game": {
+        "end_reason": "natural_game_over",
+        "finish": {
+          "board": [
+            8,
+            32,
+            4,
+            2,
+            16,
+            8,
+            64,
+            8,
+            4,
+            512,
+            32,
+            16,
+            2,
+            8,
+            16,
+            4
+          ],
+          "schema_version": 1,
+          "type": "game_end"
+        },
+        "generation": 2,
+        "individual_id": "phase728-A-1",
+        "max_tile": 512,
+        "milestones": [
+          {
+            "schema_version": 1,
+            "step": 1,
+            "tile": 4,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 6,
+            "tile": 8,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 9,
+            "tile": 16,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 21,
+            "tile": 32,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 46,
+            "tile": 64,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 94,
+            "tile": 128,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 145,
+            "tile": 256,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 317,
+            "tile": 512,
+            "type": "tile_reached"
+          }
+        ],
+        "moves_b64": "MQowDzQjXCccNRcwDkcKKg8fLgsgLz9weC9bKyo/Pw4rDDc8HD84OCtKBhx/Ki4XQR8YDw8/HBs0KDcMMRtGGB83HBw0Ox4aPx8vGl8uHx4LLgssDzcMOz4sCgorHgcFHwpOCzw4OxwPOT84LD88DwpbHit4Hyg7DC88Oy8eH28sPy4BHwovHgoebw84fywfDhsHIQc4Oz8OG14KDy4eDy88CywvPzcOHx8cLyw7Hw47Ljw/T1w/SxwvTygxLzQ/Kx4LPw8PHA8oHk8vLB8cNyw/Pwo4HDEvNB4rKws+PygcLD8vDz8oHhouCzgfSi8eCjwvHDw/LzQ8Hz8vPz88DhsKPzg/Hn8vSzg/Ch4aLjg/fw4fHh8aPzwKT1ovOxw7PDgOERIwbwYLDw4sPwobHh8LISIBBhkKITQKMAE1IgIGLx4uHzghBjEgIAYLQQ8P",
+        "schema_version": 1,
+        "score": 4772,
+        "seed": 170141183460469231731687304444784105730,
+        "spawn_rng_final": {
+          "bit_generator": "PCG64",
+          "has_uint32": 0,
+          "state": {
+            "inc": 263981127252369711290691482750498835715,
+            "state": 238007411426902447309572797269590040981
+          },
+          "uinteger": 0
+        },
+        "start": {
+          "board": [
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "schema_version": 1,
+          "type": "game_start"
+        },
+        "step_count": 336
+      },
+      "id": "technical-2",
+      "steps": 336,
+      "wall_seconds": 3.0679454000201076
+    },
+    {
+      "TD_seconds": 0.024913599656429142,
+      "behavior_seconds": 0.08194130001356825,
+      "cpu_seconds": 0.5625,
+      "depth": 2,
+      "game": {
+        "end_reason": "natural_game_over",
+        "finish": {
+          "board": [
+            4,
+            32,
+            8,
+            4,
+            2,
+            128,
+            16,
+            2,
+            64,
+            256,
+            64,
+            32,
+            4,
+            32,
+            8,
+            4
+          ],
+          "schema_version": 1,
+          "type": "game_end"
+        },
+        "generation": 3,
+        "individual_id": "phase728-B-1",
+        "max_tile": 256,
+        "milestones": [
+          {
+            "schema_version": 1,
+            "step": 8,
+            "tile": 8,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 10,
+            "tile": 16,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 18,
+            "tile": 32,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 39,
+            "tile": 64,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 86,
+            "tile": 128,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 146,
+            "tile": 256,
+            "type": "tile_reached"
+          }
+        ],
+        "moves_b64": "VwwhKTc7FxYDLDsOJwgnKjs0KD0kD3w0PAsCbwovK3Q/KC84Oy5GPwYcFi8LLx80HDsYDxsYP3w7P24kOysMHCgbLGo/DyoXPgsGLg4OGhoHCi87JCwnDjsoDDU7bDs1LwobFiscPy9/IQ8oHB80HC9rNAYfCnt7LCwKDxsKPzgbWgERBgscDjwPHA84Lwp/AXh3ISQCLyohHiwnHg8rAhxeCwcCPF8eSg8YPxgfCzU/Ly4PDzxLMA8/PD8sLw8fGE84DxsGPzobOx4qOA8oHk8KLz8aHiE7H088Kw84Py84Xh4/Gg8KDi4RIg8OGx4LHjg4PB48ITArHm4bLi80Cko8Di8sKA4Pfy4HPBoPDzwPHjwPHy9ePA8OLw4/CwEfLDw/MQ98IUI=",
+        "schema_version": 1,
+        "score": 3552,
+        "seed": 170141183460469231731687304444784105731,
+        "spawn_rng_final": {
+          "bit_generator": "PCG64",
+          "has_uint32": 0,
+          "state": {
+            "inc": 306585764807151041685165163976069216147,
+            "state": 265782485809734820066467660608364638063
+          },
+          "uinteger": 0
+        },
+        "start": {
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "schema_version": 1,
+          "type": "game_start"
+        },
+        "step_count": 296
+      },
+      "id": "technical-3",
+      "steps": 296,
+      "wall_seconds": 0.7610907999915071
+    },
+    {
+      "TD_seconds": 0.028606199542991817,
+      "behavior_seconds": 0.07091900071827695,
+      "cpu_seconds": 1.8125,
+      "depth": 1,
+      "game": {
+        "end_reason": "natural_game_over",
+        "finish": {
+          "board": [
+            2,
+            4,
+            8,
+            4,
+            16,
+            64,
+            16,
+            256,
+            2,
+            4,
+            8,
+            4,
+            64,
+            256,
+            4,
+            2
+          ],
+          "schema_version": 1,
+          "type": "game_end"
+        },
+        "generation": 4,
+        "individual_id": "phase728-A-2",
+        "max_tile": 256,
+        "milestones": [
+          {
+            "schema_version": 1,
+            "step": 5,
+            "tile": 8,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 9,
+            "tile": 16,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 24,
+            "tile": 32,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 39,
+            "tile": 64,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 80,
+            "tile": 128,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 133,
+            "tile": 256,
+            "type": "tile_reached"
+          }
+        ],
+        "moves_b64": "LRs5EjcZUAVROSsuDloZLwsCAh4LChEWZxVCGg0FJAILViEiSh4LLgIZMhERLB4FBQZGIkoaHx4PGwY0LgEKB0cCDg5KRQsGDh8eDhceDUYKIRIVDg4iIQYLHh9KCg8KERoJJhUCBiUiLxUaDQoCEiERCQEaDwc0LgFXCzQeHwkPHhESWQ4vHyULGgseLx5DLgYsEAYGKS9CHgcRDgsJDgc+AQ4LBgUCHx4WEQZCTwYXKB4HWgobGgMeFgceGgYOCgcvKhUeHgsFDgYOIQIWCQ4PBQ4GCx4bLxIJDwIKCgEPBQIGUQYGHwUVEQYfb04PDw4CChEbDgsGDw8VBgEBAhsRAgEJBg5BDgUKQhEGDwYBCUZGDxo4AgICCw4LAgsKHwc4DgoPGgUOHyEORQ4PAQEGAQ4CDw4KHgkLATwKIQUFXzw8",
+        "schema_version": 1,
+        "score": 4248,
+        "seed": 170141183460469231731687304444784105732,
+        "spawn_rng_final": {
+          "bit_generator": "PCG64",
+          "has_uint32": 0,
+          "state": {
+            "inc": 160950037281088533109290195047718638143,
+            "state": 88578452690768958690031812114231603030
+          },
+          "uinteger": 0
+        },
+        "start": {
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "schema_version": 1,
+          "type": "game_start"
+        },
+        "step_count": 324
+      },
+      "id": "technical-4",
+      "steps": 324,
+      "wall_seconds": 2.388901300029829
+    },
+    {
+      "TD_seconds": 0.02590320009039715,
+      "behavior_seconds": 0.06731059978483245,
+      "cpu_seconds": 0.53125,
+      "depth": 2,
+      "game": {
+        "end_reason": "natural_game_over",
+        "finish": {
+          "board": [
+            4,
+            8,
+            4,
+            2,
+            32,
+            16,
+            32,
+            16,
+            4,
+            64,
+            256,
+            64,
+            2,
+            128,
+            4,
+            2
+          ],
+          "schema_version": 1,
+          "type": "game_end"
+        },
+        "generation": 5,
+        "individual_id": "phase728-B-2",
+        "max_tile": 256,
+        "milestones": [
+          {
+            "schema_version": 1,
+            "step": 3,
+            "tile": 4,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 7,
+            "tile": 8,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 12,
+            "tile": 16,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 21,
+            "tile": 32,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 39,
+            "tile": 64,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 81,
+            "tile": 128,
+            "type": "tile_reached"
+          },
+          {
+            "schema_version": 1,
+            "step": 191,
+            "tile": 256,
+            "type": "tile_reached"
+          }
+        ],
+        "moves_b64": "CT0ANyQ+JTgRKRpRCSgLPgkyb0cSChEeLwlhFSkXOA8GAmUSKi8qBQYOKQIKAQ4WAW8CKxIZSj8WHh4wHk4qDRsaERoRCTINLwkHGhUKGwVSJVoPKg8uFgMWCgkeAQISAQofHwYrAhofbxsSFUEFHyoOGQIVEiEgDmEfXiQOHwUFEg4JFhYOFS8OLgsfCx4eTg44BgEPBgtfHxEKCQYJAgYLDgYfAhEHHhEKCQUKHl4FME4FAQ4PHxofBQIBFkUCBgEPDwIfDgcBCgURAQ4REhYiGxESAw4CBwcOCxcGSiIPAQoCAh8GUQUSHw4LQhsfGwUOERYDSRYLDgUODgcFBhofBgI8BgUCUQkwPw4fCg4FEgcFTwUwTg8KRQUwAQ8GDw8=",
+        "schema_version": 1,
+        "score": 3476,
+        "seed": 170141183460469231731687304444784105733,
+        "spawn_rng_final": {
+          "bit_generator": "PCG64",
+          "has_uint32": 0,
+          "state": {
+            "inc": 106135892671648323315778232706934944223,
+            "state": 165606524853459081896788392661769121709
+          },
+          "uinteger": 0
+        },
+        "start": {
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "schema_version": 1,
+          "type": "game_start"
+        },
+        "step_count": 290
+      },
+      "id": "technical-5",
+      "steps": 290,
+      "wall_seconds": 0.6871613999828696
+    }
+  ],
+  "reference_boards": 12,
+  "A_bitwise_compatible": true,
+  "target_unchanged": true,
+  "resume_checked": true,
+  "search_rng_unchanged": true,
+  "source_hash": "d0f4a5eb7826353974661fe57779d765e94a1adda62fb81363d74a6dd41e554a"
+}
