@@ -1,0 +1,10 @@
+{
+  "parents": 3,
+  "full_checkpoint_restore": true,
+  "raw_hash_match": true,
+  "parent_replays_checked": 1500,
+  "new_technical_games": 0,
+  "new_training_games": 0,
+  "learning_implementation_changed": false,
+  "exploration_state_restored": true
+}

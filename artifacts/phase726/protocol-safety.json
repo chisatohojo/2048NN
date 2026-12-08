@@ -1,0 +1,15 @@
+{
+  "registration_sha256": "c67b66e2a5116ea3fc9b54a4c1613ab1776a5d52b99fe877d52bf70f5cb606d9",
+  "runner_sha256": "555fd893323da6ab20b7c85a869c918558e92b80b1522e6cf0bf7bdeac72e5eb",
+  "soft_limits": {
+    "research_seconds": 1650,
+    "whole_phase_seconds": 6500,
+    "rss_bytes": 950000000,
+    "artifact_bytes": 1800000000
+  },
+  "parent_cpu_source": "Full immutable parent summary and complete clock; checkpoint time stamp not substituted for final cumulative cost",
+  "cumulative_address_visits": "Reconstructed from1500 immutable parent replays, continued without reset",
+  "numerical_change_mask_scope": "Additional training since500 only; diagnostic scope, not learner-state reset",
+  "new_training_games_at_registration": 0,
+  "formal_evaluation_games": 0
+}
