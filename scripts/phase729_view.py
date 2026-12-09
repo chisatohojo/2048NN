@@ -27,8 +27,7 @@ def html():
         .replace('<a href="/independent">独立評価</a>', "")
         .replace(
             "</nav>",
-            '<a href="/growth-games">ゲーム数別曲線</a>'
-            '<a href="/growth-cpu">CPU時間別曲線</a></nav>',
+            '<a href="/growth-games">ゲーム数別曲線</a></nav>',
         )
     ).encode()
 
