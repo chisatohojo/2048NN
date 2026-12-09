@@ -1,0 +1,29 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase729.py",
+    "scripts/close_phase729.py",
+    "scripts/phase729_guard.py",
+    "scripts/phase729_protection.py",
+    "scripts/phase729_protocol.py",
+    "scripts/phase729_run.py",
+    "scripts/phase729_view.py",
+    "scripts/verify_phase729.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase729/wheel-final/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/analyze_phase729.py": "a0aefebd578fbf2103bb8f2916fe430a9ce7f581c0128b99f0b1c43bc4da0ab7",
+    "scripts/close_phase729.py": "cffa4af607429d7d46811294d5edefdfae501f959f3c689dbc1da60dc6945ff9",
+    "scripts/phase729_guard.py": "d04c80684105abade69f1f9195b186fcdc6ce685db3d452ce177c5c11035213e",
+    "scripts/phase729_protection.py": "42ac3590aeaf783f652c77e7471e214746b8d623b90f64f484ce375ff3608ac6",
+    "scripts/phase729_protocol.py": "020f6d04345c420e41ed45c67fb176b840ad756912c764fd25b5868f3d36dcb2",
+    "scripts/phase729_run.py": "335afc1c571e8004a329db6714a72c65ea090295e738927dbea24bb2aee4df42",
+    "scripts/phase729_view.py": "ad7bceea201b4ebf458a8c2175e6668072a19bdedf4e20721a7fc5e881089294",
+    "scripts/verify_phase729.py": "a8035c637623b6e5d15ed834859fd24a9e2579093700a35cb782b71e521ccdde"
+  }
+}

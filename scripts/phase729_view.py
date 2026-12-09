@@ -126,7 +126,7 @@ def archive_server(plan, port):
                             (STATIC / "arena.css").read_bytes()
                             + b".board{grid-template-rows:repeat(4,minmax(0,1fr))}",
                         )
-                    case "/growth-games" | "/growth-cpu":
+                    case "/growth-games":
                         self.send(200, "image/png", (ROOT / "learning-curves.png").read_bytes())
                     case "/api/training/catalog":
                         self.json(

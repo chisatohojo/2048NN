@@ -14,7 +14,11 @@ def main():
     before, after = [read(ROOT / f"protection-{x}.json") for x in ("before", "after")]
     assert before == after and after["unchanged"]
     assert read(ROOT / "tests.json")["tests"] == 666
-    quality = read(ROOT / "quality.json")
+    quality = next(
+        read(p)
+        for p in sorted(ROOT.glob("quality*.json"), key=lambda p: p.stat().st_mtime, reverse=True)
+        if "source_sha256" in read(p)
+    )
     assert all(sha(Path(p).read_bytes()) == s for p, s in quality["source_sha256"].items())
     resources = {p.name: read(p) for p in ROOT.glob("*-resources.json")}
     assert all(not r["returncode"] and not r["stop_reason"] for r in resources.values())
