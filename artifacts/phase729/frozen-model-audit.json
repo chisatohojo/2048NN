@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "id": "phase729-A-0",
+      "full_checkpoint_restored": true,
+      "raw_hash_matched": true,
+      "all_rng_states_verified": true,
+      "steps": 999323,
+      "checkpoint_sha256": "a83811714cdc9f719526cbd4f750320ba46513ae2e80edca6e850c73efe7e025"
+    },
+    {
+      "id": "phase729-B-0",
+      "full_checkpoint_restored": true,
+      "raw_hash_matched": true,
+      "all_rng_states_verified": true,
+      "steps": 1053450,
+      "checkpoint_sha256": "3bbcb6a9cf53336a5d5ad22a214083d4a096f13ff38e237ae590474065d53151"
+    },
+    {
+      "id": "phase729-A-1",
+      "full_checkpoint_restored": true,
+      "raw_hash_matched": true,
+      "all_rng_states_verified": true,
+      "steps": 1007282,
+      "checkpoint_sha256": "dbf2ebec7816211a002f230040f1316d9b3ceebc335cc214d4b9992893b60287"
+    },
+    {
+      "id": "phase729-B-1",
+      "full_checkpoint_restored": true,
+      "raw_hash_matched": true,
+      "all_rng_states_verified": true,
+      "steps": 1056231,
+      "checkpoint_sha256": "5b414099c570343800970d0536e1b8da4d9af592a8b4d4e535bc451b0767aaf7"
+    },
+    {
+      "id": "phase729-A-2",
+      "full_checkpoint_restored": true,
+      "raw_hash_matched": true,
+      "all_rng_states_verified": true,
+      "steps": 1021266,
+      "checkpoint_sha256": "c5cff87bf15b7862b18bd66575cc410b43226a121780334dec91e9b844de4b9f"
+    },
+    {
+      "id": "phase729-B-2",
+      "full_checkpoint_restored": true,
+      "raw_hash_matched": true,
+      "all_rng_states_verified": true,
+      "steps": 1071488,
+      "checkpoint_sha256": "7c20597fff62270b104e53b9e0d17d1f24d3a0fa38b780aca52e36fde7861125"
+    }
+  ],
+  "model_count": 6,
+  "handoff_models": 9,
+  "evaluation_games": 0
+}

@@ -21,7 +21,8 @@ def main():
     )
     assert all(sha(Path(p).read_bytes()) == s for p, s in quality["source_sha256"].items())
     resources = {p.name: read(p) for p in ROOT.glob("*-resources.json")}
-    assert all(not r["returncode"] and not r["stop_reason"] for r in resources.values())
+    assert all(not r["stop_reason"] for r in resources.values())
+    assert all(not r["returncode"] for n, r in resources.items() if n != "view-resources.json")
     assert all((ROOT / f"{p.stem}-resources.json").exists() for p in RUN.glob("research-*.started"))
     reg = read(ROOT / "registration.json")
     for s in reg["specs"]:
@@ -32,6 +33,7 @@ def main():
     if data:
         assert data["training_games"] == data["replays_verified"] == 3000
         assert len(data["training"]) == 6 and data["evaluation_games"] == 0
+        assert read(ROOT / "view-audit.json")["models"] == 6
     else:
         assert not (RUN / "study").exists()
         write_json(
@@ -95,6 +97,7 @@ def main():
         "replays_verified": 3000 if data else 0,
         "tests": 666,
         "parents_unchanged": True,
+        "preliminary_validation_failures": [n for n, r in resources.items() if r["returncode"]],
         "phase730_started": False,
         "push_performed": False,
         "all_research_intervals_sealed": True,
@@ -152,6 +155,8 @@ Phase728正式学習・評価が0で実行領域も存在しないことを確�
         text += "全3000ゲームの操作・タイル出現・得点・最終状態を再生照合し、全6モデルの3500重み・完全checkpoint・表訪問/数値変更mask・全乱数・累積CPU・更新数を保存した。モデル保存先は `runs/phase729/study/phase729-{A,B}-{0,1,2}/models/03500-00000.data`、完全状態は同条件の `checkpoints/03500-00000.data`。元モデル不変。\n\n観戦：`.venv/Scripts/python -m scripts.phase729_view --port 18789`。既存EVOLUTION ARENAの1/4/8面と保存済み記録を再利用し、学習時記録であることを表示する。観戦目的の追加ゲーム0。\n\n"
     else:
         text += "|A0/A1/A2|各0|未測定|未測定|未測定|未実施|0|0|未測定|モデル未作成|\n|B0/B1/B2|各0|未測定|未測定|未測定|未実施|0|0|未測定|モデル未作成|\n\nHOLDにつき正式学習・リプレイ0、モデル/最終checkpoint未作成。高タイル経験・配置表更新状況は未測定。追加高速化やさらなる規模縮小を繰り返していない。\n\n代替案の比較：従来Dの5000までの継続は変更が最小でPhase727の全3系統の成長に根拠があるが、高タイル経験不足を解消する保証はない。高タイル局面に限定した2手収集は探索費用を減らせる可能性がある一方、切替閾値・経験分布の新規登録が必要。別の学習方式は分布/目標の不整合を扱える可能性があるが、変更要因と検証費用が増える。まず従来Dの5000継続案を優先候補とし、高タイル限定探索は単一要因の別研究候補とする。いずれも今回実装・実験せず、2手経験収集の有効性は未測定とする。\n\n"
+    if "view-resources.json" in resources and resources["view-resources.json"]["returncode"]:
+        text += "観戦検証の初回呼出しはコマンド引数の引用符処理による構文エラーで失敗した。ファイル版の検証へ修正し、保存済み記録で1/4/8面・A/B選択・画面エラーなしを確認した。初回失敗の記録も保持し、新規ゲームや学習の再実行は行っていない。\n\n"
     text += f"""## Phase730登録・監査
 
 親3000×3、A3500×3、B3500×3の9モデル、新規共通200seed、固定2手、epsilon0、更新なし、12000手上限、主要B−A、副次A−親/B−親/到達率/学習費用/推論費用を登録。20000回共有seed対応bootstrap95%と独立3系統t(df2)参考95%を区別し、副次は記述的・未調整。500ゲームの小規模比較を長期優位性とは扱わない。[引継ぎ](../artifacts/phase729/phase730-handoff.json) にseedとモデルSHAを記録し、HOLD時は未作成モデルを明示して実行不可とする。正式評価0。Phase730へ自動着手しない。

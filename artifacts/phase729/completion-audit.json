@@ -1,0 +1,30 @@
+{
+  "baseline": "970c08d6486e231ddaafa105d9f2548a7bfb6dcb",
+  "status": "COMPLETE",
+  "research_seconds": 229.92099999999982,
+  "phase_seconds": 3634.8829262256622,
+  "recorded_cpu_seconds": 153.6875,
+  "cpu_scope": "Recorded training intervals only; other CPU unknown",
+  "max_rss_bytes": 696590336,
+  "artifact_bytes": 350396370,
+  "technical_games": 0,
+  "formal_training_games": 3000,
+  "formal_evaluation_games": 0,
+  "old_assets": {
+    "unique_files": 680057,
+    "additional_files": 1106,
+    "manifest_sha256": "8e748f7831cdd1a604eaa6f28ce2c7f83047826c26dea26ce1086a06075d7ce9",
+    "unchanged": true
+  },
+  "models_frozen": 6,
+  "complete_checkpoints": 6,
+  "replays_verified": 3000,
+  "tests": 666,
+  "parents_unchanged": true,
+  "preliminary_validation_failures": [
+    "view-resources.json"
+  ],
+  "phase730_started": false,
+  "push_performed": false,
+  "all_research_intervals_sealed": true
+}

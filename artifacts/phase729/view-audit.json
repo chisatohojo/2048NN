@@ -1,0 +1,12 @@
+{
+  "models": 6,
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "training_only": true,
+  "A_B_selection": true,
+  "page_errors": [],
+  "new_games": 0
+}
