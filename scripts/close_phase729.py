@@ -141,6 +141,13 @@ Phase728正式学習・評価が0で実行領域も存在しないことを確�
             hits = "/".join(str(r["arrivals"][str(t)]) for t in (512, 1024, 2048, 4096, 8192))
             text += f"|{name}|500|{r['mean_score']:.2f}|{r['maximum_tile']}|{hits}|{r['additional_steps']}/{r['additional_updates']}|{r['incremental_cpu_seconds']:.2f}|{r['incremental_wall_seconds']:.2f}|{r['mean_inference_ms']:.4f}/{r['p95_inference_ms']:.4f}|{r['bytes']:,}|\n"
         text += "\n![100ゲーム区間の学習曲線](../artifacts/phase729/learning-curves.png)\n\n"
+        text += "行動推論時間は候補生成を除く実際のepsilon-greedy行動選択の計時で、独立評価時の貪欲推論時間とは区別する。配置表の数値変更は500ゲーム中に一度でも値が変わった異なるパラメータ数であり、終了時と開始時の差だけではない。\n\n|モデル|最大RSS bytes|更新対象参照数|異なる更新対象|初訪問アドレス|数値変更パラメータ|\n|---|---:|---:|---:|---:|---:|\n"
+        for name, r in data["training"].items():
+            text += f"|{name}|{r['peak_rss_bytes']:,}|{r['updated_address_occurrences']:,}|{r['distinct_update_addresses']:,}|{r['new_addresses']:,}|{r['numerically_changed_addresses']:,}|\n"
+        text += "\n2048以上を含む実行afterstateと更新の内訳。TD誤差・生存は該当記録がない場合は未観測。\n\n|モデル|実遷移数|パターン参照数|異なる高タイルアドレス|初訪問|数値変更|経験/ゲーム|経験/操作|経験/CPU秒|\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+        for name, r in data["training"].items():
+            m = r["high_tile_experience"]["2048"]
+            text += f"|{name}|{m['afterstates']:,}|{m['pattern_references']:,}|{m['distinct_addresses']:,}|{m['new_addresses']:,}|{m['numerically_changed_addresses']:,}|{m['afterstates_per_game']:.4f}|{m['afterstates_per_operation']:.6f}|{m['afterstates_per_cpu_second']:.4f}|\n"
         text += "実行afterstateの最大タイル別訪問、実遷移数、高タイル含有パターン参照数、異なるアドレス、新規訪問、更新対象、数値変更を分けて [結果JSON](../artifacts/phase729/results.json) に保存した。ゲーム/操作/学習CPU秒当たり経験、2048到達後生存、高タイルTD誤差も記録し、非有限値0。初期重み一致を未訪問判定に使わず、親の実訪問履歴と照合した。探索leaf全体の参照数ではなく、実行afterstateの17実アドレスの集計である。高タイル経験増加を攻略性能改善とみなさない。\n\n"
         text += "全3000ゲームの操作・タイル出現・得点・最終状態を再生照合し、全6モデルの3500重み・完全checkpoint・表訪問/数値変更mask・全乱数・累積CPU・更新数を保存した。モデル保存先は `runs/phase729/study/phase729-{A,B}-{0,1,2}/models/03500-00000.data`、完全状態は同条件の `checkpoints/03500-00000.data`。元モデル不変。\n\n観戦：`.venv/Scripts/python -m scripts.phase729_view --port 18789`。既存EVOLUTION ARENAの1/4/8面と保存済み記録を再利用し、学習時記録であることを表示する。観戦目的の追加ゲーム0。\n\n"
     else:
