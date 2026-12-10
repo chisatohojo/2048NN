@@ -156,8 +156,28 @@ def main():
         )
         text += f"\nAの学習CPU合計{a_cpu:.2f}秒、Bは{b_cpu:.2f}秒、比{b_cpu / a_cpu:.3f}。同一学習ゲーム数であり同一CPU予算ではない。ゲーム/操作/CPU当たり高タイル経験はPhase729結果の値を引継ぎ、今回の独立性能と分ける。学習後半の低下は独立性能の代用にしない。\n\n"
         primary = data["comparisons"]["B-A"]["score"]
+        text += "### 有限値の膨張とB1の位置付け\n\nBの全3系統で最初→最後の100ゲーム区間の学習得点が低下した。同時に予測値・目標値・絶対TD誤差・重み変化量が大きく増加している。Phase729の非有限値0はNaN/Inf等の検査結果であり、値の安定・収束を保証しない。有限区間の観測だけで数学的な無限発散を証明したとはしないが、著しい値膨張を学習不安定性として記録する。\n\n|系統|B予測平均（最初→最後）|B平均絶対TD（最初→最後）|B重み変化L2（3100→3500、3000基準）|独立B平均|B−A|新規2048アドレスの実状態参照回数|\n|---|---|---|---|---:|---:|---:|\n"
+        for b in range(3):
+            history = diagnosis[f"phase729-B-{b}"]["blocks"]
+            first, last = history[0], history[-1]
+            outcome = next(
+                r
+                for r in data["conditions"].values()
+                if r["model"]["arm"] == "B" and r["model"]["lineage"] == b
+            )
+            refs = outcome["coverage"]["newly_learned_high_pattern_occurrences"]["2048"]
+            text += f"|{b}|{first['mean_prediction']:.2f}→{last['mean_prediction']:.2f}|{first['mean_abs_TD']:.2f}→{last['mean_abs_TD']:.2f}|{first['table_changes']['weight_change_l2_since3000']:.2f}→{last['table_changes']['weight_change_l2_since3000']:.2f}|{outcome['mean_score']:.2f}|{primary['by_lineage'][b]:.2f}|{refs:,}|\n"
+        text += "\nB1の学習では2048実遷移276・含有パターン972参照・新規訪問/数値変更270アドレスがあったが、今回B0/B1/B2はいずれも独立評価で2048へ到達しなかった。実行afterstateにおける新規2048アドレス参照は0であり、保存されていない仮想探索leafでの利用まで0と断定しない。B1の平均はB内で最も高いもののA1より大幅に低く、B1だけを方式全体の成功例に選抜しない。高タイル経験獲得だけでは性能維持・改善に十分ではなかった。\n\n分布変化と1手ブートストラップ目標の相互作用は検討候補だが、今回その原因を分離していない。Aもepsilon行動に対する貪欲目標であり、単にオフポリシーという名称だけを原因としない。Phase713のNNでも2手収集による経験増加と攻略性能低下が併存したが、価値表現・Replay/オンライン更新が違い、NN側でも同じ値膨張があったと今回確認したわけではない。\n\n"
+        control = data["comparisons"]["A-D"]["score"]
+        text += f"A−Dは{control['mean']:.2f}点、共有seed95% {interval(control['shared_seed95'])}、独立3系統参考95% {interval(control['three_lineage_t95'])}。今回の追加500ゲームによる成長確認は限定的で、改善が確定したとは扱わない。\n\n"
         if primary["shared_seed95"][0] > 0 and primary["three_lineage_t95"][0] > 0:
             judgment = "Bを有力候補とする。ただし同CPU優位は未確認で、系統間再現性とCPU予算を揃えた追加比較を次の提案に留める。"
+        elif (
+            primary["shared_seed95"][1] < 0
+            and primary["three_lineage_t95"][1] < 0
+            and all(v < 0 for v in primary["by_lineage"])
+        ):
+            judgment = "Bの正式採用はHOLD。全3系統でB−Aが負で、共有seed95%・独立3系統参考95%とも0未満であり、今回の固定条件における独立攻略性能悪化を確認した。Bを無条件に追加育成しない。"
         elif primary["mean"] < 0:
             judgment = "今回のBの採用はHOLD。悪化の点推定と区間を併記し、0を含む区間なら悪化確定と呼ばない。Bを無条件に追加育成しない。Phase713のNNで2手収集による経験増加と独立得点悪化が併存した点と比較できるが、価値表現・Replay/オンラインTDが異なり共通原因は断定できない。"
         else:

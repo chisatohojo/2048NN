@@ -1,0 +1,105 @@
+{
+  "phase723": {
+    "research_seconds": 97.2039999999688,
+    "phase_seconds": 3808.6769206523895,
+    "recorded_cpu_seconds": 24.875,
+    "cpu_scope": "Sealed technical loops only; unsealed attempt and other validation CPU unrecorded",
+    "max_rss_bytes": 696373248,
+    "artifact_bytes": 72498476,
+    "technical_games": 124,
+    "discarded_unsealed_attempts": 1,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 0
+  },
+  "phase724": {
+    "research_seconds": 609.7019999999902,
+    "phase_seconds": 3936.5387415885925,
+    "recorded_cpu_seconds": 462.765625,
+    "cpu_scope": "Formal model training intervals; other validation CPU unrecorded",
+    "max_rss_bytes": 696512512,
+    "artifact_bytes": 361032340,
+    "technical_games": 0,
+    "formal_training_games": 6000,
+    "formal_evaluation_games": 0
+  },
+  "phase725": {
+    "research_seconds": 357.1249999999709,
+    "phase_seconds": 4321.522103071213,
+    "recorded_cpu_seconds": 274.734375,
+    "cpu_scope": "Evaluation process interval and analysis through statistics; other validation CPU not recorded",
+    "max_rss_bytes": 696504320,
+    "artifact_bytes": 70419965,
+    "technical_games": 0,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 2400
+  },
+  "phase726": {
+    "research_seconds": 442.68700000003446,
+    "phase_seconds": 4196.0955119133,
+    "recorded_cpu_seconds": 226.875,
+    "cpu_scope": "Recorded formal continuation and analysis; other validation/registration CPU not recorded",
+    "max_rss_bytes": 696668160,
+    "artifact_bytes": 562105233,
+    "technical_games": 0,
+    "formal_training_games": 7500,
+    "formal_evaluation_games": 0
+  },
+  "phase727": {
+    "research_seconds": 563.5779999999795,
+    "phase_seconds": 4062.3430552482605,
+    "recorded_cpu_seconds": 466.421875,
+    "cpu_scope": "Evaluation interval and analysis through statistics; other validation CPU unrecorded",
+    "max_rss_bytes": 697245696,
+    "artifact_bytes": 90342724,
+    "technical_games": 0,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 3400
+  },
+  "phase728": {
+    "research_seconds": 42.45299999997951,
+    "phase_seconds": 3929.498053789139,
+    "recorded_cpu_seconds": 14.109375,
+    "cpu_scope": "Twelve technical full-game intervals only, includes compilation/reference/A-compatibility overhead; partial resume/static checks and validation CPU unknown",
+    "max_rss_bytes": 696709120,
+    "artifact_bytes": 59112469,
+    "technical_games": 12,
+    "technical_partial_resume_pairs": 2,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 0
+  },
+  "phase729": {
+    "research_seconds": 229.92099999999982,
+    "phase_seconds": 3661.3746037483215,
+    "recorded_cpu_seconds": 153.6875,
+    "cpu_scope": "Recorded training intervals only; other CPU unknown",
+    "max_rss_bytes": 696590336,
+    "artifact_bytes": 350478535,
+    "technical_games": 0,
+    "formal_training_games": 3000,
+    "formal_evaluation_games": 0
+  },
+  "phase730": {
+    "research_seconds": 245.79700000000048,
+    "phase_seconds": 3844.867183446884,
+    "recorded_cpu_seconds": 195.71875,
+    "cpu_scope": "Evaluation interval and analysis through saved statistics; other validation CPU unknown",
+    "max_rss_bytes": 696877056,
+    "artifact_bytes": 68930819,
+    "technical_games": 0,
+    "formal_training_games": 0,
+    "formal_evaluation_games": 1800
+  },
+  "total": {
+    "research_seconds": 2588.4669999999237,
+    "phase_seconds": 31760.9161734581,
+    "recorded_cpu_seconds": 1819.1875,
+    "artifact_bytes": 1634920561,
+    "technical_games": 136,
+    "formal_training_games": 16500,
+    "formal_evaluation_games": 7600,
+    "cpu_is_recorded_component_lower_bound": true,
+    "discarded_prior_unsealed_attempts": 1,
+    "technical_partial_resume_pairs": 2,
+    "max_rss_bytes": 697245696
+  }
+}

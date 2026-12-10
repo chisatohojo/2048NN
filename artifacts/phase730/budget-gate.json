@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": {
+    "research": true,
+    "phase": true,
+    "rss": true,
+    "artifacts": true
+  },
+  "evaluation_seconds": 416.3932419971074,
+  "research_forecast_seconds": 866.3932419971075,
+  "phase_forecast_seconds": 5539.479573477135,
+  "postflight_hash_seconds": 2117.2680000000014,
+  "reserves_seconds": {
+    "journals": 60,
+    "replay_coverage_statistics_training_diagnosis": 240,
+    "safe_stop": 150
+  },
+  "test_build_final_audit_seconds": 600,
+  "rss_forecast_bytes": 750000000,
+  "artifact_forecast_bytes": 500000000,
+  "replay_storage_forecast_bytes": 200000000,
+  "evaluation_games": 1800,
+  "training_games": 0
+}
