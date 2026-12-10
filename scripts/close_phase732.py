@@ -121,6 +121,27 @@ def main():
             "one_two_choice_disagreements": sum(r["orders"][0][0] != r["orders"][1][0] for r in rr),
         }
     write_json(ROOT / "fixed-board-summary.json", groups)
+    changes = {}
+    selected = read(ROOT / "fixed-samples.json")["samples"]
+    lookup = {(r["model"], r["sample"]): r for r in rows}
+    for lineage in range(3):
+        stages = {m["training_games"]: m["id"] for m in reg["models"] if m["lineage"] == lineage}
+        for left, right in ((3000, 3500), (3500, 4000), (4000, 5000), (3000, 5000)):
+            pairs = [
+                (lookup[stages[left], i], lookup[stages[right], i]) for i in range(d["samples"])
+            ]
+            delta = np.array([b["V"] - a["V"] for a, b in pairs])
+            changes[f"{lineage}:{left}-{right}"] = {
+                "mean_value_change": float(delta.mean()),
+                "value_change_quantiles": np.quantile(delta, [0, 0.25, 0.5, 0.75, 1]).tolist(),
+                "Q1_choice_changes": sum(a["orders"][0][0] != b["orders"][0][0] for a, b in pairs),
+                "Q2_choice_changes": sum(a["orders"][1][0] != b["orders"][1][0] for a, b in pairs),
+                "by_stratum": {
+                    k: float(delta[[s["stratum"] == k for s in selected]].mean())
+                    for k in {s["stratum"] for s in selected}
+                },
+            }
+    write_json(ROOT / "stage-changes.json", changes)
     text = f"""# Phase 7.32 — 学習停滞診断と次世代方式の設計
 
 基準 `{BASE}`。新規学習・評価・診断ゲーム各0、モデル更新0。全軌跡を1ゲームずつ処理し、固定層別標本{d["samples"]}盤面へ全12時点モデルと参考B3モデルを適用した。層は実Afterstate最大指数≤8、9、10、11、12、≥13、学習/評価別、各最大4。空層は補充していない。抽出RNG・対象モデルSHA・データ・指標は正式解析前の[登録](../artifacts/phase732/registration.json)で固定した。[標本](../artifacts/phase732/fixed-samples.json)には出典・seed・操作位置を保存。過去の共通200評価seedを診断済み台帳に記録し、将来の未使用確認seedには使わない。
@@ -163,6 +184,8 @@ Phase6は2048以上の特徴エイリアスがあった。Phase6.1はV2で高タ
 """
     text += "\n段階別価値表はPhase6.16R/6.18でも実施済み。Phase6.18は実4096到達後に凍結Stage2を0/10/25/100%混合し、仮想leafだけでは切り替えない設計で、既定Stage1を維持して独立確認までHOLDとしていた（docs/phase618-report.md、configs/phase618-plan.json）。候補Cはその焼き直しを避け、今回のAfterstate TD・段階境界・目標値の整合を別途検証する必要がある。Phase6.3の4096率はA7.2%、10%分岐B8.3%、25%分岐C8.1%で、B−A/C−Aの区間は0を含んだ。高タイル開始で自動的に通常開始性能が改善するという過去の証拠は得られていない。\n"
     text += f"\n## 予算と完了監査\n\n研究{current['research_seconds']:.2f}/1800秒、全体{current['phase_seconds']:.2f}/7200秒、記録診断CPU{known_cpu:.2f}秒、最大RSS{current['max_rss_bytes']:,}bytes、新規成果物{current['artifact_bytes']:,}bytes。今回休止0秒（中断時は累積を維持）。[累積費用](../artifacts/phase732/cost-accounting.json)の未記録CPUは不明のまま。研究開始ゲートは[budget-gate.json](../artifacts/phase732/budget-gate.json)。旧資産{after['unique_files']:,}ファイル全件SHA-256事前事後一致。666pytest、最終監査ソースSHA一致のruff/変更書式/wheel成功、既存書式指摘67件増加なし。モデル/完全checkpoint/旧AI/99面とEVOLUTION ARENA/既定設定に変更なし。Phase733へ着手せず、pushせず停止する。\n"
+    text += "\n## 診断で支持された観測と限界\n\nAの全12時点モデルでは2048/4096含有パターンの訪問0。B1だけ2048含有アドレス270件を学習していたが、B全体の性能改善には結び付かなかった。Aの3000→5000で新規訪問は各系統13,533〜15,127件、追加参照の約99.4%が既訪問へ、全アドレス空間上位1%が約82.4〜82.6%を占めた。全空間の未訪問約90%だけでは欠陥とは判定しないが、実評価で使う高タイル局面の未学習は具体的な分布不一致である。\n\n同一32盤面でもA平均Vは約9〜10から21〜24、Bは約9743〜11297であり、値増加は当時の訪問盤面分布の違いだけでは説明できない。実現継続得点は同じ保存軌跡由来だが、各凍結モデルの真の反実仮想価値ではなく校正誤差の厳密な推定にはならない。各系統・段階・層のV差とQ1/Q2選択変化は[stage-changes.json](../artifacts/phase732/stage-changes.json)。高タイル未学習と既存配置の反復更新は支持されるが、価値膨張の因果機序、カリキュラムの有効性、将来の長期収束は未確認である。この不足を一つだけ操作する候補Aの対照実験を推奨し、結果が不十分ならHOLDとする。\n"
+    text += "\n重みのパターン別二乗和で最大の1表が占める割合は、A5000で約17.95〜18.21%、Bで約12.90〜13.09%。Bの最大絶対重みは約7019〜8200、A5000は約12.61〜13.18であり、Bの異常な規模は単一パターン表だけへの集中ではない。ただし重み二乗和は実訪問頻度を重み付けした寄与ではなく、全盤面に一様な増加があるとの主張には使わない。\n"
     report = Path("docs/phase732-report.md")
     report.write_text(text, encoding="utf8", newline="\n")
     assert (

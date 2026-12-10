@@ -1,0 +1,12 @@
+{
+  "research_forecast_seconds": 1200,
+  "phase_forecast_seconds": 5957.434639389039,
+  "rss_forecast_bytes": 800000000,
+  "artifact_forecast_bytes": 100000000,
+  "reserve_included_seconds": 300,
+  "model_applications_max": 720,
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "new_diagnostic_games": 0,
+  "passed": true
+}
