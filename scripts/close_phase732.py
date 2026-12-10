@@ -15,7 +15,11 @@ def main():
     before, after = [read(ROOT / f"protection-{s}.json") for s in ("before", "after")]
     assert before == after and after["unchanged"]
     assert read(ROOT / "tests.json")["tests"] == 666
-    quality = read(ROOT / "quality.json")
+    quality = next(
+        read(p)
+        for p in sorted(ROOT.glob("quality*.json"), key=lambda p: p.stat().st_mtime, reverse=True)
+        if "source_sha256" in read(p)
+    )
     assert all(sha(Path(p).read_bytes()) == s for p, s in quality["source_sha256"].items())
     d = read(ROOT / "diagnosis.json")
     reg = read(ROOT / "registration.json")
@@ -157,6 +161,7 @@ Phase6は2048以上の特徴エイリアスがあった。Phase6.1はV2で高タ
 
 正式評価は全6モデル×新規共通200seed＝1200ゲーム、通常初期盤面、固定2手epsilon0・更新なし・12000手上限。主要比較は対応平均合体得点差。共通seed95%下限>0かつ3系統すべて正を成功基準とし、独立3系統参考区間と到達率も併記する。高タイル経験増加だけでは成功とせず、それ以外はHOLD。停止はPhase731の基準を維持/厳格化し、非有限値や値規模異常で完全保存して止める。具体的なデータ分離、停止閾値、技術検証項目は[設計JSON](../artifacts/phase732/phase733-proposal.json)。概算研究1326秒、成果物850MB、RSS800MB。高タイル局面でゲーム長・更新費用が増えるので、実装前技術計測と再ゲートが必須。正確な新seedは将来の正式登録で未使用性を確認して固定する。今回実装・取得・学習・評価は一切開始していない。
 """
+    text += "\n段階別価値表はPhase6.16R/6.18でも実施済み。Phase6.18は実4096到達後に凍結Stage2を0/10/25/100%混合し、仮想leafだけでは切り替えない設計で、既定Stage1を維持して独立確認までHOLDとしていた（docs/phase618-report.md、configs/phase618-plan.json）。候補Cはその焼き直しを避け、今回のAfterstate TD・段階境界・目標値の整合を別途検証する必要がある。Phase6.3の4096率はA7.2%、10%分岐B8.3%、25%分岐C8.1%で、B−A/C−Aの区間は0を含んだ。高タイル開始で自動的に通常開始性能が改善するという過去の証拠は得られていない。\n"
     text += f"\n## 予算と完了監査\n\n研究{current['research_seconds']:.2f}/1800秒、全体{current['phase_seconds']:.2f}/7200秒、記録診断CPU{known_cpu:.2f}秒、最大RSS{current['max_rss_bytes']:,}bytes、新規成果物{current['artifact_bytes']:,}bytes。今回休止0秒（中断時は累積を維持）。[累積費用](../artifacts/phase732/cost-accounting.json)の未記録CPUは不明のまま。研究開始ゲートは[budget-gate.json](../artifacts/phase732/budget-gate.json)。旧資産{after['unique_files']:,}ファイル全件SHA-256事前事後一致。666pytest、最終監査ソースSHA一致のruff/変更書式/wheel成功、既存書式指摘67件増加なし。モデル/完全checkpoint/旧AI/99面とEVOLUTION ARENA/既定設定に変更なし。Phase733へ着手せず、pushせず停止する。\n"
     report = Path("docs/phase732-report.md")
     report.write_text(text, encoding="utf8", newline="\n")
