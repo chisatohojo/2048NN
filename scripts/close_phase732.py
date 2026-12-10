@@ -8,6 +8,7 @@ import numpy as np
 from scripts.phase70_support import write_json
 from scripts.phase613r_store import sha
 from scripts.phase720_config import read
+from scripts.phase726_run import unpack
 from scripts.phase732_guard import BASE, ROOT, RUN, phase_seconds, research_seconds
 
 
@@ -121,6 +122,22 @@ def main():
             "one_two_choice_disagreements": sum(r["orders"][0][0] != r["orders"][1][0] for r in rr),
         }
     write_json(ROOT / "fixed-board-summary.json", groups)
+    contains = {}
+    codes = np.arange(65536)
+    for m in reg["models"] + reg["B_reference_models"]:
+        h = unpack(read(m["checkpoint_path"])["address_hits"], np.uint32, (17, 65536))
+        contains[m["id"]] = {}
+        for tile in (1024, 2048, 4096):
+            mask = np.logical_or.reduce(
+                [((codes // 16**j) % 16) == tile.bit_length() - 1 for j in range(4)]
+            )
+            contains[m["id"]][str(tile)] = {
+                "available": int(mask.sum() * 17),
+                "visited": int((h[:, mask] > 0).sum()),
+                "references": int(h[:, mask].sum()),
+                "per_pattern_visited": (h[:, mask] > 0).sum(axis=1).tolist(),
+            }
+    write_json(ROOT / "contains-tile-coverage.json", contains)
     changes = {}
     selected = read(ROOT / "fixed-samples.json")["samples"]
     lookup = {(r["model"], r["sample"]): r for r in rows}
@@ -186,6 +203,7 @@ Phase6は2048以上の特徴エイリアスがあった。Phase6.1はV2で高タ
     text += f"\n## 予算と完了監査\n\n研究{current['research_seconds']:.2f}/1800秒、全体{current['phase_seconds']:.2f}/7200秒、記録診断CPU{known_cpu:.2f}秒、最大RSS{current['max_rss_bytes']:,}bytes、新規成果物{current['artifact_bytes']:,}bytes。今回休止0秒（中断時は累積を維持）。[累積費用](../artifacts/phase732/cost-accounting.json)の未記録CPUは不明のまま。研究開始ゲートは[budget-gate.json](../artifacts/phase732/budget-gate.json)。旧資産{after['unique_files']:,}ファイル全件SHA-256事前事後一致。666pytest、最終監査ソースSHA一致のruff/変更書式/wheel成功、既存書式指摘67件増加なし。モデル/完全checkpoint/旧AI/99面とEVOLUTION ARENA/既定設定に変更なし。Phase733へ着手せず、pushせず停止する。\n"
     text += "\n## 診断で支持された観測と限界\n\nAの全12時点モデルでは2048/4096含有パターンの訪問0。B1だけ2048含有アドレス270件を学習していたが、B全体の性能改善には結び付かなかった。Aの3000→5000で新規訪問は各系統13,533〜15,127件、追加参照の約99.4%が既訪問へ、全アドレス空間上位1%が約82.4〜82.6%を占めた。全空間の未訪問約90%だけでは欠陥とは判定しないが、実評価で使う高タイル局面の未学習は具体的な分布不一致である。\n\n同一32盤面でもA平均Vは約9〜10から21〜24、Bは約9743〜11297であり、値増加は当時の訪問盤面分布の違いだけでは説明できない。実現継続得点は同じ保存軌跡由来だが、各凍結モデルの真の反実仮想価値ではなく校正誤差の厳密な推定にはならない。各系統・段階・層のV差とQ1/Q2選択変化は[stage-changes.json](../artifacts/phase732/stage-changes.json)。高タイル未学習と既存配置の反復更新は支持されるが、価値膨張の因果機序、カリキュラムの有効性、将来の長期収束は未確認である。この不足を一つだけ操作する候補Aの対照実験を推奨し、結果が不十分ならHOLDとする。\n"
     text += "\n重みのパターン別二乗和で最大の1表が占める割合は、A5000で約17.95〜18.21%、Bで約12.90〜13.09%。Bの最大絶対重みは約7019〜8200、A5000は約12.61〜13.18であり、Bの異常な規模は単一パターン表だけへの集中ではない。ただし重み二乗和は実訪問頻度を重み付けした寄与ではなく、全盤面に一様な増加があるとの主張には使わない。\n"
+    text += "\n分類の範囲：diagnosis.jsonのrank_coverageは「パターン内最大タイル」別である。より大きいタイルと同居する場合も含む文字どおりの1024/2048/4096含有集計は[contains-tile-coverage.json](../artifacts/phase732/contains-tile-coverage.json)に別保存した。各クラスの利用可能アドレス数・実参照数・訪問数・パターン別訪問数を区別している。今回のAではどちらの定義でも2048/4096の訪問0という結論は同じである。\n"
     report = Path("docs/phase732-report.md")
     report.write_text(text, encoding="utf8", newline="\n")
     assert (

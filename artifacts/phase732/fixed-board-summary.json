@@ -1,0 +1,92 @@
+{
+  "phase726-nt-online-0-games-3000": {
+    "mean_V": 9.853788806822678,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.15625,
+    "one_two_choice_disagreements": 8
+  },
+  "phase726-nt-online-1-games-3000": {
+    "mean_V": 8.930694723015153,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.19117647058823528,
+    "one_two_choice_disagreements": 16
+  },
+  "phase726-nt-online-2-games-3000": {
+    "mean_V": 10.006528989398333,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.17279411764705882,
+    "one_two_choice_disagreements": 7
+  },
+  "phase729-A-0": {
+    "mean_V": 12.786012912702773,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.14705882352941174,
+    "one_two_choice_disagreements": 8
+  },
+  "phase729-A-1": {
+    "mean_V": 11.447782810135708,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.18014705882352938,
+    "one_two_choice_disagreements": 16
+  },
+  "phase729-A-2": {
+    "mean_V": 12.818789258946722,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.16911764705882354,
+    "one_two_choice_disagreements": 9
+  },
+  "phase731-A-0-games-4000": {
+    "mean_V": 16.10460914708736,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.13786764705882354,
+    "one_two_choice_disagreements": 9
+  },
+  "phase731-A-0-games-5000": {
+    "mean_V": 23.96802568306194,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.12683823529411764,
+    "one_two_choice_disagreements": 11
+  },
+  "phase731-A-1-games-4000": {
+    "mean_V": 14.247602862536427,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.16360294117647056,
+    "one_two_choice_disagreements": 16
+  },
+  "phase731-A-1-games-5000": {
+    "mean_V": 21.252259535998903,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.15257352941176472,
+    "one_two_choice_disagreements": 16
+  },
+  "phase731-A-2-games-4000": {
+    "mean_V": 16.046645439128966,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.15808823529411764,
+    "one_two_choice_disagreements": 13
+  },
+  "phase731-A-2-games-5000": {
+    "mean_V": 23.892947037208174,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.1525735294117647,
+    "one_two_choice_disagreements": 16
+  },
+  "phase729-B-0": {
+    "mean_V": 11297.02245580334,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.12132352941176469,
+    "one_two_choice_disagreements": 16
+  },
+  "phase729-B-1": {
+    "mean_V": 9742.572078396795,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.13602941176470587,
+    "one_two_choice_disagreements": 12
+  },
+  "phase729-B-2": {
+    "mean_V": 10001.188025793283,
+    "mean_realized_scaled": 5.49267578125,
+    "mean_unvisited": 0.13970588235294118,
+    "one_two_choice_disagreements": 10
+  }
+}

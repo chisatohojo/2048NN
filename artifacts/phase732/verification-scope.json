@@ -1,0 +1,31 @@
+{
+  "pytest": {
+    "tests": 666,
+    "files": 73,
+    "omitted": 0,
+    "duplicate": 0,
+    "src_tests_configs_unchanged_since_baseline": true,
+    "scope": "Existing baseline suites; no claim of new unit-test coverage of research scripts"
+  },
+  "diagnostic_execution": {
+    "saved_training_games": 4500,
+    "saved_evaluation_games": 2400,
+    "fixed_samples": 32,
+    "model_applications": 480,
+    "stratum_count_sums_match_steps": true,
+    "new_games": 0
+  },
+  "final_source_quality": {
+    "proof": "quality-coverage-scope.json",
+    "source_sha256": {
+      "scripts/close_phase732.py": "d94647f4e34d717f8c8896baddbd0dcd0d7887128974c6c710df81069faea96d",
+      "scripts/phase732_diagnose.py": "95ef236b7055c9c1a015def07f712da7ae29a99f4b6cb74346882b66f47703cc",
+      "scripts/phase732_guard.py": "f8f4a601dda4532bcd49bc237cde69d05b9afe07a53674f3b03693ccc851a3b7",
+      "scripts/phase732_protection.py": "4bd5eaa3a577104bbe65ac719820a852f750d0361b3b019e471f5cd1581f584c",
+      "scripts/verify_phase732.py": "076fd107419103b2bf674bdfba5ef48eb8883798a003cf3818728dcebaecc94e"
+    },
+    "lint": true,
+    "changed_format": true,
+    "wheel": true
+  }
+}

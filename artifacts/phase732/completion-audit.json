@@ -1,0 +1,32 @@
+{
+  "baseline": "4e555be07753aa3e7fb023e2c318b363a3b2b4d9",
+  "status": "COMPLETE",
+  "research_seconds": 29.92199999999866,
+  "phase_seconds": 3539.196633338928,
+  "recorded_cpu_seconds": 21.515625,
+  "cpu_scope": "Diagnostic process loop only; validation and hash CPU unknown",
+  "artifact_bytes": 59576136,
+  "max_rss_bytes": 697036800,
+  "technical_games": 0,
+  "formal_training_games": 0,
+  "formal_evaluation_games": 0,
+  "old_assets": {
+    "unique_files": 707057,
+    "additional_files": 15143,
+    "manifest_sha256": "acfbf3d10daeff833b656e03cc4aa5066ce4c97e167c78dd57d44f2259483266",
+    "unchanged": true
+  },
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "new_diagnostic_games": 0,
+  "quality_source_sha256": {
+    "scripts/close_phase732.py": "d94647f4e34d717f8c8896baddbd0dcd0d7887128974c6c710df81069faea96d",
+    "scripts/phase732_diagnose.py": "95ef236b7055c9c1a015def07f712da7ae29a99f4b6cb74346882b66f47703cc",
+    "scripts/phase732_guard.py": "f8f4a601dda4532bcd49bc237cde69d05b9afe07a53674f3b03693ccc851a3b7",
+    "scripts/phase732_protection.py": "4bd5eaa3a577104bbe65ac719820a852f750d0361b3b019e471f5cd1581f584c",
+    "scripts/verify_phase732.py": "076fd107419103b2bf674bdfba5ef48eb8883798a003cf3818728dcebaecc94e"
+  },
+  "report_sha256": "394f5d64f9e70f3d84ce5f3a7a0798fd67bac2b360a843a9b3226ce395c04977",
+  "phase733_started": false,
+  "push_performed": false
+}

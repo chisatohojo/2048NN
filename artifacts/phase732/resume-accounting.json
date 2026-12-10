@@ -1,0 +1,11 @@
+{
+  "original_session_start_epoch": 1796879888.413775,
+  "last_guarded_processing_end_epoch": 1796883248.4753656,
+  "first_observed_resumed_processing_epoch": 1796904608.6264615,
+  "conservative_resume_accounting_epoch": 1796904308.6264615,
+  "excluded_inactive_seconds": 21060.151095867157,
+  "boundary_policy": "Charge 300 seconds before first observed resumed command as active; exclude only no-process idle after successful closure; retain all background work and original research expenditure",
+  "prior_research_seconds": 29.92199999999866,
+  "prior_closure_completed": true,
+  "duplicate_processes_started": false
+}

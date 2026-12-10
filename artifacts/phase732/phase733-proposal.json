@@ -1,0 +1,48 @@
+{
+  "status": "DESIGN_ONLY_NOT_IMPLEMENTED",
+  "candidate": "A: own-model high-state curriculum",
+  "hypothesis": "Fresh self-generated 2048 states improve normally started independent play under matched real TD transitions; does not assume experience alone is sufficient",
+  "parents": "All three A5000 checkpoints; no selection; paired normal control and curriculum",
+  "arms": {
+    "control": "100% normal starts",
+    "curriculum": "90% normal +10% high starts by episode-start draw"
+  },
+  "lineages": 3,
+  "real_transitions_per_model": 300000,
+  "total_learning_transitions": 1800000,
+  "unchanged": "one-step collection epsilon0.1, original online TD alpha0.1/17, gamma1, merge/1024, no bonus, no teacher",
+  "source_collection": "Future phase only: each own frozen A5000 model fixed2 search epsilon0, at most100 fresh training-only collection games, first32 unique legal post-spawn boards at first2048; at least16 per lineage or HOLD. Count acquisition CPU and transitions for both arms. Never use Phase731 evaluation boards or diagnostic samples for learning.",
+  "start_validity": "Authentic legal post-spawn boards; save source tape/hash and board; independent fresh environment/exploration streams; prefix score excluded and continuation score starts0; no prefix reward duplication",
+  "splits": "Separate acquisition, curriculum selection RNG, online exploration, normal training, development checks and fresh common200 confirmation seeds. Historical diagnosed seeds ineligible. Register exact unused seeds before implementation experiment.",
+  "evaluation": "All6 frozen final models, normal initial boards, fixed2 epsilon0 no updates cap12000; 1200 games; no midpoint selection",
+  "primary": "Paired curriculum-control mean raw merge score; shared200-seed paired bootstrap20000 and separate3-lineage reference95%",
+  "success": "Primary shared-seed95 lower>0 and positive in all3 lineages; report3-lineage reference interval and arrival rates. High experience increase alone insufficient; otherwise HOLD.",
+  "safety": "Keep or tighten Phase731 mean-abs value56.5742/TD3.6566 warnings; value300/TD30 means, point1000, weight500, nonfinite stop; window4096, persist full active state; preserve time/RSS/disk caps.",
+  "forecast": {
+    "learning_cpu_seconds": 365,
+    "learning_wall_seconds": 576,
+    "acquisition_wall_seconds": 120,
+    "evaluation_wall_seconds": 300,
+    "replay_statistics_seconds": 180,
+    "safety_seconds": 150,
+    "research_seconds": 1326,
+    "artifact_bytes": 850000000,
+    "rss_bytes": 800000000,
+    "must_remeasure_gate": true
+  },
+  "technical_checks": [
+    "authentic start and score reset",
+    "no evaluation-data leakage",
+    "exact300000 real updates including partial episode",
+    "terminal vs truncation bootstrap",
+    "RNG checkpoint exact resume",
+    "no virtual update",
+    "duplicate-address semantics unchanged",
+    "paired CPU/transition accounting including acquisition"
+  ],
+  "alternatives": {
+    "B": "behavior-consistent actual n-step/SARSA targets; true trajectory rewards, not expectimax2 TD; changes credit assignment and needs independent mathematical tests",
+    "C": "stage-dependent value heads/high-tile-aware encoding; current ranks2048/4096 already distinct, so representation replacement alone unproven",
+    "D": "longer same learner: limited observed growth; two training stages redistribute budget, do not reduce total work"
+  }
+}

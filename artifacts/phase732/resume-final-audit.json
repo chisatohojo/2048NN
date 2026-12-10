@@ -1,0 +1,121 @@
+{
+  "status": "COMPLETE",
+  "old_assets": {
+    "unique_files": 707057,
+    "additional_files": 15143,
+    "manifest_sha256": "acfbf3d10daeff833b656e03cc4aa5066ce4c97e167c78dd57d44f2259483266",
+    "unchanged": true
+  },
+  "models": [
+    {
+      "id": "phase726-nt-online-0-games-3000",
+      "model_container_sha256": "63f45c109a3cf34da3c651e09353d284bdc6c3bd20ecfc32dca1a458171f9852",
+      "checkpoint_sha256": "5f00767170ed8788e38b37eaaad5bbed34daf63baae0982706896f7fa4aa67db",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase726-nt-online-1-games-3000",
+      "model_container_sha256": "8679b75a7896de896ebb2aeba952c114d230d46ed9548caeb43de2d70453c832",
+      "checkpoint_sha256": "428e8be8fd0b15af9a8d4c583a80aa2379bff30e70745bfeaa3f853a52068b2c",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase726-nt-online-2-games-3000",
+      "model_container_sha256": "aa331f516c28f160f46fd03f4183a0e17161dab4b91e74d17815a0719961efd0",
+      "checkpoint_sha256": "3ae93c262784188e6efaf103f0aae02d99bfb071bf1b5005a224ccba049fc24f",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase729-A-0",
+      "model_container_sha256": "89734def001fe16d86ee5da3d14ed97fd23f1911034266e86f2912525bb78b63",
+      "checkpoint_sha256": "a83811714cdc9f719526cbd4f750320ba46513ae2e80edca6e850c73efe7e025",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase729-A-1",
+      "model_container_sha256": "70007bc0c650db6f5cbbbf901a75650fb62132be9855e82073a8370cef577f73",
+      "checkpoint_sha256": "dbf2ebec7816211a002f230040f1316d9b3ceebc335cc214d4b9992893b60287",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase729-A-2",
+      "model_container_sha256": "3e68c8d4df33200d40a54de760a524cf297cb41fac021e97851639c6411f4445",
+      "checkpoint_sha256": "c5cff87bf15b7862b18bd66575cc410b43226a121780334dec91e9b844de4b9f",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase731-A-0-games-4000",
+      "model_container_sha256": "a41195e9a620cd49397ea82018cac734beb708fb90bc1f4875c0a740c48f420e",
+      "checkpoint_sha256": "6b0e3f4ac9e6c933b9fb30dad7734700bb9e727781a5f8f6fafdb6124e9fa1bb",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase731-A-0-games-5000",
+      "model_container_sha256": "cafc3c5aaa8b4e8d87604111ad59d2270a5e4b88085f5c581819647dbf82c271",
+      "checkpoint_sha256": "f3b7d5f0611c1617e9922a7bc38d2ca0fc6033604a9b5ee407fd0ecc7cf54af2",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase731-A-1-games-4000",
+      "model_container_sha256": "640b30bbdc180b273163741df4d0362736806dd923fb2dd34592493cb6d9960a",
+      "checkpoint_sha256": "8b2cb776975d8f878eb1c800601004a24dc3c7d2f55ad6db81d88341fc20439a",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase731-A-1-games-5000",
+      "model_container_sha256": "0c4a6ce37861a28283077d01e66b30a282039639929ca028324a215cb0fa2ced",
+      "checkpoint_sha256": "9b875f0cb9776392b1fffb2b567a1d39f5ee6f9763c790ce6cec1c9d1ef42a0d",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase731-A-2-games-4000",
+      "model_container_sha256": "e11d708df6c7599547ac3414df6fd10b8161718eb10549d2aa8a029359797b62",
+      "checkpoint_sha256": "aad50612c9899f5cc9eb89122c9b4bacd60242d2fcda73c38ad69a06b8b0b92d",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase731-A-2-games-5000",
+      "model_container_sha256": "dbdc6308144b71c0e5145209a712d5f06b2b3e3cd143809861e827cb0c62474e",
+      "checkpoint_sha256": "4e4acfffccc82e1c29538611f8a142ee8ce7f57ce93f06cb1dae4de9a4fad4a9",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase729-B-0",
+      "model_container_sha256": "26617be9b1ebe45074f60e447037d8af943772daa11cdc836fac0df44452013d",
+      "checkpoint_sha256": "3bbcb6a9cf53336a5d5ad22a214083d4a096f13ff38e237ae590474065d53151",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase729-B-1",
+      "model_container_sha256": "47fdee6330c2b91d1bf6c5844007f2db9e32cc327a15ec37267b553af58f7603",
+      "checkpoint_sha256": "5b414099c570343800970d0536e1b8da4d9af592a8b4d4e535bc451b0767aaf7",
+      "contains_classification_matches_source": true
+    },
+    {
+      "id": "phase729-B-2",
+      "model_container_sha256": "813c24392a2166262a351ba10fce8b306b41c63c9a8e6418495c9b2c87c17f4d",
+      "checkpoint_sha256": "7c20597fff62270b104e53b9e0d17d1f24d3a0fa38b780aca52e36fde7861125",
+      "contains_classification_matches_source": true
+    }
+  ],
+  "source_sha256": {
+    "scripts/close_phase732.py": "d94647f4e34d717f8c8896baddbd0dcd0d7887128974c6c710df81069faea96d",
+    "scripts/phase732_diagnose.py": "95ef236b7055c9c1a015def07f712da7ae29a99f4b6cb74346882b66f47703cc",
+    "scripts/phase732_guard.py": "f8f4a601dda4532bcd49bc237cde69d05b9afe07a53674f3b03693ccc851a3b7",
+    "scripts/phase732_protection.py": "4bd5eaa3a577104bbe65ac719820a852f750d0361b3b019e471f5cd1581f584c",
+    "scripts/verify_phase732.py": "076fd107419103b2bf674bdfba5ef48eb8883798a003cf3818728dcebaecc94e"
+  },
+  "source_matches_completed_quality": true,
+  "tests": 666,
+  "classification_source_matches": true,
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "new_diagnostic_games": 0,
+  "original_report_sha256": "394f5d64f9e70f3d84ce5f3a7a0798fd67bac2b360a843a9b3226ce395c04977",
+  "final_report_sha256": "ba7a3497d10ee7b519b18e78b4e4d2bb327502a9df2a171134985e691ca7dd77",
+  "phase_seconds": 3970.650902748108,
+  "research_seconds": 29.92199999999866,
+  "excluded_inactive_seconds": 21060.151095867157,
+  "phase733_started": false,
+  "push_performed": false
+}
