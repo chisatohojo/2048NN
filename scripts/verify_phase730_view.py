@@ -1,4 +1,5 @@
 """Validate same-seed comparison panels and high-tile seeks against saved frames."""
+# ruff: noqa: E501 -- exact CSS selectors.
 
 import os
 from pathlib import Path

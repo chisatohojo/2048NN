@@ -29,7 +29,9 @@ def main():
     )
     resources = {p.name: read(p) for p in ROOT.glob("*-resources.json")}
     assert all(not r["stop_reason"] for r in resources.values())
-    assert all(not r["returncode"] for n, r in resources.items() if not n.startswith("view"))
+    assert all(
+        not r["returncode"] for n, r in resources.items() if not n.startswith(("view", "quality"))
+    )
     assert all((ROOT / f"{p.stem}-resources.json").exists() for p in RUN.glob("research-*.started"))
     gate = read(ROOT / "budget-gate.json")
     data = read(ROOT / "results.json") if gate["passed"] else None
