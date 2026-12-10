@@ -1,0 +1,23 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/close_phase732.py",
+    "scripts/phase732_diagnose.py",
+    "scripts/phase732_guard.py",
+    "scripts/phase732_protection.py",
+    "scripts/verify_phase732.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase732/wheel/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/close_phase732.py": "30168960e93ebf41e5caa9072176d43226bacdcde0de1355123d21c33bb8c190",
+    "scripts/phase732_diagnose.py": "95ef236b7055c9c1a015def07f712da7ae29a99f4b6cb74346882b66f47703cc",
+    "scripts/phase732_guard.py": "f8f4a601dda4532bcd49bc237cde69d05b9afe07a53674f3b03693ccc851a3b7",
+    "scripts/phase732_protection.py": "4bd5eaa3a577104bbe65ac719820a852f750d0361b3b019e471f5cd1581f584c",
+    "scripts/verify_phase732.py": "076fd107419103b2bf674bdfba5ef48eb8883798a003cf3818728dcebaecc94e"
+  }
+}
