@@ -54,7 +54,7 @@ async function training() {
   if (location.pathname === '/records') mode.value = 'best';
   element('study-heading').textContent = 'Three A lineages: continued training only';
   element('study-note').textContent =
-    'Training only, epsilon=0.1, one-step collection, unchanged TD. Independent performance unmeasured.';
+    'Training only, epsilon=0.1, one-step collection, unchanged TD. Independent performance belongs to the separate evaluation archive.';
   const selected = () => data.lineages.find(p => p.name === lineage.value);
   const update = async () => {
     const row = selected();

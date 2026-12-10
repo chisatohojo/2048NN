@@ -167,7 +167,7 @@ def main():
             "replays_verified": replay_count,
             "evaluation_games": 0,
             "independent_performance": "unmeasured",
-            "primary_B_minus_A": "unmeasured",
+            "primary_5000_minus_3500": "unmeasured",
             "scope": "Executed afterstates and their active17 addresses only; virtual search states excluded",
         },
     )
