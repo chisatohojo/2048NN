@@ -15,9 +15,10 @@ from scripts.phase731_guard import ROOT, RUN, phase_seconds, research_seconds
 def main():
     assert not subprocess.check_output(["git", "status", "--porcelain"])
     live = []
+    invocation = {os.getpid(), *(p.pid for p in psutil.Process().parents())}
     for p in psutil.process_iter(["pid", "name", "cmdline"]):
         try:
-            if p.pid != os.getpid() and "python" in p.info["name"].lower():
+            if p.pid not in invocation and "python" in p.info["name"].lower():
                 command = " ".join(p.info["cmdline"] or [])
                 if "phase731" in command:
                     live.append({"pid": p.pid, "command": command})
@@ -50,6 +51,9 @@ def main():
             "protected_files": audit["old_assets"]["unique_files"],
             "replays_verified": audit["replays_verified"],
             "phase_seconds": elapsed,
+            "excluded_inactive_seconds": read(ROOT / "resume-accounting.json")[
+                "excluded_inactive_seconds"
+            ],
             "research_seconds": research,
             "artifact_bytes": size,
             "artifact_scope": "Before adding this proof",

@@ -1,0 +1,23 @@
+{
+  "additional_games": 15000,
+  "growth_factor": 2,
+  "training_cpu_seconds": 1014.8958333333334,
+  "training_wall_seconds": 1598.9807399999822,
+  "training_artifact_bytes": 2504955333,
+  "not_authorized_or_started": true,
+  "training_plus_registered_reserves_seconds": 2108.9807399999822,
+  "artifact_limit_bytes": 2147483648,
+  "proposed_separate_training_phases": [
+    {
+      "start": 5000,
+      "finish": 7500,
+      "games_all_three": 7500
+    },
+    {
+      "start": 7500,
+      "finish": 10000,
+      "games_all_three": 7500
+    }
+  ],
+  "evaluation_in_separate_phase": true
+}

@@ -1,0 +1,15 @@
+{
+  "original_session_start_epoch": 1796868531.4964945,
+  "last_guarded_processing_end_epoch": 1796872487.2823565,
+  "first_observed_resumed_processing_epoch": 1796878746.2978604,
+  "conservative_resume_accounting_epoch": 1796878446.2978604,
+  "excluded_inactive_seconds": 5959.015503883362,
+  "boundary_policy": "Charge the 300 seconds before first observed resumed command as active; exclude only the remaining no-process interval after sealed closure failure. Background hashing and failed closure remain charged.",
+  "original_closure_resource_sha256": "2fd2ecbca46412b9018b533628e9b4e765fc39209ccc1c9c0facc8fbc3b44f05",
+  "original_closure_log_sha256": "78d97ea9280a8c95ec7b6bc413f54f31f5bfee2899c0d61aa3ca6cead16f58fe",
+  "original_research_seconds": 692.2820000000029,
+  "prior_processes_completed": true,
+  "duplicate_processes_started": false,
+  "training_reexecuted": false,
+  "evaluation_reexecuted": false
+}

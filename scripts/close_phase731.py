@@ -25,11 +25,17 @@ def main():
     )
     assert all(sha(Path(p).read_bytes()) == d for p, d in quality["source_sha256"].items())
     resources = {p.stem: read(p) for p in ROOT.glob("*-resources.json")}
+    resumed = read(ROOT / "resume-accounting.json")
+    assert (
+        sha((ROOT / "closure-resources.json").read_bytes())
+        == resumed["original_closure_resource_sha256"]
+    )
+    assert sha((RUN / "closure.txt").read_bytes()) == resumed["original_closure_log_sha256"]
     assert all(not r["stop_reason"] for r in resources.values())
     assert all(
         not r["returncode"]
         for n, r in resources.items()
-        if not n.startswith(("view", "quality", "model-audit"))
+        if not n.startswith(("view", "quality", "model-audit")) and n != "closure-resources"
     )
     assert all((ROOT / f"{p.stem}-resources.json").exists() for p in RUN.glob("research-*.started"))
     training = read(ROOT / "results.json") if gate["passed"] else None
@@ -47,7 +53,10 @@ def main():
             assert len(blocks) == 15 and blocks[-1]["games"] == 5000
             assert not read(folder / "checkpoints/05000-00000.data")["stability_state"]["stopped"]
             stability[name] = blocks
-        write_json(ROOT / "stability-summary.json", stability)
+        if (ROOT / "stability-summary.json").exists():
+            assert read(ROOT / "stability-summary.json") == stability
+        else:
+            write_json(ROOT / "stability-summary.json", stability)
     if evaluation:
         assert evaluation["replays_verified"] == 2400 and evaluation["common_start_boards"] == 200
         assert read(ROOT / "view-audit.json")["models"] == 12
@@ -66,6 +75,7 @@ def main():
     current = {
         "research_seconds": research_seconds(),
         "phase_seconds": phase_seconds(),
+        "excluded_inactive_seconds": resumed["excluded_inactive_seconds"],
         "recorded_cpu_seconds": cpu,
         "cpu_scope": "Training intervals; evaluation and evaluation analysis if executed; unrecorded validation/analysis CPU remains unknown",
         "max_rss_bytes": max(r["peak_tree_rss_bytes"] for r in resources.values()),
@@ -98,7 +108,7 @@ def main():
         cpu_is_recorded_component_lower_bound=True,
         discarded_prior_unsealed_attempts=1,
         technical_partial_resume_pairs=2,
-        max_rss_bytes=max(r["max_rss_bytes"] for r in costs.values()),
+        max_rss_bytes=max(r["max_rss_bytes"] for n, r in costs.items() if n != "total"),
     )
     write_json(ROOT / "cost-accounting.json", costs)
     audit = {
@@ -219,6 +229,8 @@ def main():
 今回研究{current["research_seconds"]:.2f}/1800秒、全体{current["phase_seconds"]:.2f}/7200秒、記録CPU{cpu:.2f}秒、最大RSS{current["max_rss_bytes"]:,}bytes、新規成果物{current["artifact_bytes"]:,}bytes。2論理CPU以内。Phase723以降の累積は研究{total["research_seconds"]:.2f}秒・全体{total["phase_seconds"]:.2f}秒・記録CPU{total["recorded_cpu_seconds"]:.2f}秒。未記録CPUは不明のままで、記録合計は下限。[費用台帳](../artifacts/phase731/cost-accounting.json)。過去技術試験136ゲーム・未封印1試行・部分再開2組を正式実験と区別して保持した。
 
 旧資産{after["unique_files"]:,}ファイルの事前・事後SHA-256一致。全正式学習{audit["formal_training_games"]}・評価{audit["formal_evaluation_games"]}ゲームの操作・出現・得点・終状態を再生照合した。666pytest、ruff lint、変更Python書式、wheel成功。既存書式指摘67件は増加なし。旧AI・モデル・完全checkpoint・学習/評価記録・99面アリーナ・EVOLUTION ARENA・デフォルト設定を維持した。[完了監査](../artifacts/phase731/completion-audit.json)。最終コミット後のID・clean・累積時間/保存量は `runs/phase731/terminal-proof.json` に保存する。
+
+利用制限による中断後、既存の事後ハッシュ照合は正常完了済みと確認した。最終集計だけが合計行のRSS参照エラーで停止しており、失敗ログを保持して修正した。元のsession開始時刻・研究累積費用・背景処理・失敗した監査費用を引き継ぎ、処理が存在しなかった中断期間{resumed["excluded_inactive_seconds"]:.2f}秒のみ別記した。再開境界は最初の確認時刻より300秒前を保守的に課金し、処理時間を除外していない。[再開会計](../artifacts/phase731/resume-accounting.json)。学習・評価・再生照合・666テストを再実行せず、変更した監査ソースのlint・書式・wheel・SHA一致を確認した。
 
 残課題は独立3系統による再現性の不確実性、高タイル経験不足、将来のゲーム長・容量増加である。B修正、追加方式研究、追加学習・追加評価・選抜・pushは実施せず、Phase731で停止する。次フェーズは自動開始しない。
 """

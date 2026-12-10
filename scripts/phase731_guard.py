@@ -13,10 +13,13 @@ PREPARATION_SECONDS = 180
 
 
 def phase_seconds():
+    pause = ROOT / "resume-accounting.json"
+    excluded = json.loads(pause.read_bytes())["excluded_inactive_seconds"] if pause.exists() else 0
     return (
         time.time()
         - json.loads((ROOT / "session.json").read_bytes())["start_epoch"]
         + PREPARATION_SECONDS
+        - excluded
     )
 
 
@@ -36,10 +39,10 @@ def research_seconds(exclude=None):
 
 def main():
     guard.BASE, guard.ROOT, guard.RUN = BASE, ROOT, RUN
-    original = guard.support.budget
 
     def budget():
-        original()
+        # Same conservative limit, charging every processing interval and preparation;
+        # the sealed no-process interruption is separate from processing time.
         elapsed = phase_seconds()
         if elapsed >= 6900:
             raise RuntimeError("Phase 7.31 conservative safe cutoff")

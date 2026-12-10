@@ -1,0 +1,33 @@
+{
+  "baseline": "0d099026589ada9ea0bad188965fcad7b209cdd2",
+  "status": "COMPLETE",
+  "mode": "I",
+  "research_seconds": 692.2820000000029,
+  "phase_seconds": 4512.4751489162445,
+  "excluded_inactive_seconds": 5959.015503883362,
+  "recorded_cpu_seconds": 493.265625,
+  "cpu_scope": "Training intervals; evaluation and evaluation analysis if executed; unrecorded validation/analysis CPU remains unknown",
+  "max_rss_bytes": 696348672,
+  "artifact_bytes": 456181000,
+  "technical_games": 0,
+  "formal_training_games": 4500,
+  "formal_evaluation_games": 2400,
+  "old_assets": {
+    "unique_files": 691914,
+    "additional_files": 4666,
+    "manifest_sha256": "92128f3dc849a3a86dcf03dfc115893268b3de12e7e3018d4b7c9810b6cf3c3b",
+    "unchanged": true
+  },
+  "tests": 666,
+  "new_models": 6,
+  "final_complete_checkpoints": 3,
+  "replays_verified": 6900,
+  "all_research_intervals_sealed": true,
+  "source_quality_verified": true,
+  "push_performed": false,
+  "phase732_started": false,
+  "preliminary_validation_failures": [
+    "closure-resources"
+  ],
+  "report_sha256": "651d1c718db200ad6a9dc38b540cc81f744fef555c8ee5a5a578702651ad64ce"
+}
