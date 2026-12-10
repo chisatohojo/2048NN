@@ -145,7 +145,7 @@ def main():
         for name, rows in stability.items():
             first, last = rows[0], rows[-1]
             text += f"|{name}|{first['mean_value']:.3f}→{last['mean_value']:.3f}|{first['mean_abs_TD']:.4f}→{last['mean_abs_TD']:.4f}|{max(r['max_abs_value'] for r in rows):.3f}|{last['weight_max_abs']:.3f}|{last['warnings_cumulative']}|\n"
-        text += "\n全100ゲーム区間の予測値・TD誤差の分位点、重み分布・最大絶対値は[stability-summary.json](../artifacts/phase731/stability-summary.json)。非有限値・停止なし。警告の有無と性能改善は別に判断する。高タイル実遷移、訪問・更新対象・数値変更アドレス、推論時間、最大RSSは[学習集計](../artifacts/phase731/results.json)。更新対象参照数と異なるアドレス数を区別した。\n\n![学習曲線](../artifacts/phase731/learning-curves.png)\n\n4000/5000の6モデル・完全checkpointと全乱数状態、累積ゲーム・更新・CPUを保存した。最終5000完全checkpointは3件。保存先と全SHAは[evaluation-plan.json](../artifacts/phase731/evaluation-plan.json)、復元照合は[frozen-model-audit.json](../artifacts/phase731/frozen-model-audit.json)。各runは `runs/phase731/study/phase731-A-{0,1,2}/`。既存3500モデル・元runへの書込みはない。\n"
+        text += "\n全100ゲーム区間の予測値・TD誤差の分位点、重み分布・最大絶対値は[stability-summary.json](../artifacts/phase731/stability-summary.json)。非有限値・警告・停止なし。一方、平均予測値と平均絶対TD誤差は全系統で増加しており、閾値未到達だけで長期安定性が保証されたとは扱わない。警告の有無と性能改善は別に判断する。高タイル実遷移、訪問・更新対象・数値変更アドレス、推論時間、最大RSSは[学習集計](../artifacts/phase731/results.json)。更新対象参照数と異なるアドレス数を区別した。\n\n![学習曲線](../artifacts/phase731/learning-curves.png)\n\n4000/5000の6モデル・完全checkpointと全乱数状態、累積ゲーム・更新・CPUを保存した。最終5000完全checkpointは3件。保存先と全SHAは[evaluation-plan.json](../artifacts/phase731/evaluation-plan.json)、復元照合は[frozen-model-audit.json](../artifacts/phase731/frozen-model-audit.json)。各runは `runs/phase731/study/phase731-A-{0,1,2}/`。既存3500モデル・元runへの書込みはない。\n"
     if evaluation:
         text += "\n## 独立攻略性能\n\n全12モデル各200ゲーム、共通新規seed、固定2手Expectimax・epsilon0・更新なし・12000手上限。全初期盤面を照合した。\n\n|系統/累積ゲーム|平均|中央値|最高|最大タイル|2048|4096|8192|16384|平均操作|自然/打切り|推論ms平均/P95|探索節点|\n|---|---:|---:|---:|---:|---|---|---|---|---:|---|---|---:|\n"
         for r in evaluation["conditions"].values():
@@ -155,7 +155,7 @@ def main():
                 for t in (2048, 4096, 8192, 16384)
             )
             text += f"|{m['lineage']}/{m['training_games']}|{r['mean_score']:.2f}|{r['median_score']}|{r['best_score']}|{r['maximum_tile']}|{arrivals}|{r['mean_moves']:.2f}|{r['natural_ends']}/{r['step_caps']}|{r['mean_inference_ms']:.4f}/{r['p95_inference_ms']:.4f}|{r['nodes']:,}|\n"
-        text += "\n## 対応差と95%区間\n\n共通200seedの対応を全モデル・3系統で維持し、20,000回bootstrapを実施した。共通seed区間は凍結3モデル群に条件付けた評価変動、独立3系統t(df2)区間は小標本の参考値である。600評価を600回の独立学習とは扱わない。単一主要比較5000−3500を維持し、副次比較は記述的・未調整。\n\n|比較|系統0差/seed95%|系統1差/seed95%|系統2差/seed95%|平均差|共通seed95%|3系統参考95%|\n|---|---|---|---|---:|---|---|\n"
+        text += "\n## 対応差と95%区間\n\n共通200seedの対応を全モデル・3系統で維持し、20,000回bootstrapを実施した。共通seed区間は凍結3モデル群に条件付けた評価変動、独立3系統t(df2)区間は同じ評価seed集合を固定した小標本の参考値である。双方の不確実性を同時に包含する区間ではなく、3系統参考区間だけで共通seed側の不確実性を打ち消さない。600評価を600回の独立学習とは扱わない。単一主要比較5000−3500を維持し、副次比較は記述的・未調整。\n\n|比較|系統0差/seed95%|系統1差/seed95%|系統2差/seed95%|平均差|共通seed95%|3系統参考95%|\n|---|---|---|---|---:|---|---|\n"
         for key, c in evaluation["comparisons"].items():
             r = c["score"]
             cells = "|".join(
@@ -173,8 +173,16 @@ def main():
         recommendation = (
             "全3系統の10,000ゲーム案を優先見積もり候補とする。"
             if primary["mean"] > 0 and primary["shared_seed95"][0] > 0
-            else "改善確認は限定的であり、学習量当たりの改善幅・高タイル経験を整理して次の計画を決める。"
+            else "改善確認は限定的であり、10,000ゲーム育成の優先度を自動的には上げない。次は保存済み記録から学習量当たりの改善幅・高タイル経験不足を診断し、選択的な高タイル経験や価値表現改善を別の計画として検討することを推奨する。今回は実装・診断ゲーム・追加実験を開始しない。"
         )
+        gain_percent = 100 * primary["mean"] / evaluation["groups"]["3500"]["mean_score"]
+        text += f"\n主要差は{primary['mean']:.2f}点（3,500時点比{gain_percent:.2f}%）。3系統とも点推定は正だが、各系統・3系統平均の共通seed区間は0を含む。3系統t参考区間が0を含まないこととは区別し、評価seedに対する不確実性が解消されたとはしない。\n\n|累積ゲーム|3系統平均得点|2048以上|4096以上|8192以上|16384以上|\n|---|---:|---|---|---|---|\n"
+        for stage, group in evaluation["groups"].items():
+            arrivals = "|".join(
+                f"{group['arrivals'][str(t)]['count']}/600 ({100 * group['arrivals'][str(t)]['count'] / 600:.2f}%)"
+                for t in (2048, 4096, 8192, 16384)
+            )
+            text += f"|{stage}|{group['mean_score']:.2f}|{arrivals}|\n"
         text += f"\n{recommendation} 独立3系統区間と系統別結果を併せて判断し、初到達と安定した到達率改善を区別する。少数到達は不確実性が大きく、0件やbootstrapの[0,0]を到達不可能・真の確率0の証拠としない。第一世代の追加評価は行っていない。全512/1024等の到達指標、保存済み実Afterstateの高タイル経験・訪問済みアドレス参照は[evaluation-results.json](../artifacts/phase731/evaluation-results.json)。到達直前/初到達/生存操作/以後の得点は[high-tiles.json](../artifacts/phase731/high-tiles.json)。関連のみで因果効果とはしない。\n\n![独立性能](../artifacts/phase731/performance.png)\n\n観戦: `.venv/Scripts/python -m scripts.phase731_view --port 18792` → http://127.0.0.1:18792 。同一系統・共通seedで3000/3500/4000/5000を比較し、1・4・8面と高タイル直前シークを実画面確認した。[画面監査](../artifacts/phase731/view-audit.json)。\n"
     elif training:
         text += "\n方式II：正式独立評価0ゲーム。独立攻略性能、5000−3500対応差・区間、到達率改善は未測定。Phase732用の全12モデルSHA・共通200seed・評価仕様・主要比較を[引継ぎ](../artifacts/phase731/phase732-handoff.json)に凍結した。次は別途承認されたPhase732評価を優先する。\n"
@@ -193,8 +201,17 @@ def main():
             "training_artifact_bytes": int(size_train * factor),
             "not_authorized_or_started": True,
         }
+        future.update(
+            training_plus_registered_reserves_seconds=future["training_wall_seconds"] + 510,
+            artifact_limit_bytes=2 * 1024**3,
+            proposed_separate_training_phases=[
+                {"start": 5000, "finish": 7500, "games_all_three": 7500},
+                {"start": 7500, "finish": 10000, "games_all_three": 7500},
+            ],
+            evaluation_in_separate_phase=True,
+        )
         write_json(ROOT / "future10000-estimate.json", future)
-        text += f"\n学習観戦: `.venv/Scripts/python -m scripts.phase731_training_view --port 18791` → http://127.0.0.1:18791 。学習時記録と独立評価を区別する。10,000ゲームまで全3系統をさらに計15,000ゲーム育成する単独学習費用は、今回実測にゲーム長増加係数2を掛けCPU{future['training_cpu_seconds']:.2f}秒、経過{future['training_wall_seconds']:.2f}秒、保存{future['training_artifact_bytes']:,}bytes。再生・評価・ハッシュ・監査は別途必要であり、次回に予算ゲートを再判定し段階分離も検討する。今回の見積もりは実行の承認ではない。\n"
+        text += f"\n学習観戦: `.venv/Scripts/python -m scripts.phase731_training_view --port 18791` → http://127.0.0.1:18791 。学習時記録と独立評価を区別する。10,000ゲームまで全3系統をさらに計15,000ゲーム育成する単独学習費用は、今回実測にゲーム長増加係数2を掛けCPU{future['training_cpu_seconds']:.2f}秒、経過{future['training_wall_seconds']:.2f}秒、保存{future['training_artifact_bytes']:,}bytes。今回と同じ研究予備510秒を加えると{future['training_plus_registered_reserves_seconds']:.2f}秒となり開始ゲート1750秒を超え、容量も2GiBを超える。現予算のまま一括実行する案は通らない。実施する場合の候補は全3系統5000→7500、7500→10000の2学習Phase（各計7500ゲーム、上記費用の約半分）と別の独立評価Phaseである。ハッシュ・監査は別途必要で、各回に再外挿・ゲート判定・承認を要する。過去資産を削除して通さない。今回の見積もりは実行の承認ではない。\n"
     total = costs["total"]
     text += f"""
 ## 完了監査と累積費用

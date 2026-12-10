@@ -1,0 +1,14 @@
+{
+  "models": 12,
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "saved_boards_checked": 13,
+  "same_seed": true,
+  "same_lineage_four_stages": true,
+  "high_tile_seek": true,
+  "page_errors": [],
+  "new_games": 0
+}

@@ -1,0 +1,12 @@
+{
+  "models": 3,
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "training_only": true,
+  "lineage_selection": true,
+  "page_errors": [],
+  "new_games": 0
+}

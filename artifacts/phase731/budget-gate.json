@@ -1,0 +1,27 @@
+{
+  "mode": "I",
+  "passed": true,
+  "training_cpu_forecast_seconds": 267.375,
+  "training_wall_forecast_seconds": 429.5814191999989,
+  "forecast_operations": 2880792,
+  "growth_factor": 2,
+  "evaluation2400_forecast_seconds": 593.6784326122391,
+  "research_training_seconds": 964.4061779680806,
+  "research_full_seconds": 1558.0846105803198,
+  "phase_training_seconds": 5589.4511961340495,
+  "phase_full_seconds": 6183.129628746288,
+  "postflight_hash_seconds": 2106.188399999999,
+  "test_build_final_audit_seconds": 600,
+  "reserves_seconds": {
+    "monitoring_checkpoint": 120,
+    "all_replays_statistics": 240,
+    "safe_stop": 150
+  },
+  "training_artifact_forecast_bytes": 881361060,
+  "full_artifact_forecast_bytes": 927638856,
+  "replay_forecast_bytes": 659667600,
+  "checkpoint_model_forecast_bytes": 71693460,
+  "rss_forecast_bytes": 750000000,
+  "formal_training_results_seen": false,
+  "fixed_before_formal_training": true
+}
