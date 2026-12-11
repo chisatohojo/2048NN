@@ -137,6 +137,8 @@ def parents():
 
 
 def learner(parent):
+    assert sha(Path(parent["checkpoint_path"]).read_bytes()) == parent["checkpoint_sha256"]
+    assert sha(Path(parent["path"]).read_bytes()) == parent["container_sha256"]
     cp = read(parent["checkpoint_path"])
     agent = CollectionLearner(cp["learner"]["spec"], read("artifacts/phase723/plan.json"))
     agent.depth = 1
@@ -547,6 +549,9 @@ def fit(b, arm):
         assert (
             prior["run_id"] == folder.name
             and prior["parent_checkpoint_sha256"] == parent["checkpoint_sha256"]
+        )
+        assert prior["pool_sha256"] == sha(
+            (RUN / "acquisition" / f"lineage-{b}" / "pool.json").read_bytes()
         )
     if prior:
         agent.restore(prior["learner"])

@@ -111,7 +111,9 @@ def main():
             role["transitions"] += len(after)
             role["score_sum"] += g["score"]
             for t in (1024, 2048, 4096, 8192):
-                role["new_arrivals"][str(t)] += any(m["tile"] >= t for m in g["milestones"])
+                role["new_arrivals"][str(t)] += max(g["start"]["board"]) < t and any(
+                    m["tile"] >= t for m in g["milestones"]
+                )
                 metrics[str(t)]["real_transitions"] += int(
                     (after.max(axis=1) >= t.bit_length() - 1).sum()
                 )
