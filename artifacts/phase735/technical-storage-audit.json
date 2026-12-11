@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "unique_transitions": 18,
+  "repeated_technical_transitions_for_resume_check": 11,
+  "saved_queue": 5,
+  "exact": true
+}

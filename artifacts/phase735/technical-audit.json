@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "scalar_reference_updates": 53,
+  "resume": {
+    "unique_transitions": 18,
+    "repeated_technical_transitions_for_resume_check": 11,
+    "saved_queue": 5,
+    "exact": true
+  },
+  "benchmarks": {
+    "A": {
+      "transitions": 16384,
+      "episodes": 49,
+      "updates": 16384,
+      "queue": 0,
+      "cpu_seconds": 2.546875,
+      "seconds": 3.4182982000056654,
+      "rss": 370704384,
+      "bytes": 90717,
+      "mean_abs_TD": 1.1885376835035428,
+      "warnings": 0,
+      "stopped": false
+    },
+    "B": {
+      "transitions": 16384,
+      "episodes": 59,
+      "updates": 16379,
+      "queue": 5,
+      "cpu_seconds": 2.046875,
+      "seconds": 3.186787800019374,
+      "rss": 361852928,
+      "bytes": 103673,
+      "mean_abs_TD": 2.89614463180755,
+      "warnings": 0,
+      "stopped": false
+    }
+  },
+  "A_exact_original_compatibility_transitions": 128,
+  "terminal_horizons_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "preupdate_bootstrap": true,
+  "current_reward_excluded": true,
+  "formal_transitions": 0,
+  "source_checkpoint_unchanged": true,
+  "technical_seed_ranges": {
+    "A": [
+      170141183460469231731687304450984105728,
+      170141183460469231731687304450984105777
+    ],
+    "B": [
+      170141183460469231731687304450984106728,
+      170141183460469231731687304450984106787
+    ],
+    "resume": 170141183460469231731687304450984113728,
+    "synthetic": 170141183460469231731687304450984114728
+  }
+}
