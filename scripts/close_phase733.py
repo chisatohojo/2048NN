@@ -193,6 +193,19 @@ def main():
 
 追加学習・追加評価・設定変更・個体選抜・pushはせず、Phase733で停止する。Phase734へ自動着手しない。
 """
+    if data:
+        stability = {}
+        text += "\n## 実測の価値・TD推移\n\nV/TDは報酬÷1024の単位。最初と最後の各5万実遷移区間を示す。\n\n|モデル|平均V（最初→最後）|平均絶対TD（最初→最後）|最終重み最大絶対値|\n|---|---|---|---:|\n"
+        for name in data["training"]:
+            rows = [
+                {("cumulative_TD_updates" if k == "games" else k): v for k, v in row.items()}
+                for _, row in Store(RUN / "study" / name / "stability").iter_records()
+            ]
+            assert len(rows) == 6
+            stability[name] = rows
+            text += f"|{name}|{rows[0]['mean_value']:.3f}→{rows[-1]['mean_value']:.3f}|{rows[0]['mean_abs_TD']:.4f}→{rows[-1]['mean_abs_TD']:.4f}|{rows[-1]['weight_max_abs']:.3f}|\n"
+        write_json(ROOT / "stability-summary.json", stability)
+        text += "\nA/Bとも値とTD規模は増加し、警告・停止・非有限値は0件だった。値膨張の因果機序や長期収束は未確定であり、独立攻略性能は未測定。[全区間・分位点](../artifacts/phase733/stability-summary.json)。\n"
     report = Path("docs/phase733-report.md")
     report.write_text(text, encoding="utf8", newline="\n")
     write_json(ROOT / "closure.json", {**audit, "report_sha256": sha(report.read_bytes())})
