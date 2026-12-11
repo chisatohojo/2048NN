@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "technical_acquisition_games": 1,
+  "technical_partial_episode_transitions": 12,
+  "new_formal_games": 0,
+  "source_compatible": true,
+  "same_TD_function": true,
+  "resume_exact": true,
+  "partial_replay": true,
+  "no_prefix_reward_or_initial_update": true,
+  "no_initial_spawn_in_high_start": true,
+  "independent_start_draw_and_selection": true,
+  "authentic_high_technical_state_obtained": true,
+  "no_hyperparameter_changes": true
+}

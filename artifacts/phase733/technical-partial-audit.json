@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "actual_budget_truncation": true,
+  "natural_terminal": false,
+  "real_technical_transitions": 1,
+  "comparison_updates": 2,
+  "no_fake_terminal_update": true,
+  "exact_one_step_limit": true,
+  "same_targets_and_float32_updates": true,
+  "initial_game_and_state_restoration_exact": true,
+  "clarification": "Original high-state technical trajectory ended naturally at12 operations; its resume check remains valid. Actual partial-budget replay is separately verified here."
+}
