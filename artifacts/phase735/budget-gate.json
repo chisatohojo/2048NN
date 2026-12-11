@@ -1,0 +1,27 @@
+{
+  "mode": "I",
+  "passed": true,
+  "training_wall_by_arm": {
+    "A": 281.6590924076934,
+    "B": 262.5832232681979
+  },
+  "training_cpu_by_arm": {
+    "A": 209.8560333251953,
+    "B": 168.6573028564453
+  },
+  "evaluation_seconds": 534.4919999999911,
+  "reserves": {
+    "checkpoint_queue_save": 120,
+    "monitoring": 60,
+    "replay_statistics": 240,
+    "safe_stop": 150
+  },
+  "research_training_seconds": 1161.4841529714495,
+  "research_full_seconds": 1695.9761529714406,
+  "phase_training_seconds": 5602.202741646746,
+  "phase_full_seconds": 6136.694741646737,
+  "postflight_hash_seconds": 2018.3628000000142,
+  "artifact_forecast_bytes": 1800000000,
+  "rss_forecast_bytes": 800000000,
+  "fixed_before_formal_training": true
+}

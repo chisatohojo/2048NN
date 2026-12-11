@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "original_sha256": "99548ffd23baacd589e834b31d09d1bd5d9968c46f59117f6351327d2f44fc47",
+  "final_sha256": "81f3462eb3d9d90d8df1bd3b23db9bdd0cf12035bae336527a5a1bab81cdc14c",
+  "all_primary_intervals_scores_arrivals_identical": true,
+  "coverage_basis": "inherited completed updates plus phase735 updated_hits; exclude immature-only visits",
+  "new_training_transitions": 0,
+  "new_evaluation_games": 0
+}

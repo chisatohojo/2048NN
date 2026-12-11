@@ -45,10 +45,16 @@ def paired(values, draw):
 def training_state(m):
     cp = read(m["checkpoint_path"])
     hits = unpack(cp["address_hits"], np.uint32, (17, 65536))
+    assert int(hits.sum()) == 17 * cp["learner"]["steps"]
+    visited_fraction = float(np.mean(hits > 0))
+    if "updated_hits" in cp:
+        parent = read(ROOT / "registration.json")["parents"][m["lineage"]]
+        inherited = unpack(read(parent["checkpoint_path"])["address_hits"], np.uint32, (17, 65536))
+        hits = inherited + unpack(cp["updated_hits"], np.uint32, (17, 65536))
+    assert int(hits.sum()) == 17 * cp["learner"]["updates"]
     codes = np.arange(65536)
     code_rank = np.maximum.reduce([(codes // 16**j) % 16 for j in range(4)])
     ranks = np.array([np.bincount(code_rank, weights=p, minlength=18) for p in hits], np.uint64)
-    assert int(hits.sum()) == 17 * cp["learner"]["steps"]
     return (
         hits,
         ranks,
@@ -56,7 +62,8 @@ def training_state(m):
             "stage_code": m["stage_code"],
             "cumulative_cpu_seconds": cp["cumulative_cpu_seconds"],
             "cumulative_updates": cp["learner"]["updates"],
-            "visited_address_fraction": float(np.mean(hits > 0)),
+            "real_visited_address_fraction": visited_fraction,
+            "updated_address_fraction": float(np.mean(hits > 0)),
         },
     )
 
@@ -304,7 +311,7 @@ def main():
         for n in stages
     }
     write_json(
-        ROOT / "evaluation-results.json",
+        ROOT / "evaluation-results-final.json",
         {
             "conditions": results,
             "groups": groups,
@@ -316,7 +323,7 @@ def main():
             "analysis_cpu_seconds": time.process_time() - cpu,
         },
     )
-    write_json(ROOT / "high-tiles.json", {"records": high, "zero_is_not_impossibility": True})
+    write_json(ROOT / "high-tiles-final.json", {"records": high, "zero_is_not_impossibility": True})
     fig = Figure(figsize=(9, 5))
     FigureCanvasAgg(fig)
     ax = fig.subplots()
@@ -333,7 +340,7 @@ def main():
     )
     ax.legend()
     fig.tight_layout()
-    fig.savefig(ROOT / "performance.png")
+    fig.savefig(ROOT / "performance-final.png")
 
 
 if __name__ == "__main__":

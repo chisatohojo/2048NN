@@ -29,6 +29,18 @@ def main():
                     page.goto(f"http://127.0.0.1:{http.server_port}")
                     page.wait_for_selector("#study-lineage option", state="attached")
                     assert page.locator("#study-lineage option").count() == 6
+                    paired = page.evaluate("""async()=>{
+                      const out=[];
+                      const path='/api/training/game?name=phase735-';
+                      for(let b=0;b<3;b++){
+                        const a=await (await fetch(path+'A-'+b+'&slot=0')).json();
+                        const c=await (await fetch(path+'B-'+b+'&slot=0')).json();
+                        out.push(a.seed===c.seed &&
+                          JSON.stringify(a.frames[0])===JSON.stringify(c.frames[0]));
+                      }
+                      return out;
+                    }""")
+                    assert paired == [True, True, True]
                     for n in (1, 4, 8):
                         page.select_option("#study-count", str(n))
                         page.wait_for_function(

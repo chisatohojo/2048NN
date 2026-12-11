@@ -1,0 +1,12 @@
+{
+  "models": 6,
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "paired_same_seed_panels": true,
+  "training_scores_not_independent_performance": true,
+  "new_games": 0,
+  "page_errors": []
+}

@@ -1,0 +1,43 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase735.py",
+    "scripts/analyze_phase735_training.py",
+    "scripts/close_phase735.py",
+    "scripts/phase735_evaluate.py",
+    "scripts/phase735_experiment.py",
+    "scripts/phase735_guard.py",
+    "scripts/phase735_learning.py",
+    "scripts/phase735_protection.py",
+    "scripts/phase735_protocol.py",
+    "scripts/phase735_technical.py",
+    "scripts/phase735_training_view.py",
+    "scripts/phase735_view.py",
+    "scripts/verify_phase735.py",
+    "scripts/verify_phase735_training_view.py",
+    "scripts/verify_phase735_view.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase735/wheel-sealed/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/analyze_phase735.py": "801598112124993dec85dcb55c0c9d08c73fd5d2a59d04a02410d76afcc11559",
+    "scripts/analyze_phase735_training.py": "966d24dff70befb7d7d7cddaaf29cc92a371d17d9cb0503ea6db0b57e6836e17",
+    "scripts/close_phase735.py": "a3d8ae65ab6e2d25ce14f3e5e9d93d4b290a8a158549349bb28edcee9c3d5ad6",
+    "scripts/phase735_evaluate.py": "3f322f6993e9eaf1252461c9ef0903a4b05eed2b8549c30da61573e00203c58e",
+    "scripts/phase735_experiment.py": "da9f66d7835c6a2cded955021750ad622175d8e615a629d456c2e6ac08157d57",
+    "scripts/phase735_guard.py": "e8ba75b8d54422dd9a5f0edd977123d14753a47f8b3120d83434c7971ffa43a9",
+    "scripts/phase735_learning.py": "f9f820b59fd90f392b004841d6ec039b74ad31e17bf65d962a6a0e48060e50ba",
+    "scripts/phase735_protection.py": "b71a3ef3f259944b1dd67781690053ff0ce57654497491a54986c47758927d3e",
+    "scripts/phase735_protocol.py": "c072dd4805a24be9fe62fa48482f6d2b55c849d89236aed52428bbd5c5187078",
+    "scripts/phase735_technical.py": "e63063162eb9f867302c0d7cdcb917e9209d58299bda0fc009ca2f1aa715cf4e",
+    "scripts/phase735_training_view.py": "2e92c1709a29670b22bd9fab276d682411cfb0f638086224ee869f3f457771ca",
+    "scripts/phase735_view.py": "4eb552138d9bd265b55b6bb5c4ba4902204c7dd2e2ee90c0bebe3826cad13b16",
+    "scripts/verify_phase735.py": "8b9593c5134da652b7a43d8c4a66938efd5cb6e79adcf6edfd0a353fa5eb52d4",
+    "scripts/verify_phase735_training_view.py": "66fb0bcd631974e2a64e60e4419f9576948b29b59cdc0144c0a4de14b1e57685",
+    "scripts/verify_phase735_view.py": "57b3d019bfbbccab658ab3c90043b1cb47b2a7c88df875f47d13ffa453820548"
+  }
+}

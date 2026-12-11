@@ -105,6 +105,10 @@ def register():
 
 def gate():
     tech = read(ROOT / "technical-audit.json")
+    assert (
+        sha(Path("scripts/phase735_learning.py").read_bytes())
+        == read(ROOT / "registration.json")["learning_source_sha256"]
+    )
     before = read(ROOT / "protection-before-resources.json")
     assert (
         tech["passed"]
@@ -133,7 +137,7 @@ def gate():
     post = before["seconds"] * 1.2
     whole = phase_seconds() + sum(per_arm.values()) + sum(reserves.values()) + post + 600
     storage = max(
-        1500000000,
+        1800000000,
         sum(v["bytes"] for v in tech["benchmarks"].values()) / 32768 * 1800000 * 1.3 + 350000000,
     )
     mode = (

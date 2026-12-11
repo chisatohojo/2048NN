@@ -35,9 +35,10 @@ def main():
     gate = read(ROOT / "budget-gate.json")
     reg = read(ROOT / "registration.json")
     trained = read(ROOT / "training-results.json") if gate["passed"] else None
-    evaluated = read(ROOT / "evaluation-results.json") if gate["mode"] == "I" else None
+    evaluated = read(ROOT / "evaluation-results-final.json") if gate["mode"] == "I" else None
     if trained:
         assert trained["formal_transitions"] == 1800000 and len(trained["training"]) == 6
+        assert read(ROOT / "training-view-audit.json")["models"] == 6
         for r in trained["training"].values():
             assert (
                 r["transitions"] == r["completed_TD_updates"] + r["unmatured_experiences"] == 300000
@@ -51,8 +52,10 @@ def main():
 
         verify()
     if evaluated:
+        assert read(ROOT / "analysis-reconciliation-audit.json")["passed"]
         assert evaluated["replays_verified"] == 1800 and evaluated["common_start_boards"] == 200
         assert read(ROOT / "view-audit.json")["models"] == 9
+        assert read(ROOT / "view-final/view-audit.json")["models"] == 9
     primary = evaluated["comparisons"]["2-1"]["score"] if evaluated else None
     decision = (
         "SUCCESS"
@@ -72,6 +75,7 @@ def main():
     cpu += sum(v["cpu_seconds"] for v in technical["benchmarks"].values())
     if evaluated:
         cpu += Store(RUN / "clock").load()[-1][1]["cpu_seconds"] + evaluated["analysis_cpu_seconds"]
+        cpu += read(ROOT / "evaluation-results.json")["analysis_cpu_seconds"]
     current = {
         "research_seconds": research_seconds(),
         "phase_seconds": phase_seconds(),
@@ -82,7 +86,11 @@ def main():
         ),
         "max_rss_bytes": max(r["peak_tree_rss_bytes"] for r in resources.values()),
         "technical_games": technical_games,
-        "formal_training_games": 0,
+        "formal_training_games": sum(
+            r["episodes"] - r["partial_episodes"] for r in trained["training"].values()
+        )
+        if trained
+        else 0,
         "formal_training_episodes": trained["replays_verified"] if trained else 0,
         "formal_training_transitions": 1800000 if trained else 0,
         "formal_evaluation_games": 1800 if evaluated else 0,
@@ -186,7 +194,7 @@ Aと既存実装は128遷移の行動・更新・FP32重みまで一致。独立
                 for v, q in zip(r["by_lineage"], r["per_lineage_seed95"], strict=True)
             )
             text += f"|{dict({'2-1': 'B-A（主要）', '1-0': 'A-P', '2-0': 'B-P'})[k]}|{cells}|{r['mean']:.2f}|{ci(r['shared_seed95'])}|{ci(r['three_lineage_t95'])}|\n"
-        text += f"\n判定 **{decision}**。共通seed95下限が正かつ全3系統の差が正の場合だけ成功とする。安定性改善だけでは攻略性能の成功としない。全1800評価ゲームを再生照合し、200seedの初期盤面一致を確認。到達率と区間は[evaluation-results.json](../artifacts/phase735/evaluation-results.json)。\n"
+        text += f"\n判定 **{decision}**。共通seed95下限が正かつ全3系統の差が正の場合だけ成功とする。安定性改善だけでは攻略性能の成功としない。全1800評価ゲームを再生照合し、200seedの初期盤面一致を確認。到達率と区間は[evaluation-results.json](../artifacts/phase735/evaluation-results-final.json)。\n"
         text += "\n観戦：`.venv/Scripts/python -m scripts.phase735_view --port 18795` → http://127.0.0.1:18795 。1/4/8面、同系統・同seed比較と高タイル直前シークを確認。追加観戦ゲーム0。\n"
     elif trained:
         text += "\n正式独立評価0ゲーム。攻略性能・主要B−A・統計区間は未測定。登録済み9モデル、共通200seed、同じ1800ゲーム条件を[Phase736引継ぎ](../artifacts/phase735/phase736-handoff.json)へ凍結した。Phase736は開始していない。\n"
@@ -196,6 +204,21 @@ Aと既存実装は128遷移の行動・更新・FP32重みまで一致。独立
     for name, r in sorted(resources.items()):
         text += f"|{name}|{r['seconds']:.2f}|{r['returncode']}|\n"
     text += f"\n旧資産 {after['unique_files']:,}件の事前事後SHA-256一致。既存モデル・checkpoint・盤面プール・99面/EVOLUTION ARENA・既定AIを保護。666基準テスト、最終ソースのlint・変更ファイル書式・wheel成功。既存書式指摘67件増加なし。666件は既存テストであり、新規TD・保存再開は別途技術試験と実行監査で検証した。\n\n残課題は独立系統数3による不確実性、長期安定性と高タイル経験、目標方策・更新遅延・ステップ数の効果分離である。成功時は新規独立系統とCPU予算を揃えた再現確認、未成功時は目標の各要因を一つずつ分離する実験を提案する。開始確率や学習率の自動調整、無断の追加育成は行わない。いずれも提案のみでPhase736へ着手しない。最終コミットID・clean・稼働なし・最終時間は `runs/phase735/terminal-proof.json` に保存する。GitHubへのpushなし。\n"
+    text += "\n## 補助集計の再監査と次の検証案\n\n初回の補助カバー率は実訪問を基準にしていたため、未成熟キューの訪問を更新済みと混同しないよう、完了更新アドレスを使う読み取り専用の再監査を行った。初回成果物を保持し、最終集計はevaluation-results-final.jsonとした。主要比較・区間・全得点列・到達件数の完全一致を別途確認した。学習遷移や評価ゲームを再実行したものではない。予測価値の補助集計は最大タイルが閾値以上の実行Afterstate、パターン参照は指定タイルの含有を数える。\n\n学習観戦は `.venv/Scripts/python -m scripts.phase735_training_view --port 18796`。通常開始A/Bの同一エピソードseedを1/4/8面で表示し、学習得点と明示する。\n"
+    if evaluated:
+        text += "\n|群|平均得点|2048以上|4096以上|8192以上|\n|---|---:|---|---|---|\n"
+        for stage, label in (("0", "P"), ("1", "A"), ("2", "B")):
+            g = evaluated["groups"][stage]
+            cells = "|".join(
+                f"{g['arrivals'][str(t)]['count']}/600 ({g['arrivals'][str(t)]['count'] / 6:.2f}%)"
+                for t in (2048, 4096, 8192)
+            )
+            text += f"|{label}|{g['mean_score']:.2f}|{cells}|\n"
+        text += "\nBの予測値縮小を、真の価値への校正や攻略性能改善の証拠とは扱わない。次の具体案は、同じ5遷移の更新遅延を両条件へ固定し、実行された行動列による1ステップ目標と5ステップ目標を比較する設計である。既存A5000の3対応組・各300000実遷移、通常開始・1手収集・既存率と停止基準を維持し、新規共通200seedで通常開始性能を評価する。これにより、今回同時に変えた目標方策と更新遅延の影響を分けて検証する。各horizonに対応する自然終端処理とbootstrap時点を技術検証・事前登録してから予算を判定する。今回は設計提案のみで実装しない。\n"
+    text += "\nこの追加比較は目標方策と更新遅延を両条件で揃えてステップ数を検証する案であり、今回のAとの差から目標方策と遅延それぞれの因果寄与を同時に確定するものではない。最終画面監査は描画完了待ちとカードの非重複検査を加え、view-final/に保存した。\n"
+    if trained:
+        parts = sum(r["partial_episodes"] for r in trained["training"].values())
+        text += f"\n学習平均得点の集計範囲は部分{parts}件を含む{trained['replays_verified']}エピソード全件である。台帳のformal_training_gamesは完了のみ、formal_training_episodesは部分を含む記録数、formal_training_transitionsは1800000実遷移として単位を分けた。処理別の実経過時間は並行して重なるため、Phase時間として単純加算しない。補助再監査の費用も累積計上した。\n"
     path = Path("docs/phase735-report.md")
     path.write_text(text, encoding="utf8", newline="\n")
     write_json(

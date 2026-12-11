@@ -60,6 +60,21 @@ def main():
                         )
                         checked += 1
                     assert len(set(seeds)) == 1
+                    boxes = page.locator("#study-boards .card").evaluate_all(
+                        "cs=>cs.map(c=>{const r=c.getBoundingClientRect();"
+                        "return {x:r.x,y:r.y,w:r.width,h:r.height};})"
+                    )
+                    for i, a in enumerate(boxes):
+                        for b in boxes[i + 1 :]:
+                            assert (
+                                a["x"] + a["w"] <= b["x"] + 1
+                                or b["x"] + b["w"] <= a["x"] + 1
+                                or a["y"] + a["h"] <= b["y"] + 1
+                                or b["y"] + b["h"] <= a["y"] + 1
+                            ), boxes
+                    page.evaluate(
+                        "()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))"
+                    )
                     page.screenshot(path=ROOT / f"arena-{count}.png")
                 high = catalog["high"]
                 if high:

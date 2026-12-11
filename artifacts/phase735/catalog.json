@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "name": "phase735-A-0",
+      "path": "runs/phase735/study/phase735-A-0/games",
+      "games": 867,
+      "best": 621,
+      "high": [],
+      "role": "training",
+      "label": "A: normal-start learning, not independent performance"
+    },
+    {
+      "name": "phase735-A-1",
+      "path": "runs/phase735/study/phase735-A-1/games",
+      "games": 875,
+      "best": 622,
+      "high": [],
+      "role": "training",
+      "label": "A: normal-start learning, not independent performance"
+    },
+    {
+      "name": "phase735-A-2",
+      "path": "runs/phase735/study/phase735-A-2/games",
+      "games": 847,
+      "best": 597,
+      "high": [],
+      "role": "training",
+      "label": "A: normal-start learning, not independent performance"
+    },
+    {
+      "name": "phase735-B-0",
+      "path": "runs/phase735/study/phase735-B-0/games",
+      "games": 1170,
+      "best": 44,
+      "high": [],
+      "role": "training",
+      "label": "B: normal-start learning, not independent performance"
+    },
+    {
+      "name": "phase735-B-1",
+      "path": "runs/phase735/study/phase735-B-1/games",
+      "games": 1148,
+      "best": 731,
+      "high": [],
+      "role": "training",
+      "label": "B: normal-start learning, not independent performance"
+    },
+    {
+      "name": "phase735-B-2",
+      "path": "runs/phase735/study/phase735-B-2/games",
+      "games": 1147,
+      "best": 437,
+      "high": [],
+      "role": "training",
+      "label": "B: normal-start learning, not independent performance"
+    }
+  ]
+}
