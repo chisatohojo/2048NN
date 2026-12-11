@@ -1,0 +1,65 @@
+{
+  "runs": [
+    {
+      "id": "phase733-A-0",
+      "normal": 878,
+      "high": 0,
+      "partial_included": 1,
+      "real_transitions": 300000,
+      "TD_updates": 300000,
+      "episodes": 878
+    },
+    {
+      "id": "phase733-A-1",
+      "normal": 867,
+      "high": 0,
+      "partial_included": 1,
+      "real_transitions": 300000,
+      "TD_updates": 300000,
+      "episodes": 867
+    },
+    {
+      "id": "phase733-A-2",
+      "normal": 847,
+      "high": 0,
+      "partial_included": 1,
+      "real_transitions": 300000,
+      "TD_updates": 300000,
+      "episodes": 847
+    },
+    {
+      "id": "phase733-B-0",
+      "normal": 827,
+      "high": 88,
+      "partial_included": 1,
+      "real_transitions": 300000,
+      "TD_updates": 300000,
+      "episodes": 915
+    },
+    {
+      "id": "phase733-B-1",
+      "normal": 824,
+      "high": 89,
+      "partial_included": 1,
+      "real_transitions": 300000,
+      "TD_updates": 300000,
+      "episodes": 913
+    },
+    {
+      "id": "phase733-B-2",
+      "normal": 828,
+      "high": 78,
+      "partial_included": 1,
+      "real_transitions": 300000,
+      "TD_updates": 300000,
+      "episodes": 906
+    }
+  ],
+  "table_sum": 5326,
+  "saved_record_count": 5326,
+  "completed_episodes": 5320,
+  "partial_episodes": 6,
+  "technical_included": false,
+  "claimed5318_difference": 8,
+  "explanation": "The posted table sums to5326, not5318. There are no8 missing/extra records. Six partial episodes are included, technical records are excluded. All6 models have exactly300000 real transitions and updates."
+}
