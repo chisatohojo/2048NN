@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "evaluation_seconds": 594.2819999999974,
+  "research_forecast_seconds": 1132.3812618618012,
+  "phase_forecast_seconds": 6579.223100454328,
+  "reserves": {
+    "replay_statistics": 240,
+    "safe_stop": 150,
+    "save": 60
+  },
+  "postflight_hash_seconds": 2590.35,
+  "test_build_audit_seconds": 600,
+  "rss_forecast_bytes": 800000000,
+  "artifact_forecast_bytes": 300000000,
+  "models": 9,
+  "games": 1800
+}

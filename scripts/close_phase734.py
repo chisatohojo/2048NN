@@ -2,6 +2,7 @@
 
 # ruff: noqa: E501
 from pathlib import Path
+from statistics import mean, median
 
 from scripts.phase70_support import write_json
 from scripts.phase613r_store import Store, sha
@@ -27,7 +28,9 @@ def main():
     resources = {p.stem: read(p) for p in ROOT.glob("*-resources.json")}
     assert all(not r["stop_reason"] for r in resources.values())
     assert all(
-        not r["returncode"] for n, r in resources.items() if not n.startswith(("quality", "view"))
+        not r["returncode"]
+        for n, r in resources.items()
+        if not n.startswith(("quality", "view", "tests"))
     )
     gate = read(ROOT / "budget-gate.json")
     d = read(ROOT / "evaluation-results.json") if gate["passed"] else None
@@ -38,6 +41,23 @@ def main():
         success = primary["shared_seed95"][0] > 0 and all(x > 0 for x in primary["by_lineage"])
     else:
         success = False
+    registration = read(ROOT / "registration.json")
+    write_json(
+        ROOT / "seed-usage-ledger.json",
+        {
+            "source_ledger": "artifacts/phase733/seed-usage-ledger.json",
+            "source_ledger_sha256": sha(
+                Path("artifacts/phase733/seed-usage-ledger.json").read_bytes()
+            ),
+            "evaluation_seeds": registration["evaluation_seeds"],
+            "status": "used-independent-evaluation" if d else "reserved-unused",
+            "models_per_seed": 9 if d else 0,
+            "evaluation_games": 1800 if d else 0,
+            "new_training_games": 0,
+            "new_diagnostic_games": 0,
+            "future_unused_confirmation_seed_reuse_allowed": False if d else True,
+        },
+    )
     cpu = (
         (Store(RUN / "clock").load()[-1][1]["cpu_seconds"] + d["analysis_cpu_seconds"]) if d else 0
     )
@@ -88,6 +108,10 @@ def main():
         "source_quality_sha256": q["source_sha256"],
         "phase735_started": False,
         "push_performed": False,
+        "preliminary_failed_attempts": {
+            n: r["returncode"] for n, r in resources.items() if r["returncode"]
+        },
+        "quality_scope": "666 unchanged baseline tests; lint/format and executed phase workflows cover new helpers; source SHA pinned",
     }
     assert (
         current["research_seconds"] < 1800
@@ -140,6 +164,40 @@ def main():
         )
         text += "\n観戦：`.venv/Scripts/python -m scripts.phase734_view --port 18794` → http://127.0.0.1:18794 。1/4/8面、同系統・同seedのP/A/B比較、4面では親を再掲、高タイル直前シーク。保存記録のみで追加観戦ゲーム0。[画面監査](../artifacts/phase734/view-audit.json)。\n"
     text += f"\n## 完了監査\n\n今回研究{current['research_seconds']:.2f}/1800秒、Phase{current['phase_seconds']:.2f}/7200秒、記録CPU{cpu:.2f}秒、最大RSS{current['max_rss_bytes']:,}bytes、新規保存{current['artifact_bytes']:,}bytes。今回休止0秒。累積費用台帳はPhase723以降を保持し未記録CPUを不明とした。[費用](../artifacts/phase734/cost-accounting.json)。旧資産{after['unique_files']:,}件SHA事前事後一致。全1800評価ゲームの操作・出現・得点・終状態を再生照合し、200seedの初期盤面一致を確認。666pytest、最終ソースSHA一致のruff・変更書式・wheel成功。既存書式指摘67件増加なし。既存全モデル・checkpoint・プール・99面/EVOLUTION ARENA・既定AIを維持。追加学習・新規診断ゲーム・追加評価・個体選抜・pushなし、Phase734で停止しPhase735へ着手しない。最終コミットID・clean・稼働なし・時間は `runs/phase734/terminal-proof.json` に保存する。\n"
+    text += "\n## 検証範囲と処理費用の内訳\n\n666件は既存の基準テストであり、新規補助スクリプトの専用単体テストを追加したものではない。新規処理は実ワークフローの照合・監査と最終ソースSHAを固定したlint・書式確認で検証した。初回の既存HTTPテストで接続切断が発生し、失敗記録を保持して該当モジュールと未完了部分を再検証した。最終的な666件に省略・重複はない。並行処理の経過時間は重なるため、下表をPhase時間として単純加算しない。CPU未計測部分は不明。\n\n|処理|実経過秒|終了コード|\n|---|---:|---:|\n"
+    for name, resource in sorted(resources.items()):
+        text += f"|{name}|{resource['seconds']:.2f}|{resource['returncode']}|\n"
+    if d:
+        training = read("artifacts/phase733/results.json")["training"]
+        text += "\n高タイル利用表の参照数は指定タイルそのものを含むパターンを数える。平均Vとvalue_quantilesは、最大タイルが行の閾値以上である実行Afterstateの値であり、2048行の価値集計には4096盤面も含む。参照数と価値集計の分母は異なり、価値集計件数はevaluation-results.jsonのvalue_countに保存している。\n"
+        text += "\n## モデル別の取得・学習・評価費用\n\n取得CPU41.11秒はBに必要な共通準備費用であり、下表のB学習時間には含まれない。対照Aには取得盤面を使用していない。評価CPU・経過は各ゲームの計測区間の合計であり、プロセス起動・モデル読込・保存等を含む評価全体の監視時間とは区別する。\n\n|モデル|今回の学習CPU秒（Phase733）|学習経過秒|評価CPU秒|評価ゲーム経過秒|\n|---|---:|---:|---:|---:|\n"
+        for name, r in d["conditions"].items():
+            t = training.get(name)
+            learning_cpu = (
+                f"{t['incremental_cpu_seconds']:.2f}" if t else "継続元（今回の学習なし）"
+            )
+            learning_wall = f"{t['incremental_wall_seconds']:.2f}" if t else "—"
+            text += f"|{r['model']['arm']}{r['model']['lineage']}|{learning_cpu}|{learning_wall}|{r['cpu_seconds']:.2f}|{r['wall_seconds']:.2f}|\n"
+        high = read(ROOT / "high-tiles.json")["records"]
+        text += "\n## 高タイル到達後の副次記述統計\n\n各モデル200ゲーム中の到達例に条件付けた集計。方式間で到達したゲーム集合が異なるため、同じ母集団に対する因果的な比較ではない。打切りは主性能表と各記録で区別した。\n\n|モデル|タイル|到達件数/200|残存操作 平均/中央値|到達後合体得点 平均/中央値|\n|---|---:|---:|---|---|\n"
+        for name, r in d["conditions"].items():
+            for tile in (2048, 4096):
+                records = [x for x in high if x["model_id"] == name and x["tile"] == tile]
+                if records:
+                    survival = [x["survival_moves"] for x in records]
+                    scores = [x["after_arrival_merge_score"] for x in records]
+                    text += f"|{r['model']['arm']}{r['model']['lineage']}|{tile}|{len(records)}/200|{mean(survival):.2f}/{median(survival):.2f}|{mean(scores):.2f}/{median(scores):.2f}|\n"
+        text += "\n今回のB−Aは全3系統で正だが共通seed区間は0を含むため、採用HOLDを維持する。次の推奨は、通常開始・既存1手収集を固定し、現行1手最大値TDを対照として、実際の連続5遷移の報酬と実行方策に基づく終点価値を使う学習目標を3対応組・各300000実遷移で比較する設計である。探索の仮想2手TDとは区別し、終端では残りの実報酬だけを使う。新規通常開始200seedで独立評価し、B−Aと同じ成功条件・既存の異常停止基準を事前登録する。新方式の技術検証とCPU・容量の見積りを先に行い、今回の時間実績をそのまま新方式の保証には使わない。これは次フェーズの提案であり、実装・学習・評価は開始していない。カリキュラム全般を無効と結論せず、4096経験と長期安定性は未確認として残す。\n"
+    if not d:
+        text = f"""# Phase 7.34 — HOLD
+
+基準 `{BASE}`。エピソード照合は5326件（完了5320・部分6）で一致し、各モデル300000実遷移を確認した。
+研究外挿 {gate["research_forecast_seconds"]:.2f}/1750秒、Phase外挿 {gate["phase_forecast_seconds"]:.2f}/6900秒により開始ゲート未通過。
+正式評価0ゲーム、追加学習0ゲーム、新規診断ゲーム0件。攻略性能・B−A・統計区間・評価時の高タイル利用は未測定。条件数やゲーム数は削減していない。
+旧資産 {after["unique_files"]:,}件の事前事後SHA-256は一致。666基準テスト、最終ソースのlint・変更書式・wheel成功。
+研究累積 {current["research_seconds"]:.2f}秒、Phase {current["phase_seconds"]:.2f}秒。費用と監査の詳細は `artifacts/phase734/`。評価seedは未使用予約を維持。
+残課題は登録済み1800ゲームの独立評価。次の実行予算の再設計を提案するにとどめ、Phase7.35を開始せず停止する。最終コミットとclean確認は `runs/phase734/terminal-proof.json`。
+"""
     report = Path("docs/phase734-report.md")
     report.write_text(text, encoding="utf8", newline="\n")
     write_json(ROOT / "completion-audit.json", {**audit, "report_sha256": sha(report.read_bytes())})

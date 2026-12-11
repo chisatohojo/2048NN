@@ -1,4 +1,4 @@
-"""Persistent Phase 7.31 wall, research, CPU, RSS and artifact accounting."""
+"""Persistent Phase 7.34 wall, research, CPU, RSS and artifact accounting."""
 
 import json
 import time
@@ -45,7 +45,7 @@ def main():
         # the sealed no-process interruption is separate from processing time.
         elapsed = phase_seconds()
         if elapsed >= 6900:
-            raise RuntimeError("Phase 7.31 conservative safe cutoff")
+            raise RuntimeError("Phase 7.34 conservative safe cutoff")
         return elapsed
 
     guard.support.budget = budget

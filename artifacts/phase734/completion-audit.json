@@ -1,0 +1,43 @@
+{
+  "baseline": "054d8a4c64cc057d1c267677a18dc190774438d2",
+  "status": "COMPLETE",
+  "experiment_decision": "HOLD",
+  "research_seconds": 465.3909999999887,
+  "phase_seconds": 4751.2176167964935,
+  "recorded_cpu_seconds": 302.25,
+  "cpu_scope": "Evaluation clock and analysis through saved statistics; other CPU unknown",
+  "artifact_bytes": 75820448,
+  "max_rss_bytes": 695226368,
+  "technical_games": 0,
+  "formal_training_games": 0,
+  "formal_evaluation_games": 1800,
+  "old_assets": {
+    "unique_files": 720750,
+    "additional_files": 12628,
+    "manifest_sha256": "7295129b7b769de908bb790eab08e50bee85f39f65c2dfff81c3893629b8f378",
+    "unchanged": true
+  },
+  "models_verified": 9,
+  "replays_verified": 1800,
+  "new_learning_games": 0,
+  "new_diagnostic_games": 0,
+  "source_quality_sha256": {
+    "scripts/analyze_phase734.py": "371faed19260d524de90d7bd0369a1a694a47a8bf2bfb26577f5d34b5e4297b1",
+    "scripts/close_phase734.py": "342e005790bba2cfb3d78a481733fa825b00ef46b64af5e99ebfe801ef0fd50a",
+    "scripts/phase734_evaluate.py": "b94a186539cc6ebad78bc702fd588598cd662848a165286f156796ae76f60af0",
+    "scripts/phase734_guard.py": "d9d3bd129b59e47292109cfce024c5834982e0bab6cdc44c21300256f4fb66b4",
+    "scripts/phase734_protection.py": "e783f77a694a68d20ba2397fe0082283a24dcebe256b754c1859d475cd8f4d6f",
+    "scripts/phase734_protocol.py": "784ee486224c7cf692334cbfc8a61be8042bd412709a7b176414c85408bd4035",
+    "scripts/phase734_view.py": "65a60651ba08e82b2ebcf380ea9a2adff21f1cc7f32caf0618edb5db76e699f4",
+    "scripts/verify_phase734.py": "2de430441820aa5276052a18d7654a6a44196febd1faa0328e228877f3a7cc05",
+    "scripts/verify_phase734_view.py": "d036d0728120935395576afe050ae9c96f2e66801c60f375d305b4a9d1746a3f"
+  },
+  "phase735_started": false,
+  "push_performed": false,
+  "preliminary_failed_attempts": {
+    "tests-resources": 1,
+    "tests-resumed-resources": 1
+  },
+  "quality_scope": "666 unchanged baseline tests; lint/format and executed phase workflows cover new helpers; source SHA pinned",
+  "report_sha256": "fe01692c296275ff6e503a9cf9de12586531978fa4f7a5f7a3ae03406d43e7f3"
+}

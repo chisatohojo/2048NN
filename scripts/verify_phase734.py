@@ -20,7 +20,7 @@ def git(*args):
 def tests():
     folder = RUN / "suite-utf8"
     local = folder / "temp"
-    local.mkdir(parents=True)
+    local.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, PYTHONUTF8="1", TMP=str(local.resolve()), TEMP=str(local.resolve()))
     collection = folder / "all.json"
     command = [
@@ -33,11 +33,12 @@ def tests():
         "-p",
         "scripts.check_phase621",
     ]
-    subprocess.run(
-        [*command, "--collect-only"],
-        env=dict(env, PHASE621_COLLECTION_PATH=str(collection)),
-        check=True,
-    )
+    if not collection.exists():
+        subprocess.run(
+            [*command, "--collect-only"],
+            env=dict(env, PHASE621_COLLECTION_PATH=str(collection)),
+            check=True,
+        )
     collected = json.loads(collection.read_bytes())
     old = json.loads((ROOT / "baseline-nodeids.json").read_bytes())
     assert len(old) == len(set(old)) == 666
@@ -48,19 +49,30 @@ def tests():
     for file in [timed, *(p for p in files if p != timed)]:
         stem = Path(file).stem
         attempts = []
-        for attempt in range(2 if file == timed else 1):
+        for attempt in range(3):
             xml = folder / f"{stem}-{attempt}.xml"
             nodeids = folder / f"{stem}-{attempt}.json"
-            completed = subprocess.run(
-                [*command, file, f"--junitxml={xml}"],
-                env=dict(env, PHASE621_COLLECTION_PATH=str(nodeids)),
-            )
+            if xml.exists():
+                saved = list(ET.parse(xml).getroot().iter("testsuite"))
+                returncode = int(
+                    any(
+                        int(r.attrib.get(k, 0))
+                        for r in saved
+                        for k in ("skipped", "errors", "failures")
+                    )
+                )
+            else:
+                completed = subprocess.run(
+                    [*command, file, f"--junitxml={xml}"],
+                    env=dict(env, PHASE621_COLLECTION_PATH=str(nodeids)),
+                )
+                returncode = completed.returncode
             suite = list(ET.parse(xml).getroot().iter("testsuite"))
             totals = {
                 key: sum(int(s.attrib.get(key, 0)) for s in suite)
                 for key in ("tests", "skipped", "errors", "failures")
             }
-            attempts.append({"returncode": completed.returncode, **totals})
+            attempts.append({"returncode": returncode, **totals})
             if not any(attempts[-1][k] for k in ("returncode", "skipped", "errors", "failures")):
                 break
         records[file] = attempts

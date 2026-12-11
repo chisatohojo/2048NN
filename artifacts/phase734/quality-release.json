@@ -1,0 +1,31 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/analyze_phase734.py",
+    "scripts/close_phase734.py",
+    "scripts/phase734_evaluate.py",
+    "scripts/phase734_guard.py",
+    "scripts/phase734_protection.py",
+    "scripts/phase734_protocol.py",
+    "scripts/phase734_view.py",
+    "scripts/verify_phase734.py",
+    "scripts/verify_phase734_view.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/phase734/wheel-release/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "72cb4acb72d1cd755df5d1fbdb310df2ed13c3edfb1e9704f2fef02bc9ca51e0",
+  "wheel_size": 625688,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/analyze_phase734.py": "90e069db8fd4165ae28e636386f8b9588679323e68b182b5d35d0e5c988b1e89",
+    "scripts/close_phase734.py": "1922da96b755da12b99152ab50d8e80a0158879fae93a2ef743021fafa6b7115",
+    "scripts/phase734_evaluate.py": "c7b26c92220f259fd59f7d54aef0e00857df3083866a24e143433897e653c21a",
+    "scripts/phase734_guard.py": "3524de5027b4490949d2dacf59b6262c42b112a4a72fd448fe286b1c313c62f9",
+    "scripts/phase734_protection.py": "245b4e73489f7f46a84ab6e7d2dcaa4275f995392216d44ee9a5399788e6eb90",
+    "scripts/phase734_protocol.py": "784ee486224c7cf692334cbfc8a61be8042bd412709a7b176414c85408bd4035",
+    "scripts/phase734_view.py": "855389cfc67370e4501224a532a74a862aec1c3d95777ed1fee0c4ee6353da9d",
+    "scripts/verify_phase734.py": "225eb1e168d34af7bc8ca24f2513530317e3bb2616bc002804b44f5d10e89e92",
+    "scripts/verify_phase734_view.py": "5a248fa3a1587becb7aa9e56318cc0a10840709acf655b7bfb8161d3bd572e9a"
+  }
+}
