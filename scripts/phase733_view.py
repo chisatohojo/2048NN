@@ -70,7 +70,7 @@ async function training() {
     const slots = Array.from({length:n}, (_,i) => (first+i)%row.games);
     const requests = slots.map(slot => '/api/training/game?name=' +
       encodeURIComponent(row.name) + '&slot=' + slot);
-    await mount(requests, 'training');
+    await mount(requests, 'archive');
     boardContainer.dataset.mode = String(n);
   };
   const choose = async () => {
@@ -167,7 +167,8 @@ def archive_server(plan, port):
                             {
                                 "schema_version": 1,
                                 "id": f"{name}-train-{slot}",
-                                "seed_role": "training",
+                                "seed_role": "archive",
+                                "record_role": source.get("role", "acquisition"),
                                 "seed": str(game["seed"]),
                                 "label": f"{name} #{slot + 1}; {source.get('role', 'acquisition')}; partial={game['end_reason'] == 'transition_budget'}",
                                 "generation": slot + 1,

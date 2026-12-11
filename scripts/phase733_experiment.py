@@ -707,6 +707,15 @@ def fit(b, arm):
                 if stats["transitions"] == 300000:
                     break
                 if stats["episodes"] % 100 == 0:
+                    if (
+                        not np.isfinite(w).all()
+                        or float(np.abs(w).max()) > reg["stability"]["stop_weight_max_abs"]
+                    ):
+                        monitor.alert(
+                            "stop",
+                            "weight_magnitude",
+                            {"completed_episode_count": stats["episodes"]},
+                        )
                     checkpoint(stats["transitions"])
         assert (
             agent.steps - origin["learner"]["steps"]

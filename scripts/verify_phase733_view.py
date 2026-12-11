@@ -43,6 +43,17 @@ def main():
                         "()=>document.querySelectorAll('#study-boards .card')[0]?."
                         "dataset.gameId.startsWith('phase733-B-1')"
                     )
+                    page.select_option("#study-lineage", "acquisition-0")
+                    page.select_option("#study-mode", "high")
+                    page.wait_for_function(
+                        "()=>document.querySelector('#study-replay').getAttribute('aria-busy')==='false'&&"
+                        "document.querySelector('#study-boards .card')?.dataset.gameId.startsWith('acquisition-0')"
+                    )
+                    page.click("#high-jump")
+                    page.wait_for_function(
+                        "()=>Number(document.querySelector('#study-seek').value)>0"
+                    )
+                    page.screenshot(path=str(ROOT / "arena-high-seek.png"), full_page=True)
                     assert not errors, errors
                 finally:
                     browser.close()
@@ -58,6 +69,7 @@ def main():
             "lineage_selection": True,
             "page_errors": errors,
             "new_games": 0,
+            "high_tile_before_seek": True,
         },
     )
 
