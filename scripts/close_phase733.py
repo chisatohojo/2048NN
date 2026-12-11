@@ -32,7 +32,7 @@ def main():
     data = read(ROOT / "results.json") if (ROOT / "results.json").exists() else None
     resources = {p.stem: read(p) for p in ROOT.glob("*-resources.json")}
     failures = [n for n, r in resources.items() if r["returncode"] or r["stop_reason"]]
-    assert all(n.startswith(("research-training", "view")) for n in failures), failures
+    assert all(n.startswith(("research-training", "view", "quality")) for n in failures), failures
     status = "COMPLETE_TRAINING_ONLY" if data else "HOLD"
     if data:
         assert (

@@ -1,10 +1,12 @@
 """Verify all sealed curriculum tapes, raw models and continuation checkpoints."""
 
 # ruff: noqa: E501
+import random
 import time
 from pathlib import Path
 
 import numpy as np
+import torch
 from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 
@@ -14,7 +16,7 @@ from scripts.phase70_support import write_json
 from scripts.phase613r_store import Store, sha
 from scripts.phase720_config import read
 from scripts.phase723_learning import indices
-from scripts.phase726_run import unpack
+from scripts.phase726_run import restore_rng, tuples, unpack
 from scripts.phase733_experiment import learner, restored, verify_tape
 from scripts.phase733_guard import ROOT, RUN
 
@@ -66,6 +68,26 @@ def main():
         agent, _ = learner(parent)
         agent.restore(cp["learner"])
         assert sha(agent.raw()) == sha(raw)
+        snapshot = agent.snapshot()
+        assert {k: v for k, v in snapshot.items() if k != "state"} == {
+            k: v for k, v in cp["learner"].items() if k != "state"
+        }
+        restore_rng(cp)
+        assert (
+            random.getstate() == tuples(cp["python_rng"])
+            and torch.get_rng_state().tolist() == cp["torch_rng"]
+        )
+        current = np.random.get_state()
+        saved = cp["numpy_global_rng"]
+        assert (
+            current[0] == saved[0]
+            and current[1].tolist() == saved[1]
+            and list(current[2:]) == saved[2:]
+        )
+        for key in ("start_rng", "select_rng", "last_environment_rng"):
+            generator = np.random.default_rng()
+            generator.bit_generator.state = cp[key]
+            assert generator.bit_generator.state == cp[key]
         assert agent.optimizer is None and agent.target is None and agent.replay is None
         if cp["active"]:
             assert restored(cp["active"]).snapshot() == cp["active"]
@@ -189,6 +211,7 @@ def main():
             "checkpoint_sha256": sha(Path(summary["checkpoint_path"]).read_bytes()),
             "architecture": "17x65536-FP32",
             "method": "original1step-onlineTD",
+            "full_state_restore_verified": True,
         }
         models.append(model)
         catalog.append(

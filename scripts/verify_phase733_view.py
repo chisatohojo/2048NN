@@ -46,8 +46,10 @@ def main():
                     page.select_option("#study-lineage", "acquisition-0")
                     page.select_option("#study-mode", "high")
                     page.wait_for_function(
-                        "()=>document.querySelector('#study-replay').getAttribute('aria-busy')==='false'&&"
-                        "document.querySelector('#study-boards .card')?.dataset.gameId.startsWith('acquisition-0')"
+                        "()=>document.querySelector('#study-replay')"
+                        ".getAttribute('aria-busy')==='false'&&"
+                        "document.querySelector('#study-boards .card')"
+                        "?.dataset.gameId.startsWith('acquisition-0')"
                     )
                     page.click("#high-jump")
                     page.wait_for_function(
