@@ -1,0 +1,24 @@
+{
+  "mode": "II",
+  "passed": true,
+  "training_cpu_forecast_seconds": 362.12964792310777,
+  "training_wall_forecast_seconds": 570.539668598525,
+  "acquisition_seconds": 99.04699999999956,
+  "evaluation1800_seconds": 594.2819999999974,
+  "reserves_seconds": {
+    "monitoring": 120,
+    "checkpoint_partial_save": 120,
+    "replay_statistics": 240,
+    "technical_reserve": 150,
+    "safe_stop": 150
+  },
+  "research_training_seconds": 1481.8638862537055,
+  "research_full_seconds": 2076.145886253703,
+  "phase_training_seconds": 5941.818685279048,
+  "phase_full_seconds": 6536.100685279045,
+  "postflight_hash_seconds": 2019.8627999999967,
+  "test_build_audit_seconds": 600,
+  "artifact_forecast_bytes": 1143804628,
+  "rss_forecast_bytes": 800000000,
+  "fixed_before_formal_acquisition": true
+}

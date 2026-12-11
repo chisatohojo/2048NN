@@ -83,10 +83,16 @@ def main():
         "max_rss_bytes": max(r["peak_tree_rss_bytes"] for r in resources.values()),
         "technical_games": read(ROOT / "technical-audit.json")["technical_acquisition_games"] + 1,
         "technical_partial_episodes": 1,
-        "formal_training_games": sum(r["games"] for r in data["training"].values())
+        "formal_training_episodes": sum(r["games"] for r in data["training"].values())
         if data
         else None,
         "formal_training_transitions": formal_transitions,
+        "normal_start_episodes": sum(r["normal_episodes"] for r in data["training"].values())
+        if data
+        else None,
+        "high_start_episodes": sum(r["high_episodes"] for r in data["training"].values())
+        if data
+        else None,
         "formal_acquisition_games": pools["acquisition_games"] if pools else 0,
         "formal_evaluation_games": 0,
     }

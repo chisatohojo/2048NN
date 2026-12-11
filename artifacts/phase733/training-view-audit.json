@@ -1,0 +1,13 @@
+{
+  "models": 9,
+  "modes": [
+    1,
+    4,
+    8
+  ],
+  "training_only": true,
+  "lineage_selection": true,
+  "page_errors": [],
+  "new_games": 0,
+  "high_tile_before_seek": true
+}
