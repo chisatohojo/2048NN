@@ -111,6 +111,10 @@ def main():
         counts = np.zeros((17, 65536), np.uint32)
         draws = []
         partials = 0
+        start_check = np.random.default_rng(reg["blocks"][str(b)]["start_draw"])
+        pool_check = np.random.default_rng(reg["blocks"][str(b)]["pool_draw"])
+        pool_size = len(read(RUN / "acquisition" / f"lineage-{b}" / "pool.json")["pool"])
+        ordinals = {"normal": 0, "high": 0}
         for ref, row in Store(folder / "games").iter_records():
             assert ref["index"] == len(scores)
             after = verify_tape(row)
@@ -118,7 +122,13 @@ def main():
             updates = row["updates"]
             assert len(updates) == len(after)
             assert row["role"] in role_data
+            if summary["arm"] == "B":
+                assert row["start_draw"] == float(start_check.random())
+            seed_kind = "normal" if row["role"] == "normal" else "high_environment"
+            assert g["seed"] == reg["blocks"][str(b)][seed_kind] + ordinals[row["role"]]
+            ordinals[row["role"]] += 1
             if row["role"] == "high":
+                assert row["pool_index"] == int(pool_check.integers(pool_size))
                 p = read(RUN / "acquisition" / f"lineage-{b}" / "pool.json")["pool"][
                     row["pool_index"]
                 ]
@@ -153,6 +163,10 @@ def main():
             partials += g["end_reason"] == "transition_budget"
             replays += 1
         assert sum(r["transitions"] for r in role_data.values()) == 300000
+        assert (
+            start_check.bit_generator.state == cp["start_rng"]
+            and pool_check.bit_generator.state == cp["select_rng"]
+        )
         assert np.array_equal(newhits - initial_hits, counts)
         assert (
             role_data["normal"]["transitions"] == summary["normal_transitions"]

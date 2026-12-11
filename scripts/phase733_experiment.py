@@ -463,6 +463,8 @@ def acquire():
                             pool.append(
                                 {
                                     "board": pre[i].tolist(),
+                                    "board_encoding": "tile exponent int8, 0 is empty",
+                                    "tile_board": tiles(pre[i]),
                                     "board_sha256": digest,
                                     "lineage": b,
                                     "source_model_sha256": p["model_sha256"],
