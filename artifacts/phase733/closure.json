@@ -1,0 +1,51 @@
+{
+  "baseline": "98036e05c6d7aade5cc9f176fb91fa951a518138",
+  "status": "COMPLETE_TRAINING_ONLY",
+  "mode": "II",
+  "research_seconds": 379.49800000000687,
+  "phase_seconds": 3753.7007586956024,
+  "recorded_cpu_seconds": 235.8125,
+  "cpu_scope": "Saved acquisition and learner process intervals plus saved analysis; technical and validation CPU unknown",
+  "artifact_bytes": 927637421,
+  "max_rss_bytes": 697114624,
+  "technical_games": 2,
+  "technical_partial_episodes": 1,
+  "formal_training_episodes": 5326,
+  "formal_training_transitions": 1800000,
+  "normal_start_episodes": 5071,
+  "high_start_episodes": 255,
+  "formal_acquisition_games": 300,
+  "formal_evaluation_games": 0,
+  "old_assets": {
+    "unique_files": 708122,
+    "additional_files": 1065,
+    "manifest_sha256": "dfaf45af89ad62d58136436c0e030a8afa76179a0bc8e906133f6d3f9b7cc621",
+    "unchanged": true
+  },
+  "new_independent_evaluation_games": 0,
+  "models_frozen": 6,
+  "complete_final_checkpoints": 6,
+  "acquisition_replays_verified": 300,
+  "training_replays_verified": 5326,
+  "technical_full_games": 2,
+  "technical_partial_episode_transitions": 1,
+  "quality_source_sha256": {
+    "scripts/analyze_phase733.py": "d4fbbd48ac8893b3c8159f28733c50158b589586f7830ca2c3a3187e6f5a9a85",
+    "scripts/close_phase733.py": "57f4d9297f2a85934e9b5b35756581d0e274cbb65df48625b7268de801c7bd7d",
+    "scripts/phase733_archive.py": "ba2e43c7e1a15c114ab8feac85c296e7715721c58c6e9b7f58515af1918396dd",
+    "scripts/phase733_experiment.py": "df195ed3b22de8cff57096dc24aa70724999a51607c006a688cdb8d172e33a5f",
+    "scripts/phase733_guard.py": "fed3aeea233fcd414e00e9bb5e283be9957301e111e076f728af4144da94958d",
+    "scripts/phase733_partial_check.py": "1bf29948f399b47a20afb65f73c99c6bc13dd3350d5f78bada26a2411306af7d",
+    "scripts/phase733_protection.py": "c8e0ec103864bf294a75d533807afd5f34a75d0936d031a4e64a5c63ae158e8d",
+    "scripts/phase733_view.py": "13b1f79b83c36c369eec1590a0817f724265bb07001073fe092587b125735dd2",
+    "scripts/verify_phase733.py": "0c9178c24655c05aace4cc951842062293c8f1bdd69a69c3c7a8429c03e7a545",
+    "scripts/verify_phase733_view.py": "796fdef0e5d1b869b4a10762d8acdad5b87d527b9c83c40c2949d7854576d73c"
+  },
+  "failed_attempts": [
+    "quality-archive-resources"
+  ],
+  "partial_states": [],
+  "phase734_started": false,
+  "push_performed": false,
+  "report_sha256": "76113753f3fdd45b94522ff72c99c1c03ac1140c7e648acde338920b068ee422"
+}
