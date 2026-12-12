@@ -1,0 +1,741 @@
+{
+  "baseline": 666,
+  "tests": 681,
+  "files": 74,
+  "new_nodeids": [
+    "tests/test_cinema.py::test_animation_does_not_merge_newly_created_tile_twice",
+    "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[0]",
+    "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[1]",
+    "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[2]",
+    "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[3]",
+    "tests/test_cinema.py::test_archive_server_rejects_cross_host_and_unknown_paths[False]",
+    "tests/test_cinema.py::test_archive_server_rejects_cross_host_and_unknown_paths[True]",
+    "tests/test_cinema.py::test_frozen_gameplay_cannot_be_presented_as_learning[depth-1]",
+    "tests/test_cinema.py::test_frozen_gameplay_cannot_be_presented_as_learning[updates_enabled-True]",
+    "tests/test_cinema.py::test_goal_detection_never_uses_score_as_evidence",
+    "tests/test_cinema.py::test_hidden_lineage_switch_is_rejected",
+    "tests/test_cinema.py::test_learning_chronology_cannot_go_backwards",
+    "tests/test_cinema.py::test_learning_curves_use_all_real_scores_not_only_the_selected_clips",
+    "tests/test_cinema.py::test_recorded_goal_is_required",
+    "tests/test_cinema.py::test_stops_at_first_goal_instead_of_continuing_for_a_better_score"
+  ],
+  "baseline_preserved": true,
+  "collected_nodeids_exact_match": true,
+  "omitted": 0,
+  "duplicate": 0,
+  "legacy_timed_attempts": [
+    {
+      "returncode": 1,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 1
+    },
+    {
+      "returncode": 1,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 1
+    },
+    {
+      "returncode": 0,
+      "tests": 14,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    }
+  ],
+  "suites": {
+    "tests/test_phase52.py": [
+      {
+        "returncode": 1,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 1
+      },
+      {
+        "returncode": 1,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 1
+      },
+      {
+        "returncode": 0,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_cinema.py": [
+      {
+        "returncode": 0,
+        "tests": 15,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_dqn.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_env.py": [
+      {
+        "returncode": 0,
+        "tests": 20,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_evaluation.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_original_parity.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase11_audit.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase11_diagnostics.py": [
+      {
+        "returncode": 0,
+        "tests": 6,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase11_masked.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase12.py": [
+      {
+        "returncode": 0,
+        "tests": 18,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase13.py": [
+      {
+        "returncode": 0,
+        "tests": 19,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase14.py": [
+      {
+        "returncode": 0,
+        "tests": 31,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase2.py": [
+      {
+        "returncode": 0,
+        "tests": 29,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3a.py": [
+      {
+        "returncode": 0,
+        "tests": 22,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3b.py": [
+      {
+        "returncode": 0,
+        "tests": 23,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3c.py": [
+      {
+        "returncode": 0,
+        "tests": 37,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3d.py": [
+      {
+        "returncode": 0,
+        "tests": 26,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3e.py": [
+      {
+        "returncode": 0,
+        "tests": 18,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3f.py": [
+      {
+        "returncode": 0,
+        "tests": 19,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase3g.py": [
+      {
+        "returncode": 0,
+        "tests": 15,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase4.py": [
+      {
+        "returncode": 0,
+        "tests": 12,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase5.py": [
+      {
+        "returncode": 0,
+        "tests": 12,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase51.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase6.py": [
+      {
+        "returncode": 0,
+        "tests": 17,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase61.py": [
+      {
+        "returncode": 0,
+        "tests": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase610.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase610_resume.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase611.py": [
+      {
+        "returncode": 0,
+        "tests": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase611_post.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase612_arena.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase612_resume.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase613.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase613r.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase614.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase615.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase616.py": [
+      {
+        "returncode": 0,
+        "tests": 9,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase616r.py": [
+      {
+        "returncode": 0,
+        "tests": 11,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase617.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase618.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase618_portable.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase619.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase62.py": [
+      {
+        "returncode": 0,
+        "tests": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase620.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase621.py": [
+      {
+        "returncode": 0,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase63.py": [
+      {
+        "returncode": 0,
+        "tests": 7,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase64.py": [
+      {
+        "returncode": 0,
+        "tests": 9,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase65.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase66.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase67.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase68.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase68_analysis.py": [
+      {
+        "returncode": 0,
+        "tests": 1,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase68_compatibility.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase69.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase71.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase710.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase711.py": [
+      {
+        "returncode": 0,
+        "tests": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase712.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase713.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase714.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase715.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase716.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase717.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase719.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase72.py": [
+      {
+        "returncode": 0,
+        "tests": 8,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase720.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase73.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase74.py": [
+      {
+        "returncode": 0,
+        "tests": 6,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase75.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase76.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase77.py": [
+      {
+        "returncode": 0,
+        "tests": 5,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase78.py": [
+      {
+        "returncode": 0,
+        "tests": 4,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_phase79.py": [
+      {
+        "returncode": 0,
+        "tests": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_rules.py": [
+      {
+        "returncode": 0,
+        "tests": 15,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "tests/test_training_wrapper.py": [
+      {
+        "returncode": 0,
+        "tests": 34,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ]
+  },
+  "source_sha256": {
+    "src/learning_2048/cinema/media.py": "b48fc831ea953170e535c243cf29c353f31f6f3fcc64e97c7dfa094b58cc193b",
+    "src/learning_2048/cinema/server.py": "a7c40ecec3553848d7703f10d5dd1ab3eb93aa7085116e77f401f24b83d2d103",
+    "src/learning_2048/cinema/story.py": "4591bcafa8198e269b3a5794323501bf1d8cfb7a409ec81e438d1d8ed35f378e",
+    "src/learning_2048/cinema/__init__.py": "8365d3168bef8e34e185f2551c7cd74742cc85b08db68f4839478b4a27d781e3",
+    "src/learning_2048/cinema/__main__.py": "ce2c2735d23ff27bbdea6ba8f9b4c2a65ad6af5dd6d9d3bc42b25d15af091091",
+    "src/learning_2048/cinema/static/cinema.js": "c46841aa3a534a9db6c97ae1175281da6ec4bd1d4211f7672fd3fd087925efd3",
+    "src/learning_2048/cinema/static/index.html": "74e8cade3a5cf5b62d98e334ae1820da1bc3c912f0c67fe178bebbac9552b0c6",
+    "tests/test_cinema.py": "28edb9eda83cbe2bd41dd63c03a656e93e67a3c97976c4607767e4bc5e6f0bf8"
+  }
+}

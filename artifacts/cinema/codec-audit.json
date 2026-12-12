@@ -1,0 +1,9 @@
+{
+  "mime": "video/mp4;codecs=vp9,opus",
+  "width": 1920,
+  "height": 1080,
+  "bytes": 310174,
+  "contains_avc1": false,
+  "contains_mp4a": false,
+  "scope": "Two-second opening-only codec probe, not the completed movie"
+}

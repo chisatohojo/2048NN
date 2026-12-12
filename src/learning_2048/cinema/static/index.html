@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2048 · THE LEARNING JOURNEY · CINEMA</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080d16;color:#e7f3ff;font-family:Segoe UI,Meiryo,sans-serif}body{display:grid;place-items:center}canvas{display:block;width:min(100vw,177.77778vh);height:min(100vh,56.25vw);background:#080d16}body.playing,body.playing canvas{cursor:none}#controls{position:fixed;z-index:4;inset:auto 28px 24px 28px;padding:22px;background:#101c2df2;border:1px solid #35566a;border-radius:14px;box-shadow:0 8px 40px #0008;display:flex;gap:14px;align-items:center;flex-wrap:wrap}body.playing #controls{display:none}button,select,input{font:inherit;color:#e7f3ff;background:#1c3048;border:1px solid #41647b;border-radius:7px;padding:11px 15px}button{cursor:pointer}button.primary{background:#57e4c4;color:#07271e;font-weight:800}button.record{background:#fcbb6a;color:#30200a;font-weight:800}button:disabled{opacity:.4}#status{flex:1;font-size:13px;color:#9bb8cb;min-width:260px}label{font-size:13px}#bgm{max-width:220px}#volume{width:90px}#error{color:#ffb095}a{color:#76dec5}
+</style></head><body>
+<canvas id="film" width="1920" height="1080" aria-label="Authentic 2048 AI learning film"></canvas>
+<div id="controls"><button id="play" class="primary" disabled>▶ CINEMA 開始</button><button id="record" class="record" disabled>● 録画して開始</button><select id="language" aria-label="Language"><option value="ja">日本語</option><option value="en">English</option></select><label><input type="checkbox" id="sound" checked> SFX</label><label>音量 <input type="range" id="volume" min="0" max="1" step="0.01" value="0.24"></label><label>自作・許諾済みBGM <input type="file" id="bgm" accept="audio/*"></label><span id="status">実記録を読み込み中…</span><span id="error" role="alert"></span></div>
+<script src="/cinema.js"></script></body></html>

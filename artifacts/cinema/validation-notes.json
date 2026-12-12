@@ -1,0 +1,12 @@
+{
+  "legacy_browser_timing": {
+    "test": "tests/test_phase52.py::test_browser_finishes_highlight_before_endless_next_cycle",
+    "first_two_attempts": "9000ms deadline timeout during concurrent H264 encoding",
+    "third_suite": "14 passed in 21.59 seconds after encoder scheduling pause",
+    "test_conditions_changed": false,
+    "encoder_paused_seconds": 45,
+    "encoder_priority_after_pause": "idle",
+    "all_intervals_remain_in_cumulative_wall_budget": true
+  },
+  "final_renderer_checks": "Japanese and English 1920x1080, real zero-update initial state and real 4096 ending; no page errors"
+}

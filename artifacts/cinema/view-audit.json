@@ -1,0 +1,25 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "source_goal_verified": true,
+  "untrained_zero_updates": true,
+  "languages": [
+    "ja",
+    "en"
+  ],
+  "new_games": 0,
+  "errors": [],
+  "times": {
+    "untrained": 10,
+    "learning": 184.52000000000004,
+    "goal": 476.7699999999988,
+    "ending": 492.7699999999988
+  },
+  "duration": 493.7699999999988,
+  "mime": [
+    "video/mp4",
+    "video/webm;codecs=vp8,opus"
+  ]
+}

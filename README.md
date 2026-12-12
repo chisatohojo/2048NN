@@ -1722,3 +1722,20 @@ GAおよび第一世代の共通seedリプレイを確認できます。
 
 「歴代記録」から2048・4096以上の到達ゲームを開けます。
 [Phase 7.11 報告書](docs/phase711-report.md)
+
+
+## CINEMA MODE / FINAL
+
+A read-only, automatic 1920x1080 film of genuine N-Tuple learning and its recorded 4096 merge. No new training or evaluation is required.
+
+```powershell
+.venv/Scripts/python -m learning_2048.cinema
+```
+
+Open http://127.0.0.1:18800 and click Play or Record.
+
+```powershell
+.venv/Scripts/python -m learning_2048.cinema --export runs/cinema/my-film.mp4
+```
+
+The automatic exporter uses the local verified FFmpeg encoder when available for H.264/AAC, 1080p60 output. Browser-only recording remains available. See [CINEMA instructions and provenance](docs/cinema-mode.md). Existing research and EVOLUTION ARENA defaults remain unchanged.

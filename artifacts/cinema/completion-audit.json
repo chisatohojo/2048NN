@@ -1,0 +1,566 @@
+{
+  "status": "COMPLETE",
+  "baseline": "49a65084aceeb6c01084d665aced171c47aec010",
+  "old_assets": {
+    "unique_files": 742772,
+    "additional_files": 17321,
+    "manifest_sha256": "b5e0fd7d4f880f8cc0954eb6789644cb41eeb37668c9616f713291c8ceba9ce1",
+    "unchanged": true
+  },
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "new_diagnostic_games": 0,
+  "research_seconds": 1085.1570000000065,
+  "phase_seconds": 4188.119305610657,
+  "artifact_bytes": 813252833,
+  "quality": {
+    "lint": true,
+    "changed_python": [
+      "scripts/build_cinema.py",
+      "scripts/cinema_guard.py",
+      "scripts/cinema_protection.py",
+      "scripts/close_cinema.py",
+      "scripts/probe_cinema_codec.py",
+      "scripts/verify_cinema.py",
+      "scripts/verify_cinema_view.py",
+      "src/learning_2048/cinema/__init__.py",
+      "src/learning_2048/cinema/__main__.py",
+      "src/learning_2048/cinema/media.py",
+      "src/learning_2048/cinema/server.py",
+      "src/learning_2048/cinema/story.py",
+      "tests/test_cinema.py"
+    ],
+    "legacy_format_findings": 67,
+    "new_format_findings": 0,
+    "wheel": "runs/cinema/wheel-handoff/learning_2048-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "377b34acdc118d57d5099df848a57024c3668a4e2940d7db065449f87190d049",
+    "wheel_size": 642068,
+    "package_and_replay_bytes_verified": true,
+    "source_sha256": {
+      "scripts/build_cinema.py": "876e65ff10a25f7b1ea398fc82b39ccc8d5462277c9bb462c7b8870b86cb805e",
+      "scripts/cinema_guard.py": "e475f59c1ab523150d72950dbb1271efb43407c07593b616d9dbabc215cf17ca",
+      "scripts/cinema_protection.py": "d7a27517d1190d5b9e86078928ba0afe2e54288e3a0418274bccebce47d08bf2",
+      "scripts/close_cinema.py": "515343e6dd1c59553c5faaf5bc4402acbb6550f42025656771e75b11ea6baf57",
+      "scripts/probe_cinema_codec.py": "83b0ff181e4d633e85e1bbbd9d74491b7f4f0763eb2dee2a2186995d94e90885",
+      "scripts/verify_cinema.py": "055390b87df05aec6fc4b652e080cf67604650b72cb3bab98361e273991a08fb",
+      "scripts/verify_cinema_view.py": "20fd2d68eb9b7cd5ccbe68f3867c45eab5178f47a0260b4d63c1632f00e78f65",
+      "src/learning_2048/cinema/__init__.py": "8365d3168bef8e34e185f2551c7cd74742cc85b08db68f4839478b4a27d781e3",
+      "src/learning_2048/cinema/__main__.py": "ce2c2735d23ff27bbdea6ba8f9b4c2a65ad6af5dd6d9d3bc42b25d15af091091",
+      "src/learning_2048/cinema/media.py": "b48fc831ea953170e535c243cf29c353f31f6f3fcc64e97c7dfa094b58cc193b",
+      "src/learning_2048/cinema/server.py": "a7c40ecec3553848d7703f10d5dd1ab3eb93aa7085116e77f401f24b83d2d103",
+      "src/learning_2048/cinema/story.py": "4591bcafa8198e269b3a5794323501bf1d8cfb7a409ec81e438d1d8ed35f378e",
+      "tests/test_cinema.py": "28edb9eda83cbe2bd41dd63c03a656e93e67a3c97976c4607767e4bc5e6f0bf8"
+    }
+  },
+  "tests": {
+    "baseline": 666,
+    "tests": 681,
+    "files": 74,
+    "new_nodeids": [
+      "tests/test_cinema.py::test_animation_does_not_merge_newly_created_tile_twice",
+      "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[0]",
+      "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[1]",
+      "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[2]",
+      "tests/test_cinema.py::test_animation_paths_preserve_every_original_tile[3]",
+      "tests/test_cinema.py::test_archive_server_rejects_cross_host_and_unknown_paths[False]",
+      "tests/test_cinema.py::test_archive_server_rejects_cross_host_and_unknown_paths[True]",
+      "tests/test_cinema.py::test_frozen_gameplay_cannot_be_presented_as_learning[depth-1]",
+      "tests/test_cinema.py::test_frozen_gameplay_cannot_be_presented_as_learning[updates_enabled-True]",
+      "tests/test_cinema.py::test_goal_detection_never_uses_score_as_evidence",
+      "tests/test_cinema.py::test_hidden_lineage_switch_is_rejected",
+      "tests/test_cinema.py::test_learning_chronology_cannot_go_backwards",
+      "tests/test_cinema.py::test_learning_curves_use_all_real_scores_not_only_the_selected_clips",
+      "tests/test_cinema.py::test_recorded_goal_is_required",
+      "tests/test_cinema.py::test_stops_at_first_goal_instead_of_continuing_for_a_better_score"
+    ],
+    "baseline_preserved": true,
+    "collected_nodeids_exact_match": true,
+    "omitted": 0,
+    "duplicate": 0,
+    "legacy_timed_attempts": [
+      {
+        "returncode": 1,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 1
+      },
+      {
+        "returncode": 1,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 1
+      },
+      {
+        "returncode": 0,
+        "tests": 14,
+        "skipped": 0,
+        "errors": 0,
+        "failures": 0
+      }
+    ],
+    "source_sha256": {
+      "src/learning_2048/cinema/media.py": "b48fc831ea953170e535c243cf29c353f31f6f3fcc64e97c7dfa094b58cc193b",
+      "src/learning_2048/cinema/server.py": "a7c40ecec3553848d7703f10d5dd1ab3eb93aa7085116e77f401f24b83d2d103",
+      "src/learning_2048/cinema/story.py": "4591bcafa8198e269b3a5794323501bf1d8cfb7a409ec81e438d1d8ed35f378e",
+      "src/learning_2048/cinema/__init__.py": "8365d3168bef8e34e185f2551c7cd74742cc85b08db68f4839478b4a27d781e3",
+      "src/learning_2048/cinema/__main__.py": "ce2c2735d23ff27bbdea6ba8f9b4c2a65ad6af5dd6d9d3bc42b25d15af091091",
+      "src/learning_2048/cinema/static/cinema.js": "c46841aa3a534a9db6c97ae1175281da6ec4bd1d4211f7672fd3fd087925efd3",
+      "src/learning_2048/cinema/static/index.html": "74e8cade3a5cf5b62d98e334ae1820da1bc3c912f0c67fe178bebbac9552b0c6",
+      "tests/test_cinema.py": "28edb9eda83cbe2bd41dd63c03a656e93e67a3c97976c4607767e4bc5e6f0bf8"
+    }
+  },
+  "report_sha256": "d0d61d89b4091327d1b69d60e47d00ac9716d6e66680e8b43dc575080346e489",
+  "resources": {
+    "protection-after": {
+      "returncode": 0,
+      "seconds": 2049.9839999999967,
+      "peak_tree_rss_bytes": 200708096,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "protection-before": {
+      "returncode": 0,
+      "seconds": 1851.484999999986,
+      "peak_tree_rss_bytes": 200073216,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "quality-final": {
+      "returncode": 0,
+      "seconds": 15.35999999998603,
+      "peak_tree_rss_bytes": 89317376,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "quality-handoff": {
+      "returncode": 0,
+      "seconds": 4.48399999999674,
+      "peak_tree_rss_bytes": 89686016,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "quality-sealed": {
+      "returncode": 0,
+      "seconds": 5.85999999998603,
+      "peak_tree_rss_bytes": 89452544,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-codec-confirmed": {
+      "returncode": 0,
+      "seconds": 4.609000000025844,
+      "peak_tree_rss_bytes": 772022272,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-codec": {
+      "returncode": 1,
+      "seconds": 4.844000000011874,
+      "peak_tree_rss_bytes": 795455488,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-materials-recovered": {
+      "returncode": 0,
+      "seconds": 28.921999999991385,
+      "peak_tree_rss_bytes": 368263168,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-materials": {
+      "returncode": 1,
+      "seconds": 169.125,
+      "peak_tree_rss_bytes": 255324160,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-output-check": {
+      "returncode": 0,
+      "seconds": 1.0940000000118744,
+      "peak_tree_rss_bytes": 55074816,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-video-final": {
+      "returncode": 0,
+      "seconds": 810.7029999999795,
+      "peak_tree_rss_bytes": 1004240896,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "research-video": {
+      "returncode": 15,
+      "seconds": 65.85999999998603,
+      "peak_tree_rss_bytes": 816390144,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "tests-final": {
+      "returncode": 0,
+      "seconds": 501.39099999997416,
+      "peak_tree_rss_bytes": 692334592,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "tests": {
+      "returncode": 0,
+      "seconds": 526.1719999999914,
+      "peak_tree_rss_bytes": 697802752,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view-bounded": {
+      "returncode": 0,
+      "seconds": 8.15600000001723,
+      "peak_tree_rss_bytes": 1073680384,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view-confirmed": {
+      "returncode": 15,
+      "seconds": 7.405999999988126,
+      "peak_tree_rss_bytes": 1084358656,
+      "stop_reason": "Process tree RSS > 1 GiB",
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view-final": {
+      "returncode": 15,
+      "seconds": 12.203000000008615,
+      "peak_tree_rss_bytes": 1088532480,
+      "stop_reason": "Process tree RSS > 1 GiB",
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view-profile": {
+      "returncode": 15,
+      "seconds": 7.75,
+      "peak_tree_rss_bytes": 1087541248,
+      "stop_reason": "Process tree RSS > 1 GiB",
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view-release": {
+      "returncode": 0,
+      "seconds": 15.03100000001723,
+      "peak_tree_rss_bytes": 476860416,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view": {
+      "returncode": 1,
+      "seconds": 6.812000000005355,
+      "peak_tree_rss_bytes": 375545856,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "view-verified": {
+      "returncode": 0,
+      "seconds": 2.6559999999881256,
+      "peak_tree_rss_bytes": 466501632,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        0,
+        1
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    }
+  },
+  "video_sha256": "0b3ec5aacebaaae715ab2dcdbbad85535f7d1a43630eb7a37f49461ec0c8872c",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps_target": 60,
+    "rendered_frames": 29198,
+    "wall_seconds": 493.780599999994,
+    "measured_render_fps": 59.131513240595886,
+    "film_duration_seconds": 493.7699999999988,
+    "goal_reached": true,
+    "goal_step": 2004,
+    "goal_score": 46356,
+    "main_lineage": 0,
+    "automatic_stop": true,
+    "new_training_games": 0,
+    "new_evaluation_games": 0,
+    "mime_type": "video/mp4;codecs=vp9,opus",
+    "output_bytes": 208670399,
+    "archive_sha256": "a039d24b50508352827091fbcd7638d58aa2ecd3f9c65b1d56eb75d5645e5020",
+    "renderer_sha256": "c46841aa3a534a9db6c97ae1175281da6ec4bd1d4211f7672fd3fd087925efd3",
+    "output": "runs\\cinema\\2048-final.mp4",
+    "page_errors": [],
+    "h264_output": {
+      "verified_by_ffprobe": true,
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "Constrained Baseline",
+            "level": 42,
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "mime_codec_string": "avc1.42c02a",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "has_b_frames": 0,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "smpte170m",
+            "color_transfer": "smpte170m",
+            "color_primaries": "smpte170m",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "60/1",
+            "avg_frame_rate": "60/1",
+            "time_base": "1/15360",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 7584256,
+            "duration": "493.766667",
+            "bit_rate": "2576519",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "29626",
+            "extradata_size": 43,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler",
+              "encoder": "Lavc63.24.100 libx264"
+            }
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "mime_codec_string": "mp4a.40.2",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "seek_preroll": 1024,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 2876,
+            "start_time": "0.059917",
+            "duration_ts": 22892609,
+            "duration": "476.929354",
+            "bit_rate": "10075",
+            "nb_frames": "4883",
+            "extradata_size": 5,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler"
+            }
+          }
+        ],
+        "format": {
+          "filename": "runs\\cinema\\2048-final.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "493.766667",
+          "size": "159867096",
+          "bit_rate": "2590164",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf63.16.100"
+          }
+        }
+      },
+      "render_vs_output": "CFR60 encoding may repeat frames; actual browser rendering rate is reported separately"
+    },
+    "transcode_seconds": 309.3000416000141,
+    "capture": "runs\\cinema\\2048-final-capture.mp4",
+    "final_bytes": 159867096
+  },
+  "phase736_started": false,
+  "push_performed": false,
+  "youtube_posted": false,
+  "commit_clean_proof": "runs/cinema/terminal-proof.json",
+  "git_head_before_commit": "49a65084aceeb6c01084d665aced171c47aec010"
+}
