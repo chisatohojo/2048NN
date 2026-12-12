@@ -1,0 +1,50 @@
+[
+  {
+    "start": 0.0,
+    "duration": 1.7,
+    "source_scene": "opening",
+    "planned": true
+  },
+  {
+    "start": 2.5,
+    "duration": 1.2,
+    "source_scene": "untrained",
+    "planned": true
+  },
+  {
+    "start": 140.866667,
+    "duration": 1.0,
+    "source_scene": "frozen",
+    "planned": true
+  },
+  {
+    "start": 406.25,
+    "duration": 1.016667,
+    "source_scene": "attack",
+    "planned": true
+  },
+  {
+    "start": 407.266667,
+    "duration": 1.066667,
+    "source_scene": "goal",
+    "planned": true
+  },
+  {
+    "start": 408.333333,
+    "duration": 2.55,
+    "source_scene": "goal",
+    "planned": true
+  },
+  {
+    "start": 410.883333,
+    "duration": 1.7,
+    "source_scene": "goal",
+    "planned": true
+  },
+  {
+    "start": 413.266667,
+    "duration": 2.716667,
+    "source_scene": "ending",
+    "planned": true
+  }
+]

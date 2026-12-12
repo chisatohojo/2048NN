@@ -1,0 +1,19 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/cinema_release.py",
+    "scripts/cinema_release_guard.py",
+    "tests/test_cinema_release.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/cinema-release/validation/wheel-release-final/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "c6679423d7e54e4662e543bf6a05601768b4798a8a5e0e889a5aa2e28145d942",
+  "wheel_size": 645125,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/cinema_release.py": "f5263e875ba7a33f6f526beffcdaa820fa44176fefe0493f2a14b4d63ddcc3bb",
+    "scripts/cinema_release_guard.py": "be84989f57f39cf0590bb7024bbbbe87b8223dd32477525905f4ae6164ac5eaf",
+    "tests/test_cinema_release.py": "40a70685724dc063369f0f0f13dbd3467e982bf40567bbc3c85daf38baf68efa"
+  }
+}

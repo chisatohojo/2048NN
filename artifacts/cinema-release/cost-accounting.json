@@ -1,0 +1,223 @@
+{
+  "prior_completed_repair_audit": "artifacts/cinema-fix/completion-audit.json",
+  "prior_cumulative_generation_research_seconds": 2612.2350000000442,
+  "production_phase_processing_seconds": 936.9314289093018,
+  "inactive_pause_seconds": 4708.528242826462,
+  "production_resource_intervals": {
+    "audio-balanced-resources.json": {
+      "returncode": 0,
+      "seconds": 1.514999999984866,
+      "peak_tree_rss_bytes": 350973952,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "audio-remux-resources.json": {
+      "returncode": 0,
+      "seconds": 4.922000000020489,
+      "peak_tree_rss_bytes": 43671552,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "audio-review-resources.json": {
+      "returncode": 0,
+      "seconds": 0.9059999999881256,
+      "peak_tree_rss_bytes": 279486464,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "balance-remux-resources.json": {
+      "returncode": 0,
+      "seconds": 5.765999999974156,
+      "peak_tree_rss_bytes": 29229056,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "balance-resources.json": {
+      "returncode": 0,
+      "seconds": 0.9840000000258442,
+      "peak_tree_rss_bytes": 341299200,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "final-unit-resources.json": {
+      "returncode": 0,
+      "seconds": 0.6089999999967404,
+      "peak_tree_rss_bytes": 42233856,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "player-final-resources.json": {
+      "returncode": 0,
+      "seconds": 19.078000000008615,
+      "peak_tree_rss_bytes": 794574848,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "player-release-final-resources.json": {
+      "returncode": 0,
+      "seconds": 10.672000000020489,
+      "peak_tree_rss_bytes": 796123136,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "player-resources.json": {
+      "returncode": 2,
+      "seconds": 0.2659999999741558,
+      "peak_tree_rss_bytes": 3436544,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "quality-final-resources.json": {
+      "returncode": 0,
+      "seconds": 2.7810000000172295,
+      "peak_tree_rss_bytes": 89620480,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "quality-resources.json": {
+      "returncode": 0,
+      "seconds": 4.48399999999674,
+      "peak_tree_rss_bytes": 88842240,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "render-resources.json": {
+      "returncode": 0,
+      "seconds": 77.32799999997951,
+      "peak_tree_rss_bytes": 531390464,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "tests-resources.json": {
+      "returncode": 0,
+      "seconds": 371.3280000000086,
+      "peak_tree_rss_bytes": 697016320,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "verify-balanced-resources.json": {
+      "returncode": 0,
+      "seconds": 52.25,
+      "peak_tree_rss_bytes": 97800192,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "verify-final-resources.json": {
+      "returncode": 0,
+      "seconds": 46.655999999988126,
+      "peak_tree_rss_bytes": 97861632,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    },
+    "verify-resources.json": {
+      "returncode": 1,
+      "seconds": 18.10899999999674,
+      "peak_tree_rss_bytes": 56381440,
+      "stop_reason": null,
+      "numeric_threads": 1,
+      "cpu_affinity": [
+        2,
+        4
+      ],
+      "rss_interval_seconds": 0.25,
+      "artifact_check_interval_seconds": 10
+    }
+  },
+  "production_artifact_bytes": 953338480,
+  "CPU_seconds": null,
+  "CPU_scope": "Unmeasured CPU remains unknown; resource records contain elapsed time",
+  "new_training_games": 0,
+  "new_evaluation_games": 0,
+  "current_generation_seconds": 89.0,
+  "cumulative_accounted_generation_seconds": 2701.2350000000442
+}

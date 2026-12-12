@@ -1743,3 +1743,8 @@ The automatic exporter uses the local verified FFmpeg encoder when available for
 MP4 export now renders every frame offline at exactly `frame / 60`, with audio on
 the same timeline. The corrected full film is `runs/cinema/2048-final-fixed.mp4`.
 The original MP4 is retained. Browser RECORD and OBS remain live recording options.
+
+The final presentation release is `runs/cinema/2048-final-release.mp4` (7:05.267):
+four-second introduction, 0.75-second learning cards, and an original CC0 electronic
+score mixed beneath the effects. [Release notes](docs/cinema-release.md) /
+[music source and license](docs/cinema-release-music.md).
