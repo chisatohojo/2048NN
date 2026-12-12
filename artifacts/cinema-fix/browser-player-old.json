@@ -1,0 +1,34 @@
+{
+  "player": "Installed Windows Chrome video player",
+  "confirmed": true,
+  "positions": [
+    {
+      "seek": 2,
+      "time": 3.173929,
+      "decoded": 157,
+      "error": null,
+      "paused": false
+    },
+    {
+      "seek": 246,
+      "time": 247.165678,
+      "decoded": 242,
+      "error": null,
+      "paused": false
+    },
+    {
+      "seek": 477,
+      "time": 478.174514,
+      "decoded": 352,
+      "error": null,
+      "paused": false
+    },
+    {
+      "seek": 487,
+      "time": 488.17717,
+      "decoded": 447,
+      "error": null,
+      "paused": false
+    }
+  ]
+}

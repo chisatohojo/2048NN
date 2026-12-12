@@ -1,0 +1,11 @@
+{
+  "confirmed": true,
+  "goal_segment_seconds": [
+    475,
+    476
+  ],
+  "best_lag_samples": 0,
+  "lag_seconds": 0.0,
+  "correlation": 0.999996870538236,
+  "method": "Decoded final AAC vs frame-clock source PCM, +/-2ms lag search"
+}

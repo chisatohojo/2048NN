@@ -1739,3 +1739,7 @@ Open http://127.0.0.1:18800 and click Play or Record.
 ```
 
 The automatic exporter uses the local verified FFmpeg encoder when available for H.264/AAC, 1080p60 output. Browser-only recording remains available. See [CINEMA instructions and provenance](docs/cinema-mode.md). Existing research and EVOLUTION ARENA defaults remain unchanged.
+
+MP4 export now renders every frame offline at exactly `frame / 60`, with audio on
+the same timeline. The corrected full film is `runs/cinema/2048-final-fixed.mp4`.
+The original MP4 is retained. Browser RECORD and OBS remain live recording options.

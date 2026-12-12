@@ -1,0 +1,28 @@
+﻿{
+    "duration":  0,
+    "engine":  "Windows Media Player COM",
+    "mute_for_test":  true,
+    "confirmed":  false,
+    "positions":  [
+                      {
+                          "state":  9,
+                          "actual":  0,
+                          "requested":  0
+                      },
+                      {
+                          "state":  9,
+                          "actual":  246,
+                          "requested":  246
+                      },
+                      {
+                          "state":  9,
+                          "actual":  477,
+                          "requested":  477
+                      },
+                      {
+                          "state":  9,
+                          "actual":  487,
+                          "requested":  487
+                      }
+                  ]
+}

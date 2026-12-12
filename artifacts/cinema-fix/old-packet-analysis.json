@@ -1,0 +1,18 @@
+{
+  "native": {
+    "count": 25249,
+    "min_pts_delta": 0.006700000000002149,
+    "max_pts_delta": 0.08859999999998536,
+    "zero_deltas": 0,
+    "negative_deltas": 0,
+    "mean_interval": 0.01955629226077313
+  },
+  "old": {
+    "count": 29626,
+    "min_pts_delta": 0.016665999999986525,
+    "max_pts_delta": 0.016667000000040844,
+    "zero_deltas": 0,
+    "negative_deltas": 0,
+    "mean_interval": 0.016666666666666666
+  }
+}

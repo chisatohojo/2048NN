@@ -1,0 +1,367 @@
+{
+  "initial_classification_sha256": "8d41ba5622647b984fbae1a88dcf82d61204c7f06cd2f124d7fc44a256d46aa0",
+  "all_intervals_correspond_to_timeline": true,
+  "intervals": [
+    {
+      "start": 0.0,
+      "duration": 1.7,
+      "scene": "opening",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 1.7,
+      "duration": 2.466667,
+      "scene": "opening",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 4.166667,
+      "duration": 1.833333,
+      "scene": "opening",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 6.0,
+      "duration": 3.0,
+      "scene": "countdown",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 9.0,
+      "duration": 1.2,
+      "scene": "untrained",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 10.2,
+      "duration": 2.3,
+      "scene": "untrained",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 12.5,
+      "duration": 2.5,
+      "scene": "untrained",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 15.0,
+      "duration": 2.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 32.366667,
+      "duration": 1.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 33.433333,
+      "duration": 0.566667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 34.0,
+      "duration": 3.5,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 37.5,
+      "duration": 0.866667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 38.45,
+      "duration": 0.65,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 39.1,
+      "duration": 1.266667,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 55.733333,
+      "duration": 1.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 56.733333,
+      "duration": 1.733333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 58.466667,
+      "duration": 3.266667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 61.816667,
+      "duration": 1.083333,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 62.9,
+      "duration": 0.833333,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 79.083333,
+      "duration": 0.816667,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 80.083333,
+      "duration": 2.1,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 82.183333,
+      "duration": 1.216667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 83.4,
+      "duration": 1.066667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 84.466667,
+      "duration": 0.616667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 85.166667,
+      "duration": 1.533333,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 102.45,
+      "duration": 1.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 103.45,
+      "duration": 0.716667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 104.166667,
+      "duration": 4.266667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 108.533333,
+      "duration": 1.916667,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 125.8,
+      "duration": 1.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 126.8,
+      "duration": 0.783333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 127.583333,
+      "duration": 1.583333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 129.166667,
+      "duration": 2.15,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 131.883333,
+      "duration": 1.45,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 149.6,
+      "duration": 0.566667,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 150.166667,
+      "duration": 1.083333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 151.25,
+      "duration": 1.516667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 152.766667,
+      "duration": 1.4,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 154.166667,
+      "duration": 0.65,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 155.25,
+      "duration": 1.15,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 156.4,
+      "duration": 0.766667,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 172.533333,
+      "duration": 1.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 173.533333,
+      "duration": 0.883333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 174.416667,
+      "duration": 2.366667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 176.783333,
+      "duration": 1.75,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 178.616667,
+      "duration": 1.583333,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 195.883333,
+      "duration": 1.0,
+      "scene": "training",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 197.333333,
+      "duration": 1.466667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 198.8,
+      "duration": 0.533333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 199.333333,
+      "duration": 0.9,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 200.233333,
+      "duration": 1.466667,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 201.7,
+      "duration": 1.183333,
+      "scene": "montage",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 202.883333,
+      "duration": 1.116667,
+      "scene": "frozen",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 204.0,
+      "duration": 1.7,
+      "scene": "frozen",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 205.7,
+      "duration": 4.183333,
+      "scene": "frozen",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 209.883333,
+      "duration": 1.0,
+      "scene": "attack",
+      "planned_static_or_slow": true,
+      "review": "stateAt attack time=max(0,local-1): intentional first-second hold"
+    },
+    {
+      "start": 474.766667,
+      "duration": 1.016667,
+      "scene": "attack",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 475.783333,
+      "duration": 3.383333,
+      "scene": "goal",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 479.166667,
+      "duration": 2.616667,
+      "scene": "goal",
+      "planned_static_or_slow": true
+    },
+    {
+      "start": 481.783333,
+      "duration": 2.716667,
+      "scene": "ending",
+      "planned_static_or_slow": true
+    }
+  ]
+}

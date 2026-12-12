@@ -1,0 +1,13 @@
+{
+  "returncode": 15,
+  "seconds": 714.9850000000151,
+  "peak_tree_rss_bytes": 744546304,
+  "stop_reason": "Cumulative cinema research cutoff",
+  "numeric_threads": 1,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "rss_interval_seconds": 0.25,
+  "artifact_check_interval_seconds": 10
+}

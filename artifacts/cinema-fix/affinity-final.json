@@ -1,0 +1,1 @@
+{"logical_cpus": [2, 4], "count": 2, "reason": "Avoid core-zero OS contention while preserving two-CPU limit"}

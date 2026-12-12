@@ -78,4 +78,23 @@ async function start(record){try{if(playing)return;document.body.classList.add('
  document.body.classList.add('playing');canvas.requestFullscreen?.().catch(()=>{});playing=true;started=recordStarted=performance.now();requestAnimationFrame(tick);}catch(e){ui('error').textContent=e.message;window.CINEMA.error=e.message;document.body.classList.remove('playing');}}
 ui('play').onclick=()=>start(false);ui('record').onclick=()=>start(true);ui('language').onchange=()=>{lang=ui('language').value;languageUI();render(now);};ui('volume').oninput=()=>{if(master)master.gain.value=Number(ui('volume').value);};document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!playing)document.body.classList.remove('playing');});
 window.CINEMA={ready:false,renderAt:t=>{render(t);return window.CINEMA.current;},start,exportFinished:false};
+// Offline export has no RAF/MediaRecorder clock. Each JPEG is synchronously read
+// after its exact n/60 canvas draw; bounded batches provide encoder backpressure.
+window.CINEMA.offlineEvents=[];
+window.CINEMA.offlineBatch=async(first,count)=>{
+ await document.fonts.ready;
+ document.body.classList.add('playing');
+ const out=[];for(let i=first;i<first+count;i++){
+  render(i/60);const s=stateAt(i/60),m=s.states[0];
+  const key=`${s.scene.kind}:${m.f.step}:${s.episode}:${m.p>.72?'after':'before'}`;
+  if(key!==window.CINEMA.offlineKey){window.CINEMA.offlineKey=key;
+   let sound=null;const priorBest=s.episode>1?movie.histories[0][s.episode-2][2]:0;
+   if(s.scene.kind==='goal')sound='goal';
+   else if(s.scene.kind==='training'&&m.p>.72&&m.f.score>priorBest&&m.prior.score<=priorBest)sound='record';
+   else if(['training','attack'].includes(s.scene.kind)&&m.f.reward>=128&&m.p>.72)sound='merge';
+   if(sound)window.CINEMA.offlineEvents.push([i,sound]);
+  }
+  out.push(canvas.toDataURL('image/jpeg',.92).split(',')[1]);
+ }return out;
+};
 fetch('/api/movie').then(r=>{if(!r.ok)throw Error('Archive unavailable');return r.json();}).then(data=>{movie=data;languageUI();window.CINEMA.ready=true;window.CINEMA.duration=movie.duration;window.CINEMA.scenes=movie.scenes;window.CINEMA.movie=movie;ui('play').disabled=ui('record').disabled=false;ui('status').textContent=tr(`1920×1080 / 60fps目標 / 約${(movie.duration/60).toFixed(1)}分 · 保存済み実記録のみ · Escで操作表示`,`1920×1080 / target60fps / ${(movie.duration/60).toFixed(1)}min · ARCHIVED REAL RECORDS ONLY · Esc for controls`);render(0);}).catch(e=>{ui('error').textContent=e.message;});

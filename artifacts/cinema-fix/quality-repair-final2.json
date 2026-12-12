@@ -1,0 +1,25 @@
+{
+  "lint": true,
+  "changed_python": [
+    "scripts/cinema_fix_guard.py",
+    "scripts/close_cinema_fix.py",
+    "scripts/verify_cinema_fix.py",
+    "src/learning_2048/cinema/__main__.py",
+    "src/learning_2048/cinema/offline.py",
+    "tests/test_cinema_offline.py"
+  ],
+  "legacy_format_findings": 67,
+  "new_format_findings": 0,
+  "wheel": "runs/cinema/fix-validation/wheel-repair-final2/learning_2048-0.1.0-py3-none-any.whl",
+  "wheel_sha256": "a99064203afb5d9df422488a4e34f0b226998710736cf1ae2032cdad49724b80",
+  "wheel_size": 645026,
+  "package_and_replay_bytes_verified": true,
+  "source_sha256": {
+    "scripts/cinema_fix_guard.py": "c097f33007a04cf329bdb178ed2d63c9e174793f4df7a7869e71683e83562ab7",
+    "scripts/close_cinema_fix.py": "a1f4cbe605230aba7d5c07a327c4a4a4903cc977dd35df0b72d36bd5b80ed081",
+    "scripts/verify_cinema_fix.py": "4e92d492141d2f07d7fc12ecd29842ff8b3ba0f4f67906e958a61fbbc8e6c12e",
+    "src/learning_2048/cinema/__main__.py": "69364c8e1eba252e79afaac123b7fa48b120f86e1d82e19553fefd9b87c34f52",
+    "src/learning_2048/cinema/offline.py": "0c040be5ac43750ef36923794aecceafbca1ec769cafd6f88513e0b3983e7827",
+    "tests/test_cinema_offline.py": "bd63b80aba91424686098a5aff8b64a9050303dd61ada47739c87c1d1924145d"
+  }
+}

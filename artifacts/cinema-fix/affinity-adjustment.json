@@ -1,0 +1,1 @@
+{"logical_cpus": [0, 2], "count": 2, "reason": "Separate physical cores while keeping the two-logical-CPU limit", "pids": [3944, 10616, 10888, 15244, 16624, 19788, 21196, 21856, 23028, 23164, 23792, 25884]}

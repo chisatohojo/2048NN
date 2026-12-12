@@ -22,6 +22,14 @@ def main():
     p.add_argument("--format", choices=("auto", "webm", "mp4"), default="auto")
     p.add_argument("--lang", choices=("ja", "en"), default="ja")
     args = p.parse_args()
+    if args.export and args.format != "webm":
+        import psutil
+
+        from .offline import export
+
+        psutil.Process().cpu_affinity(psutil.Process().cpu_affinity()[:2])
+        export(args.archive, args.export.with_suffix(".mp4"), args.lang)
+        return
     if args.export:
         import psutil
 
